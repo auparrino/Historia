@@ -142,5 +142,22 @@ archivo, con fuentes:
    corrigió (antes → después, con la fuente), qué se confirmó y qué queda sin
    confirmar.
 
+Antes de empezar, leé la nota que dejó quien la escribió, en
+`tools/curso/revision/notas-escritura.json`: dice qué quedó flojo. Lo que
+descansa solo en Wikipedia se confirma con una obra o institución académica.
+
+### Si se agota el cupo de búsquedas
+
+WebSearch tiene un cupo compartido. Cuando avisa que se terminó:
+
+- No se esquiva: nada de buscadores ni catálogos por curl (tampoco el buscador
+  de archive.org, OpenAlex o Crossref), ni proxies, ni Wayback. Sí se pueden
+  abrir páginas cuya dirección ya se conoce.
+- **Al escribir:** nada de memoria. Lo que no se vio en una página abierta
+  sale del texto o va a `dudas`, sin excepción, y se cuenta en la nota.
+- **Al revisar:** una segunda lectura sin buscador no vale. Si el cupo está
+  agotado, no sigas ni escribas el informe: dejá lo que ya hayas corregido con
+  fuente, devolvé `ok: false` y decí «sin cupo». La semana se revisa después.
+
 `REVISAR.md` se arma solo con esos informes y con las `dudas`
 (`python3 tools/curso/hacer_revisar.py`).
