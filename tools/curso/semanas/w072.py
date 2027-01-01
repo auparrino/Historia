@@ -8,7 +8,7 @@ WEEK = {
     "tema": "El destierro de los cheroquis, la guerra con México, el algodón, la guerra civil, la Reconstrucción derrotada, los linchamientos y las llanuras lakotas",
     "focus": "En 1870, un pastor negro llamado Hiram Revels se sentó en el Senado de los Estados Unidos por Misisipi, donde diez años antes se compraba y vendía gente negra. En 1900, casi ningún negro podía votar ahí. ¿Cómo se gana una guerra, se cambia la Constitución y se pierde lo ganado en treinta años?",
     "keys": [
-        "El país creció sobre tierra de otros: los pueblos indígenas expulsados hacia el oeste desde **1830** y el **55 %** del territorio que México tenía antes de la guerra de 1846-1848.",
+        "El país creció sobre tierra de otros: los pueblos indígenas expulsados hacia el oeste desde **1830** y **más de la mitad** del México de 1821, con Texas incluida.",
         "El algodón unió esa tierra con la esclavitud. En 1860 había casi **cuatro millones** de personas esclavizadas.",
         "El Sur se separó para defender la esclavitud: lo dijeron sus propios gobiernos en **1861**. La guerra mató a unas **700.000** personas, según la cuenta más nueva.",
         "Los esclavizados empujaron la emancipación: huyeron, avisaron, trabajaron y pelearon. Unos **180.000** hombres negros fueron soldados de la Unión.",
@@ -28,11 +28,11 @@ WEEK = {
                         "ex": [
                             ["«No tenemos tierra, ni hogar, ni lugar de descanso que podamos llamar nuestro».", "John Ross y otros jefes cheroquis, carta al Senado y a la Cámara de Representantes, 28 de septiembre de 1836. Traducción nuestra"],
                         ],
-                        "warn": "Se suele decir que murieron 4.000 de unos 16.000 cheroquis. Según se cuenten los campamentos, el viaje y las enfermedades al llegar, los cálculos van de 4.000 a 8.000. Otros pueblos pasaron por lo mismo: choctaws, creeks, chickasaws y seminolas.",
+                        "warn": "Se suele decir que murieron 4.000 de unos 16.000 cheroquis. Unos 2.000 cayeron ya en los campamentos, antes de salir. Según qué se cuente, los cálculos llegan a 5.000 o a 8.000. Otros pueblos pasaron por lo mismo: choctaws, creeks, chickasaws y seminolas.",
                     },
                     {
                         "h": "Medio México cambia de bandera",
-                        "r": "Texas se había separado de México en 1836 y en 1845 entró en la Unión como estado esclavista. El presidente James Polk quería además California. Mandó tropas a una franja de tierra que los dos países decían suya, hubo un choque y el Congreso declaró la guerra, en mayo de 1846.\nEn septiembre de 1847 el ejército estadounidense entró en la Ciudad de México. Por el tratado de **Guadalupe Hidalgo**, de febrero de 1848, México perdió el 55 % de su territorio: California, Nevada, Utah y partes de otros cinco estados de hoy. Recibió 15 millones de dólares.\nUnas 80.000 personas quedaron del otro lado de una frontera que se les corrió por encima. Podían irse o hacerse ciudadanas. El tratado prometía respetar sus tierras, y muchas veces no se cumplió.",
+                        "r": "Texas se había separado de México en 1836 y en 1845 entró en la Unión como estado esclavista. El presidente James Polk quería además California. Mandó tropas a una franja de tierra que los dos países decían suya, hubo un choque y el Congreso declaró la guerra, en mayo de 1846.\nEn septiembre de 1847 el ejército estadounidense entró en la Ciudad de México. Por el tratado de **Guadalupe Hidalgo**, de febrero de 1848, México entregó California, Nevada, Utah y casi todo el sudoeste de hoy. Sumando Texas, había perdido el 55 % de su territorio. Recibió 15 millones de dólares.\nUnas 80.000 personas quedaron del otro lado de una frontera que se les corrió por encima. Podían irse o hacerse ciudadanas. El tratado prometía respetar sus tierras, y muchas veces no se cumplió.",
                         "tip": "A esa idea de que el país tenía derecho, y hasta la misión, de llegar al Pacífico se la llamó *destino manifiesto*. En la misma época hubo estadounidenses que se opusieron a «la guerra del señor Polk».",
                     },
                     {
@@ -47,7 +47,7 @@ WEEK = {
                     },
                     {
                         "h": "Doce años que pudieron ser otra cosa",
-                        "r": "La derrota del Sur trajo tres enmiendas, o sea, agregados a la Constitución. La **13.ª** terminó con la esclavitud (1865), la **14.ª** hizo ciudadanos a todos los nacidos en el país (1868) y la **15.ª** prohibió negar el voto por la raza (1870). A las mujeres no las incluyó.\nA esa etapa, de 1865 a 1877, se la llama **Reconstrucción**. Gente que había sido vendida buscó a sus parientes, se casó con papeles, armó iglesias y llenó las escuelas. Más de dos mil hombres negros tuvieron cargos públicos, del encargado de un dique al senador. El Sur tuvo por primera vez un sistema de escuelas públicas.\nLa tierra, en cambio, volvió casi toda a los antiguos dueños. Y hubo una guerra sin declarar. El **Ku Klux Klan** y otros grupos armados golpeaban y mataban a votantes, maestros y candidatos. En Colfax, Luisiana, el domingo de Pascua de 1873, una banda de blancos asesinó a decenas de hombres negros, muchos ya rendidos. Las cuentas van de 62 a 153.",
+                        "r": "La derrota del Sur trajo tres enmiendas, o sea, agregados a la Constitución. La **13.ª** terminó con la esclavitud (1865), la **14.ª** hizo ciudadanos a los nacidos en el país, aunque no a la mayoría de los indígenas (1868), y la **15.ª** prohibió negar el voto por la raza (1870). A las mujeres no las incluyó.\nA esa etapa, de 1865 a 1877, se la llama **Reconstrucción**. Gente que había sido vendida buscó a sus parientes, se casó con papeles, armó iglesias y llenó las escuelas. Más de dos mil hombres negros tuvieron cargos públicos, del encargado de un dique al senador. El Sur tuvo por primera vez un sistema de escuelas públicas.\nLa tierra, en cambio, volvió casi toda a los antiguos dueños. Y hubo una guerra sin declarar. El **Ku Klux Klan** y otros grupos armados golpeaban y mataban a votantes, maestros y candidatos. En Colfax, Luisiana, el domingo de Pascua de 1873, una banda de blancos asesinó a decenas de hombres negros, muchos ya rendidos. Las cuentas van de 62 a 153.",
                         "ex": [
                             ["Un peón libre pide una parcela. El dueño le presta mula, semillas y comida, y a fin de año se queda con la mitad de la cosecha y descuenta la deuda. El año cierra en cero o en rojo, y hay que volver a empezar.", "Un caso inventado para explicar la aparcería, el arreglo más común en el Sur después de la guerra"],
                         ],
@@ -77,7 +77,7 @@ WEEK = {
                     {
                         "h": "La Causa Perdida: cómo se fabrica un recuerdo",
                         "r": "Terminada la guerra, los vencidos empezaron a contar otra. En 1866 el periodista Edward Pollard, de Virginia, publicó un libro llamado *La causa perdida*. Ahí y en lo que siguió, la guerra había sido por los **derechos de los estados**, los esclavizados eran felices y fieles, y los generales, unos santos vencidos por el número.\nEl relato se sostuvo con asociaciones de veteranos y de mujeres, manuales escolares y estatuas. Muchas se levantaron décadas después, cuando se quitaba el voto a los negros. El cine lo llevó al mundo con *Lo que el viento se llevó*.\n¿Por qué es falso? Porque lo desmienten los mismos dirigentes del Sur cuando hablaban en 1861. Y porque el derecho de un estado que defendían era el de tener personas como propiedad. Cuando los estados del Norte no quisieron devolver fugitivos, el Sur exigió que el gobierno federal los obligara.",
-                        "tip": "Un ejercicio útil para toda fuente: fijate cuándo se dijo. Stephens habló de esclavitud antes de la derrota. La versión sin esclavitud creció después.",
+                        "tip": "Con cualquier fuente, fijate cuándo se dijo. Stephens habló de esclavitud antes de la derrota. La versión sin esclavitud creció después.",
                     },
                     {
                         "h": "Por qué cayó la Reconstrucción",
@@ -85,7 +85,7 @@ WEEK = {
                     },
                     {
                         "h": "Ida B. Wells hace la cuenta",
-                        "r": "En marzo de 1892, en Memphis, una turba sacó de la cárcel a tres hombres negros y los mató. Uno era Thomas Moss, socio de un almacén que le sacaba clientes al de un blanco. Era amigo de Ida B. Wells, periodista, nacida en la esclavitud en 1862.\nLa excusa habitual para linchar era que se castigaba una violación. Wells revisó los casos, muchos sacados de diarios de blancos. En menos de un tercio había siquiera esa acusación. Encontró peleas, negocios, robos sin probar y parejas que se querían. Lo publicó, amenazaron con matarla y ya no volvió a vivir en Memphis.\nUn linchamiento avisaba a todos los demás qué podía pasarle al que progresaba. La organización Equal Justice Initiative documentó más de 4.400 personas negras linchadas entre 1877 y 1950, y al menos 2.000 más durante la Reconstrucción.",
+                        "r": "En marzo de 1892, en Memphis, una turba sacó de la cárcel a tres hombres negros y los mató. Uno era Thomas Moss, socio de un almacén que le sacaba clientes al de un blanco. Era amigo de Ida B. Wells, periodista, nacida en la esclavitud en 1862.\nLa excusa habitual para linchar era que se castigaba una violación. Wells revisó los casos, muchos sacados de diarios de blancos. Solo en un tercio había siquiera esa acusación. Encontró peleas, negocios, robos sin probar y parejas que se querían. Lo publicó, amenazaron con matarla y ya no volvió a vivir en Memphis.\nUn linchamiento avisaba a todos los demás qué podía pasarle al que progresaba. La organización Equal Justice Initiative documentó más de 4.400 personas negras linchadas entre 1877 y 1950, y al menos 2.000 más durante la Reconstrucción.",
                         "ex": [
                             ["«La gente tiene que saber antes de poder actuar, y no hay educador que se compare con la prensa».", "Ida B. Wells, *Southern Horrors* (1892). Traducción nuestra"],
                         ],
@@ -185,8 +185,8 @@ WEEK = {
             opcion("Firmarla, pero recién después de una victoria.", "William Seward, el ministro de Relaciones Exteriores",
                    "La medida es buena y el momento es pésimo. Publicada ahora, parecería el último grito de un gobierno en retirada. Después de un triunfo se leerá como una decisión de fuerza.",
                    "Nadie sabe cuándo va a llegar esa victoria, ni si llega. Esperar lo pagan otros, los que siguen en las plantaciones."),
-            opcion("No tocar el tema: la guerra es por la Unión.", "Montgomery Blair, el ministro de Correos",
-                   "Le va a costar al gobierno las elecciones de otoño. Si se pierde el Congreso, se puede perder la guerra, y entonces no se libera a nadie.",
+            opcion("No publicarla: nos cuesta las elecciones.", "Montgomery Blair, el ministro de Correos",
+                   "El votante del Norte pelea por la Unión. Si se pierde el Congreso, se puede perder la guerra, y entonces no se libera a nadie.",
                    "Deja intacta la causa del conflicto. Una Unión rearmada con la esclavitud adentro vuelve a partirse más tarde o más temprano."),
             opcion("Liberar de a poco, pagándoles a los dueños.", "el propio Lincoln, que se lo venía proponiendo a los estados leales",
                    "Nadie se va de la Unión, no hay pleito por la propiedad y los dueños cobran. Sale más barato que unos meses de guerra.",
@@ -212,7 +212,7 @@ WEEK = {
         ["Jim Crow", "El conjunto de leyes y costumbres que separó a negros y blancos en el Sur desde fines del siglo XIX hasta la década de 1960.",
          "Un pasajero negro con boleto de primera tenía que viajar en el vagón que le indicaban.", "La discriminación de hecho, sin ley, que también existía en el Norte."],
         ["Linchamiento", "Un asesinato cometido por un grupo que dice hacer justicia, sin juicio, muchas veces en público.",
-         "En Memphis, en 1892, una turba mató a Thomas Moss y a dos empleados de su almacén.", "La pena de muerte, que dicta un tribunal. Muchas veces la policía sabía y dejaba hacer."],
+         "En Memphis, en 1892, una turba mató a Thomas Moss y a dos compañeros de su almacén.", "La pena de muerte, que dicta un tribunal. Muchas veces la policía sabía y dejaba hacer."],
         ["Causa Perdida", "El relato que cuenta la guerra como una defensa noble del Sur y esconde la esclavitud.",
          "Un manual de Virginia de 1908 todavía describía a los esclavizados como gente contenta.", "Una interpretación más entre historiadores: los documentos de 1861 la contradicen."],
         ["Reserva", "La tierra, mucho más chica que su territorio, donde el gobierno obligó a vivir a un pueblo indígena.",
@@ -244,7 +244,7 @@ WEEK = {
     "linea": [
         hito(1830, "1830", "El Congreso aprueba la Ley de Traslado Forzoso de los pueblos indígenas.", clave=True),
         hito(1838, "1838-1839", "El ejército expulsa a los cheroquis: el Camino de las Lágrimas."),
-        hito(1848, "febrero de 1848", "México cede más de la mitad de su territorio por el tratado de Guadalupe Hidalgo."),
+        hito(1848, "febrero de 1848", "México cede California y el sudoeste por el tratado de Guadalupe Hidalgo."),
         hito(1852.5, "5 de julio de 1852", "Frederick Douglass pregunta qué es el 4 de julio para el esclavo."),
         hito(1861, "1861", "El zar Alejandro II libera a los siervos.", mientras="en Rusia"),
         hito(1861.3, "abril de 1861", "Empieza la guerra civil en Charleston.", clave=True),
@@ -257,17 +257,15 @@ WEEK = {
         hito(1896, "1896", "La Corte Suprema acepta la segregación en el caso *Plessy contra Ferguson*.", clave=True),
     ],
     "seguir": [
-        obra("memorias", "Frederick Douglass", "Vida de un esclavo americano contada por él mismo", 1845, "Corto y feroz. Cómo aprendió a leer a escondidas y por qué eso le cambió la vida. Hay edición en castellano.", dp=True),
+        obra("memorias", "Frederick Douglass", "Vida de un esclavo americano escrita por él mismo", 1845, "Corto y feroz. Cómo aprendió a leer a escondidas y por qué eso le cambió la vida.", dp=True),
         obra("historia", "Howard Zinn", "La otra historia de los Estados Unidos", 1980, "El país contado por los de abajo: indígenas, esclavizados, obreros, mujeres. Toma partido y lo dice, así que leelo discutiendo."),
-        obra("historia", "Dee Brown", "Bury My Heart at Wounded Knee", 1970, "La conquista del oeste mirada desde los pueblos que la sufrieron. Fue un éxito enorme. Lo citamos por su título en inglés; buscá si tu biblioteca tiene traducción."),
+        obra("historia", "Dee Brown", "Enterrad mi corazón en Wounded Knee", 1970, "La conquista del oeste mirada desde los pueblos que la sufrieron. Fue un éxito enorme."),
         obra("ensayo", "Ida B. Wells", "Southern Horrors", 1892, "El folleto en que desarma la excusa de los linchamientos con casos y diarios en la mano. Periodismo de datos, hace más de un siglo. En inglés y gratis en Project Gutenberg.", dp=True),
         obra("novela", "Colson Whitehead", "El ferrocarril subterráneo", 2016, "Cora se escapa de una plantación de Georgia por un tren que acá corre de verdad bajo tierra. Inventa mucho, y lo que siente una fugitiva queda clarísimo."),
         obra("novela", "Toni Morrison", "Beloved", 1987, "Sethe huyó de la esclavitud y su casa está habitada por un fantasma. Difícil y hermosa: cuenta lo que no entra en un documento."),
         obra("película", "Edward Zwick", "Tiempos de gloria (Glory)", 1989, "La historia del 54.º de Massachusetts, uno de los regimientos negros de la guerra. Fijate cuánto lugar tiene el oficial blanco y cuánto los soldados."),
     ],
     "fuentes": [
-        ["Frederick Douglass, *My Bondage and My Freedom* (1855), con extractos del discurso de 1852", "https://www.gutenberg.org/ebooks/202"],
-        ["Frederick Douglass, «What to the Slave Is the 4th of July?», Teaching American History", "https://teachingamericanhistory.org/document/what-to-the-slave-is-the-fourth-of-july/"],
         ["John Ross y otros, carta al Congreso, 28 de septiembre de 1836, PBS, *Africans in America*", "https://www.pbs.org/wgbh/aia/part4/4h3083t.html"],
         ["Declaración de las causas de la secesión de Misisipi (1861), Proyecto Avalon, Yale", "https://avalon.law.yale.edu/19th_century/csa_missec.asp"],
         ["Alexander Stephens, el discurso de la «piedra angular» (21 de marzo de 1861), Wikisource", "https://en.wikisource.org/wiki/Cornerstone_Speech"],
@@ -275,7 +273,6 @@ WEEK = {
         ["Proclamación de Emancipación, Archivos Nacionales de los Estados Unidos", "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html"],
         ["Francis Carpenter, *Six Months at the White House* (1866): lo que Lincoln le contó de la reunión de julio de 1862", "https://archive.org/details/sixmonthsatwhite00carp"],
         ["Ida B. Wells, *Southern Horrors* (1892)", "https://www.gutenberg.org/ebooks/14975"],
-        ["Ida B. Wells, *The Red Record* (1895)", "https://www.gutenberg.org/ebooks/14977"],
         ["Barceló, Jensen, Peisakhin y Zhai, «New Estimates of US Civil War Mortality from Full-Census Records», *PNAS* (2024)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11621511/"],
         ["*The American Yawp*, capítulo 15: la Reconstrucción, los funcionarios negros, la tierra y 1877", "https://www.americanyawp.com/text/15-reconstruction/"],
         ["*The American Yawp*, capítulo 17: los bisontes, la Ley Dawes y Wounded Knee", "https://www.americanyawp.com/text/17-conquering-the-west/"],
@@ -288,6 +285,9 @@ WEEK = {
         ["Chinese Railroad Workers in North America Project, Stanford: cuántos eran y la huelga de 1867", "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs/"],
         ["Servicio de Parques Nacionales, la batalla de Little Bighorn", "https://www.nps.gov/libi/learn/historyculture/battle-story.htm"],
         ["«Harriet Tubman», Wikipedia en inglés, que sigue a Kate Larson y a Edda Fields-Black", "https://en.wikipedia.org/wiki/Harriet_Tubman"],
+        ["«Trails of Tears, Plural», *Humanities*, National Endowment for the Humanities: los muertos en los campamentos y en el viaje", "https://www.neh.gov/article/trails-tears-plural-what-we-dont-know-about-indian-removal"],
+        ["Kate Larson, «Harriet Tubman Myths and Facts»", "http://www.harriettubmanbiography.com/harriet-tubman-myths-and-facts.html"],
+        ["«Mexican Cession», Wikipedia en inglés: el 55 % cuenta a Texas", "https://en.wikipedia.org/wiki/Mexican_Cession"],
         ["«Trail of Tears», Wikipedia en inglés: los rangos de muertos por pueblo", "https://en.wikipedia.org/wiki/Trail_of_Tears"],
         ["«Treaty of Guadalupe Hidalgo», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"],
         ["«Colfax massacre», Wikipedia en inglés: las distintas cuentas", "https://en.wikipedia.org/wiki/Colfax_massacre"],
@@ -301,5 +301,6 @@ WEEK = {
         "No pudimos abrir el libro de Du Bois (1935) ni el de Foner (1988): los contamos por un artículo de Foner de 1982 y por páginas de referencia, sin citarlos entre comillas.",
         "La frase de Stephens sobre la «piedra angular» viene del resumen de un periodista, que avisó que no era una transcripción perfecta.",
         "Lo que dijo cada ministro el 22 de julio de 1862 sale de lo que Lincoln le contó después a un pintor, Francis Carpenter, y él mismo no recordaba bien el día.",
+        "Los votantes negros de Luisiana y los ingresos de Alabama por alquilar presos los vimos solo en Wikipedia.",
     ],
 }

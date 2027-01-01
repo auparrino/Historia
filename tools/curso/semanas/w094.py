@@ -9,7 +9,7 @@ WEEK = {
     "focus": "Marzo de 1933, en una casa obrera de las afueras de Moscú. «Nos morimos de hambre», le grita un padre a su hijo comunista. «Mirá los gigantes de la industria que construimos», contesta el hijo. Un periodista galés los escucha y toma nota. Los dos hablan del mismo país.",
     "keys": [
         "Desde fines de **1929**, el Estado soviético metió a los campesinos en **granjas colectivas**, casi siempre por la fuerza, y deportó a unos dos millones con el rótulo de *kulaks*.",
-        "El hambre que siguió mató a **entre 5,5 y más de 8 millones** de personas, según quién calcule. Ucrania perdió cerca de **3,9 millones**; los kazajos, **más de un tercio** de su pueblo.",
+        "El hambre que siguió mató a millones de personas: muchos cálculos van de **5,5 a 8,5 millones**, y los hay más altos. Ucrania perdió cerca de **3,9 millones**; los kazajos, **más de un tercio** de su pueblo.",
         "En 1932 y 1933 el gobierno siguió sacando grano, **cerró el paso** a los que huían y negó en público que hubiera hambre.",
         "Al mismo tiempo se levantaron fábricas y ciudades enteras, como **Magnitogorsk**. Trabajaban ahí voluntarios entusiastas y también deportados.",
         "En **1937 y 1938** la policía política fusiló a **681.692** personas, según sus propios registros. Más de la mitad cayó por una orden secreta con **cupos por región**.",
@@ -47,7 +47,7 @@ WEEK = {
                     },
                     {
                         "h": "Dos cartas: el escritor y Stalin",
-                        "r": "El hambre también golpeó el Volga, el oeste de Siberia y el Don. En el Don vivía Mijaíl Shólojov, un novelista famoso y comunista convencido. El 4 de abril de 1933 le mandó a Stalin una carta con una lista numerada de dieciséis maneras de sacar grano en su distrito: golpes, gente encerrada casi desnuda en un galpón helado, mujeres a las que les quemaban la pollera, fusilamientos simulados. Con eso habían juntado 593 toneladas.\nAl final le explica que prefirió escribirle antes que usar ese material en su próxima novela. Stalin contestó el 6 de mayo. Mandó comida al distrito y un inspector, y reconoció que algunos funcionarios llegaban al «sadismo». Pero le dijo que veía un solo lado: los «respetables cultivadores» hacían una guerra silenciosa contra el poder soviético.\nAsí leía él lo que pasaba en el campo: donde Shólojov veía gente hambrienta, Stalin veía sabotaje.",
+                        "r": "El hambre también golpeó el Volga, el oeste de Siberia y el Don. En el Don vivía Mijaíl Shólojov, un novelista famoso y comunista convencido. El 4 de abril de 1933 le mandó a Stalin una carta con una lista numerada de dieciséis maneras de sacar grano en su distrito: golpes, gente encerrada casi desnuda en un galpón helado, mujeres a las que les quemaban la pollera, fusilamientos simulados. Con eso habían juntado 593 toneladas.\nAl final le explica que prefirió escribirle antes que usar ese material en el final de la novela que tenía empezada. Stalin contestó el 6 de mayo. Mandó comida al distrito y un inspector, y reconoció que algunos funcionarios llegaban al «sadismo». Pero le dijo que veía un solo lado: los «respetables cultivadores» hacían una guerra silenciosa contra el poder soviético.\nAsí leía él lo que pasaba en el campo: donde Shólojov veía gente hambrienta, Stalin veía sabotaje.",
                     },
                     {
                         "h": "1937: la muerte por cupos",
@@ -89,7 +89,7 @@ WEEK = {
                     },
                     {
                         "h": "Obrera, madre y sospechosa",
-                        "r": "Las mujeres entraron a las fábricas en una cantidad nunca vista. En 1920 el país había sido el primero del mundo moderno en permitir el aborto. Pero en 1930 cerraron el departamento de mujeres del partido, con el argumento de que su tarea estaba cumplida, y en junio de 1936 el aborto volvió a ser delito, salvo peligro para la salud. El divorcio se hizo más difícil. El trabajo de la casa siguió siendo de ellas. Ahora trabajaban en los dos lados.\nDesde agosto de 1937 también podían caer por el marido. La orden 00486 mandaba detener a las esposas de los «traidores a la patria» y encerrarlas entre cinco y ocho años como mínimo. A un campo de la estepa kazaja, el ALZhIR, lo bautizaron con las iniciales: «campo de Akmólinsk para esposas de traidores a la patria». Por ahí pasaron más de 18.000 mujeres.",
+                        "r": "Las mujeres entraron a las fábricas en una cantidad nunca vista. En 1920 el país había sido el primero del mundo moderno en permitir el aborto. Pero en 1930 cerraron el departamento de mujeres del partido, con el argumento de que su tarea estaba cumplida, y en junio de 1936 el aborto volvió a ser delito, salvo peligro para la salud. El divorcio se hizo más difícil. El trabajo de la casa siguió siendo de ellas. Ahora trabajaban en los dos lados.\nDesde agosto de 1937 también podían caer por el marido. La orden 00486 mandaba detener a las esposas de los «traidores a la patria» y encerrarlas entre cinco y ocho años como mínimo. A un campo de la estepa kazaja, el ALZhIR, las presas le pusieron un nombre con las iniciales rusas de «campo de Akmólinsk para esposas de traidores a la patria». Era una broma amarga: en ruso suena igual que Argelia. Por ahí pasaron más de 18.000 mujeres.",
                         "tip": "La orden exceptuaba a la que hubiera denunciado a su propio marido, si con eso lo habían detenido.",
                     },
                     {
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "Contar los muertos, prohibido y permitido",
-                        "r": "En enero de 1937 se hizo un censo. Dio 162 millones de habitantes, varios millones menos de lo que Stalin había anunciado. Lo anularon y detuvieron a los que lo habían dirigido.\nDel hambre no se habló en público durante medio siglo. El jefe del partido ucraniano la reconoció recién en diciembre de 1987. A los familiares de los fusilados, una instrucción de 1955 ordenaba mentirles: había que decir que el preso había muerto en un campo, con una fecha inventada.\nDesde 1989 la asociación Memorial, de ciudadanos rusos, juntó nombres y documentos. La justicia rusa ordenó cerrarla en diciembre de 2021; en 2022 compartió el Nobel de la Paz. A enero de 2026, 34 países consideran el Holodomor un genocidio. Rusia condenó en 2008 el desprecio del régimen por la vida de la gente, sin usar esa palabra.",
+                        "r": "En enero de 1937 se hizo un censo. Dio 162 millones de habitantes, varios millones menos de lo que Stalin había anunciado. Lo anularon y detuvieron a los que lo habían dirigido.\nDel hambre no se habló en público durante medio siglo. El jefe del partido ucraniano la reconoció recién en diciembre de 1987. A los familiares de los fusilados, una instrucción de 1955 ordenaba mentirles: había que decir que el preso había muerto en un campo, con una fecha inventada.\nDesde 1989 la asociación Memorial, de ciudadanos rusos, juntó nombres y documentos. La justicia rusa ordenó cerrarla en diciembre de 2021; en 2022 compartió el Nobel de la Paz. A noviembre de 2026, en más de treinta países el parlamento, o al menos una de sus cámaras, había llamado genocidio al Holodomor. Rusia condenó en 2008 el desprecio del régimen por la vida de la gente, sin usar esa palabra.",
                     },
                 ],
             },
@@ -118,7 +118,7 @@ WEEK = {
         para_quien="Para los jefes de la policía política en cada región. Como mucho un centenar de dirigentes recibió una copia; el resto de los ejecutores tuvo instrucciones de palabra. Nadie pensaba que un lector de afuera la iba a ver.",
         tramos=[
             tramo(
-                "Ante los órganos de la seguridad del Estado se plantea una tarea: aplastar de la manera más implacable a toda esta banda de elementos antisoviéticos […] y terminar, de una vez para siempre, con su infame trabajo de zapa contra las bases del Estado soviético. […]\nTodos los kulaks, criminales y demás elementos antisoviéticos a reprimir se dividen en dos categorías:\na) A la primera categoría pertenecen los más hostiles de los elementos enumerados. Deben ser detenidos de inmediato y, una vez examinado su caso por las troikas, FUSILADOS.\nb) A la segunda categoría pertenecen los demás elementos, menos activos pero igualmente hostiles. Deben ser detenidos y encerrados en campos por un plazo de 8 a 10 años […].",
+                "Ante los órganos de la seguridad del Estado se plantea una tarea: aplastar de la manera más implacable a toda esta banda de elementos antisoviéticos […] y terminar, de una vez para siempre, con su infame trabajo de zapa contra las bases del Estado soviético. […]\nTodos los kulaks, criminales y demás elementos antisoviéticos a reprimir se dividen en dos categorías:\na) A la primera categoría pertenecen los más hostiles de los elementos enumerados. Deben ser detenidos de inmediato y, una vez examinado su caso por las troikas, FUSILADOS.\nb) A la segunda categoría pertenecen los demás elementos, menos activos pero aun así hostiles. Deben ser detenidos y encerrados en campos por un plazo de 8 a 10 años […].",
                 [["antisoviéticos", "contrarios al gobierno soviético. Quién entraba ahí lo decidía la policía"], ["zapa", "trabajo escondido para hacer caer algo"], ["reprimir", "acá significa detener y castigar, con la muerte o con el encierro"], ["troikas", "tribunales de tres personas que juzgaban en secreto, sin abogado y sin el acusado"]],
             ),
             tramo(
@@ -140,8 +140,8 @@ WEEK = {
             voz(
                 "Anne Applebaum", "*Hambruna roja. La guerra de Stalin contra Ucrania* (2017; en castellano, 2019)",
                 "El hambre general vino de una mala política. Pero en el otoño de 1932 Stalin la usó para quebrar a Ucrania: el Estado dejó morir a propósito a más de tres millones de campesinos ucranianos, mientras perseguía a los maestros, los escritores y los dirigentes del país.",
-                "Mira las medidas una al lado de la otra: las listas negras, la confiscación de toda la comida, la frontera cerrada en enero de 1933 y el fin de la política que apoyaba el idioma. Todo eso cayó junto sobre el mismo lugar. Y suma lo que Stalin escribía en privado: tenía miedo de perder Ucrania. Sobre la palabra, cree que la definición legal quedó demasiado angosta por la presión soviética cuando se redactó, y que la discusión hoy importa menos que antes.",
-                "Listas negras hubo también en Kazajistán, y millones murieron fuera de Ucrania. Stephen Wheatcroft le reprocha haber leído mal los datos del grano disponible y reducir una crisis económica complicada a un juicio moral.",
+                "Mira las medidas una al lado de la otra: las listas negras, la confiscación de toda la comida, la frontera cerrada en enero de 1933 y el fin de la política que apoyaba el idioma. Todo eso cayó junto sobre el mismo lugar. Y suma lo que Stalin escribía en privado: tenía miedo de perder Ucrania. Sobre la palabra, distingue: el caso entra en la idea amplia de Raphael Lemkin, el jurista que inventó el término, pero no en la definición legal, que quedó más angosta en parte por la presión soviética cuando se redactó.",
+                "Listas negras hubo también en Kazajistán, y millones murieron fuera de Ucrania. Stephen Wheatcroft le reprocha haber leído mal los datos del grano disponible y reducir una crisis económica complicada a un juicio moral. Norman Naimark discute otra parte, la de la intención: admite que casi no hay papeles donde Stalin diga que quería matar, pero cree que la intención se puede deducir de los hechos.",
                 postura="Un ataque a Ucrania",
             ),
             voz(
@@ -161,13 +161,13 @@ WEEK = {
             voz(
                 "Sarah Cameron", "*The Hungry Steppe* (2018)",
                 "Mirar solo a Ucrania deja afuera al pueblo que más perdió en proporción. El hambre kazaja no fue un accidente ni un paso inevitable hacia la vida moderna. Moscú quiso deshacer una forma de vida, la de los pastores nómades, para fabricar una nación soviética.",
-                "Muestra que Stalin supo del desastre casi desde el principio y que muchas de sus medidas lo agravaron: fronteras cerradas, listas negras copiadas de Ucrania, ganado que se seguía llevando. Muestra también que el Imperio ruso ya había debilitado la estepa al instalar a más de un millón y medio de colonos. Para ella, el caso entra en una definición ampliada de genocidio, que tome en cuenta la destrucción de una cultura.",
+                "Muestra que Stalin supo del desastre casi desde el principio y que muchas de sus medidas lo agravaron: fronteras cerradas, listas negras copiadas de Ucrania, ganado que se seguía llevando. Muestra también que el Imperio ruso ya había debilitado la estepa al instalar a más de un millón y medio de colonos. Para ella, el caso entra en una definición ampliada de genocidio, que tome en cuenta la destrucción de una cultura. Aclara que no encontró pruebas de que quisieran eliminar a los kazajos como grupo.",
                 "Con la definición legal, otros dicen que no. Isabelle Ohayon no encontró motivo ni pruebas de un hambre deliberada. Robert Kindler teme que la palabra tape a los funcionarios kazajos que también participaron.",
                 postura="Falta mirar la estepa",
             ),
         ],
         acuerdo="Hubo un hambre enorme, la causaron sobre todo decisiones del gobierno y Stalin fue el principal responsable. Murieron millones en Ucrania, Kazajistán y varias regiones de Rusia. El Estado sabía, siguió cobrando grano, impidió huir y negó todo en público. Decir que no hubo hambre, o que es un invento de la propaganda enemiga, es repetir la mentira oficial de 1933: la desarman los propios archivos soviéticos.",
-        abierto="Cuánto sabía y esperaba Stalin de cada medida, y cuánto pesó que los campesinos fueran ucranianos. Tampoco hay una cifra única: el registro de muertes se derrumbó en plena hambruna, y los cálculos del total van de 5,5 a más de 8 millones. Lo de Kazajistán se estudia en serio desde hace pocas décadas.",
+        abierto="Cuánto sabía y esperaba Stalin de cada medida, y cuánto pesó que los campesinos fueran ucranianos. Tampoco hay una cifra única: el registro de muertes se derrumbó en plena hambruna, y los cálculos del total van de 5 a casi 11 millones. Lo de Kazajistán se estudia en serio desde hace pocas décadas.",
     ),
     "decision": decision(
         cuando="29 de marzo de 1933", lugar="Berlín",
@@ -251,17 +251,14 @@ WEEK = {
     ],
     "lamina": "Una chica junta las espigas que quedaron en un campo ya cosechado. Atrás está la aldea, con las chimeneas sin humo. Desde agosto de 1932, por un puñado como ese se podía ir preso diez años.",
     "fuentes": [
-        ["Orden operativa del NKVD 00447, 30 de julio de 1937 (texto ruso completo)", "https://ru.wikisource.org/wiki/Приказ_НКВД_от_30.07.1937_№_00447"],
         ["Orden operativa del NKVD 00486, 15 de agosto de 1937, sobre esposas e hijos (texto ruso completo)", "https://ru.wikisource.org/wiki/Приказ_НКВД_от_15.08.1937_№_00486"],
         ["Nicolas Werth, «The NKVD Mass Secret Operation n° 00447», *Mass Violence and Resistance* (Sciences Po, 2010)", "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/nkvd-mass-secret-operation-n-00447-august-1937-november-1938.html"],
         ["Nicolas Werth, «The Great Ukrainian Famine of 1932-33», *Mass Violence and Resistance* (Sciences Po)", "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/great-ukrainian-famine-1932-33.html"],
         ["R. W. Davies y Stephen Wheatcroft, «Stalin and the Soviet Famine of 1932-33: A Reply to Ellman», *Europe-Asia Studies* 58 (2006): su tesis, los recortes de la cuota, la carta de Conquest de 2003", "https://doi.org/10.1080/09668130600652217"],
-        ["Reseña de *The Years of Hunger*, EH.net", "https://eh.net/book_reviews/the-years-of-hunger-soviet-agriculture-1931-1933/"],
         ["Andrei Markevich, Natalya Naumenko y Nancy Qian, documento de trabajo 29089 del NBER (2021): mortalidad en Ucrania y los distintos cálculos", "https://www.nber.org/system/files/working_papers/w29089/w29089.pdf"],
         ["Omelian Rudnytskyi y otros, «Demography of a Man-Made Human Catastrophe», *Canadian Studies in Population* 42 (2015), ficha y resumen: 3,9 millones", "https://journals.library.ualberta.ca/csp/index.php/csp/article/view/21772"],
         ["Entrevista a Sarah Cameron, Biblioteca del Congreso (2016): el hambre kazaja", "https://blogs.loc.gov/kluge/2016/08/the-kazakh-famine-of-the-1930s/"],
         ["«Kazakh famine of 1930-1933», Wikipedia: testimonios, listas negras y posiciones de Cameron, Ohayon y Kindler", "https://en.wikipedia.org/wiki/Kazakh_famine_of_1930–1933"],
-        ["Anne Applebaum, presentación de *Red Famine* en su sitio", "https://www.anneapplebaum.com/book/red-famine-stalins-war-on-ukraine/"],
         ["Cartas de Shólojov (4 de abril de 1933) y de Stalin (6 de mayo de 1933), reproducidas en ruso en Wikipedia desde *Voprosy istorii* 3 (1994)", "https://ru.wikipedia.org/wiki/Голод_в_СССР_(1932—1933)"],
         ["Stalin, «Las tareas de los dirigentes de la industria», 4 de febrero de 1931 (en inglés)", "https://www.marxists.org/reference/archive/stalin/works/1931/02/04.htm"],
         ["Stalin, «Los éxitos se nos suben a la cabeza», 2 de marzo de 1930 (en inglés)", "https://www.marxists.org/reference/archive/stalin/works/1930/03/02.htm"],
@@ -270,10 +267,13 @@ WEEK = {
         ["Walter Duranty, «Russians Hungry, but Not Starving», *New York Times*, 31 de marzo de 1933", "https://www.garethjones.org/soviet_articles/russians_hungry_not_starving.htm"],
         ["Gareth Jones, respuesta a Duranty, *New York Times*, 13 de mayo de 1933", "https://www.garethjones.org/soviet_articles/jones_replies.htm"],
         ["«Magnetic Mountain», *Seventeen Moments in Soviet History*: Magnitogorsk", "https://soviethistory.msu.edu/1929/magnetic-mountain/"],
+        ["Norman Naimark, «Applebaum, Fitzpatrick and the Genocide Question», *Contemporary European History* (2018): discusión del libro de Applebaum", "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7699691C546F91B5241D37333952464B/S0960777318000292a.pdf/applebaum-fitzpatrick-and-the-genocide-question.pdf"],
+        ["Qué parlamentos llamaron genocidio al Holodomor, *Euromaidan Press* (actualizado el 26 de noviembre de 2026)", "https://euromaidanpress.com/2026/11/26/see-which-countries-recognize-ukraines-holodomor-famine-as-genocide-on-an-interactive-map/"],
+        ["Stephen Wheatcroft, «The Turn Away from Economic Explanations for Soviet Famines», *Contemporary European History* (2018)", "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/78C193C97E6C5383C37763CADA970644/S0960777318000358a.pdf/the-turn-away-from-economic-explanations-for-soviet-famines.pdf"],
+        ["V. Isaev y D. Mijéiev, sobre la «ley de las espigas», revista *ECO* (en ruso): la revisión de 1936, con documentos de archivo", "https://ecotrends.ru/index.php/eco/article/download/2176/1216"],
         ["«John Scott (writer)», Wikipedia, con citas de *Behind the Urals*", "https://en.wikipedia.org/wiki/John_Scott_(writer)"],
         ["«Dekulakization», Wikipedia: deportados y definición de kulak", "https://en.wikipedia.org/wiki/Dekulakization"],
         ["«Collectivization in the Soviet Union», Wikipedia: porcentajes, protestas de mujeres, ganado", "https://en.wikipedia.org/wiki/Collectivization_in_the_Soviet_Union"],
-        ["«Law of Spikelets», Wikipedia: la ley de 1932 y la revisión de Vyshinski", "https://en.wikipedia.org/wiki/Law_of_Spikelets"],
         ["«Great Purge», Wikipedia: 681.692 ejecuciones, juicios de Moscú, operación polaca", "https://en.wikipedia.org/wiki/Great_Purge"],
         ["«Butovo firing range», Wikipedia", "https://en.wikipedia.org/wiki/Butovo_firing_range"],
         ["«ALZhIR», Wikipedia", "https://en.wikipedia.org/wiki/ALZhIR"],
@@ -283,9 +283,10 @@ WEEK = {
         ["«1937 Soviet census», Wikipedia", "https://en.wikipedia.org/wiki/1937_Soviet_census"],
     ],
     "dudas": [
+        "Los 250.000 habitantes de Magnitogorsk en 1932 no los pudimos confirmar en otra fuente; tomalos como una idea del tamaño.",
         "No pudimos abrir los libros de Applebaum, Cameron, Getty y Davies y Wheatcroft: los contamos por artículos, entrevistas y presentaciones de sus autores, y por reseñas.",
         "La carta de Shólojov y la respuesta de Stalin las leímos en la transcripción rusa de Wikipedia, que copia una revista de historia de 1994; no vimos la revista.",
-        "Las cifras de la «ley de las espigas», de Butovo, del ALZhIR y de la operación polaca salen de Wikipedia, que cita documentos y estudios que no revisamos.",
+        "Las cifras del ALZhIR y de la operación polaca, y los camiones con el cartel de «Pan» en Butovo, salen de Wikipedia, que cita estudios que no revisamos.",
         "Los 681.692 fusilados son los que anotó la policía política. Hubo muertes que no se registraron, así que el número real es más alto, y nadie sabe cuánto.",
     ],
 }

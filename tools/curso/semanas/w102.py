@@ -34,7 +34,7 @@ WEEK = {
                     {
                         "h": "1943: arroz para la guerra",
                         "r": "En 1942 Japón ocupó Birmania y dejó de llegar el arroz de ahí. Por miedo a una invasión, los británicos sacaron arroz de la costa de **Bengala** y confiscaron unas 45.000 barcas. Sin barcas no había pesca ni manera de llevar comida al mercado. Después un ciclón arruinó parte de la cosecha.\nEl precio del arroz se disparó. Los que cobraban un jornal, los pescadores y los artesanos no pudieron pagarlo. La comida se repartió primero a las fábricas de guerra de Calcuta. En agosto de 1943 había cadáveres en las veredas de esa ciudad.\nLos funcionarios en la India pidieron barcos con grano. El gabinete de guerra de **Churchill** negó los pedidos o mandó mucho menos. Murieron de hambre y de enfermedades entre 0,8 y 3,8 millones de personas; el historiador Cormac Ó Gráda dice que el cálculo más aceptado ronda los 2,1 millones.",
-                        "warn": "Se discute cuánto faltó de verdad. El economista **Amartya Sen** sostuvo que había comida suficiente y que lo que faltó fue plata para comprarla. Otros creen que la cosecha fue mucho peor de lo que se admitió. Sobre Londres, unos ven desprecio por los indios y otros, falta real de barcos.",
+                        "warn": "Se discute cuánto faltó de verdad. El economista **Amartya Sen** sostuvo que algo de arroz faltó, pero que Bengala tenía con qué alimentarse: los precios se dispararon y los más pobres no pudieron pagar. Otros creen que la cosecha fue mucho peor de lo que se admitió. Sobre Londres, unos ven desprecio por los indios y otros, falta real de barcos.",
                     },
                     {
                         "h": "Del plan roto a la calle",
@@ -57,7 +57,7 @@ WEEK = {
                     {
                         "h": "1971: Pakistán también se parte",
                         "r": "El Pakistán de 1947 eran dos pedazos con más de mil kilómetros de India en el medio. En el este vivía más de la mitad de la población, que hablaba bengalí. El gobierno, en el oeste, quiso imponer el urdu. El 21 de febrero de 1952 la policía mató en Daca a estudiantes que defendían su lengua.\nEn diciembre de 1970 la Liga Awami, el partido bengalí de **Mujibur Rahman**, ganó las elecciones de todo el país. Los militares no le entregaron el gobierno. La noche del 25 de marzo de 1971 el ejército pakistaní atacó Daca: mató a estudiantes en sus residencias, a intelectuales y a muchos hindúes. Siguió durante meses en todo el este. También violó a cientos de miles de mujeres, según las estimaciones.\nUnos diez millones huyeron a la India, que en diciembre entró en la guerra. El 16 de diciembre el ejército pakistaní se rindió y quedó libre **Bangladesh**.",
-                        "warn": "Los muertos de 1971 se calculan entre 300.000 y 3 millones, la cifra que dio Mujib; algunos estudios dan menos. Se discute el número. La matanza está probada: ya en abril el cónsul de Estados Unidos en Daca escribió a su gobierno que correspondía la palabra «genocidio».",
+                        "warn": "Los muertos de 1971 se calculan entre 300.000 y 3 millones, la cifra que dio Mujib; algunos estudios dan menos. Se discute el número. La matanza está probada. El 27 de marzo el cónsul de Estados Unidos en Daca, Archer Blood, ya avisaba a su gobierno de un «genocidio selectivo», y el 6 de abril veinte funcionarios firmaron una protesta que volvía a usar la palabra.",
                     },
                 ],
             },
@@ -78,7 +78,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Por qué mataron los vecinos?",
-                        "r": "Las explicaciones cómodas hablan de un odio antiguo o de una locura pasajera. Las investigaciones muestran algo más incómodo: muchas matanzas tuvieron organización. En Calcuta se repartieron folletos antes de atacar. En el este del Punyab, bandas de sijs recibían armas de los príncipes de la zona. En el oeste, milicianos musulmanes sacaban a las mujeres de los trenes.\nCada matanza traía la venganza en otra ciudad. Hubo saqueos e incendios, y muy pocos policías y soldados para frenarlos.\nLos testimonios recuerdan también amistades que aguantaron. Butalia escribió que casi todas las familias tenían una historia de víctimas y otra de agresores. Sospecha que por eso a tantos les costaba hablar.",
+                        "r": "Las explicaciones cómodas hablan de un odio antiguo o de una locura pasajera. Las investigaciones muestran algo más incómodo: muchas matanzas tuvieron organización. En Calcuta circuló un folleto del alcalde, que era de la Liga, con un llamado a tomar las espadas, y los diarios venían echando leña al fuego. En el este del Punyab, bandas de sijs recibían armas de los príncipes de la zona. En el oeste, grupos armados musulmanes sacaban a las mujeres de los trenes.\nCada matanza traía la venganza en otra ciudad. Hubo saqueos e incendios, y muy pocos policías y soldados para frenarlos.\nLos testimonios recuerdan también amistades que aguantaron. Butalia escribió que casi todas las familias tenían una historia de víctimas y otra de agresores. Sospecha que por eso a tantos les costaba hablar.",
                     },
                 ],
             },
@@ -248,8 +248,8 @@ WEEK = {
     ],
     "seguir": [
         obra("novela", "Salman Rushdie", "Hijos de la medianoche", 1981, "Un chico nace en el minuto exacto de la independencia y su vida se enreda con la del país. Desbordada, divertida y se consigue en castellano."),
-        obra("cuento", "Saadat Hasan Manto", "Toba Tek Singh", 1955, "Los dos países deciden repartirse también a los internados de los manicomios. Son pocas páginas y dicen más que muchos libros. Lo encontramos en inglés; no pudimos confirmar una edición en castellano."),
-        obra("novela", "Khushwant Singh", "Train to Pakistan", 1956, "Una aldea de la frontera donde sijs y musulmanes convivían, hasta que llega un tren cargado de muertos. Corta y tremenda. En inglés."),
+        obra("cuento", "Saadat Hasan Manto", "Toba Tek Singh", 1955, "Los dos países deciden repartirse también a los internados de los manicomios. Son pocas páginas y dicen más que muchos libros. En castellano está en el libro de relatos del mismo título (Contraseña, 2012), y la revista *Estudios de Asia y África* de El Colegio de México tiene otra traducción en línea."),
+        obra("novela", "Khushwant Singh", "Tren a Pakistán", 1956, "Una aldea de la frontera donde sijs y musulmanes convivían, hasta que llega un tren cargado de muertos. Corta y tremenda. La tradujo Marta Alcaraz para Libros del Asteroide; puede que haya que buscarla usada."),
         obra("historia", "Urvashi Butalia", "The Other Side of Silence", 1998, "Los testimonios de la Partición, con la autora discutiendo en voz alta qué se puede preguntar y qué no. Empezá por acá. En inglés."),
         obra("historia", "Ayesha Jalal", "The Sole Spokesman", 1985, "El libro que obligó a pensar de nuevo a Jinnah. Exigente, para quien quiera seguir la negociación paso a paso. En inglés."),
         obra("película", "M. S. Sathyu", "Garm Hava", 1973, "Un zapatero musulmán de Agra duda entre irse a Pakistán y quedarse, mientras su familia se desarma. La mirada de los que no se fueron."),
@@ -283,12 +283,16 @@ WEEK = {
         ["Wikipedia, «Indo-Pakistani war of 1947–1948»", "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1947%E2%80%931948"],
         ["Wikipedia, «Bangladesh Liberation War»", "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"],
         ["Wikipedia, «Stanley Wolpert», sobre *Shameful Flight* y su crítica", "https://en.wikipedia.org/wiki/Stanley_Wolpert"],
+        ["Wikipedia, «Direct Action Day», sobre la matanza de Calcuta", "https://en.wikipedia.org/wiki/Direct_Action_Day"],
+        ["Wikipedia, «Archer Blood», con el texto de los cables de 1971", "https://en.wikipedia.org/wiki/Archer_Blood"],
+        ["Saadat Hasan Manto, «Toba Tek Singh», traducción de Uma Thukral, *Estudios de Asia y África* (El Colegio de México)", "https://estudiosdeasiayafrica.colmex.mx/index.php/eaa/article/download/1406/1406"],
+        ["Khushwant Singh, *Tren a Pakistán*, ficha de la edición en castellano", "https://www.lecturalia.com/libro/57353/tren-a-pakistan"],
     ],
     "dudas": [
         "El hambre de Bengala, el plan de 1946, el trabajo de Radcliffe, la devolución de las mujeres y la primera elección los seguimos por Wikipedia, que cita obras académicas. Falta confirmarlos en esas obras.",
         "No pudimos leer el libro de Stanley Wolpert: su postura y la crítica que recibió salen de resúmenes.",
         "Las cifras de mujeres secuestradas son muy inseguras. Butalia habla de unas 75.000; un estudio sobre el Punyab da entre 40.000 y 45.000 y otros llegan a 100.000.",
         "Las cifras de muertos y de mujeres violadas en Bangladesh en 1971 siguen en discusión; damos los rangos más citados.",
-        "No pudimos confirmar si hay ediciones en castellano de Manto, Khushwant Singh, Butalia y Jalal.",
+        "No encontramos ediciones en castellano de los libros de Butalia y Jalal.",
     ],
 }

@@ -12,7 +12,7 @@ WEEK = {
         "Entre 1788 y 1868 llegaron más de **160.000 presos**. La colonia que los castigaba les quitó la tierra a los pueblos que ya estaban.",
         "La frontera australiana fue violenta. El mapa de la Universidad de Newcastle documenta **424 matanzas** de aborígenes e isleños del estrecho de Torres, y avisa que es un mínimo.",
         "El **Tratado de Waitangi** (1840) tiene dos textos. En inglés los jefes maoríes ceden la *soberanía*; en maorí entregan el *kawanatanga*, el gobierno, y conservan su autoridad de jefes.",
-        "En **Parihaka** (1881), unos 1.600 hombres armados entraron a un pueblo maorí que resistía sin armas.",
+        "En **Parihaka** (1881), unos 1.500 hombres armados entraron a un pueblo maorí que resistía sin armas.",
         "En **1893**, Nueva Zelanda fue el primer país con gobierno propio donde las mujeres votaron en elecciones nacionales. Las maoríes también.",
         "Durante buena parte del siglo XX, las autoridades australianas separaron a chicos aborígenes de sus familias. Hoy se los llama las **generaciones robadas**.",
     ],
@@ -51,11 +51,11 @@ WEEK = {
                     },
                     {
                         "h": "De la guerra a los chicos que saltaban la soga",
-                        "r": "Hone Heke, el primero en firmar en Waitangi, hizo voltear cuatro veces el mástil de la bandera británica. Así empezó una guerra en 1845. En 1863 el gobierno invadió el Waikato, donde se había formado un movimiento con rey propio, el **Kīngitanga**. Se calculan más de 2.000 muertos maoríes y unos 750 del lado colonial hasta 1872. El gobierno confiscó más de un millón de hectáreas, también a grupos que no se habían rebelado.\nEn Taranaki, dos jefes, Te Whiti y Tohu, armaron un pueblo que resistía sin armas: **Parihaka**. Cuando les repartían la tierra a los colonos, salían a ararla. El 5 de noviembre de 1881 entraron unos 1.600 hombres armados. En la entrada los esperaban unos 200 chicos sentados, y chicas que saltaban la soga.\nLas tropas arrestaron a los jefes, echaron a la gente, destruyeron casas y cultivos y cometieron violaciones, que el Estado reconoció en una ley de 2019.",
+                        "r": "Hone Heke, el primero en firmar en Waitangi, hizo voltear cuatro veces el mástil de la bandera británica. Así empezó una guerra en 1845. En 1863 el gobierno invadió el Waikato, donde se había formado un movimiento con rey propio, el **Kīngitanga**. Se calculan más de 2.000 muertos maoríes y unos 750 del lado colonial hasta 1872. El gobierno confiscó más de un millón de hectáreas, también a grupos que no se habían rebelado.\nEn Taranaki, dos jefes, Te Whiti y Tohu, armaron un pueblo que resistía sin armas: **Parihaka**. Cuando les repartían la tierra a los colonos, salían a ararla. El 5 de noviembre de 1881 entraron unos 1.500 o 1.600 hombres armados. En la entrada los esperaban unos 200 chicos sentados, y chicas que saltaban la soga.\nLas tropas arrestaron a los jefes, echaron a la gente, destruyeron casas y cultivos y cometieron violaciones, que el Estado reconoció en una ley de 2019.",
                     },
                     {
                         "h": "Islas con dueño nuevo",
-                        "r": "Las plantaciones de azúcar de Queensland, en Australia, querían brazos baratos. Desde 1863 fueron a buscarlos a las islas de la Melanesia. A algunos los secuestraban o los engañaban; otros firmaban un contrato de tres años, y hubo quienes volvieron a enrolarse. Ese negocio se conoció como ***blackbirding***. Llegaron unos 60.000, y cerca de 15.000 murieron allá. En 1862 unos barcos del Perú se habían llevado a más de 1.400 personas de Rapa Nui: la mitad de la isla.\nEn **Hawái**, el 17 de enero de 1893, un grupo de empresarios y propietarios derrocó a la reina Liliuokalani con 162 marinos y soldados estadounidenses desembarcados en Honolulu. En 1897, más de 21.000 personas firmaron contra la anexión. Los Estados Unidos anexaron las islas al año siguiente.",
+                        "r": "Las plantaciones de azúcar de Queensland, en Australia, querían brazos baratos. Desde 1863 fueron a buscarlos a las islas de la Melanesia. A algunos los secuestraban o los engañaban; otros firmaban un contrato de tres años, y hubo quienes volvieron a enrolarse. Ese negocio se conoció como ***blackbirding***. Hasta 1904 se firmaron unos 62.000 contratos, que no son 62.000 personas, porque algunos firmaron más de una vez. Se calcula que unos 15.000 isleños murieron allá. Desde 1862, unos barcos del Perú se habían llevado gente de Rapa Nui, la isla de Pascua: entre 1.000 y 1.500 personas, según quién cuente. Era, por lo menos, un tercio de la isla.\nEn **Hawái**, el 17 de enero de 1893, un grupo de empresarios y propietarios derrocó a la reina Liliuokalani con 162 marinos y soldados estadounidenses desembarcados en Honolulu. En 1897, más de 21.000 personas firmaron contra la anexión. Los Estados Unidos anexaron las islas al año siguiente.",
                         "ex": [
                             ["«Cedo a la fuerza superior de los Estados Unidos de América».", "Protesta de la reina Liliuokalani, 17 de enero de 1893, en su libro *Hawaii's Story by Hawaii's Queen* (1898). Traducción propia"],
                         ],
@@ -67,7 +67,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Qué contaba como «tener» la tierra",
-                        "r": "Un europeo del siglo XVIII reconocía al dueño de un campo por el alambre, el arado o la escritura. Los pueblos australianos cuidaban la tierra de otra manera: quemaban pastos por turnos, hacían trampas para peces, se movían según la estación. Los británicos lo vieron y casi siempre lo anotaron como vagar.\nLos maoríes, en cambio, tenían huertas, aldeas fortificadas y jefes que hablaban en nombre de un grupo. Eso se parecía más a lo que un funcionario inglés sabía leer.\nTambién contó la fuerza. En 1840 los maoríes eran la enorme mayoría y llevaban décadas peleando con mosquetes. Hobson llegó con un solo barco de guerra. Negociar era más barato.",
+                        "r": "Un europeo del siglo XVIII reconocía al dueño de un campo por el cerco, el arado o la escritura. Los pueblos australianos cuidaban la tierra de otra manera: quemaban pastos por turnos, hacían trampas para peces, se movían según la estación. Los británicos lo vieron y casi siempre lo anotaron como vagar.\nLos maoríes, en cambio, tenían huertas, aldeas fortificadas y jefes que hablaban en nombre de un grupo. Eso se parecía más a lo que un funcionario inglés sabía leer.\nTambién contó la fuerza. En 1840 los maoríes eran la enorme mayoría y llevaban décadas peleando con mosquetes. Hobson llegó con un solo barco de guerra. Negociar era más barato.",
                     },
                     {
                         "h": "Lana, azúcar y tierra para revender",
@@ -145,7 +145,7 @@ WEEK = {
         voces=[
             voz(
                 "Henry Reynolds", "*The Other Side of the Frontier* (1981)",
-                "La colonización fue una invasión resistida, con guerra en buena parte del continente. Calculó que murieron por violencia directa unos 20.000 aborígenes y entre 2.000 y 3.000 colonos. Con los años subió la cifra: en 2022 hablaba de más de 30.000.",
+                "La colonización fue una invasión resistida, con guerra en buena parte del continente. Calculó que murieron por violencia directa unos 20.000 aborígenes y entre 2.000 y 3.000 colonos. Con los años subió la cifra: en *Forgotten War* (2013) hablaba de unos 30.000.",
                 "Buscó lo que los colonos escribieron en diarios, cartas y periódicos, y lo leyó para ver qué hacía la gente del otro lado. En el siglo XIX la violencia se contaba con bastante franqueza; el silencio vino después. Para él, hablar de guerra les devuelve a los aborígenes el lugar de gente que defendía lo suyo.",
                 "Los 20.000 son una estimación general, sin una lista de casos atrás. Windschuttle lo acusó además de elegir las citas que le servían. Y para toda una isla continente, con archivos desparejos, cualquier total tiene mucho de conjetura.",
                 postura="Una guerra que se calló",
@@ -220,11 +220,11 @@ WEEK = {
               punto("Waikato", 175.15, -37.8, "la tierra del rey maorí, invadida en 1863"),
               punto("Parihaka", 173.84, -39.29, "el pueblo de Te Whiti y Tohu, ocupado en 1881")]),
         mapa("El Pacífico de las plantaciones", [140, -45, 292, 32],
-             [punto("Queensland", 149.19, -21.14, "los cañaverales, adonde llevaron unos 60.000 isleños desde 1863", "fuerte"),
+             [punto("Queensland", 149.19, -21.14, "los cañaverales, adonde llevaron a decenas de miles de isleños desde 1863", "fuerte"),
               punto("Vanuatu", 168.32, -17.74, "las Nuevas Hébridas: de ahí y de las Salomón salió mucha gente"),
               punto("Islas Salomón", 160, -9.4, "otra zona de reclutamiento"),
               punto("Honolulu", 202.14, 21.31, "donde derrocaron a la reina Liliuokalani, en 1893"),
-              punto("Rapa Nui", 250.65, -27.12, "en 1862 se llevaron a la mitad de sus habitantes"),
+              punto("Rapa Nui", 250.65, -27.12, "en 1862 y 1863 se llevaron a un tercio o más de sus habitantes"),
               punto("El Callao", 282.85, -12.05, "el puerto peruano adonde los desembarcaban"),
               punto("Waitangi", 174.08, -35.27, "para ubicarte: el norte de Nueva Zelanda")],
              rutas=[ruta("Al azúcar", [[168.32, -17.74], [160, -19.5], [149.5, -21.1]], "contratos de tres años; muchos no volvieron"),
@@ -249,7 +249,7 @@ WEEK = {
     "seguir": [
         obra("película", "Phillip Noyce", "Generación robada (Rabbit-Proof Fence)", 2002, "Tres nenas se escapan de un internado y vuelven a casa siguiendo un alambrado de más de dos mil kilómetros. Está basada en el libro de Doris Pilkington, hija de una de ellas."),
         obra("novela", "Eleanor Catton", "Las luminarias", 2013, "Misterio en la fiebre del oro de Nueva Zelanda, en 1866. Muestra el mundo de los recién llegados, con personajes chinos y un maorí que mira a todos. Es larga y adictiva."),
-        obra("novela", "Kate Grenville", "El río secreto", 2005, "Un barquero de Londres, condenado por robo, consigue un campo en Australia que ya es de otros. La autora se inspiró en un antepasado. Si no encontrás la traducción, el original es *The Secret River*."),
+        obra("novela", "Kate Grenville", "The Secret River", 2005, "Un barquero de Londres, condenado por robo, consigue un campo en Australia que ya es de otros. La autora se inspiró en un antepasado. El título quiere decir «El río secreto». No encontramos una edición en castellano."),
         obra("historia", "Robert Hughes", "La costa fatídica (The Fatal Shore)", 1987, "El gran relato sobre los presos mandados a Australia, lleno de voces y de detalles. Mira mucho más a los condenados que a los pueblos originarios: leelo sabiendo eso."),
         obra("historia", "Lyndall Ryan y su equipo", "Colonial Frontier Massacres in Australia, 1788-1930", 2017, "El mapa en línea de las matanzas, con las fuentes de cada lugar. Está en inglés. Es duro, y sirve para ver cómo trabaja un historiador con pruebas incompletas."),
         obra("documental", "Rachel Perkins", "The Australian Wars", 2022, "Tres capítulos sobre las guerras de frontera, de Sídney a Queensland, contados por una directora aborígene con historiadores y descendientes. En inglés."),
@@ -273,14 +273,16 @@ WEEK = {
         ["Wikipedia, «Smallpox in Australia»: las hipótesis sobre 1789", "https://en.wikipedia.org/wiki/Smallpox_in_Australia"],
         ["Wikipedia, «Myall Creek massacre»", "https://en.wikipedia.org/wiki/Myall_Creek_massacre"],
         ["Wikipedia, «Convicts in Australia» y «First Fleet»", "https://en.wikipedia.org/wiki/Convicts_in_Australia"],
+        ["Archivo Estatal de Queensland, Clive Moore sobre los isleños del Pacífico: más de 62.000 contratos entre 1863 y 1904, y cuántos fueron forzados", "https://blogs.archives.qld.gov.au/2016/05/27/australian-south-sea-islanders-in-queensland/"],
+        ["NITV (televisión pública australiana), «What are the Frontier Wars?»: la estimación de Reynolds en *Forgotten War* (2013)", "https://www.sbs.com.au/nitv/article/what-are-the-frontier-wars/6ym0q6ic9"],
+        ["Biblioteca Nacional de Nueva Zelanda, «Remembering Parihaka»: unos 1.500 hombres", "https://natlib.govt.nz/blog/posts/remembering-parihaka"],
+        ["Universidad de Yale, eHRAF: resumen sobre Rapa Nui y las incursiones de 1862", "https://ehrafworldcultures.yale.edu/cultures/oy02/summary"],
         ["Wikipedia, «Parihaka»", "https://en.wikipedia.org/wiki/Parihaka"],
-        ["Wikipedia, «New Zealand Wars»", "https://en.wikipedia.org/wiki/New_Zealand_Wars"],
-        ["Wikipedia, «New Zealand land confiscations»", "https://en.wikipedia.org/wiki/New_Zealand_land_confiscations"],
+        ["Wikipedia, «New Zealand Wars» y «New Zealand land confiscations»", "https://en.wikipedia.org/wiki/New_Zealand_Wars"],
         ["Wikipedia, «Blackbirding»", "https://en.wikipedia.org/wiki/Blackbirding"],
         ["Wikipedia, «History of Easter Island»: las incursiones de 1862", "https://en.wikipedia.org/wiki/History_of_Easter_Island"],
         ["Wikipedia, «Overthrow of the Hawaiian Kingdom» y «Kūʻē Petitions»", "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"],
-        ["Wikipedia, «Women's suffrage in New Zealand»", "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"],
-        ["Wikipedia, «Meri Te Tai Mangakāhia»", "https://en.wikipedia.org/wiki/Meri_Te_Tai_Mangak%C4%81hia"],
+        ["Wikipedia, «Women's suffrage in New Zealand» y «Meri Te Tai Mangakāhia»", "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"],
         ["Wikipedia, «Stolen Generations» y «Bringing Them Home»", "https://en.wikipedia.org/wiki/Stolen_Generations"],
         ["Wikipedia, «Mabo v Queensland (No 2)»", "https://en.wikipedia.org/wiki/Mabo_v_Queensland_(No_2)"],
         ["Wikipedia, «Terra nullius»: el uso del término y *Cooper v Stuart* (1889)", "https://en.wikipedia.org/wiki/Terra_nullius"],
@@ -288,8 +290,10 @@ WEEK = {
     ],
     "dudas": [
         "No pudimos abrir los libros de Reynolds, Windschuttle y Ryan: contamos sus posiciones por el sitio del mapa de matanzas y por resúmenes de la polémica.",
-        "Las cifras de las guerras de Nueva Zelanda, del *blackbirding*, de Rapa Nui y de Parihaka salen de artículos de Wikipedia: no las confirmamos en un archivo ni en un libro de historia.",
+        "Las cifras de muertos de las guerras de Nueva Zelanda y de los isleños en Queensland salen de artículos de Wikipedia: no las confirmamos en un archivo ni en un libro de historia.",
         "Los discursos de Waitangi los conocemos por las notas en inglés de William Colenso y por los informes de Hobson, leídos en un libro de 1914. No hay un registro de la época en maorí que permita controlarlos.",
+        "No hay acuerdo sobre cuánta gente se llevaron de Rapa Nui ni sobre cuánta vivía ahí en 1862: por eso la proporción va de un tercio a la mitad.",
+        "Las 188 muertes que contó H. A. Willis en Tasmania las conocemos por un resumen de la crítica de Robert Manne, no por su artículo.",
         "No se sabe si la epidemia de 1789 fue viruela o varicela, ni cómo llegó a Sídney.",
     ],
 }

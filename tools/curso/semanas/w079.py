@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un pasaje",
-                        "r": "Viajar en **tercera clase** era dormir en cuchetas, abajo, con poco aire y mucha gente. Con el vapor, cruzar el Atlántico dejó de ser una aventura de la que casi nadie volvía. En el siglo XIX más de cincuenta millones de personas salieron de Europa hacia América.\nEuropa no fue la única que se movió. Los indios iban a Birmania, a Ceilán y a las plantaciones de Mauricio o del Caribe. Los chinos del sur iban a las minas y los puertos del sudeste asiático. Los del norte caminaban o tomaban el tren a Manchuria: unos 25 millones de viajes entre 1891 y 1942, y casi 17 millones de regresos.\nEl historiador Adam McKeown comparó esos movimientos y concluyó que los de Asia fueron tan grandes como el del Atlántico. Durante mucho tiempo, los libros occidentales contaron uno solo.",
+                        "r": "Viajar en **tercera clase** era dormir en cuchetas, abajo, con poco aire y mucha gente. Con el vapor, cruzar el Atlántico pasó de llevar más de un mes a una o dos semanas, y volver se hizo posible. Entre 1846 y 1940 más de cincuenta millones de personas salieron de Europa hacia América.\nEuropa no fue la única que se movió. Los indios iban a Birmania, a Ceilán y a las plantaciones de Mauricio o del Caribe. Los chinos del sur iban a las minas y los puertos del sudeste asiático. Los del norte caminaban o tomaban el tren a Manchuria: unos 25 millones de viajes entre 1891 y 1942, y casi 17 millones de regresos.\nEl historiador Adam McKeown comparó esos movimientos y concluyó que los de Asia fueron de un tamaño parecido al del Atlántico. Durante mucho tiempo, los libros occidentales contaron uno solo.",
                         "tip": "Fijate en los regresos. Migrar muchas veces era un plan de ida y vuelta: juntar plata unos años y comprar tierra en el pueblo.",
                     },
                     {
@@ -47,7 +47,7 @@ WEEK = {
                     },
                     {
                         "h": "Triangle, 25 de marzo de 1911",
-                        "r": "Era sábado, cerca de la hora de salida, se prendió un cajón de retazos en el octavo piso de la Triangle. El fuego subió. En el noveno, la puerta que daba a una de las dos escaleras estaba cerrada con llave, según declararon las sobrevivientes. Los dueños temían que les robaran tela.\nLa escalera de incendios se dobló con el peso. Las de los bomberos no llegaban. Mucha gente saltó. Murieron **146 personas**: 123 mujeres y 23 hombres. Las más chicas tenían catorce años.\nA los dueños, Max Blanck e Isaac Harris, los juzgaron por homicidio y los absolvieron: el jurado no dio por probado que supieran de la llave. En 1914 pagaron 75 dólares por cada muerto. El año anterior, a Blanck le habían cobrado una multa de veinte por cerrar otra puerta.",
+                        "r": "Era sábado. Cerca de la hora de salida, se prendió un cajón de retazos en el octavo piso de la Triangle. El fuego subió. En el noveno, la puerta que daba a una de las dos escaleras estaba cerrada con llave, según declararon las sobrevivientes. Los dueños temían que les robaran tela.\nLa escalera de incendios se dobló con el peso. Las de los bomberos no llegaban. Mucha gente saltó. Murieron **146 personas**: 123 mujeres y 23 hombres. Las más chicas tenían catorce años.\nA los dueños, Max Blanck e Isaac Harris, los juzgaron por homicidio y los absolvieron: el jurado no dio por probado que supieran de la llave. En 1914 pagaron 75 dólares por cada muerto. El año anterior, a Blanck le habían cobrado una multa de veinte por cerrar otra puerta.",
                         "warn": "El incendio fue un 25 de marzo y pasó en 1911. El primer Día de la Mujer es anterior: no nació para recordarlo.",
                     },
                     {
@@ -68,7 +68,7 @@ WEEK = {
                         "h": "El sábado a la noche",
                         "r": "Sadie Frowne cosía en un taller de Manhattan. En 1902 contó que se levantaba a las cinco y media, que una vez la aguja le atravesó el dedo y que gastaba un dólar por semana en ropa. Las mayores la retaban. Ella contestaba que sin buena ropa una chica se quedaba en un rincón del baile.\nLa ciudad vendía cosas nuevas a quienes tenían unas monedas y un rato libre. En las **grandes tiendas**, como el Bon Marché de París, el precio estaba en la etiqueta y se podía mirar sin comprar. El **cine** empezó a cobrar entrada en París en diciembre de 1895. Diez años después, en los Estados Unidos, una función costaba cinco centavos.\nY estaba la **bicicleta** de ruedas iguales, que se hizo popular en los años 1890. Una mujer podía ir lejos sin pedirle a nadie que la llevara.",
                         "ex": [
-                            ["«Me levanto y me alegro cada vez que veo pasar a una mujer en bicicleta».", "Susan B. Anthony, en una entrevista de 1896 (traducción propia)"],
+                            ["«Me detengo y me alegro cada vez que veo pasar a una mujer en bicicleta».", "Susan B. Anthony, en una entrevista con la periodista Nellie Bly, 1896 (traducción propia)"],
                         ],
                     },
                 ],
@@ -110,7 +110,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: quién lavaba los platos",
-                        "r": "Votar no cambió de un día para otro la vida de la casa. Cocinar, lavar y criar siguieron siendo tarea de mujeres, también de las que volvían del taller, y nadie lo contaba como trabajo.\nLos límites del voto también duraron. En Gran Bretaña, en 1918, quedaron afuera muchas de las jóvenes que habían hecho bombas durante la guerra. En los Estados Unidos, las trabas del Sur a los votantes negros siguieron hasta 1965. Los inmigrantes de Asia no pudieron hacerse ciudadanos, y por lo tanto votar, hasta 1952.\nEn Buenos Aires, la médica **Julieta Lanteri** leyó la ley electoral, vio que no nombraba a las mujeres y el 16 de julio de 1911 votó en una elección municipal. Las argentinas tuvieron que esperar hasta 1947 para el voto nacional.",
+                        "r": "Votar no cambió de un día para otro la vida de la casa. Cocinar, lavar y criar siguieron siendo tarea de mujeres, también de las que volvían del taller, y nadie lo contaba como trabajo.\nLos límites del voto también duraron. En Gran Bretaña, en 1918, quedaron afuera muchas de las jóvenes que habían hecho bombas durante la guerra. En los Estados Unidos, las trabas del Sur a los votantes negros siguieron hasta 1965. Los inmigrantes chinos no pudieron hacerse ciudadanos, y por lo tanto votar, hasta 1943; los japoneses y coreanos, hasta 1952.\nEn Buenos Aires, la médica **Julieta Lanteri** vio que las normas para votar en la ciudad no excluían a las mujeres. El 16 de julio de 1911 consiguió que la anotaran en el padrón, la lista de votantes, y en noviembre votó en la elección municipal. Las argentinas tuvieron que esperar la ley nacional hasta 1947, y votaron por primera vez para presidente en 1951.",
                     },
                 ],
             },
@@ -151,16 +151,16 @@ WEEK = {
         voces=[
             voz(
                 "Martin Pugh", "*The March of the Women* (2000)",
-                "La violencia le hizo daño a la causa. Entre 1866 y 1914, el trabajo de convencer diputados, sobre todo el de las no militantes, fue volcando al Parlamento. Cuando estalló la guerra, lo principal del argumento ya estaba ganado.",
+                "El mérito principal es de las no militantes. Hacia 1900 ya habían ganado buena parte de la discusión en el Parlamento, y desde 1912 su movimiento revivió, aliado a la izquierda. Las suffragettes, en cambio, se pusieron en contra a políticos que se podían convencer.",
                 "Su libro sigue medio siglo de votaciones, a los partidos y a la opinión pública, en vez de mirar solo los años ruidosos. Los números lo ayudan: en 1911 un proyecto pasó por 255 a 88, y en marzo de 1912, semanas después de las vidrieras rotas, otro perdió por 14. La propia Fawcett escribió que la violencia les dio a varios diputados una excusa para romper su promesa.",
-                "Fawcett menciona otras causas de esa derrota: trece diputados laboristas faltaron por una huelga del carbón, y los irlandeses cuidaban su propio proyecto. Además, décadas de buenos modales habían juntado apoyos en el Parlamento sin conseguir la ley.",
-                postura="La violencia las alejó de la meta",
+                "Fawcett menciona otras causas de esa derrota: trece diputados laboristas faltaron por una huelga del carbón, y los irlandeses cuidaban su propio proyecto. Además, décadas de buenos modales habían juntado apoyos en el Parlamento sin conseguir la ley. Purvis, al reseñar el libro, le reprocha que alivia la culpa de los políticos.",
+                postura="Pesaron más las que negociaban",
             ),
             voz(
                 "June Purvis", "*Emmeline Pankhurst: A Biography* (2002) y «We owe them the vote», en *The Guardian* (2008)",
                 "Sin las suffragettes no habría existido la ley de 1918. Cambiaron la manera en que el país miraba a las mujeres: las mostraron como personas capaces de exigir, y pusieron el tema en todas las mesas.",
                 "Lee los papeles de la organización y las palabras de las militantes, que muchos historiadores habían tratado de irracionales. Señala que los gobiernos discutían proyectos y no los aprobaban, que a las mujeres les cerraban los actos públicos y que unas mil fueron presas. Para ella, la violencia de 1912 respondió a esa terquedad.",
-                "Un cambio de clima es difícil de medir y no prueba que la ley saliera por eso. Y su afirmación de que nunca pusieron en peligro una vida choca con los hechos: en febrero de 1913 varios carteros de Dundee se quemaron con una carta preparada para prenderse. Lo marcaron C. J. Bearman y Fern Riddell.",
+                "Un cambio de clima es difícil de medir y no prueba que la ley saliera por eso. Y su afirmación de que nunca pusieron en peligro una vida choca con los hechos: en febrero de 1913 cinco carteros de Dundee se quemaron con unos tubos de productos químicos metidos entre las cartas. El ministro lo informó en el Parlamento. C. J. Bearman discutió con ella por ese tema.",
                 postura="Sin ellas no había ley",
             ),
             voz(
@@ -176,7 +176,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="17 de octubre de 1912", lugar="Londres, el Albert Hall",
-        situacion="Sos militante de la WSPU y trabajás en una oficina. En marzo rompiste una vidriera del centro con un martillo que llevabas escondido y pasaste dos meses presa. Viste cómo sacaban de la celda de al lado a una compañera para alimentarla por la fuerza.\nEsta noche el teatro está lleno. Te acabás de enterar de que dos de las cabezas del grupo, Emmeline y Frederick Pethick-Lawrence, se van. No aceptan la política nueva. Emmeline Pankhurst sube al escenario y explica cuál es: ir contra la propiedad. Afuera, las de Fawcett siguen sumando gente y ahora apoyan a los laboristas. A la salida, alguien te va a preguntar con quién seguís.",
+        situacion="Sos militante de la WSPU y trabajás en una oficina. En marzo rompiste una vidriera del centro con un martillo que llevabas escondido y pasaste dos meses presa. Viste cómo sacaban de la celda de al lado a una compañera para alimentarla por la fuerza.\nEsta noche el teatro está lleno. Te acabás de enterar de que dos de las cabezas del grupo, Emmeline y Frederick Pethick-Lawrence, quedan afuera. No aceptaban la política nueva, y las Pankhurst los apartaron. Emmeline Pankhurst sube al escenario y explica cuál es: ir contra la propiedad. Afuera, las de Fawcett siguen sumando gente y ahora apoyan a los laboristas. A la salida, alguien te va a preguntar con quién seguís.",
         sabian="Que en marzo un proyecto había perdido por solo 14 votos. Que el primer ministro era enemigo del voto. Que un ministro había dicho en público que a las mujeres les faltaba un levantamiento popular como los que dieron el voto a los hombres en 1832 y 1867.",
         no_sabian="Que en menos de dos años iba a empezar una guerra mundial. Que alguien iba a resultar herido por una carta incendiaria. Que una militante, Emily Davison, iba a morir en junio bajo el caballo del rey, en una carrera. Que la ley iba a tardar cinco años más.",
         opciones=[
@@ -185,7 +185,7 @@ WEEK = {
                    "El fuego no obedece órdenes: hay serenos, carteros, vecinos. Y cada incendio le regala al gobierno la excusa para no hablar del voto."),
             opcion("Seguir desobedeciendo, sin pasar a los incendios.", "Emmeline y Frederick Pethick-Lawrence",
                    "La cárcel y la huelga de hambre conmueven porque las que sufren son ustedes. Hay que explicarle al público lo de marzo antes de ir más lejos, o se pierde a los que empezaban a acompañar.",
-                   "Van años de arrestos y el gobierno aprendió a aguantarlos. Irse, además, parte el movimiento y lo deja en manos de una sola familia."),
+                   "Van años de arrestos y el gobierno aprendió a aguantarlos. Además, a los que piensan así los acaban de apartar: habría que empezar de nuevo, sin la organización ni su plata."),
             opcion("Pasarse a las no militantes: marchar y trabajar con los laboristas.", "Millicent Fawcett y la NUWSS, la unión de sociedades sufragistas",
                    "Usar la fuerza niega aquello por lo que se pelea. Un partido que pierde bancas entiende mejor que uno que pierde vidrios, y en los pueblos la gente escucha cuando sabe que nadie viene a romper nada.",
                    "Las mismas sociedades piden con paciencia desde hace casi cincuenta años. El partido laborista es chico y no puede sacar la ley solo."),
@@ -263,12 +263,12 @@ WEEK = {
         obra("sitio", "Kheel Center, Universidad Cornell", "The Triangle Factory Fire", 2018, "Testimonios, fotos, diarios y la lista de las víctimas del incendio. En inglés, y gratis."),
     ],
     "fuentes": [
-        ["*An Account of the Proceedings on the Trial of Susan B. Anthony* (1874): la sentencia y la orden al jurado", "https://www.gutenberg.org/ebooks/18281"],
+        ["Wikiquote, «Susan B. Anthony»: la entrevista con Nellie Bly, *New York World*, 2 de febrero de 1896", "https://en.wikiquote.org/wiki/Susan_B._Anthony"],
         ["Emmeline Pankhurst, *My Own Story* (1914): las vidrieras de marzo de 1912, la ruptura con los Pethick-Lawrence y el discurso del 17 de octubre", "https://www.gutenberg.org/ebooks/34856"],
         ["Millicent Garrett Fawcett, *The Women's Victory and After* (1920): la votación de 1912, el fondo electoral con los laboristas, la marcha de 1913", "https://www.gutenberg.org/ebooks/48833"],
         ["Millicent Garrett Fawcett, *Women's Suffrage* (1912): su rechazo a la violencia", "https://www.gutenberg.org/ebooks/48614"],
         ["June Purvis, «We owe them the vote», *The Guardian*, 10 de julio de 2008", "https://www.theguardian.com/commentisfree/2008/jul/10/women"],
-        ["Martin Pugh, *The March of the Women*, presentación de Oxford University Press", "https://global.oup.com/academic/product/the-march-of-the-women-9780199250226"],
+        ["June Purvis, reseña de *The March of the Women*, de Martin Pugh, en *Times Higher Education*", "https://www.timeshighereducation.com/books/frailty-doesnt-feature-in-war/157838.article"],
         ["Dawn Langan Teele, *Forging the Franchise*, presentación de Princeton University Press", "https://press.princeton.edu/books/hardcover/9780691180267/forging-the-franchise"],
         ["Kheel Center, Universidad Cornell: el incendio de la Triangle", "https://trianglefire.ilr.cornell.edu/story/fire.html"],
         ["Kheel Center: la investigación, el juicio y los 75 dólares", "https://trianglefire.ilr.cornell.edu/story/investigationTrial.html"],
@@ -282,7 +282,8 @@ WEEK = {
         ["Wikipedia, «Suffragette bombing and arson campaign»: los heridos y la discusión de Bearman, Riddell y Purvis", "https://en.wikipedia.org/wiki/Suffragette_bombing_and_arson_campaign"],
         ["Wikipedia, «Conciliation Bills»: las votaciones de 1911 y 1912", "https://en.wikipedia.org/wiki/Conciliation_Bills"],
         ["Wikipedia, «Great Pilgrimage»: la marcha de 1913", "https://en.wikipedia.org/wiki/Great_Pilgrimage"],
-        ["Wikipedia, «Representation of the People Act 1918»", "https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1918"],
+        ["CNRS, «Women's Day: The True Story of March 8th»: la investigación de Françoise Picq sobre el mito de 1857", "https://news.cnrs.fr/articles/womens-day-the-true-story-of-march-8th"],
+        ["Parlamento británico, 10 de febrero de 1913: los carteros heridos en Dundee", "https://api.parliament.uk/historic-hansard/written_answers/1913/feb/10/suffragist-outrages"],
         ["Wikipedia, «Women's suffrage in New Zealand»: los petitorios y las maoríes", "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"],
         ["Wikipedia, «Chuang Guandong»: las cifras de Gottschang y Lary sobre Manchuria", "https://en.wikipedia.org/wiki/Chuang_Guandong"],
         ["Wikipedia, «Indian indenture system»: cifras y contratos", "https://en.wikipedia.org/wiki/Indian_indenture_system"],
@@ -291,13 +292,14 @@ WEEK = {
         ["Wikipedia, «Eight-hour day movement»: Owen, Melbourne, el Uruguay y 1919", "https://en.wikipedia.org/wiki/Eight-hour_day_movement"],
         ["Wikipedia, «Haymarket affair»", "https://en.wikipedia.org/wiki/Haymarket_affair"],
         ["Wikipedia, «Eugenics in the United States»", "https://en.wikipedia.org/wiki/Eugenics_in_the_United_States"],
-        ["Wikipedia, «Julieta Lanteri»", "https://en.wikipedia.org/wiki/Julieta_Lanteri"],
+        ["Gobierno de la Ciudad de Buenos Aires, efemérides electorales: Julieta Lanteri en el padrón y su voto", "https://buenosaires.gob.ar/gcaba_historico/noticias/efemerides-electorales"],
     ],
     "dudas": [
-        "No pudimos abrir el artículo de Adam McKeown sobre las migraciones mundiales (2004): contamos su tesis por referencias y no damos sus cifras para Asia.",
+        "No pudimos abrir el artículo de Adam McKeown sobre las migraciones mundiales (2004): contamos su tesis y su cifra de europeos por resúmenes, y no damos sus cifras para Asia.",
         "Los libros de Pugh, Purvis y Teele los contamos por la presentación de las editoriales, por otros resúmenes y por un artículo de Purvis. El de Bearman (2005), por lo que otros citan.",
         "Algunos recuentos les atribuyen a las suffragettes varias muertes en incendios de 1913. No pudimos comprobar quién provocó esos fuegos, así que mencionamos solo a los carteros heridos.",
         "Varias cifras salen de Wikipedia y faltaría verlas en la obra original: los viajes a Manchuria, los 1,6 millones de contratados de la India, las muertes en los barcos a Cuba y las esterilizaciones forzadas.",
-        "Que el 8 de marzo no recuerda una huelga de 1857 lo tomamos de un resumen de las investigaciones: no abrimos los trabajos originales.",
+        "Que el 8 de marzo no recuerda una huelga de 1857 lo mostraron Liliane Kandel y Françoise Picq en 1982. Lo contamos por una nota del centro científico francés (CNRS), no por su artículo.",
+        "El día de noviembre de 1911 en que votó Julieta Lanteri cambia según la fuente: el gobierno de la ciudad dice el 26 y otras, el 23.",
     ],
 }

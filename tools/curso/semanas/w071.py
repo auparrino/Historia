@@ -44,15 +44,15 @@ WEEK = {
                     },
                     {
                         "h": "Brasil: el hijo vendido que se hizo abogado",
-                        "r": "Brasil fue el país de América que más africanos recibió. En Salvador de Bahía, la madrugada del 25 de enero de 1835, unos 600 africanos salieron a pelear a la calle. Los dirigían musulmanes, a los que llamaban **malês**, y muchos llevaban oraciones en árabe colgadas del cuello. Murieron más de setenta. El miedo de los amos duró décadas.\nEn esa ciudad creció Luiz Gama. Contaba que era hijo de una africana libre y que su padre, un señor arruinado por el juego, lo vendió a los diez años a bordo de un barco. En San Pablo los compradores lo rechazaban al saber que era bahiano: Bahía tenía fama de rebelde.\nA los diecisiete aprendió a leer con un estudiante. Juntó pruebas de que había nacido libre, se escapó y terminó defendiendo esclavizados en los tribunales.",
+                        "r": "Brasil fue el país de América que más africanos recibió. En Salvador de Bahía, la madrugada del 25 de enero de 1835, unos 600 africanos salieron a pelear a la calle. Los dirigían musulmanes, a los que llamaban **malês**, y muchos llevaban oraciones en árabe colgadas del cuello. Murieron más de setenta. El miedo de los amos duró décadas.\nEn esa ciudad creció Luiz Gama. Contaba que era hijo de una africana libre y que su padre, un señor arruinado por el juego, lo vendió a los diez años a bordo de un barco. En San Pablo los compradores lo rechazaban al saber que era bahiano: Bahía tenía fama de rebelde.\nA los diecisiete aprendió a leer con un estudiante. Consiguió a escondidas pruebas de que era libre, se escapó y terminó defendiendo esclavizados en los tribunales.",
                         "ex": [
                             ["«…los míseros esclavos, que, en número superior a 500, he arrancado de las garras del crimen».", "Luiz Gama, carta a Lúcio de Mendonça (1880). La traducción es nuestra"],
                         ],
-                        "warn": "Gama contó su infancia a los cincuenta años. En 2025 dos historiadoras presentaron un acta de bautismo que sería la suya: ahí el chico figura como libre y la madre como esclava.",
+                        "warn": "Gama contó su infancia a los cincuenta años. En 2025 dos investigadoras de Bahía, Lisa Castillo y Wlamyra Albuquerque, presentaron un acta de bautismo que sería la suya: ahí el bebé figura como liberado, y la madre, como esclava. Si es él, su venta fue igual de ilegal. De que la madre peleara en las rebeliones, como se cuenta, no encontraron pruebas.",
                     },
                     {
                         "h": "Los que se fueron solos",
-                        "r": "En 1881, en Fortaleza, al norte de Brasil, los **jangadeiros** se plantaron. Eran los balseros que llevaban carga y gente hasta los barcos, y anunciaron que no embarcaban más esclavos. Uno de sus jefes era Francisco José do Nascimento, hijo de una mujer llamada Matilde. Su provincia, Ceará, abolió la esclavitud en 1884, cuatro años antes que el país.\nEn 1886 se prohibió que los jueces mandaran azotar. Las fugas de las haciendas de café se volvieron masivas. Una red clandestina, los **caifazes**, sacaba gente en tren hacia Santos, donde los esperaba un barrio de ranchos en el cerro. El ejército se negaba a perseguirlos.\nCuando la princesa Isabel firmó la ley, el 13 de mayo de 1888, quedaban unos 720.000 esclavizados en el último registro. Quince años antes eran más de un millón y medio.",
+                        "r": "En 1881, en Fortaleza, al norte de Brasil, los **jangadeiros** se plantaron. Eran los balseros que llevaban carga y gente hasta los barcos, y anunciaron que no embarcaban más esclavos. Uno de sus jefes era Francisco José do Nascimento, hijo de una mujer llamada Matilde. Su provincia, Ceará, abolió la esclavitud en 1884, cuatro años antes que el país.\nEn 1886 se prohibió que los jueces mandaran azotar. Las fugas de las haciendas de café se volvieron masivas. Una red clandestina, los **caifazes**, sacaba gente en tren hacia Santos, donde los esperaba un barrio de ranchos en el cerro. En octubre de 1887, los oficiales del Club Militar le escribieron a la princesa Isabel, que gobernaba en lugar de su padre enfermo, para que no los mandara más a perseguir fugitivos.\nCuando la princesa Isabel firmó la ley, el 13 de mayo de 1888, quedaban unos 720.000 esclavizados en el último registro. Quince años antes eran más de un millón y medio.",
                         "tip": "La flor del dibujo de esta semana es de esos años. Las camelias blancas se cultivaban en el Leblon, entonces las afueras de Río, en la quinta de un fabricante de valijas que escondía fugitivos. El que llevaba una en la solapa avisaba de qué lado estaba.",
                     },
                 ],
@@ -66,7 +66,7 @@ WEEK = {
                     },
                     {
                         "h": "Una ley con precio: a quién se le debía",
-                        "r": "Para los diputados británicos de 1833, un esclavo era algo que otro había comprado de forma legal. Muchos eran propietarios y temblaban ante la idea de que el Estado borrara una propiedad sin pagar. Por eso la pregunta que más se discutió fue el monto.\nEl primer plan era peor: los ponía a pagar a los propios esclavizados. El Estado les prestaría quince millones a los dueños, y Stanley explicó que pensaba recuperarlos «de los salarios del negro».\nEn Brasil la cuenta se hizo al revés: la ley de 1888 tiene dos artículos y ninguno habla de pagar. Los abolicionistas más firmes lo pedían así, sin indemnización, y las fugas ya habían vaciado muchas haciendas. ¿Quién iba a pagar por gente que se había ido?",
+                        "r": "Para los diputados británicos de 1833, un esclavo era algo que otro había comprado de forma legal. Muchos eran propietarios y temblaban ante la idea de que el Estado borrara una propiedad sin pagar. Por eso la pregunta que más se discutió fue el monto.\nEl primer plan era peor. El Estado les prestaría quince millones a los dueños, y Stanley reconoció después que pensaba recuperarlos «de los salarios del negro»: los esclavizados iban a pagar su propia libertad.\nEn Brasil la cuenta se hizo al revés: la ley de 1888 tiene dos artículos y ninguno habla de pagar. Los abolicionistas más firmes lo pedían así, sin indemnización, y las fugas ya habían vaciado muchas haciendas. ¿Quién iba a pagar por gente que se había ido?",
                         "table": {
                             "head": ["Lugar", "Cómo terminó", "Qué recibieron los dueños"],
                             "rows": [
@@ -120,7 +120,7 @@ WEEK = {
         para_quien="Para la gente de Inglaterra que firma petitorios y compra azúcar, en plena campaña. Mary le habla directo a ese público: supone que no sabe, y que si supiera haría algo.",
         tramos=[
             tramo(
-                "Me dieron medio barril y una pala, y tenía que estar parada con el agua hasta las rodillas desde las cuatro de la mañana hasta las nueve, cuando nos daban un poco de maíz hervido en agua, que había que tragar lo más rápido posible por miedo a que viniera la lluvia y derritiera la sal. Después nos llamaban otra vez a la tarea, y trabajábamos en lo peor del calor; el sol nos ardía en la cabeza como fuego y nos levantaba ampollas de sal en las partes que no estaban bien cubiertas. De estar tantas horas en el agua salada, los pies y las piernas se nos llenaban pronto de llagas espantosas, que a algunos les comían la carne hasta el hueso.",
+                "Me dieron medio barril y una pala, y tenía que estar parada con el agua hasta las rodillas desde las cuatro de la mañana hasta las nueve, cuando nos daban un poco de maíz hervido en agua, que había que tragar lo más rápido posible por miedo a que viniera la lluvia y derritiera la sal. Después nos llamaban otra vez a la tarea, y trabajábamos en lo peor del calor; el sol nos ardía en la cabeza como fuego y nos levantaba ampollas de sal en las partes que no estaban bien cubiertas. De estar tantas horas en el agua salada, los pies y las piernas se nos llenaban pronto de llagas espantosas, que a algunos les comían la carne hasta el hueso y los atormentaban muchísimo.",
                 [["medio barril", "para cargar la sal que se juntaba en las lagunas al secarse el agua"], ["las cuatro de la mañana", "volvían a comer a las doce y seguían hasta la noche; a veces trabajaban también la noche entera para cargar un barco"]],
             ),
             tramo(
@@ -132,7 +132,7 @@ WEEK = {
                 [["salarios como corresponde", "fijate en la comparación: no pide caridad, pide un sueldo y poder cambiar de patrón"]],
             ),
         ],
-        no_dice="El prólogo avisa que el relato se anotó completo y después se «podó»: Pringle sacó repeticiones y errores de gramática y asegura que no agregó nada. Solo del pasaje sobre la felicidad de los esclavos aclara que está casi con las palabras exactas de Mary. También tapó tres apellidos: los de los amos más crueles, ya muertos, para no molestar a sus parientes. Y el lector de 1831 quería una víctima sin mancha. Si había algo en la vida de Mary que pudiera incomodarlo, es probable que no esté.",
+        no_dice="El prólogo avisa que el relato se anotó completo y después se «podó»: Pringle sacó repeticiones y errores de gramática y asegura que no agregó nada. En una nota aclara que el final, donde están los dos últimos fragmentos, es lo más cercano a las palabras exactas de Mary. También tapó los nombres de tres personas, los amos más crueles, ya muertos, para no lastimar a sus parientes. Y el lector de 1831 quería una víctima sin mancha. Si había algo en la vida de Mary que pudiera incomodarlo, es probable que no esté.",
         compara="Con la versión del dueño. John Wood escribió una carta contra ella, que Pringle copia en el suplemento y contesta punto por punto con testigos. En 1833 el asunto llegó a los tribunales: Pringle le ganó un juicio a una revista que lo atacaba y perdió otro contra Wood. Mary declaró en los dos. También conviene leer a James Williams, un «aprendiz» de Jamaica, que en 1837 contó que bajo el nuevo sistema comían peor que antes.",
     ),
     "debate": debate(
@@ -268,12 +268,12 @@ WEEK = {
         ["James Williams, *A Narrative of Events since the First of August, 1834* (1837)", "https://archive.org/details/a-narrative-of-events-since-the-1st-of-august-1834"],
         ["«Somerset v Stewart», Wikipedia en inglés: el fallo y sus versiones", "https://en.wikipedia.org/wiki/Somerset_v_Stewart"],
         ["Eric Williams, *Capitalism and Slavery* (1944), capítulos 11 y 12", "https://archive.org/details/eric-williams-c-s"],
-        ["David Brion Davis, «The Benefit of Slavery», *The New York Review of Books* (1988): sobre Williams, Drescher y Eltis", "https://www.nybooks.com/articles/1988/03/31/the-benefit-of-slavery/"],
-        ["«Caifazes», Wikipedia en portugués: las fugas organizadas de San Pablo", "https://pt.wikipedia.org/wiki/Caifazes"],
+        ["David Brion Davis, «The Benefit of Slavery», *The New York Review of Books* (1988): sobre Williams, Drescher y Eltis, y las cifras de los petitorios de 1833", "https://www.nybooks.com/articles/1988/03/31/the-benefit-of-slavery/"],
+        ["«Caifazes», Wikipedia en portugués: las fugas organizadas de San Pablo. En el mismo sitio, «Clube Militar»: la carta de 1887 a la princesa", "https://pt.wikipedia.org/wiki/Caifazes"],
         ["Agência FAPESP, «Movimento da senzala»: entrevista a Maria Helena Machado", "https://agencia.fapesp.br/movimento-da-senzala/13531"],
         ["*Pesquisa FAPESP*: la rebelión de los malês según João José Reis", "https://revistapesquisa.fapesp.br/es/sublevaciones-intensificaron-la-represion-contra-los-esclavizados-en-brasil/"],
         ["Luiz Gama, carta a Lúcio de Mendonça (25 de julio de 1880), en Wikisource", "https://pt.wikisource.org/wiki/O_precursor_do_abolicionismo_no_Brasil/1.1"],
-        ["«Luís Gama», Wikipedia en portugués: el acta de bautismo hallada por Castillo y Albuquerque", "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Gama"],
+        ["Brasil de Fato (31 de julio de 2025): los documentos de Castillo y Albuquerque sobre Luiz Gama y su madre. El acta de bautismo se lee en «Luís Gama», Wikipedia en portugués", "https://www.brasildefato.com.br/podcast/bem-viver/2025/07/31/artigo-inedito-confirma-luiza-mahin-como-mae-de-luiz-gama/"],
         ["Ley del Vientre Libre, n.º 2.040 (1871)", "http://www.planalto.gov.br/ccivil_03/leis/lim/LIM2040.htm"],
         ["«Free Villages», Wikipedia en inglés: los pueblos de libertos de Jamaica", "https://en.wikipedia.org/wiki/Free_Villages"],
         ["Archivo del Senado de Brasil: el fin de la pena de azotes en 1886 y los «ingenuos»", "https://www12.senado.leg.br/noticias/especiais/arquivo-s/fim-da-pena-de-acoite-foi-ensaio-para-abolicao-da-escravidao"],
@@ -288,6 +288,7 @@ WEEK = {
         "La cantidad de mujeres que firmaron el gran petitorio de 1833 cambia según la fuente: 179.000, unas 187.000 o casi 300.000. No pudimos ver el documento.",
         "No pudimos abrir los libros de Hilary Beckles: su idea de una «guerra de doscientos años» la contamos por trabajos de otros que lo citan.",
         "Los muertos de la represión en Jamaica salen de una fuente de divulgación (unos 207 en los combates y entre 310 y 340 ejecutados). El misionero Bleby, que estuvo ahí, creía que los recuentos de la época se quedaban cortos.",
-        "Que el ejército brasileño se negó a perseguir fugitivos, y cómo trabajaba la red de los caifazes, lo tomamos de obras de referencia. Nos faltó un estudio especializado.",
+        "No encontramos en una fuente académica abierta dos cifras: las setenta y tres asociaciones de mujeres y los más de setenta muertos de Salvador en 1835.",
+        "Cómo trabajaba la red de los caifazes lo tomamos de obras de referencia. Nos faltó un estudio especializado.",
     ],
 }

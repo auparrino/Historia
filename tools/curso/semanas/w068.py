@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "1808: la corona cambia de dueño en una semana",
-                        "r": "Mayo de 1808, en Bayona, un pueblo del sur de Francia. Napoleón tiene ahí reunida a la familia real española, que está peleada entre sí. En dos días consigue que el hijo, **Fernando VII**, le devuelva la corona al padre, Carlos IV, y que el padre se la entregue a él. Napoleón se la pasa a su hermano José.\nEn España mucha gente no lo acepta y se levanta. En cada ciudad aparece una **junta**, un grupo de vecinos importantes que gobierna en nombre del rey preso. La idea que usan es vieja: si falta el rey, el poder vuelve a los pueblos.\nLa noticia cruza el mar y deja una pregunta incómoda. Si Sevilla puede armar una junta, ¿por qué Caracas o Quito no?",
+                        "r": "Mayo de 1808, en Bayona, un pueblo del sur de Francia. Napoleón tiene ahí reunida a la familia real española, que está peleada entre sí. En dos días consigue que el hijo, **Fernando VII**, le devuelva la corona al padre, Carlos IV, y que el padre se la entregue a él. Napoleón se la pasa a su hermano José.\nEn España mucha gente no lo acepta y se levanta. En cada ciudad aparece una **junta**, un grupo de vecinos importantes que gobierna en nombre del rey preso. La idea que usan es vieja: si falta el rey, el poder vuelve a los pueblos.\nLa noticia cruza el mar y deja una pregunta incómoda. Si Sevilla puede armar una junta, ¿por qué Caracas o Quito no? Quito lo intentó en agosto de 1809. Las autoridades la aplastaron, y un año después los soldados mataron a los presos y a vecinos en la calle. Los cálculos más altos hablan de unos 300 muertos.",
                     },
                     {
                         "h": "1810: juntas en nombre de Fernando",
@@ -44,13 +44,13 @@ WEEK = {
                     },
                     {
                         "h": "1814 a 1820: vuelve el rey, sigue la guerra",
-                        "r": "Napoleón cae y Fernando VII regresa en 1814. Anula la Constitución y gobierna como antes. En 1815 manda a Venezuela y Nueva Granada, la actual Colombia, un ejército al mando de Pablo Morillo. Ese mismo año fusilan a Morelos en México.\nBolívar se exilia en Jamaica y después en Haití. El presidente haitiano, **Alexandre Pétion**, le da armas y le pide que libere a los esclavizados. En junio de 1816, en Carúpano, Bolívar decreta su libertad con una condición dura: el hombre que no se alistara seguiría esclavo, junto con sus hijos, su mujer y sus padres ancianos.\nEn los años siguientes la guerra se da vuelta. En 1819 Bolívar cruza los Andes y gana en Boyacá. San Martín ya había liberado Chile. Y en enero de 1820, las tropas que iban a embarcar en España para reforzar a Morillo se rebelan. Esos refuerzos no llegan nunca.",
+                        "r": "Napoleón cae y Fernando VII regresa en 1814. Anula la Constitución y gobierna como antes. En 1815 manda a Venezuela y Nueva Granada, la actual Colombia, un ejército al mando de Pablo Morillo. Ese mismo año fusilan a Morelos en México.\nBolívar se exilia en Jamaica y después en Haití. El presidente haitiano, **Alexandre Pétion**, le da armas y le pide que libere a los esclavizados. En junio de 1816, en Carúpano, Bolívar decreta su libertad con una condición dura: el hombre que no se alistara seguiría esclavo, junto con sus hijos menores de catorce años, su mujer y sus padres ancianos.\nEn los años siguientes la guerra se da vuelta. En 1819 Bolívar cruza los Andes y gana en Boyacá. San Martín ya había liberado Chile. Y en enero de 1820, las tropas reunidas cerca de Cádiz para cruzar a América se rebelan contra el rey absoluto. Esa gran expedición no sale nunca.",
                     },
                     {
                         "h": "Mujeres: correos, espías, comandantes",
-                        "r": "**Policarpa Salavarrieta**, costurera, pasaba mensajes y convencía a soldados de desertar en la Bogotá ocupada por Morillo. La fusilaron en la plaza el 14 de noviembre de 1817, con otros ocho. En México, **Leona Vicario** gastó su herencia en la insurgencia, pasó información, estuvo encerrada en un colegio de la capital y se escapó.\nEn el Alto Perú, hoy Bolivia, **Juana Azurduy** mandó tropas junto a su marido, Manuel Padilla, con combatientes indígenas y otras mujeres a caballo. Perdió a cuatro hijos en la guerra, por enfermedad, según sus biógrafos. En agosto de 1816 Buenos Aires le dio el grado de teniente coronel; un mes después los realistas mataron a Padilla. Murió pobre en 1862.\nCuando el político Lucas Alamán dijo que las mujeres se habían metido por amor a sus hombres, Leona Vicario le contestó por el diario.",
+                        "r": "**Policarpa Salavarrieta**, costurera, pasaba mensajes y convencía a soldados de desertar en la Bogotá ocupada por Morillo. La fusilaron en la plaza el 14 de noviembre de 1817, con otros siete u ocho, según la lista. En México, **Leona Vicario** gastó su herencia en la insurgencia, pasó información, estuvo encerrada en un colegio de la capital y se escapó.\nEn el Alto Perú, hoy Bolivia, **Juana Azurduy** mandó tropas junto a su marido, Manuel Padilla, con combatientes indígenas y otras mujeres a caballo. Perdió a cuatro hijos en la guerra: la mayoría de sus biógrafos cuenta que enfermaron durante una retirada. En agosto de 1816 Buenos Aires le dio el grado de teniente coronel; un mes después los realistas mataron a Padilla. Murió pobre en 1862.\nCuando el político Lucas Alamán dijo que las mujeres se habían metido por amor a sus hombres, Leona Vicario le contestó por el diario.",
                         "ex": [
-                            ["«Confiese Sr. Alamán que no sólo el amor es el móvil de las acciones de las mujeres; que ellas son capaces de todos los entusiasmos».", "Leona Vicario, carta pública del 26 de marzo de 1831"],
+                            ["«No sólo el amor es el móvil de las acciones de las mujeres; que ellas son capaces de todos los entusiasmos».", "Leona Vicario, carta pública del 26 de marzo de 1831"],
                         ],
                     },
                     {
@@ -173,7 +173,7 @@ WEEK = {
                 postura="Primero cayó el imperio",
             ),
             voz(
-                "Marcela Echeverri", "*Indian and Slave Royalists in the Age of Revolution* (2016)",
+                "Marcela Echeverri", "*Indian and Slave Royalists in the Age of Revolution* (2016), en castellano *Esclavos e indígenas realistas en la era de la Revolución* (2018)",
                 "La pregunta por la nación deja afuera a muchísima gente. En Pasto y en la costa minera de Popayán, indígenas y esclavizados defendieron al rey con ideas propias. La crisis les dio la oportunidad de negociar un lugar mejor dentro de la monarquía.",
                 "Sigue sus pleitos desde antes de la guerra y ve que usaban los tribunales del rey para reclamar. Sabían lo que pasaba en España y lo aprovechaban. Las autoridades realistas de Popayán negociaron con ellos mejor que los patriotas, entre los que había muchos amos. Por eso rechaza la idea de que fueran ignorantes manejados por otros.",
                 "Es una región particular, con pocos criollos y lejos de las grandes ciudades. En otros lugares hubo indígenas y esclavizados con la patria desde el primer día. El caso obliga a cambiar el relato general, pero no alcanza para reemplazarlo.",
@@ -199,7 +199,7 @@ WEEK = {
                    "Parte al enemigo en dos. El venezolano que pelea para el rey tiene una puerta para volver, y el español tiene que elegir. Una pelea entre vecinos pasa a verse como una guerra entre dos pueblos.",
                    "Condena al que se queda quieto en su casa. Invita a que los otros hagan lo mismo, y en la práctica nadie va a revisar caso por caso."),
         ],
-        que_paso="Bolívar firmó el decreto. Termina así: «Españoles y canarios, contad con la muerte, aun siendo indiferentes, si no obráis activamente en obsequio de la libertad de la América. Americanos, contad con la vida, aun cuando seáis culpables». Ese mismo día, en Barinas, los realistas fusilaron a Briceño. Después Bolívar usó esa muerte para justificarse, aunque al firmar no podía conocerla.\nEl 6 de agosto Bolívar entró en Caracas. En febrero de 1814, con Boves cerca y los calabozos llenos, ordenó ejecutar a los presos españoles de Caracas y La Guaira. Él mismo habló de cerca de mil detenidos; la cifra de muertos que más se repite es 886. Dijo que conspiraban y que los realistas también mataban prisioneros, lo que era cierto. Ese año Boves y los suyos arrasaron pueblos enteros.\nEn noviembre de 1820, otra vez en Trujillo, Bolívar y Morillo firmaron un tratado para cuidar a los heridos y canjear prisioneros.",
+        que_paso="Bolívar firmó el decreto. Termina así: «Españoles y canarios, contad con la muerte, aun siendo indiferentes, si no obráis activamente en obsequio de la libertad de la América. Americanos, contad con la vida, aun cuando seáis culpables». Ese mismo día, en Barinas, los realistas fusilaron a Briceño. Después Bolívar usó esa muerte para justificarse, aunque al firmar no podía conocerla.\nEl 6 de agosto Bolívar entró en Caracas. En febrero de 1814, con Boves cerca y los calabozos llenos, ordenó ejecutar a los presos españoles de Caracas y La Guaira. Él mismo habló de cerca de mil detenidos; la cifra de muertos que más se repite es 886, y hay cuentas que van de unos 800 a más de mil. Dijo que conspiraban y que los realistas también mataban prisioneros, lo que era cierto. Ese año Boves y los suyos arrasaron pueblos enteros.\nEn noviembre de 1820, otra vez en Trujillo, Bolívar y Morillo firmaron un tratado para cuidar a los heridos y canjear prisioneros.",
     ),
     "vocab": [
         ["Junta", "Grupo de vecinos que toma el gobierno cuando falta la autoridad. En 1808 aparecieron en España y desde 1809 y 1810 en América.",
@@ -288,7 +288,8 @@ WEEK = {
         ["Wikipedia, «José Tomás Boves»", "https://en.wikipedia.org/wiki/Jos%C3%A9_Tom%C3%A1s_Boves"],
         ["Wikipedia, «Guerra a muerte (Venezuela)»: las ejecuciones de 1814 y el tratado de 1820", "https://es.wikipedia.org/wiki/Guerra_a_muerte_(Venezuela)"],
         ["Wikipedia, «Miguel Hidalgo y Costilla»", "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla"],
-        ["Wikipedia, «Leona Vicario»: la carta de 1831", "https://es.wikipedia.org/wiki/Leona_Vicario"],
+        ["Biografías y Vidas, «Leona Vicario»: otra copia de la carta a Alamán", "https://www.biografiasyvidas.com/biografia/v/vicario.htm"],
+        ["*Anales* de la Universidad Central del Ecuador 368: la junta de Quito y la matanza del 2 de agosto de 1810", "https://revistadigital.uce.edu.ec/index.php/anales/article/download/10175/12347/55287"],
         ["Wikipedia, «Juana Azurduy»", "https://es.wikipedia.org/wiki/Juana_Azurduy"],
         ["Wikipedia, «Policarpa Salavarrieta»", "https://es.wikipedia.org/wiki/Policarpa_Salavarrieta"],
         ["Wikipedia, «Independence of Brazil»", "https://en.wikipedia.org/wiki/Independence_of_Brazil"],
@@ -298,8 +299,9 @@ WEEK = {
     "dudas": [
         "Cuántos presos españoles hizo ejecutar Bolívar en febrero de 1814: él habla de cerca de mil detenidos y la cifra más repetida es 886, pero no vimos la lista original.",
         "Los muertos de las guerras en México y en Venezuela salen de cálculos muy distintos entre sí, que tomamos de una recopilación y no de un estudio de población.",
-        "La carta de Leona Vicario de 1831 la leímos citada en Wikipedia, sin ver el diario donde salió.",
+        "La carta de Leona Vicario la leímos copiada en tres sitios, con pequeñas diferencias entre sí y sin ver el diario donde salió. Casi todos la fechan en 1831; la Comisión de Derechos Humanos de México pone 1832.",
         "Los libros de Lynch, Guerra, Halperin y Echeverri los contamos por artículos y reseñas de otros historiadores: no pudimos abrirlos enteros.",
-        "La vida familiar de Juana Azurduy viene sobre todo de biografías del siglo XX, y la muerte de sus cuatro hijos por malaria la tomamos de ahí.",
+        "La vida familiar de Juana Azurduy viene sobre todo de biografías del siglo XX. Coinciden en que murieron cuatro hijos, pero unas hablan de enfermedad y otras de hambre.",
+        "Cuántos soldados del rey habían llegado de Europa: la décima parte, y los 500 a 900 de Ayacucho, los tomamos de Wikipedia, sin abrir los estudios militares.",
     ],
 }

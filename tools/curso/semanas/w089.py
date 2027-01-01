@@ -6,7 +6,7 @@ WEEK = {
     "week": 89,
     "title": "Los barcos: inmigración, trigo y conventillos",
     "tema": "Los que llegaron y los que se volvieron, el trigo en tierra ajena, las escobas de 1907, los expulsados y los que no vinieron en barco",
-    "focus": "Septiembre de 1907, San Telmo. El dueño de un conventillo avisa que el alquiler sube un 47 por ciento. Las familias deciden no pagar. Un mes después, casi trescientos chicos marchan por La Boca con escobas en alto «para barrer a los caseros». ¿Quiénes eran y cómo habían llegado hasta ese patio?",
+    "focus": "Septiembre de 1907, San Telmo. El dueño de un conventillo avisa que el alquiler sube un 47 por ciento. Las familias deciden no pagar. Pocas semanas después, casi trescientos chicos marchan por La Boca con escobas en alto «para barrer a los caseros». ¿Quiénes eran y cómo habían llegado hasta ese patio?",
     "keys": [
         "Entre **1881 y 1914** llegaron unos **4,2 millones** de personas, sobre todo de Italia y de España. Más de un tercio se volvió.",
         "En el censo de **1914**, casi uno de cada tres habitantes del país había nacido afuera. En la ciudad de Buenos Aires, cerca de la mitad.",
@@ -16,7 +16,7 @@ WEEK = {
         "En **1904**, **Bialet Massé** mostró al país que no miraba los barcos: criollos e indígenas a los que les pagaban con vales.",
     ],
     "lesson": {
-        "intro": "«Los argentinos descienden de los barcos», dice un chiste muy repetido. Tiene algo de cierto: en pocas décadas la Argentina cambió de gente, de comida, de música y de acento. También deja afuera a muchos. Esta semana vamos a entrar por tres puertas. La primera da a un campo de trigo que no es del que lo siembra. La segunda, a un patio de San Telmo con cuarenta idiomas y una sola letrina. La tercera se abre lejos del puerto, en un obraje del Chaco, adonde un médico curioso fue a preguntar cuánto se trabajaba, cuánto se pagaba y con qué. En las tres hay gente que vino a mejorar su vida o que ya estaba, y en las tres alguien saca la cuenta de lo que eso le cuesta.",
+        "intro": "«Los argentinos descienden de los barcos», dice un chiste muy repetido. Tiene algo de cierto: en pocas décadas la Argentina cambió de gente, de comida, de música y de acento. También deja afuera a muchos. Esta semana vamos a entrar por tres puertas. La primera da a un campo de trigo que no es del que lo siembra. La segunda, a un patio de San Telmo donde se hablan varios idiomas y hacen fila para la letrina. La tercera se abre lejos del puerto, en un obraje del Chaco, adonde un médico curioso fue a preguntar cuánto se trabajaba, cuánto se pagaba y con qué. En las tres hay gente que vino a mejorar su vida o que ya estaba, y en las tres alguien saca la cuenta de lo que eso le cuesta.",
         "parts": [
             {
                 "h": "Llegar, sembrar, alquilar",
@@ -32,7 +32,7 @@ WEEK = {
                     },
                     {
                         "h": "Moisés Ville: una colonia que bajó del Weser",
-                        "r": "No todos llegaron sueltos. En agosto de 1889 atracó el vapor *Weser* con más de ochocientos judíos que escapaban de la violencia y la persecución en el Imperio ruso. Muchos eran de Podolia, en la actual Ucrania. Traían un contrato para instalarse en tierras de la provincia de Buenos Aires, que no se cumplió.\nUnas 136 familias terminaron en el norte de Santa Fe y fundaron **Moisés Ville**. Pusieron las casas en hilera y cerca unas de otras, como en las aldeas que habían dejado, en vez de desparramarlas por el campo. Con los años tuvieron sinagogas, biblioteca y teatro. Después, una compañía creada por el barón Maurice de Hirsch organizó otras colonias judías.\nEn 1910 Alberto Gerchunoff contó ese mundo en *Los gauchos judíos*.",
+                        "r": "No todos llegaron sueltos. En agosto de 1889 atracó el vapor *Weser* con más de ochocientos judíos que escapaban de la violencia y la persecución en el Imperio ruso. Muchos eran de Podolia, en la actual Ucrania. Traían un contrato para instalarse en tierras de la provincia de Buenos Aires, que no se cumplió.\nUnas 136 familias terminaron en el norte de Santa Fe y fundaron **Moisés Ville**. Pusieron las casas en hilera y cerca unas de otras, como en las aldeas que habían dejado, en vez de desparramarlas por el campo. Con los años tuvieron varias sinagogas y una biblioteca. Después, una compañía creada por el barón Maurice de Hirsch organizó otras colonias judías.\nEn 1910 Alberto Gerchunoff contó ese mundo en *Los gauchos judíos*.",
                     },
                     {
                         "h": "Una pieza, siete personas",
@@ -41,14 +41,14 @@ WEEK = {
                     },
                     {
                         "h": "1907: la huelga de las escobas",
-                        "r": "En agosto la municipalidad anunció una suba de impuestos y los dueños la pasaron enseguida al alquiler. En septiembre paró el primer conventillo, en San Telmo, y pidió una rebaja del 30 por ciento. A fin de mes había 400 casas en huelga. En el pico fueron casi 2.000, también en otras ciudades. Juan Suriano, el historiador que más la estudió, calculó unas 100.000 personas.\nLos hombres salían temprano a trabajar. Las que recibían al oficial de justicia eran las mujeres, con escobas y con agua hirviendo. En La Boca, los chicos desfilaron con las escobas de la casa.\nEn la segunda mitad de octubre la policía, al mando del coronel Ramón Falcón, atacó a los huelguistas en San Telmo. Un oficial mató de un tiro en la frente a **Miguel Pepe**, un trabajador muy joven. Detrás del cajón, que llevaban mujeres, caminaron al menos setecientas más.",
+                        "r": "En agosto la municipalidad anunció una suba de impuestos y los dueños la pasaron enseguida al alquiler. En septiembre paró el primer conventillo, en San Telmo, y pidió una rebaja del 30 por ciento. A fin de mes había 400 casas en huelga. En el pico fueron casi 2.000, también en otras ciudades. Juan Suriano, el historiador que más la estudió, calculó unas 100.000 personas.\nLos hombres salían temprano a trabajar. Las que recibían al oficial de justicia eran las mujeres, con escobas, palos y amenazas de agua hirviendo. En La Boca, los chicos desfilaron con las escobas de la casa.\nEn la segunda mitad de octubre la policía, al mando del coronel Ramón Falcón, atacó a los huelguistas en San Telmo. Un oficial mató de un tiro en la frente a **Miguel Pepe**, un trabajador muy joven. Detrás del cajón, que llevaban mujeres, caminaron al menos setecientas más.",
                         "ex": [
                             ["«Las mujeres, armadas de escoba, palos y otros objetos los amenazaron».", "El diario *La Prensa*, sobre un oficial que tuvo que irse de un conventillo. Lo cita *La Izquierda Diario*"],
                         ],
                     },
                     {
                         "h": "El Grito de Alcorta",
-                        "r": "El 25 de junio de 1912, unos dos mil agricultores llenaron la Sociedad Italiana de Alcorta, en el sur de Santa Fe. La cosecha había sido buena y seguían debiendo. Entregaban una parte enorme de lo que levantaban, y el contrato podía obligarlos a comprarle las bolsas al dueño del campo.\nHabló Francisco Bulzani, uno de ellos. Su compañera, **María Robotti**, quedó en la memoria del lugar como la que empujó a los hombres a animarse. Los ayudaron dos curas, José y Pascual Netri, y el hermano de ambos, el abogado Francisco Netri, que escribió un contrato nuevo.\nDecidieron no sembrar. Pedían pagar menos, elegir dónde comprar y contratos de al menos cuatro años. La huelga se extendió por la región pampeana y los propietarios fueron cediendo de a poco. En agosto nació la Federación Agraria Argentina. A Francisco Netri lo asesinaron en Rosario en 1916.",
+                        "r": "El 25 de junio de 1912, unos dos mil agricultores llenaron la Sociedad Italiana de Alcorta, en el sur de Santa Fe. La cosecha había sido buena y seguían debiendo. Entregaban una parte enorme de lo que levantaban, y el contrato podía obligarlos a comprarle las bolsas al dueño del campo.\nHabló Francisco Bulzani, uno de ellos. Su compañera, **María Robotti**, quedó en la memoria del lugar como la que empujó a los hombres a animarse. Los ayudaron dos curas, José y Pascual Netri, y el hermano de ambos, el abogado Francisco Netri, que escribió un contrato nuevo.\nVotaron la huelga. Pedían pagar menos, elegir dónde comprar y contratos de al menos cuatro años. La huelga se extendió por la región pampeana y los propietarios fueron cediendo de a poco. En agosto nació la Federación Agraria Argentina. A Francisco Netri lo asesinaron en Rosario en 1916.",
                     },
                 ],
             },
@@ -57,8 +57,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El doble de sueldo y un pasaje posible",
-                        "r": "Según un cálculo del economista Jeffrey Williamson, entre 1909 y 1913 el salario real en la Argentina era algo más del doble que el promedio de Italia, España y Portugal. «Real» quiere decir que se mide por lo que se puede comprar. Con esa diferencia, un jornalero de Galicia o del Piamonte podía hacer la cuenta sin que nadie lo convenciera.\nEl Estado ayudó. La Constitución de 1853 invitaba a los europeos, y entre 1888 y 1891 el gobierno pagó unos 134.000 pasajes, con poco resultado. Pesó más la carta del primo que ya había encontrado trabajo.\nLa crisis de 1890 cortó la corriente por unos años: muchos dejaron de venir.",
-                        "tip": "Poca gente se lanzaba a lo desconocido. Se iba a la calle donde ya vivían los del pueblo. Por eso en La Boca había tantas familias de las mismas comarcas italianas.",
+                        "r": "Según un cálculo del economista Jeffrey Williamson, entre 1909 y 1913 el salario real en la Argentina era algo más del doble que el promedio de Italia, España y Portugal. «Real» quiere decir que se mide por lo que se puede comprar. Con esa diferencia, un jornalero de Galicia o del Piamonte podía hacer la cuenta sin que nadie lo convenciera.\nEl Estado ayudó. La Constitución de 1853 invitaba a los europeos, y entre 1888 y 1891 el gobierno pagó unos 134.000 pasajes, con poco resultado. La diferencia de sueldos pesaba más que la propaganda.\nLa crisis de 1890 cortó la corriente por unos años: muchos dejaron de venir.",
+                        "tip": "Muchos no llegaban a un lugar desconocido. En La Boca, a fines del siglo XIX, era común casarse con alguien de la misma región italiana, y hasta del mismo pueblo.",
                     },
                     {
                         "h": "Un país rico, con la cuenta mal repartida",
@@ -66,7 +66,7 @@ WEEK = {
                     },
                     {
                         "h": "Echar sin juicio: la Ley de Residencia",
-                        "r": "En noviembre de 1902 los estibadores, que cargaban los barcos a hombro, pararon el puerto en plena temporada. El presidente Julio A. Roca pidió una ley y el Congreso la votó el sábado 22, en pocas horas. Retomaba un proyecto que el senador y escritor **Miguel Cané** había presentado en 1899 sin éxito.\nLa ley 4144 permitía al gobierno sacar del país a «todo extranjero cuya conducta comprometa la seguridad nacional o perturbe el orden público». Sin juez. El lunes siguiente empezó el estado de sitio. El diputado radical Francisco Barroetaveña dijo que era inconstitucional, porque les quitaba a cientos de miles de habitantes «sus jueces naturales».\nEl historiador Carlos Álvarez contó en los papeles de la policía 560 personas alcanzadas por esos decretos entre 1902 y 1914. Muchas se fueron con su mujer y sus hijos.",
+                        "r": "En noviembre de 1902 los estibadores, que cargaban los barcos a hombro, pararon el puerto en plena temporada. El presidente Julio A. Roca pidió una ley y el Congreso la votó el sábado 22, en pocas horas. Retomaba un proyecto que el senador y escritor **Miguel Cané** había presentado en 1899 sin éxito.\nLa ley 4144 permitía al gobierno sacar del país a «todo extranjero cuya conducta comprometa la seguridad nacional o perturbe el orden público». Sin juez. El lunes siguiente empezó el estado de sitio. El diputado radical Francisco Barroetaveña dijo que era inconstitucional, porque les quitaba a cientos de miles de habitantes «sus jueces naturales».\nEl historiador Carlos Álvarez contó en los papeles de la policía 560 personas alcanzadas por esos decretos entre 1902 y 1914. Al menos dos de cada tres deportados se fueron con su mujer y sus hijos.",
                         "warn": "No se aplicó solo a los que ponían bombas. Entre los primeros expulsados hubo catorce panaderos, y un gran diario de la época, *La Prensa*, denunció que muchos ni siquiera eran anarquistas.",
                     },
                     {
@@ -80,15 +80,15 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la escuela: fabricar argentinos",
-                        "r": "¿Cómo se hace un país con chicos que en la casa hablan genovés, gallego o ídish? La respuesta fue el guardapolvo, el himno y el mapa. La **ley 1420**, del 8 de julio de 1884, mandaba que la escuela primaria fuera obligatoria y gratuita, de los 6 a los 14 años. La religión la podía enseñar un ministro de cada culto, a los chicos de su comunidad, antes o después de clase.\nEnseñaba a leer a todos en la misma lengua, varones y mujeres. Las nenas tenían además labores y economía doméstica; los varones, ejercicios militares.\nDespués se sumó el servicio militar obligatorio, donde el hijo del italiano y el peón salteño dormían en la misma cuadra.",
+                        "r": "¿Cómo se hace un país con chicos que en la casa hablan genovés, gallego o ídish? Buena parte de la respuesta fue la escuela, con mucha enseñanza patriótica. La **ley 1420**, del 8 de julio de 1884, mandaba que la escuela primaria fuera obligatoria y gratuita, de los 6 a los 14 años. La religión la podía enseñar un ministro de cada culto, a los chicos de su comunidad, antes o después de clase.\nEnseñaba a leer a todos en la misma lengua, varones y mujeres. Las nenas tenían además labores y economía doméstica; los varones, ejercicios militares.\nDespués se sumó el servicio militar obligatorio, donde el hijo del italiano y el peón salteño dormían en la misma cuadra.",
                     },
                     {
                         "h": "Cambió el voto, para algunos",
-                        "r": "En julio de 1890 un levantamiento armado contra el fraude y la crisis, la Revolución del Parque, perdió en la calle, pero en agosto el presidente Miguel Juárez Celman tuvo que renunciar. De ese grupo salió el radicalismo, que pasó años negándose a votar en elecciones que consideraba arregladas.\nEn febrero de **1912** el Congreso aprobó la ley que lleva el nombre del presidente **Roque Sáenz Peña**: voto secreto y obligatorio para los ciudadanos varones desde los 18 años. La lista ganadora se quedaba con dos tercios de las bancas y la segunda, con el resto.\nHacé la cuenta de los que no entraban: las mujeres y los extranjeros que no se habían hecho ciudadanos. En la ciudad de Buenos Aires, donde la mitad había nacido afuera, era muchísima gente.",
+                        "r": "En julio de 1890 un levantamiento armado contra el fraude y la crisis, la Revolución del Parque, perdió en la calle, pero en agosto el presidente Miguel Juárez Celman tuvo que renunciar. De la Unión Cívica, que lo había encabezado, salió después el radicalismo.\nEn febrero de **1912** el Congreso aprobó la ley que lleva el nombre del presidente **Roque Sáenz Peña**: voto secreto y obligatorio para los ciudadanos varones desde los 18 años. La lista ganadora se quedaba con dos tercios de las bancas y la segunda, con el resto.\nHacé la cuenta de los que no entraban: las mujeres y los extranjeros que no se habían hecho ciudadanos. En la ciudad de Buenos Aires, donde la mitad había nacido afuera, era muchísima gente.",
                     },
                     {
                         "h": "Cambiaron los oídos: el tango",
-                        "r": "En los barrios pobres de Buenos Aires y de Montevideo se fue armando una música nueva. La historia que más se cuenta habla de italianos nostálgicos, un bandoneón alemán y la orilla de la ciudad. Le falta gente.\nVarios investigadores señalan que ese relato borra a los **afroargentinos**. Las reuniones de baile y tambor que llamaban *candombes* y los músicos negros de la ciudad están en el origen de lo que se bailó después. Eric Johns mostró en 2020 cómo las historias del tango los fueron corriendo a un costado, a medida que el país se imaginaba blanco.\nQuién puso cada cosa se sigue discutiendo. Que fue una mezcla, no.",
+                        "r": "En los barrios pobres de Buenos Aires y de Montevideo se fue armando una música nueva. La historia que más se cuenta habla de italianos nostálgicos, un bandoneón alemán y la orilla de la ciudad. Le falta gente.\nVarios investigadores señalan que ese relato borra a los **afroargentinos**. Las reuniones de baile y tambor que llamaban *candombes* y los músicos negros de la ciudad aparecen ligados a los comienzos de lo que se bailó después. Eric Johns mostró en 2020 cómo las historias del tango los fueron corriendo a un costado, a medida que el país se imaginaba blanco.\nQuién puso cada cosa se sigue discutiendo. Que fue una mezcla, no.",
                     },
                     {
                         "h": "Siguió igual: el Centenario y el obraje",
@@ -107,8 +107,8 @@ WEEK = {
         donde="*Informe sobre el estado de las clases obreras en el interior de la República*, tomo I, carta de presentación (páginas IV y V) y capítulo sobre el Chaco (páginas 43 y 44).",
         derechos="dp",
         traduccion="original",
-        vista=[["la primera edición (Buenos Aires, 1904), digitalizada por el Ministerio de Trabajo. Modernizamos los acentos", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1_0.pdf"]],
-        contexto="En enero de 1904 el segundo gobierno de Roca quería una ley de trabajo y necesitaba saber cómo se trabajaba. El ministro Joaquín V. González le encargó a Bialet Massé que recorriera las provincias. Viajó por el Chaco, Santa Fe, Tucumán, Salta, Jujuy, La Rioja y otras. Midió temperaturas, la fuerza de los brazos con un aparato, el largo de la jornada y los precios del almacén. Ese mismo año hizo un segundo viaje.",
+        vista=[["la primera edición (Buenos Aires, 1904), digitalizada por el Ministerio de Trabajo. Modernizamos los acentos", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1.pdf"]],
+        contexto="En enero de 1904, durante la segunda presidencia de Roca, el gobierno ordenó averiguar en qué condiciones se trabajaba fuera de Buenos Aires. El ministro Joaquín V. González le encargó a Bialet Massé que recorriera las provincias. Viajó por el Chaco, Santa Fe, Tucumán, Salta, Jujuy, La Rioja y otras. Midió temperaturas, la fuerza de los brazos con un aparato, el largo de la jornada y los precios del almacén. Ese mismo año hizo un segundo viaje.",
         quien="Un médico que también sabía de derecho y que llevaba treinta y un años trabajando en la Argentina. No escribe como un funcionario neutral: se indigna, discute y propone. Cree en la ciencia de su tiempo, con sus ideas sobre las razas, y las da vuelta: dice que el obrero criollo es superior al importado.",
         para_quien="Para el ministro, al que le habla de «Vuestra Excelencia» en todo el informe. Quería convencer al gobierno y al Congreso de que hacía falta una ley.",
         tramos=[
@@ -135,7 +135,7 @@ WEEK = {
             voz(
                 "Gino Germani", "*Política y sociedad en una época de transición* (edición de 1966)",
                 "La mezcla funcionó y fue rápida. En una sociedad que se modernizaba, las diferencias entre inmigrantes y nativos se fueron deshaciendo, y el camino principal fue el matrimonio. De esa fusión salió una sociedad nueva, distinta de la criolla y de la europea.",
-                "Él mismo era italiano y fue uno de los fundadores de la sociología en el país. Usó un estudio de los casamientos de Buenos Aires en el que las uniones entre paisanos iban bajando con los años. Y tenía un argumento fuerte: entre los recién llegados sobraban varones, así que muchos tenían que buscar esposa fuera de su grupo.",
+                "Fue el primero que intentó un estudio sistemático de la inmigración en el país. Usó un estudio de los casamientos de Buenos Aires en el que las uniones entre paisanos iban bajando con los años. Y tenía un argumento fuerte: entre los recién llegados sobraban varones, así que muchos tenían que buscar esposa fuera de su grupo.",
                 "Los promedios tapan la primera generación. En 1890, en casi dos de cada tres casamientos porteños los dos novios eran extranjeros. Y todavía en 1936, según los cuadros de la demógrafa Susana Torrado, seis de cada diez jefes de familia italianos vivían con una italiana.",
                 postura="Hubo fusión, y rápida",
             ),
@@ -159,7 +159,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="septiembre de 1907", lugar="un conventillo de San Telmo, Buenos Aires",
-        situacion="Sos una de las inquilinas de la casa donde va a empezar todo, en la calle Ituzaingó. Le dicen «Los Cuatro Diques», por sus cuatro patios, y viven más de cien familias. Cosés para afuera en la misma pieza donde duermen tus hijos.\nEl dueño acaba de anunciar que el alquiler sube un 47 por ciento. Ya pagás cerca de un cuarto de lo que entra en la casa. Algunos vecinos arman una comisión, con un tal Amaro Crocci de presidente, y proponen no pagar hasta que bajen el precio. En la calle se empieza a hablar de otros conventillos. Hay anarquistas y socialistas que tienen su propia idea de lo que conviene. Esta noche hay asamblea en el patio.",
+        situacion="Sos una de las inquilinas de la casa donde va a empezar todo, en la calle Ituzaingó. Le dicen «Los Cuatro Diques», tiene cuatro patios y viven más de cien familias. Cosés para afuera en la misma pieza donde duermen tus hijos.\nEl dueño acaba de anunciar que el alquiler sube un 47 por ciento. Ya pagás cerca de un cuarto de lo que entra en la casa. Algunos vecinos arman una comisión, con un tal Amaro Crocci de presidente, y proponen no pagar hasta que bajen el precio. En la calle se empieza a hablar de otros conventillos. Hay anarquistas y socialistas que tienen su propia idea de lo que conviene. Esta noche hay asamblea en el patio.",
         sabian="Que no pagar terminaba en desalojo, aunque los trámites podían tardar un mes o más. Que conseguir otra pieza era difícil. Que con la Ley de Residencia un extranjero señalado por la policía podía acabar en un barco.",
         no_sabian="Que en semanas los iban a seguir miles de casas. Que los grandes gremios iban a ayudar poco. Que la policía iba a matar a un muchacho. Que muchos dueños iban a ceder y después volver a subir.",
         opciones=[
@@ -196,14 +196,14 @@ WEEK = {
          "Un barrio con hospital italiano, club gallego y escuela judía a pocas cuadras.", "La segregación, en que la ley o la fuerza separan a los grupos."],
     ],
     "mapa": [
-        mapa("De dónde salían", [-75, -45, 40, 60],
+        mapa("De dónde salían", [-95, -42, 70, 58],
              [punto("Buenos Aires", -58.38, -34.6, "el puerto de llegada de casi todos", "fuerte"),
               punto("Génova", 8.93, 44.41, "gran puerto de salida de los italianos"),
               punto("Vigo", -8.72, 42.24, "puerto de Galicia, de donde vino muchísima gente"),
               punto("Podolia", 27, 48.9, "hoy en Ucrania: de ahí eran muchos fundadores de Moisés Ville"),
-              punto("Beirut", 35.5, 33.89, "el Mediterráneo otomano, de donde salían los que acá llamaban «turcos»")],
+              punto("Beirut", 35.5, 33.89, "puerto del Imperio otomano; a los que venían de ese imperio acá les decían «turcos»")],
              rutas=[ruta("El cruce del Atlántico", [[8.93, 44.41], [-5.6, 35.9], [-18, 15], [-34, -9], [-44, -26], [-58.38, -34.6]], "recorrido aproximado; las golondrinas lo hacían de ida y de vuelta")]),
-        mapa("Trigo, quebracho y cárcel", [-74, -56, -53, -21],
+        mapa("Trigo, quebracho y cárcel", [-88, -56, -40, -21],
              [punto("Buenos Aires", -58.38, -34.6, "los conventillos de San Telmo y La Boca", "fuerte"),
               punto("Rosario", -60.64, -32.95, "puerto del cereal; también hubo huelga de inquilinos"),
               punto("Alcorta", -61.12, -33.54, "la asamblea de chacareros del 25 de junio de 1912"),
@@ -230,16 +230,16 @@ WEEK = {
         hito(1912.5, "25 de junio de 1912", "Los chacareros declaran la huelga en Alcorta."),
     ],
     "seguir": [
-        obra("historia", "Fernando Devoto", "Historia de la inmigración en la Argentina", 2003, "El libro de referencia: quiénes vinieron, de qué pueblos, cómo se organizaron y cuántos se fueron. Sirve para consultar por capítulos."),
-        obra("historia", "Juan Suriano", "La huelga de inquilinos de 1907", 1983, "Breve y concreto: de acá salen casi todas las historias que se cuentan sobre las escobas. Se consigue en usados y bibliotecas."),
-        obra("cuento", "Alberto Gerchunoff", "Los gauchos judíos", 1910, "Estampas de las colonias judías, escritas por alguien que creció en ellas. Salió para el Centenario y pinta una integración más dulce que la real.", dp=True),
+        obra("historia", "Fernando Devoto", "Historia de la inmigración en la Argentina", 2003, "El libro de referencia: quiénes vinieron, de qué pueblos, cómo se organizaron y cuántos se fueron. Muchas cifras de esta semana vienen de ahí, citadas por otros."),
+        obra("historia", "Juan Suriano", "La huelga de inquilinos de 1907", 1983, "El estudio que citan todos los que escribieron después sobre las escobas, los desalojos y Miguel Pepe."),
+        obra("cuento", "Alberto Gerchunoff", "Los gauchos judíos", 1910, "Estampas de las colonias judías, reunidas en un libro que salió para el Centenario y fue un éxito. De ahí viene la expresión «gauchos judíos».", dp=True),
         obra("novela", "Roberto J. Payró", "Divertidas aventuras del nieto de Juan Moreira", 1910, "Un muchacho de provincia hace carrera política a fuerza de trampas. Para entender, riéndote, por qué hacía falta la Ley Sáenz Peña.", dp=True),
         obra("película", "Juan José Jusid", "Los gauchos judíos", 1975, "La versión en cine del libro de Gerchunoff, con Pepe Soriano y China Zorrilla."),
         obra("película", "Ricardo Wullicher", "Quebracho", 1974, "La historia de La Forestal, la empresa inglesa que explotó los montes del norte de Santa Fe. El mundo de los obrajes que recorrió Bialet Massé."),
     ],
     "lamina": "El patio de un conventillo, con las puertas de las piezas y la galería de arriba. Las escobas en alto son las de la huelga de 1907: con ellas, mujeres y chicos prometían barrer a los caseros.",
     "fuentes": [
-        ["Juan Bialet Massé, *Informe sobre el estado de las clases obreras en el interior de la República*, tomo I (1904), páginas IV, V, 43 y 44", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1_0.pdf"],
+        ["Juan Bialet Massé, *Informe sobre el estado de las clases obreras en el interior de la República*, tomo I (1904), páginas IV, V, 43 y 44", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1.pdf"],
         ["Lucas Poy y Alejandro Belkin, capítulo sobre la huelga de inquilinos de 1907, en *Rent Strikes* (UCL Press, 2025)", "https://discovery.ucl.ac.uk/id/eprint/10215940/1/Rent-Strikes.pdf"],
         ["James Baer, «Tenant Mobilization and the 1907 Rent Strike in Buenos Aires», *The Americas* 49 (1993), presentación", "https://www.cambridge.org/core/journals/americas/article/tenant-mobilization-and-the-1907-rent-strike-in-buenos-aires/55506EA97393D5F0CC6DD5F890885047"],
         ["Carlos Álvarez, «La Huelga de Inquilinos de 1907 en Rosario», *Sociohistórica* 49 (2022)", "https://www.sociohistorica.fahce.unlp.edu.ar/article/view/she155/15128"],

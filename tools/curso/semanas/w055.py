@@ -16,7 +16,7 @@ WEEK = {
         "La trata se llevó sobre todo varones jóvenes, hizo crecer la esclavitud **adentro** de África y volvió más rentable la guerra. Cuánto pesa eso en la pobreza de hoy se sigue discutiendo.",
     ],
     "lesson": {
-        "intro": "En la semana 54 seguimos los barcos. Esta vez nos quedamos en tierra, del lado africano, y la historia se pone más incómoda. Los que embarcaban cautivos en Ouidah o en Luanda casi nunca los habían atrapado con sus manos: se los habían comprado a reyes, a generales y a comerciantes africanos. Eso no alivia la culpa de quienes pagaban y armaban los barcos. Obliga, sí, a hacer mejores preguntas. ¿Qué ganaba un rey con vender gente? ¿Podía dejar de hacerlo? ¿Quién se opuso? ¿Y qué le quedó a un pueblo del que se llevaban a los jóvenes año tras año? Vamos a conocer a una reina que negociaba y peleaba, a una profeta de unos veinte años, a un rey que conquistó un puerto y a un chico que salió a desayunar y terminó cambiado por un caballo.",
+        "intro": "En la semana 54 seguimos los barcos. Esta vez nos quedamos en tierra, del lado africano, y la historia se pone más incómoda. Los que embarcaban cautivos en Ouidah o en Luanda casi nunca los habían atrapado con sus manos: se los habían comprado a reyes, a generales y a comerciantes africanos. Eso no alivia la culpa de quienes pagaban y armaban los barcos. Obliga, sí, a hacer mejores preguntas. ¿Qué ganaba un rey con vender gente? ¿Podía dejar de hacerlo? ¿Quién se opuso? ¿Y qué le quedó a un pueblo del que se llevaban a los jóvenes año tras año? Vamos a conocer a una reina que negociaba y peleaba, a una profeta de unos veinte años, a un rey que conquistó un puerto y a un chico que estaba por desayunar y terminó cambiado por un caballo.",
         "parts": [
             {
                 "h": "Reinos, guerras y vendedores",
@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "La paz de una reina que vendía gente",
-                        "r": "Desde Matamba, Njinga controlaba los caminos por donde bajaban los cautivos del interior. Con eso compraba armas. En 1641 se alió con los holandeses, que les habían quitado Luanda a los portugueses, y perdió ese apoyo en 1648.\nEn 1656 firmó la paz. Su hermana Bárbara, llamada también Kambu, llevaba años presa, y Njinga quería verla volver. El misionero Cavazzi anotó el precio: ciento treinta personas esclavizadas por el rescate y otras setenta para el gobernador y los funcionarios. El tratado dejaba además un mercado de esclavos en la capital de la reina.\nMurió en 1663, con más de ochenta años, según la edad que le daban los misioneros. Nunca aceptó pagarle tributo a Portugal. Hoy tiene estatua en Luanda y la recuerdan como una madre de la patria. De las doscientas personas del rescate no quedó ni un nombre.",
+                        "r": "Desde Matamba, Njinga controlaba los caminos por donde bajaban los cautivos del interior. Con eso compraba armas. En 1641 se alió con los holandeses, que les habían quitado Luanda a los portugueses, y perdió ese apoyo en 1648.\nEn 1656 firmó la paz. Su hermana Bárbara, llamada también Kambu, llevaba años presa, y Njinga quería verla volver. El misionero Cavazzi anotó el precio: ciento treinta personas esclavizadas por el rescate y otras setenta para el gobernador y los funcionarios. El tratado dejaba además un mercado de esclavos en la capital de la reina.\nMurió en 1663, con más de ochenta años, según la edad que le daban los misioneros. En la paz no aceptó pagarle tributo a Portugal. Lo había ofrecido en 1627, arrinconada, a cambio de que la reconocieran como reina, y se lo rechazaron. Hoy tiene estatua en Luanda y la recuerdan como una madre de la patria. De las doscientas personas del rescate no quedó ni un nombre.",
                     },
                     {
                         "h": "Kimpa Vita: el santo habla por una muchacha",
@@ -49,14 +49,14 @@ WEEK = {
                     },
                     {
                         "h": "Oyo y Asante: caballos y oro",
-                        "r": "Dahomey tenía un vecino más fuerte. **Oyo**, un imperio yoruba de la sabana, peleaba a caballo. Lo invadió una y otra vez desde la década de 1720, y en 1748 lo obligó a pagarle un tributo. Una parte de sus propios tributos y prisioneros terminaba en la costa.\nEn la actual Ghana, **Asante** se formó hacia 1701, cuando una alianza de ciudades venció a Denkyira. Era un país de oro, tierra labrada y nuez de cola. También vendía prisioneros, y recibía personas esclavizadas como tributo de pueblos vencidos.\nEn 1807 los británicos prohibieron su propia trata. En 1820 el rey Osei Bonsu le pidió una explicación al cónsul Joseph Dupuis. No se la pudo dar. El rey agregó que él no salía a cazar gente al monte «como un ladrón», pero que, si vencía a otro rey, el oro y la gente eran suyos.",
+                        "r": "Dahomey tenía un vecino más fuerte. **Oyo**, un imperio yoruba de la sabana, peleaba a caballo. Lo invadió una y otra vez desde la década de 1720, y lo obligó a pagarle un tributo: unos ponen el sometimiento en 1730 y otros en 1748. Una parte de sus propios tributos y prisioneros terminaba en la costa.\nEn la actual Ghana, **Asante** se formó hacia 1701, cuando una alianza de ciudades venció a Denkyira. Era un país de oro, tierra labrada y nuez de cola. También vendía prisioneros, y recibía personas esclavizadas como tributo de pueblos vencidos.\nEn 1807 los británicos prohibieron su propia trata. En 1820 el rey Osei Bonsu le pidió una explicación al cónsul Joseph Dupuis. No se la pudo dar. El rey agregó que él no salía a cazar gente al monte «como un ladrón», pero que, si vencía a otro rey, el oro y la gente eran suyos.",
                         "ex": [
                             ["«Pero si ahora les parece malo, ¿por qué antes les parecía bueno?».", "El rey Osei Bonsu sobre los ingleses y la trata, según Joseph Dupuis, *Journal of a Residence in Ashantee* (Londres, 1824), p. 163"],
                         ],
                     },
                     {
                         "h": "Las jihads y un chico de Osogun",
-                        "r": "En el Sahel, la franja seca al sur del Sahara, hubo otra respuesta. Varios maestros musulmanes encabezaron ***jihads***, guerras que presentaban como una reforma religiosa contra gobernantes injustos. En Futa Toro, a orillas del río Senegal, los nuevos dirigentes lograron en 1785 que los franceses dejaran de comprar musulmanes. En 1804 **Usman dan Fodio** empezó en el país hausa la guerra de la que salió el califato de Sokoto, un Estado enorme. Protegía a los musulmanes libres, y tuvo más de un millón de personas esclavizadas.\nEsa guerra y el derrumbe de Oyo llegaron en 1821 a un pueblo yoruba, Osogun. Ajayi tenía unos doce años. Estaban por desayunar cuando lo rodearon. Él, su madre, sus hermanas y un primo fueron atados por el cuello «como cabras». Al día siguiente lo cambiaron por un caballo. Después, por tabaco y ron.",
+                        "r": "En el Sahel, la franja seca al sur del Sahara, hubo otra respuesta. Varios maestros musulmanes encabezaron ***jihads***, guerras que presentaban como una reforma religiosa contra gobernantes injustos. En Futa Toro, a orillas del río Senegal, los nuevos dirigentes lograron en 1785 que los franceses dejaran de comprar musulmanes. En 1804 **Usman dan Fodio** empezó en el país hausa la guerra de la que salió el califato de Sokoto, un Estado enorme. Protegía a los musulmanes libres, y tuvo más de un millón de personas esclavizadas.\nEsa guerra y el derrumbe de Oyo llegaron en 1821 a un pueblo yoruba, Osogun. Ajayi tenía unos doce años. Estaban por desayunar cuando lo rodearon. Él, su madre, sus hermanas y un primo fueron llevados con una soga al cuello, «como cabras atadas juntas». Al día siguiente lo cambiaron por un caballo. Después, por tabaco y ron.",
                         "ex": [
                             ["«Así, en el espacio de veinticuatro horas, privado de la libertad y de todo otro consuelo, fui propiedad de tres personas distintas».", "Samuel Ajayi Crowther, carta de 1837, en *Journals of the Rev. James Frederick Schön and Mr. Samuel Crowther* (Londres, 1842), p. 375"],
                         ],
@@ -95,7 +95,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Pueblos con menos hombres",
-                        "r": "Pensá en una aldea de Angola hacia 1750. El barco pedía varones jóvenes, y en el siglo XVIII de esa región salían el doble de hombres que de mujeres. Quedaban las madres, los viejos y los chicos. El trabajo del campo, que en muchos lugares ya hacían las mujeres, pesaba más. Había más viudas, y más hombres ricos con varias esposas.\nEl historiador Patrick Manning calculó que hacia 1850 África tenía la mitad de la población que habría tenido sin las tratas. Es un modelo, no un censo: nadie contó a la gente. Otros creen que la pérdida fue menor o muy despareja. Hubo regiones vaciadas y otras que casi no se enteraron.\nLos embarcados son solo una parte. Hay que sumar a los que murieron en el ataque, en el camino o encerrados en la playa.",
+                        "r": "Pensá en una aldea de Angola hacia 1750. El barco pedía varones jóvenes, y se llevaba muchos más hombres que mujeres. Quedaban las madres, los viejos y los chicos. El trabajo del campo, que en muchos lugares ya hacían las mujeres, pesaba más. Había más viudas, y más hombres ricos con varias esposas.\nEl historiador Patrick Manning calculó que hacia 1850 África tenía la mitad de la población que habría tenido sin las tratas. Es un modelo, no un censo: nadie contó a la gente. Otros creen que la pérdida fue menor o muy despareja. Hubo regiones vaciadas y otras que casi no se enteraron.\nLos embarcados son solo una parte. Hay que sumar a los que murieron en el ataque, en el camino o encerrados en la playa.",
                     },
                     {
                         "h": "Más esclavitud adentro",
@@ -126,7 +126,7 @@ WEEK = {
         vista=[["la edición de Bolonia de 1687, digitalizada. Traducimos del italiano y corregimos los nombres portugueses", "https://archive.org/details/istoricadescrizi00cava"],
                ["el manuscrito anterior de Cavazzi, de hacia 1668, en la versión inglesa que publicó John Thornton", "https://www.bu.edu/afam/people/faculty/john-thornton/cavazzi-missione-evangelica-2/book-2-chapter-2/"]],
         contexto="El rey de Ndongo, Ngola Mbande, había perdido una guerra contra los portugueses y mandó a su hermana a pedir la paz. El gobernador João Correia de Sousa la recibió con salvas de artillería. Según Cavazzi, ella le confesó después varias veces que tanto estruendo la había impresionado. Entonces entró a la sala y vio cómo habían puesto los asientos.",
-        quien="Un fraile italiano que vivió años en Angola y trató a Njinga cuando ella ya era vieja y había vuelto a la Iglesia. No estuvo en la sala: llegó más de treinta años después. Escuchó la historia de ella o de su corte. La admira por lista y la condena por pagana, a veces en la misma página.",
+        quien="Un fraile italiano que vivió años en Angola y trató a Njinga cuando ella ya era vieja y había vuelto a la Iglesia. No estuvo en la sala: llegó más de treinta años después, y John Thornton, que editó su manuscrito, desconfía de la escena de la silla. Escuchó la historia de ella o de su corte. La admira por lista y la condena por pagana, a veces en la misma página.",
         para_quien="Para lectores católicos de Italia y para los superiores de su orden, que pagaban las misiones. El libro quiere mostrar que Dios ablandó hasta a la reina más dura. Cuanto más soberbia parezca Njinga al principio, más brilla la conversión del final.",
         tramos=[
             tramo(
@@ -150,7 +150,7 @@ WEEK = {
         contexto="Después de las independencias de los años sesenta, la pregunta quemaba: los países nuevos eran pobres y querían saber por qué. En 1969 Philip Curtin publicó el primer recuento cuidadoso de los embarcados. Con esos números en la mano, unos vieron una catástrofe que frenó a un continente. Otros, una tragedia humana que los Estados africanos supieron manejar a su favor.",
         voces=[
             voz(
-                "Walter Rodney", "*How Europe Underdeveloped Africa* (1972)",
+                "Walter Rodney", "*How Europe Underdeveloped Africa* (1972; en castellano, *Cómo Europa subdesarrolló a África*)",
                 "La trata le sacó a África lo más valioso, su gente joven, y la ató a un comercio que solo enriquecía a Europa. Europa se desarrolló y África se «subdesarrolló» dentro del mismo proceso.",
                 "Compara continentes: entre 1650 y 1850 la población creció en Europa y en Asia, y los cálculos que usa para África no muestran aumento. Señala que se vendían brazos y se recibían bienes que no servían para producir. Y busca a los que dijeron que no. Lee a Agaja como un rey que quiso frenar la trata y tuvo que volver a ella porque necesitaba armas.",
                 "Las cifras de población que usa eran casi una adivinanza. Y trata a los reyes como si estuvieran siempre acorralados: Agaja negociaba precios con Snelgrave a poco de tomar Ouidah. En un relato así, los que compraban deciden todo y los que vendían, casi nada.",
@@ -256,7 +256,7 @@ WEEK = {
         hito(1656, "1656", "Njinga firma la paz con los portugueses. Muere en 1663."),
         hito(1706.5, "2 de julio de 1706", "Queman a Beatriz Kimpa Vita, que predicaba la unidad del Kongo.", clave=True),
         hito(1727.2, "marzo de 1727", "Agaja, rey de Dahomey, conquista Ouidah.", clave=True),
-        hito(1748, "1748", "Dahomey acepta pagarle tributo al imperio de Oyo."),
+        hito(1748, "1748", "Dahomey queda sometido a Oyo y le paga tributo. Otros lo fechan ya en 1730."),
         hito(1776, "1776", "Las colonias inglesas declaran la independencia, con medio millón de personas esclavizadas adentro.", mientras="en América del Norte"),
         hito(1804.1, "1804", "Usman dan Fodio empieza la jihad de la que nace el califato de Sokoto.", clave=True),
         hito(1807.2, "1807", "El Parlamento británico prohíbe a sus barcos la trata.", mientras="en Londres"),
@@ -268,8 +268,8 @@ WEEK = {
         obra("historia", "John K. Thornton", "The Kongolese Saint Anthony", 1998, "La vida de Kimpa Vita contada casi día por día, con sueños, guerras y discusiones de teología. En inglés, y se lee como una novela."),
         obra("memorias", "Samuel Ajayi Crowther", "Carta a William Jowett sobre su cautiverio", 1837, "Unas quince páginas del chico que cambiaron por un caballo. Están en inglés, en el apéndice III del diario de la expedición al Níger.", dp=True),
         obra("novela", "José Eduardo Agualusa", "La reina Ginga", 2014, "Un escritor angoleño cuenta a Njinga por los ojos de un cura brasileño que le sirve de secretario y va perdiendo la fe."),
-        obra("novela", "Maryse Condé", "Segu", 1984, "Una familia noble del río Níger atravesada por la trata, el islam y la llegada de los europeos, desde 1797. Una saga para perderse en ella."),
-        obra("novela", "Yaa Gyasi", "Homegoing (Volver a casa)", 2016, "Dos medias hermanas de la costa de Ghana: una se casa con un inglés del fuerte y la otra está presa abajo. Después, sus descendientes, hasta hoy."),
+        obra("novela", "Maryse Condé", "Ségou: les murailles de terre", 1984, "En inglés se llama *Segu*. Una familia noble del río Níger atravesada por la trata, el islam y la llegada de los europeos, desde 1797. Una saga para perderse en ella."),
+        obra("novela", "Yaa Gyasi", "Volver a casa (Homegoing)", 2016, "Dos medias hermanas de la costa de Ghana: una se casa con un inglés del fuerte y la otra está presa abajo. Después, sus descendientes, hasta hoy."),
         obra("película", "Roger Gnoan M'Bala", "Adanggaman", 2000, "Una película marfileña sobre un rey que captura y vende a sus vecinos, con mujeres guerreras incluidas. De las pocas que miran de frente a los vendedores africanos."),
         obra("película", "Gina Prince-Bythewood", "La mujer rey", 2022, "Las agojie en acción, en la década de 1820. Buena para ver, y mejor si después comparás: la película hace a Dahomey mucho más enemigo de la trata de lo que fue."),
     ],
@@ -279,6 +279,7 @@ WEEK = {
         ["Cavazzi, el mismo manuscrito, libro 2, capítulo 4: la toma de Luanda y la muerte de Funji", "https://www.bu.edu/afam/people/faculty/john-thornton/cavazzi-missione-evangelica-2/book-2-chapter-4/"],
         ["Cavazzi, el mismo manuscrito, libro 2, capítulos 9 y 10: el rescate de Bárbara", "https://www.bu.edu/afam/people/faculty/john-thornton/cavazzi-missione-evangelica-2/book-2-chapter-9/"],
         ["Cavazzi, el mismo manuscrito, libro 2, capítulo 11: la carta de Njinga al papa", "https://www.bu.edu/afam/people/faculty/john-thornton/cavazzi-missione-evangelica-2/book-2-chapter-11/"],
+        ["Nicolette M. Kostiw, biografía de Njinga Mbandi, en Enslaved.org: las fechas de su reinado, la captura de sus hermanas y la paz", "https://enslaved.org/fullStory/16-23-102027/"],
         ["John Thornton, «Legitimacy and Political Power: Queen Njinga, 1624-1663», *Journal of African History* (1991): resumen y notas", "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/legitimacy-and-political-power-queen-njinga-162416631/0A8C82A9E8B34BBF94A7CA12D4A819D1"],
         ["Joseph C. Miller, «Nzinga of Matamba in a New Perspective», *Journal of African History* 16 (1975): extracto", "https://www.cambridge.org/core/journals/journal-of-african-history/article/nzinga-of-matamba-in-a-new-perspective1/F2612D42726E2DBCFE6B295BC5DFC33C"],
         ["«Nzinga of Ndongo and Matamba», Wikipedia en inglés: la guerra de 1641 a 1648 y el tratado de 1656, con citas de Heywood", "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"],
@@ -287,11 +288,12 @@ WEEK = {
         ["Benjamin Hendrickx, «Kimpa Vita (Dona Beatriz) and “Afro-Catholicism”», *Pharos Journal of Theology* 102 (2021): la Salve Antoniana y la discusión sobre el juicio", "https://www.pharosjot.com/uploads/7/1/6/3/7163688/theme_1_article_4_se1_2021__benjamin_hendrickx_kimpa_vita.pdf"],
         ["William Snelgrave, *A New Account of Some Parts of Guinea, and the Slave-Trade* (Londres, 1734): Ouidah, la visita a Agaja y las mujeres armadas de 1729 (pp. 125-126)", "https://archive.org/details/newaccountofsome00snel"],
         ["«Dahomey Amazons», Wikipedia en inglés: los números y las teorías sobre su origen, con citas de Alpern y de Law", "https://en.wikipedia.org/wiki/Dahomey_Amazons"],
+        ["*Smithsonian Magazine*, nota sobre las agojie reales y la película *La mujer rey*: el cuerpo, desde la primera mención de 1729", "https://www.smithsonianmag.com/history/real-warriors-woman-king-dahomey-agojie-amazons-180980750/"],
         ["«Oyo Empire», Wikipedia en inglés: las invasiones a Dahomey y el tributo", "https://en.wikipedia.org/wiki/Oyo_Empire"],
         ["«Asante Empire», Wikipedia en inglés: la batalla de 1701 y los tributos", "https://en.wikipedia.org/wiki/Asante_Empire"],
         ["Joseph Dupuis, *Journal of a Residence in Ashantee* (Londres, 1824), pp. 162-163: la conversación con Osei Bonsu", "https://archive.org/details/b33520823"],
         ["Samuel Crowther, carta del 22 de febrero de 1837, en *Journals of the Rev. James Frederick Schön and Mr. Samuel Crowther* (Londres, 1842), apéndice III", "https://archive.org/details/journalsofrevjam00scho"],
-        ["«Imamate of Futa Toro», Wikipedia en inglés: el acuerdo de 1785 con los franceses", "https://en.wikipedia.org/wiki/Imamate_of_Futa_Toro"],
+        ["Artículo sobre Futa Toro en el siglo XIX, en la *Encyclopedia of African History* de Kevin Shillington: el acuerdo de 1785", "https://www.webpulaaku.site/defte/shillington_encyclopedia/fuuta_tooro_19thcent.html"],
         ["«Sokoto Caliphate», Wikipedia en inglés: la jihad de 1804 y los cálculos de Lovejoy y Hogendorn sobre la población esclavizada", "https://en.wikipedia.org/wiki/Sokoto_Caliphate"],
         ["Walter Rodney, *How Europe Underdeveloped Africa* (1972), capítulos 3 y 4", ""],
         ["J. D. Fage, «Slavery and the Slave Trade in the Context of West African History», *Journal of African History* 10 (1969): resumen", "https://doi.org/10.1017/S0021853700036343"],
@@ -304,10 +306,12 @@ WEEK = {
         ["«Door of No Return, Ouidah», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Door_of_No_Return,_Ouidah"],
     ],
     "dudas": [
-        "La escena de la silla la conocemos por Cavazzi, que llegó a Angola décadas después y la contó de dos maneras distintas. Que hubo embajada en 1622 es seguro; los detalles de la sala, no tanto.",
+        "La escena de la silla la conocemos por Cavazzi, que llegó a Angola décadas después y la contó de dos maneras distintas. Que hubo embajada en 1622 es seguro. John Thornton, que editó el manuscrito, cree que la escena de la silla no hay que tomarla en serio, porque en esa región era común contar que un rey se sentaba sobre un súbdito. Y los términos del acuerdo los da solo Cavazzi.",
         "No pudimos leer completas las cartas de Njinga de 1625 y de 1655, que se conservan en portugués: por eso no las citamos.",
         "El número de personas entregadas por el rescate de Bárbara cambia según el texto: el manuscrito de Cavazzi dice 130 más 70, y el libro impreso habla de trescientas.",
         "Las guerras de Njinga entre 1641 y 1648, las de Oyo contra Dahomey y el tamaño del cuerpo de las agojie los tomamos de artículos de Wikipedia que citan a Heywood, Alpern y Law; no pudimos abrir esos libros.",
+        "La fecha en que Dahomey empezó a pagarle tributo a Oyo cambia según el autor: 1730 o 1748.",
+        "No encontramos una edición en castellano de la novela *Ségou*, de Maryse Condé: la citamos por su título original.",
         "No se sabe cuándo nacieron las agojie: unas tradiciones hablan de cazadoras de elefantes del siglo XVII y otras de la reina Hangbe, que algunos historiadores ponen en duda.",
         "De Fage, Thornton y Lovejoy leímos los resúmenes y los comienzos de capítulo que están abiertos, no las obras enteras.",
     ],

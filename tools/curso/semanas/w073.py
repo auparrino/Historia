@@ -49,13 +49,13 @@ WEEK = {
                     },
                     {
                         "h": "Tres hambrunas en veinticinco años",
-                        "r": "En 1876 no llegó el monzón, el viento que trae la lluvia, al sur y al oeste. Volvió a fallar en 1896 y en 1899. El precio del grano se iba a las nubes y el que vivía de un jornal dejaba de comer. Mucha gente no murió de hambre pura: la mataron el cólera y la malaria, con el cuerpo ya vencido.\nEl Estado daba de comer a cambio de trabajo: picar piedra, hacer terraplenes. En 1877 recortó la ración a una libra de grano por día, 450 gramos, y una moneda chica. El doctor Cornish, jefe de sanidad de Madrás, protestó. Decía que con ver los esqueletos vivos de los comedores sus jefes cambiarían de idea. Mientras tanto, barcos con trigo indio seguían saliendo para Inglaterra.",
+                        "r": "En 1876 no llegó el monzón, el viento que trae la lluvia, al sur y al oeste. Volvió a fallar en 1896 y en 1899. El precio del grano se iba a las nubes y el que vivía de un jornal dejaba de comer. Mucha gente no murió de hambre pura: la mataron el cólera y la malaria, con el cuerpo ya vencido.\nEl Estado daba de comer a cambio de trabajo: picar piedra, hacer terraplenes. En 1877 recortó la ración a una libra de grano por día, 450 gramos, y una moneda chica. El doctor Cornish, jefe de sanidad de Madrás, protestó. Escribió que, si los miembros del gobierno vieran los esqueletos vivos de los comedores, no dudarían de que la situación era gravísima. Mientras tanto, barcos con trigo indio seguían saliendo para Inglaterra.",
                         "table": {
                             "head": ["Hambruna", "Muertes que se calculan"],
                             "rows": [
-                                ["1876-1878", "5,5 millones en territorio británico; entre 6 y 10 con los estados de príncipes"],
-                                ["1896-1897", "Alrededor de 5 millones; hay cálculos de 1 y de más de 12"],
-                                ["1899-1900", "Entre 1 y 4,5 millones en territorio británico"],
+                                ["1876-1878", "Entre 5,5 y 8,2 millones; hay cálculos que pasan los 10"],
+                                ["1896-1897", "Entre 2,6 y 5,2 millones"],
+                                ["1899-1900", "Entre 3 y 4,4 millones; hay cálculos más bajos, de 1 millón"],
                             ],
                         },
                         "tip": "¿Por qué tanta diferencia? Los pueblos llevaban mal la cuenta justo cuando más gente moría o se iba. Cada demógrafo decide, además, cuántos habrían muerto igual en un año normal.",
@@ -89,7 +89,7 @@ WEEK = {
                         "h": "Cambió la pelea por las mujeres",
                         "r": "En 1818, en Bengala, los funcionarios anotaron 839 casos de ***sati***: una viuda quemada en la pira de su marido, por presión, por fe o por la fuerza. No era la costumbre de la mayoría. Rammohun Roy, un bengalí que leía sánscrito, persa e inglés, mostró que los textos sagrados no la mandaban. En 1829 el gobernador Bentinck la prohibió.\nDetrás de los hombres que discutían sobre ellas empezaron a hablar ellas. En 1848, en Pune, Savitribai Phule y su marido Jotirao, de una casta de las consideradas bajas, abrieron una escuela de nenas. Con ella enseñaba Fatima Sheikh, musulmana. Savitribai murió en 1897 por cuidar enfermos de peste.\nY Pandita Ramabai, que había perdido a sus padres en una hambruna, publicó en 1887 un libro contra la vida que se les daba a las viudas.",
                         "ex": [
-                            ["«El único lugar donde puede ser independiente de él es el infierno».", "Pandita Ramabai sobre la esposa y su marido, en *The High-Caste Hindu Woman* (1887). Traducción nuestra"],
+                            ["«El único lugar donde puede ser independiente de él es el infierno».", "Pandita Ramabai explica una creencia popular: la esposa fiel comparte el cielo con su marido, y no hay otro cielo para ella. En *The High-Caste Hindu Woman* (1887), en una nota al pie. Traducción nuestra"],
                         ],
                     },
                     {
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: vivir pendiente del cielo",
-                        "r": "En 1914 la mayoría de los indios seguía en el campo, sembrando parcelas chicas y debiéndole al prestamista. El ingreso por persona creció muy poco en todo el período británico. Las fábricas textiles de Bombay ya existían, pero el telar de mano, que había vestido a medio mundo, había perdido terreno frente a la tela de Lancashire (semana 63).\nAlgo cambió con el hambre. Desde la década de 1880 hubo **códigos de hambruna**: reglas para detectar la falta de comida y actuar antes. Después de 1900 no hubo otra hambruna de ese tamaño hasta la de Bengala en 1943, en plena guerra mundial.\nTampoco se fueron las jerarquías de casta (semana 16). Los censos británicos las anotaron una por una y las hicieron más rígidas en los papeles.",
+                        "r": "En 1914 la mayoría de los indios seguía en el campo, sembrando parcelas chicas y debiéndole al prestamista. El ingreso por persona creció muy poco en todo el período británico. Las fábricas textiles de Bombay ya existían, pero el telar de mano, que había vestido a medio mundo, había perdido terreno frente a la tela de Lancashire (semana 63).\nAlgo cambió con el hambre. Desde la década de 1880 hubo **códigos de hambruna**: reglas para detectar la falta de comida y actuar antes. Todavía en 1907 y 1908 otra hambruna mató a más de dos millones de personas, sobre todo en el norte. Después pasaron más de treinta años sin una grande, hasta la de Bengala en 1943, en plena guerra mundial.\nTampoco se fueron las jerarquías de casta (semana 16). Los censos británicos las anotaron una por una y las hicieron más rígidas en los papeles.",
                         "more": ["El té, el opio y la plata unían a la India con China. Esa parte de la historia está en la semana 74."],
                     },
                 ],
@@ -146,10 +146,10 @@ WEEK = {
                 postura="Un drenaje que empobreció",
             ),
             voz(
-                "Mike Davis", "*Late Victorian Holocausts* (2001)",
+                "Mike Davis", "*Late Victorian Holocausts* (2001); en castellano, *Los holocaustos de la era victoriana tardía*",
                 "El Niño trajo la sequía, y la política convirtió la sequía en matanza. Millones de personas murieron en el momento en que las metían a la fuerza en el mercado mundial, gobernadas por gente convencida de que ayudar era peor.",
                 "Cruza la historia del clima con los papeles de la administración: la ración de una libra, que calcula en unas 1.600 calorías para un hombre que picaba piedra, los impuestos que se siguieron cobrando, el trigo que se exportaba. Muestra que sequías parecidas golpearon a la vez a China y a Brasil, y que el resultado dependió de quién gobernaba y con qué ideas.",
-                "El economista Amartya Sen, que elogió los datos, pensó que la conclusión simplificaba. Otros le reprochan que pinta demasiado bien la India anterior, que también tuvo hambrunas terribles. Y si la causa fuera el régimen colonial, hay que explicar por qué se hicieron raras después de 1900, con el mismo régimen.",
+                "El economista Amartya Sen elogió el libro y coincidió en que esas muertes se podían evitar. Pero le pareció muy exagerado culpar a la destrucción de la aldea tradicional: antes de los británicos también hubo hambrunas, y en el siglo XX las hubo enormes en países independientes. Y si la causa fuera el régimen colonial, hay que explicar por qué se hicieron raras después de 1908, con el mismo régimen.",
                 postura="El hambre fue política",
             ),
             voz(
@@ -161,7 +161,7 @@ WEEK = {
             ),
         ],
         acuerdo="La conquista se hizo con guerra y con impuestos cobrados a los indios, que no votaban al gobierno que los gastaba. Hubo hambrunas con millones de muertos mientras salía grano por los puertos. El ingreso por persona casi no creció entre 1850 y 1947, cuando el de Gran Bretaña se multiplicaba. Y hubo indios que se enriquecieron con el sistema.",
-        abierto="Cuánto del atraso se debe al Imperio y cuánto venía de antes, porque nadie puede ver la India que no fue colonia. También cuántos murieron: un cálculo reciente habla de 100 millones de muertes de más entre 1881 y 1920, pero sus propios autores avisan que depende de qué se tome como mortalidad normal. Para Sen, lo que falta en estas cuentas es la política: un gobierno que puede perder una elección no deja pasar una hambruna.",
+        abierto="Cuánto del atraso se debe al Imperio y cuánto venía de antes, porque nadie puede ver la India que no fue colonia. También cuántos murieron: un cálculo reciente habla de 100 millones de muertes de más entre 1881 y 1920, pero sus propios autores avisan que depende de qué se tome como mortalidad normal. Para Sen, hay que mirar dos cosas a la vez: quién tiene con qué comprar comida y quién tiene algún peso político para reclamarla. A millones de indios les faltaban las dos.",
     ),
     "decision": decision(
         cuando="5 de enero de 1877", lugar="Delhi, en la carpa del virrey",
@@ -179,7 +179,7 @@ WEEK = {
                    "Es lo único que ya se probó, y casi no murió nadie. Hay arroz en Birmania y hay barcos. Un imperio que paga una fiesta como la del lunes puede pagar esto.",
                    "La zona es mucho más grande y las finanzas están peor. Londres ya criticó ese gasto una vez y los contribuyentes, que son campesinos, lo van a terminar pagando."),
         ],
-        que_paso="Ganó la primera. El consejo le ordenó a Madrás dejar de comprar y mandó a Temple. Buckingham aceptó, se arrepintió esa misma tarde y pidió que no lo mandaran: el nombramiento ya estaba publicado. Temple bajó la ración a una libra de grano. En la región de Bombay, 102.000 personas dejaron las obras en dos meses, en una protesta pacífica.\nMadrás volvió a subir la comida en parte desde marzo. En agosto, con el hambre peor, Lytton reafirmó el libre comercio y a la vez ordenó que los trenes dieran prioridad al grano. Murieron millones. Una comisión estudió lo ocurrido, y de ahí salieron los códigos de hambruna de la década de 1880.",
+        que_paso="Ganó la primera. El consejo le ordenó a Madrás dejar de comprar y mandó a Temple. Buckingham aceptó, se arrepintió más tarde ese mismo día y pidió que no lo mandaran: el nombramiento ya estaba publicado. Temple bajó la ración a una libra de grano. En la región de Bombay, 102.000 personas dejaron las obras en dos meses, en una protesta pacífica.\nMadrás volvió a subir la ración unos meses después: en marzo, según el historiador David Arnold; en mayo, según Digby. En agosto, con el hambre peor, Lytton reafirmó el libre comercio y a la vez ordenó que los trenes dieran prioridad al grano. Murieron millones. Una comisión estudió lo ocurrido, y de ahí salieron los códigos de hambruna de la década de 1880.",
     ),
     "vocab": [
         ["Nabab", "Gobernador de una provincia del imperio mogol. En el siglo XVIII varios ya mandaban por su cuenta, como reyes.",
@@ -242,9 +242,9 @@ WEEK = {
         hito(1905, "1905", "La partición de Bengala desata el boicot a la tela inglesa. Se anula en 1911."),
     ],
     "seguir": [
-        obra("novela", "J. G. Farrell", "El asedio de Krishnapur", 1973, "Un grupo de ingleses sitiados en 1857 descubre para qué sirven sus estatuas y sus ideas de progreso cuando falta la comida. Cruel y muy graciosa."),
+        obra("novela", "J. G. Farrell", "El sitio de Krishnapur", 1973, "Un grupo de ingleses sitiados en 1857 descubre para qué sirven sus estatuas y sus ideas de progreso cuando falta la comida. Cruel y muy graciosa."),
         obra("novela", "Rabindranath Tagore", "La casa y el mundo", 1916, "Un matrimonio bengalí y el amigo que llega predicando el boicot a lo inglés. El swadeshi visto desde adentro de una casa, con todas sus dudas.", dp=True),
-        obra("historia", "William Dalrymple", "The Anarchy", 2019, "La subida de la Compañía contada con fuentes indias, persas e inglesas, y con ritmo de novela. Leé esta si vas a leer una sola. Está en inglés."),
+        obra("historia", "William Dalrymple", "La anarquía", 2019, "La subida de la Compañía contada con fuentes indias, persas e inglesas, y con ritmo de novela. Leé esta si vas a leer una sola."),
         obra("historia", "Tirthankar Roy", "How British Rule Changed India's Economy", 2019, "Corto y discutidor: por qué el Imperio dejó ricos y pobres a la vez. Para leer contra Naoroji. Está en inglés."),
         obra("ensayo", "Pandita Ramabai", "The High-Caste Hindu Woman", 1887, "Una mujer que sabía de memoria los textos sagrados explica qué les hacen a las mujeres. En inglés, y se consigue gratis.", dp=True),
         obra("novela", "Bankim Chandra Chattopadhyay", "Anandamath", 1882, "Monjes guerreros en la Bengala de la hambruna de 1770. De acá sale la canción nacional de la India. Leela sabiendo que trata muy mal a los musulmanes. Hay traducción al inglés.", dp=True),
@@ -264,7 +264,9 @@ WEEK = {
         ["Dave Donaldson, «Railroads of the Raj», *American Economic Review* 108 (2018), resumen", "https://www.aeaweb.org/articles?id=10.1257/aer.20101199"],
         ["Jason Hickel, sobre el cálculo de Utsa Patnaik, Al Jazeera (2018)", "https://www.aljazeera.com/opinions/2018/12/19/how-britain-stole-45-trillion-from-india"],
         ["Dylan Sullivan y Jason Hickel, sobre las muertes de 1881 a 1920, Al Jazeera (2022)", "https://www.aljazeera.com/opinions/2022/12/2/how-british-colonial-policy-killed-100-million-indians"],
-        ["Wikipedia en inglés, «Late Victorian Holocausts»: la tesis de Davis y las críticas de Sen y otros", "https://en.wikipedia.org/wiki/Late_Victorian_Holocausts"],
+        ["Arup Maharatna, *The Demography of Indian Famines: A Historical Perspective*, tesis de la London School of Economics (1992), tabla 1.1: los muertos de 1876 a 1908", "https://researchonline.lse.ac.uk/id/eprint/132292/"],
+        ["Amartya Sen, «Apocalypse Then», reseña del libro de Davis en *The New York Times* (18 de febrero de 2001), copiada en una lista de correo", "https://www.mail-archive.com/pen-l@galaxy.csuchico.edu/msg53120.html"],
+        ["ThePrint (2025): qué documentos prueban que existió Fatima Sheikh", "https://theprint.in/india/finding-fatima-sheikh-scholars-point-to-phules-letter-photo-negative-british-era-document/2440053"],
         ["Wikipedia en inglés, «Timeline of major famines in India during British rule»: las cifras y sus autores", "https://en.wikipedia.org/wiki/Timeline_of_major_famines_in_India_during_British_rule"],
         ["Wikipedia en inglés, «Great Famine of 1876-1878»: la ración, su aumento en marzo y las exportaciones", "https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878"],
         ["Wikipedia en inglés, «Great Bengal famine of 1770»: los cálculos de Datta y de Dyson", "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770"],
@@ -272,7 +274,6 @@ WEEK = {
         ["Wikipedia en inglés, «Robert Clive»: lo que se llevó", "https://en.wikipedia.org/wiki/Robert_Clive"],
         ["Wikipedia en inglés, «Indian Rebellion of 1857»: Meerut, los cartuchos, los muertos", "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"],
         ["Wikipedia en inglés, «Chapati Movement»", "https://en.wikipedia.org/wiki/Chapati_Movement"],
-        ["Wikipedia en inglés, «Siege of Cawnpore»", "https://en.wikipedia.org/wiki/Siege_of_Cawnpore"],
         ["Wikipedia en inglés, «Rani of Jhansi»", "https://en.wikipedia.org/wiki/Rani_of_Jhansi"],
         ["Wikipedia en inglés, «Sati (practice)»: los casos de 1815 a 1818 y la prohibición", "https://en.wikipedia.org/wiki/Sati_(practice)"],
         ["Wikipedia en inglés, «Savitribai Phule»", "https://en.wikipedia.org/wiki/Savitribai_Phule"],
@@ -284,8 +285,9 @@ WEEK = {
     ],
     "dudas": [
         "No se sabe con seguridad quién firmó la proclama de Azamgarh: se la atribuye a Firoz Shah, pero la copia del Archivo Nacional de la India lleva el sello de otro príncipe. La leímos en la traducción inglesa de 1857, sin ver el original.",
-        "No pudimos abrir el libro de Mike Davis ni la reseña de Amartya Sen: contamos sus argumentos por resúmenes ajenos. Del libro de Tirthankar Roy vimos la presentación; su artículo sobre las hambrunas sí lo leímos.",
-        "Varias cifras (los muertos de las hambrunas y de 1857, las fuerzas de Plassey, los kilómetros de vías) las vimos en Wikipedia, que cita a los historiadores, y no en sus libros.",
+        "No pudimos abrir el libro de Mike Davis: contamos sus argumentos por la reseña de Amartya Sen y por otros resúmenes. Del libro de Tirthankar Roy vimos la presentación; su artículo sobre las hambrunas sí lo leímos.",
+        "Varias cifras (los muertos de 1770 y de 1857, lo que cobró Clive, los casos de sati, los kilómetros de vías) las vimos en Wikipedia, que cita a los historiadores, y no en sus libros.",
+        "De Fatima Sheikh se sabe muy poco. La prueba principal es una carta de Savitribai Phule de 1856 que la nombra.",
         "Las fuentes no coinciden en cuántas personas fueron al primer Congreso, en 1885: unas dicen 70 y otras 72.",
     ],
 }

@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Un terremoto, una rueda y una pregunta",
-                        "r": "El 1º de noviembre de 1755, día de Todos los Santos, tembló Lisboa. Después vinieron un maremoto y los incendios. En la ciudad murieron entre 30.000 y 40.000 personas, según una estimación reciente; otras van más arriba o más abajo, porque no hubo un recuento. **Voltaire** escribió un poema furioso: ¿cómo decirle a esa gente que todo está bien?\nEn 1762, en Toulouse, un tribunal mandó torturar y matar en la rueda a Jean Calas, un comerciante protestante. Lo acusaban de haber matado a su hijo. Voltaire hizo campaña, escribió el *Tratado sobre la tolerancia* y en 1764 la condena se anuló.\nEse mismo año, en Milán, **Cesare Beccaria** publicó sin su nombre *De los delitos y las penas*. Tenía 26 años. Preguntaba con qué derecho se castiga a alguien antes de saber si es culpable.",
+                        "r": "El 1º de noviembre de 1755, día de Todos los Santos, tembló Lisboa. Después vinieron un maremoto y los incendios. En la ciudad murieron entre 30.000 y 40.000 personas, según una estimación reciente; otras van más arriba o más abajo, porque no hubo un recuento. **Voltaire** escribió un poema furioso: ¿cómo decirle a esa gente que todo está bien?\nEn 1762, en Toulouse, un tribunal mandó torturar y matar en la rueda a Jean Calas, un comerciante protestante. Lo acusaban de haber matado a su hijo. Voltaire hizo campaña, escribió el *Tratado sobre la tolerancia* y en 1764 la condena se anuló.\nEse mismo año, el milanés **Cesare Beccaria** publicó *De los delitos y las penas*. Tenía 26 años. Lo hizo imprimir lejos de su ciudad, en Livorno, y sin su nombre. Preguntaba con qué derecho se castiga a alguien antes de saber si es culpable.",
                         "ex": [
                             ["«…de dos hombres igualmente inocentes o igualmente culpables, el robusto y valiente será absuelto, y el débil y tímido, condenado».", "Cesare Beccaria, *De los delitos y las penas*, capítulo 16, «De la tortura». Traducción nuestra del italiano"],
                         ],
@@ -41,11 +41,11 @@ WEEK = {
                     {
                         "h": "El filósofo y la emperatriz",
                         "r": "En octubre de 1773, Diderot llegó a San Petersburgo. Catalina II de Rusia le había comprado la biblioteca para sacarlo de apuros, y él fue a darle las gracias. Durante meses conversaron casi todos los días. Él le proponía reformas y, cuando se entusiasmaba, le golpeaba la pierna.\nLe sugirió, por ejemplo, llevar artesanos del campo a la ciudad liberándolos de la servidumbre, de golpe o por cuotas. También le preguntó por escrito cómo era la relación entre los señores y los campesinos.\nLa respuesta de ella es notable: no hay condiciones escritas entre el amo y sus súbditos, pero un amo con sentido común cuida la vaca para ordeñarla mejor. Ese mismo otoño empezó cerca de los Urales la rebelión de Pugachov (semana 61). La servidumbre rusa siguió hasta 1861.",
-                        "tip": "De vuelta, Diderot escribió que el único soberano verdadero es la nación. No se lo mandó a Catalina. Ella lo leyó cuando él ya había muerto y le pareció un galimatías sin prudencia.",
+                        "tip": "De vuelta, Diderot escribió que el único soberano verdadero es la nación. No se lo mandó a Catalina. Ella lo leyó cuando él ya había muerto y le pareció pura cháchara, sin conocimiento de las cosas ni prudencia.",
                     },
                     {
                         "h": "México, Lima, Chuquisaca",
-                        "r": "En 1768, un escritor holandés que no conocía América, Cornelius de Pauw, aseguró que el clima del continente degeneraba a hombres y animales. Agregó que los criollos, los hijos de europeos nacidos acá, no habían escrito un solo libro.\n**Francisco Javier Clavijero**, un jesuita de Veracruz expulsado por el rey junto con toda su orden, le contestó desde Bolonia con una historia antigua de México (1780). En la ciudad de México, José Ignacio Bartolache sacó en 1772 el *Mercurio Volante*, un periódico de física y medicina. José Antonio Alzate publicó una *Gaceta de literatura* desde 1788. En Lima, el *Mercurio Peruano* apareció en 1791, con suscriptores en Buenos Aires y en La Paz.\nEn Chuquisaca, hoy Sucre, el fiscal **Victorián de Villava** escribió en 1793 un alegato contra la mita de Potosí (semana 51). La llamaba una esclavitud temporal.",
+                        "r": "En 1768, un escritor holandés que no conocía América, Cornelius de Pauw, aseguró que el clima del continente degeneraba a hombres y animales. Agregó que los criollos, los hijos de europeos nacidos acá, no habían escrito un solo libro.\n**Francisco Javier Clavijero**, un jesuita de Veracruz expulsado por el rey junto con toda su orden, le contestó desde Bolonia con una historia antigua de México (1780). En la ciudad de México, José Ignacio Bartolache sacó en 1772 el *Mercurio Volante*, un periódico de física y medicina. José Antonio Alzate publicó una *Gaceta de literatura* desde 1788. En Lima, el *Mercurio Peruano* apareció en 1791, con suscriptores en Buenos Aires y en La Paz.\nEn Chuquisaca, hoy Sucre, el fiscal **Victorián de Villava** escribió en 1793 un alegato contra la mita de Potosí (semana 51). Decía que un trabajo es público solo si lo que produce va a la nación, y el de la mita iba a manos de los dueños de las minas: se parecía demasiado a la esclavitud. El mismo Villava compraba y vendía esclavos.",
                         "warn": "Ser ilustrado en la América española no quería decir querer la independencia. Casi todos eran curas, médicos o funcionarios del rey que buscaban reformas. Algunos lectores de la generación siguiente, como Mariano Moreno, que estudió en Chuquisaca, fueron más lejos (semana 83).",
                     },
                     {
@@ -59,7 +59,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cansados de matarse por la fe",
-                        "r": "Europa venía de un siglo y medio de guerras en las que cada bando tenía a Dios de su lado (semana 53). Muchos buscaron una base para convivir que no dependiera de ponerse de acuerdo en religión.\nLa ciencia ofrecía un modelo. Newton había explicado los planetas y las mareas con una sola ley (semana 59). ¿Y si también la justicia, los impuestos o la educación tenían reglas que se podían descubrir mirando y razonando?\nCasi ninguno de ellos era ateo. Voltaire creía en un Dios que había hecho el mundo como un relojero hace un reloj y que no necesitaba curas. Y también hubo ilustrados dentro de las iglesias, como Clavijero.",
+                        "r": "Europa venía de un siglo y medio de guerras en las que cada bando tenía a Dios de su lado (semana 53). Muchos buscaron una base para convivir que no dependiera de ponerse de acuerdo en religión.\nLa ciencia ofrecía un modelo. Newton había explicado los planetas y las mareas con una sola ley (semana 59). ¿Y si también la justicia, los impuestos o la educación tenían reglas que se podían descubrir mirando y razonando?\nPocos de ellos eran ateos. Voltaire creía en un Dios que había hecho el mundo como un relojero hace un reloj y que no necesitaba curas. Y también hubo ilustrados dentro de las iglesias, como Clavijero.",
                     },
                     {
                         "h": "Lectores, negocio y reyes que competían",
@@ -79,11 +79,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Hubo que dar razones",
-                        "r": "Hacia 1700, en buena parte de Europa, un juez podía mandar torturar y casi nadie le preguntaba por qué. Hacia 1790 tenía que justificarlo, y en varios países ya no podía. Suecia y Prusia habían empezado antes del libro de Beccaria, que las nombra como ejemplo. Muchos gobiernos siguieron después.\nCambió también quién opinaba. Un abogado de provincia o un médico de Lima podían leer un proyecto del gobierno y publicar que estaba mal. A eso se lo empezó a llamar **opinión pública**.\nY quedaron palabras para usar: derechos, humanidad, tolerancia, igualdad natural. En los años siguientes las iban a tomar los colonos de Norteamérica, las mujeres de París y los esclavizados de Haití (semanas 64, 66 y 67).",
+                        "r": "Hacia 1700, en buena parte de Europa, un juez podía mandar torturar y casi nadie le preguntaba por qué. Hacia 1790 tenía que justificarlo, y en varios países ya no podía. Algunos habían empezado antes del libro de Beccaria, que pone como ejemplo a Inglaterra, a Suecia y a un rey filósofo que no nombra, seguramente Federico II de Prusia. Muchos gobiernos siguieron después.\nCambió también quién opinaba. Un abogado de provincia o un médico de Lima podían leer un proyecto del gobierno y publicar que estaba mal. A eso se lo empezó a llamar **opinión pública**.\nY quedaron palabras para usar: derechos, humanidad, tolerancia, igualdad natural. En los años siguientes las iban a tomar los colonos de Norteamérica, las mujeres de París y los esclavizados de Haití (semanas 64, 66 y 67).",
                     },
                     {
                         "h": "La raza se vistió de ciencia",
-                        "r": "El desprecio por otros pueblos era viejo. Lo nuevo fue ordenarlo en cuadros, como las plantas. En 1775, Kant repartió a la humanidad en cuatro razas, todas de un mismo origen, y las puso en una jerarquía. Hacia el final de su vida condenó la trata y las conquistas; se discute si cambió de idea sobre las razas o si nunca lo dijo.\nEl escocés **David Hume** agregó una nota a un ensayo en la década de 1750. Sospechaba que los negros eran inferiores por naturaleza y afirmaba que ninguno, en toda Europa, había mostrado ingenio. Amo había publicado en latín veinte años antes.\nDe un poeta jamaiquino que también escribía en latín, Francis Williams, Hume dijo que lo admiraban como a un loro. Otros le contestaron en la época. James Beattie, también escocés, lo refutó en 1770.",
+                        "r": "El desprecio por otros pueblos era viejo. Lo nuevo fue ordenarlo en cuadros, como las plantas. En 1775, Kant repartió a la humanidad en cuatro razas, todas de un mismo origen. En sus clases y en otros escritos las puso en una jerarquía. Hacia el final de su vida condenó la trata y las conquistas; se discute si cambió de idea sobre las razas o si nunca lo dijo.\nEl escocés **David Hume** agregó una nota a un ensayo en la década de 1750. Sospechaba que los negros eran inferiores por naturaleza y afirmaba que ninguno, en toda Europa, había mostrado ingenio. Amo había publicado en latín veinte años antes.\nDe un poeta jamaiquino que también escribía en latín, Francis Williams, Hume dijo, sin nombrarlo, que seguramente lo admiraban como a un loro. Otros le contestaron en la época. James Beattie, también escocés, lo refutó en 1770.",
                         "warn": "La biología actual no respalda esas razas: la variación humana es continua y no forma escalones. En la semana 2 está el porqué.",
                     },
                     {
@@ -110,7 +110,7 @@ WEEK = {
         derechos="dp",
         traduccion="propia",
         vista=[["la transcripción de la primera edición en Wikisource, en francés. La traducción es nuestra", "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/TRAITE"]],
-        contexto="Los últimos diez tomos de texto se escribieron y se imprimieron a escondidas, después de la prohibición de 1759, y salieron juntos. En el XVI, entre un artículo sobre impuestos y otro sobre aduanas, Jaucourt metió este. «Trata» quería decir simplemente «comercio», y el lector que buscaba una definición se encontraba con una acusación. Los Estados europeos protegían ese negocio, y Francia era una de las grandes potencias en él.",
+        contexto="Los últimos diez tomos de texto se escribieron y se imprimieron a escondidas, después de la prohibición de 1759, y salieron juntos. En el XVI, entre dos artículos sobre derechos de aduana, Jaucourt metió este. «Trata» quería decir simplemente «comercio», y el lector que buscaba una definición se encontraba con una acusación. Los Estados europeos protegían ese negocio, y Francia era una de las grandes potencias en él.",
         quien="Un noble de familia protestante, médico de formación, que había estudiado en Ginebra, Cambridge y Leiden. Escribía rodeado de libros y copiaba mucho, como se hacía en una enciclopedia. Acá sigue de cerca a un abogado escocés, George Wallace, que en 1760 había pedido la abolición inmediata. Lo menciona sin nombre y lo llama «un inglés moderno, lleno de luces y de humanidad».",
         para_quien="Para los suscriptores de una obra carísima: nobles, magistrados, funcionarios, médicos, comerciantes. Entre ellos podía haber gente con plata puesta en barcos y plantaciones. Por eso se adelanta a la objeción que esperaba oír: que sin esclavos las colonias se arruinan.",
         tramos=[
@@ -152,7 +152,7 @@ WEEK = {
                 "Louis Sala-Molins", "*Les Misères des Lumières* (1992)",
                 "Los filósofos franceses conocían la esclavitud y se acomodaron a ella. Cuando decían «el hombre», pensaban en el europeo. Sus condenas fueron tibias, tardías o llenas de condiciones, y ese silencio ayudó a que el sistema siguiera.",
                 "Lee a Montesquieu, Rousseau, Diderot y Condorcet con el *Código Negro* al lado, la ley francesa de 1685 que regulaba la esclavitud en las colonias. Ahí se ve el contraste entre la libertad que reclaman para los franceses y los plazos que le ponen a la de los africanos. Propone juzgar a las Luces desde el lugar del esclavizado, que es el que más tenía para perder.",
-                "Lo acusan de anacronismo y de leer solo la parte que le conviene. El artículo de Jaucourt pide que las colonias se destruyan antes que seguir, y eso no es tibio. Otros responden que ese texto fue una rareza en su propia Enciclopedia.",
+                "El historiador Gene Ogle ve el libro más como una polémica que como un trabajo académico, y cree que habla sobre todo de cómo Francia cuenta su pasado. Además, el artículo de Jaucourt pide que las colonias se destruyan antes que seguir, y eso no es tibio. Otros responden que ese texto fue una rareza en su propia Enciclopedia.",
                 postura="Cuando decían «hombre», pensaban en blanco",
             ),
             voz(
@@ -180,7 +180,7 @@ WEEK = {
                    "Le mentís al gobierno al que servís. Y una libertad que depende de que vos mires para otro lado se termina el día que te cambien por otro."),
             opcion("Dejar que se vayan: que la terminen en otro país.", "D'Alembert pensaba en imprimir afuera; Voltaire le había recomendado Prusia",
                    "Afuera podrían escribir sin censor ni miedo. Vos cumplís la orden y la obra existe igual.",
-                   "Los autores, las láminas y los talleres están en París. D'Alembert mismo dudaba de que se pudiera imprimir un libro así a cientos de leguas de quienes lo escriben."),
+                   "Los autores, las láminas y los talleres están en París. D'Alembert mismo dudaba de que se pudiera imprimir un libro así a cien o doscientas leguas de quienes lo escriben."),
         ],
         que_paso="Según contó la hija de Diderot, Malesherbes le avisó a su padre que al día siguiente iba a mandar a secuestrarle los papeles. Diderot se desesperó: no tenía dónde meterlos. «Mándelos todos a mi casa; nadie va a ir a buscarlos ahí», le contestó. Medio escritorio terminó en lo del hombre que había ordenado el allanamiento.\nD'Alembert se fue. Diderot siguió con Jaucourt y con pocos más. Las láminas consiguieron un permiso propio, y los diez tomos que faltaban salieron juntos hacia 1765, con un pie de imprenta suizo que era falso. Al revisarlos, Diderot descubrió que el propio librero, Le Breton, había recortado artículos por miedo a la cárcel.\nMalesherbes dejó el cargo en 1763. En 1792 se ofreció para defender a Luis XVI en su juicio. Murió en la guillotina en abril de 1794, con una hija y una nieta.",
     ),
@@ -249,15 +249,18 @@ WEEK = {
         obra("novela", "Voltaire", "Cándido, o el optimismo", 1759, "Se lee en una tarde y hace reír con las peores desgracias: guerra, terremoto, Inquisición. El capítulo de Surinam dura una página y no se olvida.", dp=True),
         obra("historia", "Robert Darnton", "El negocio de la Ilustración. Historia editorial de la Encyclopédie, 1775-1800", 1979, "La historia de los libreros, los contrabandistas y los suscriptores. Muestra que las ideas también son papel, tinta y deudas. Está en castellano."),
         obra("ensayo", "Mary Wollstonecraft", "Vindicación de los derechos de la mujer", 1792, "Es largo y da vueltas, pero cuando discute con Rousseau no le perdona una. Empezá por la introducción. Hay varias traducciones.", dp=True),
-        obra("ensayo", "Michel-Rolph Trouillot", "Silencing the Past", 1995, "Un historiador haitiano explica por qué la revolución de los esclavizados les resultaba impensable a los europeos ilustrados. Corto y decisivo. El original está en inglés. Te prepara para la semana 67."),
+        obra("ensayo", "Michel-Rolph Trouillot", "Silenciando el pasado. El poder y la producción de la historia", 1995, "Un historiador haitiano explica por qué la revolución de los esclavizados les resultaba impensable a los europeos ilustrados. Corto y decisivo. Lo publicó en castellano la editorial Comares, de Granada, en 2017. Te prepara para la semana 67."),
         obra("novela", "Arturo Pérez-Reverte", "Hombres buenos", 2015, "Dos académicos españoles viajan a París a fines del siglo XVIII para comprar la Enciclopedia, prohibida en su país. Aventura, con mucho de documentado y mucho de inventado."),
-        obra("película", "Nikolaj Arcel", "En kongelig affære (A Royal Affair)", 2012, "El médico Struensee, lector de Rousseau, llega a gobernar Dinamarca a través de un rey enfermo. Reformas a toda velocidad y un final amargo. El título en castellano cambia según el país."),
+        obra("película", "Nikolaj Arcel", "La reina infiel (En kongelig affære)", 2012, "El médico Struensee, lector de Rousseau, llega a gobernar Dinamarca a través de un rey enfermo. Reformas a toda velocidad y un final amargo. En España se estrenó como *Un asunto real*."),
     ],
     "lamina": "El café y el azúcar del Caribe, al lado de un libro abierto y una vela. El cono blanco es un *pan de azúcar*: así se vendía, envuelto en papel azul. La mesa de la Ilustración tenía las dos cosas.",
     "fuentes": [
+        ["Gene Ogle, reseña de *Dark Side of the Light*, *Caribbean Studies*, 37/1 (2009)", "https://muse.jhu.edu/journals/caribbean_studies/v037/37.1.ogle.html"],
+        ["José M. Portillo Valdés, «Victorián de Villava, fiscal de Charcas: reforma de España y nueva moral imperial», *Studia Historica. Historia Contemporánea*, 27 (2009)", "https://revistas.usal.es/uno/index.php/0213-2087/article/download/7915/7974/28386"],
+        ["Steven Kale, reseña de *Le monde des salons*, de Antoine Lilti, *H-France Review* (2006): su discusión con Dena Goodman", "https://www.h-france.net/vol6reviews/Vol6no106kale.pdf"],
+        ["«Dei delitti e delle pene», Wikipedia en italiano: la impresión anónima en Livorno", "https://it.wikipedia.org/wiki/Dei_delitti_e_delle_pene"],
         ["Jaucourt, «Traite des nègres», *Encyclopédie*, tomo XVI (1765), primera edición en Wikisource", "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/TRAITE"],
         ["Le Romain, «Nègres, considérés comme esclaves dans les colonies de l'Amérique», *Encyclopédie*, tomo XI", "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/NEGRE"],
-        ["Éric Mesnard, los artículos de la *Encyclopédie* sobre la trata, la esclavitud y las colonias (presentación y selección)", "https://revolution-francaise.net/editions/MesnardEncyclopedie.pdf"],
         ["Elad Carmel, «George Wallace and Britain's First Abolitionist Publication (1760)», *The Historical Journal*: de dónde tomó Jaucourt sus argumentos", "https://doi.org/10.1017/S0018246X25101337"],
         ["Diderot, *Œuvres complètes*, ed. Assézat, tomo XIII: la historia de la Enciclopedia y los decretos del 8 de marzo y el 21 de julio de 1759", "https://archive.org/details/oeuvrescomplte13dide"],
         ["Madame de Vandeul, memorias sobre su padre, en Diderot, *Œuvres complètes*, ed. Assézat, tomo I: los papeles en casa de Malesherbes", "https://archive.org/details/oeuvrescomplte01dideuoft"],
@@ -270,18 +273,15 @@ WEEK = {
         ["Hume, «Of National Characters», con la nota sobre los negros", "https://davidhume.org/texts/empl1/nc"],
         ["*Fundamental Constitutions of Carolina*, artículo 110, Avalon Project", "https://avalon.law.yale.edu/17th_century/nc05.asp"],
         ["«Race», *Stanford Encyclopedia of Philosophy*: Hume, Kant y la discusión actual", "https://plato.stanford.edu/entries/race/"],
-        ["«Locke's Political Philosophy», *Stanford Encyclopedia of Philosophy*", "https://plato.stanford.edu/entries/locke-political/"],
         ["«John Locke», Wikipedia en inglés: las acciones, Carolina y la posición de Holly Brewer", "https://en.wikipedia.org/wiki/John_Locke"],
         ["«Anton Wilhelm Amo», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Anton_Wilhelm_Amo"],
         ["«Theodor W. Adorno», *Stanford Encyclopedia of Philosophy*: la *Dialéctica* y la crítica de Habermas", "https://plato.stanford.edu/entries/adorno/"],
         ["Samuel Moyn, «Mind the Enlightenment», *The Nation* (2010): sobre Jonathan Israel", "https://www.thenation.com/article/archive/mind-enlightenment/"],
-        ["Princeton University Press, presentación de *A Revolution of the Mind*", "https://press.princeton.edu/books/paperback/9780691152608/a-revolution-of-the-mind"],
         ["Princeton University Press, presentación de *Enlightenment against Empire*", "https://press.princeton.edu/books/paperback/9780691115177/enlightenment-against-empire"],
         ["University of Minnesota Press, presentación de *Dark Side of the Light*, la traducción inglesa de Sala-Molins", "https://www.upress.umn.edu/9780816643899/dark-side-of-the-light/"],
         ["«Encyclopédie», Wikipedia en inglés y en francés: tomos, tirada, precio y suscriptores", "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"],
         ["«Marie Thérèse Rodet Geoffrin», Wikipedia en inglés: los días del salón y las posiciones de Goodman y Lilti", "https://en.wikipedia.org/wiki/Marie_Th%C3%A9r%C3%A8se_Rodet_Geoffrin"],
         ["«1755 Lisbon earthquake», Wikipedia en inglés: las estimaciones de muertos, según Álvaro Pereira", "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"],
-        ["«Mariano Moreno», Wikipedia en castellano: Chuquisaca, Villava y el *Discurso sobre la mita*", "https://es.wikipedia.org/wiki/Mariano_Moreno"],
         ["«Mercurio Peruano», Wikipedia en castellano", "https://es.wikipedia.org/wiki/Mercurio_Peruano"],
         ["«Cornelius de Pauw», Wikipedia en inglés: la degeneración de América y la respuesta de Clavijero", "https://en.wikipedia.org/wiki/Cornelius_de_Pauw"],
         ["«Pablo de Olavide», Wikipedia en castellano", "https://es.wikipedia.org/wiki/Pablo_de_Olavide"],
@@ -289,7 +289,8 @@ WEEK = {
     "dudas": [
         "La escena de los papeles escondidos la cuenta solamente la hija de Diderot, muchos años después y sin fecha. La ponemos en 1759, pero otra fuente de la época dice que en 1752 también le habían secuestrado papeles.",
         "No abrimos los libros de Israel, Muthu y Sala-Molins: los contamos por las presentaciones de sus editoriales y por reseñas. A Horkheimer, Adorno y Habermas los seguimos por una enciclopedia de filosofía.",
-        "Del Discurso de Villava sobre la mita no vimos el original. La fecha y la expresión «esclavitud temporal» salen de una obra de consulta.",
-        "Sobre Amo quedan pocos documentos: se discute si llegó a Europa esclavizado, y el año de su vuelta a África y el de su muerte son aproximados.",
+        "Del Discurso de Villava sobre la mita no vimos el original: lo contamos por el estudio del historiador José M. Portillo Valdés, que lo cita.",
+        "Sobre Amo quedan pocos documentos: se discute si llegó a Europa esclavizado, hay fuentes que fechan su primer trabajo en 1728 y no en 1729, y el año de su vuelta a África y el de su muerte son aproximados.",
+        "La cuenta de muertos del terremoto de Lisboa es del economista Álvaro Pereira. La tomamos de una enciclopedia: no pudimos abrir su artículo.",
     ],
 }

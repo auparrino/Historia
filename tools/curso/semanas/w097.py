@@ -27,7 +27,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cuatro de mayo de 1919",
-                        "r": "La dinastía Qing había caído y China era una república desde 1912, pero mandaban los **señores de la guerra**: generales con ejército propio, cada uno en su región.\nEn la Gran Guerra, China se puso del lado de los aliados y 140.000 trabajadores chinos fueron al frente occidental. Esperaba recuperar a cambio la zona de Shandong, que había sido de Alemania. En París, los vencedores se la dieron al Japón.\nEl 4 de mayo de 1919, unos tres mil estudiantes se juntaron en Pekín, frente a Tiananmén. Siguieron huelgas de obreros y comerciantes, sobre todo en Shanghái. La delegación china no firmó el tratado de Versalles. Muchos jóvenes de esos días pedían ciencia y democracia, y culpaban a las tradiciones por la debilidad del país. De ahí salieron también varios fundadores del Partido Comunista, creado en 1921.",
+                        "r": "La dinastía Qing había caído y China era una república desde 1912, pero mandaban los **señores de la guerra**: generales con ejército propio, cada uno en su región.\nEn la Gran Guerra, China se puso del lado de los aliados y 140.000 trabajadores chinos fueron al frente occidental. Esperaba recuperar a cambio lo que Alemania había manejado en la provincia de Shandong: el puerto de Qingdao y sus privilegios. En París, los vencedores se lo dieron al Japón.\nEl 4 de mayo de 1919, unos tres mil estudiantes se juntaron en Pekín, frente a Tiananmén. Siguieron huelgas de obreros y comerciantes, sobre todo en Shanghái. La delegación china no firmó el tratado de Versalles. Muchos jóvenes de esos días pedían ciencia y democracia, y culpaban a las tradiciones por la debilidad del país. De ahí salieron también varios fundadores del Partido Comunista, creado en 1921.",
                     },
                     {
                         "h": "Aliados, enemigos y una retirada",
@@ -52,14 +52,14 @@ WEEK = {
                                 ["Tribunal de Tokio, 1948", "Más de 200.000", "Seis semanas, ciudad y alrededores"],
                                 ["Gobierno chino", "300.000", "La cifra oficial, del juicio de Nankín"],
                                 ["Bob Wakabayashi, historiador", "Más de 100.000 y menos de 200.000", "Tres meses, con seis distritos rurales"],
-                                ["Estimaciones más bajas", "Unos 40.000", "Solo la ciudad amurallada"],
+                                ["Ikuhiko Hata, historiador", "Unos 40.000", "Se apoya en registros del ejército japonés; para Wakabayashi es el mínimo razonable"],
                             ],
                         },
-                        "warn": "Cambian el mapa, las fechas y a quién se cuenta: por ejemplo, si entran los soldados que se habían rendido. Discutir eso es hacer historia. Decir que no pasó es otra cosa.",
+                        "warn": "Cambian el mapa, las fechas y a quién se cuenta: por ejemplo, si entran los soldados que se habían rendido. Hasta el fallo de Tokio trae dos números: más de 200.000 en el capítulo sobre Nankín y más de 100.000 en la condena al general Matsui. Discutir eso es hacer historia. Decir que no pasó es otra cosa.",
                     },
                     {
                         "h": "«Mujeres de consuelo»",
-                        "r": "Así las llamaba el ejército japonés. El nombre tapa lo que fue: mujeres encerradas en burdeles militares y violadas por soldados, día tras día. Los primeros se abrieron en Shanghái en 1932, y después de Nankín se multiplicaron. Los jefes querían evitar las enfermedades y el odio que provocaban las violaciones.\nVenían de Corea, China, Taiwán, el Japón, Filipinas, Indonesia y otros lugares. A muchas les habían prometido un trabajo. Un informe del Ministerio de Guerra contaba 400 locales en septiembre de 1942.\nCasi todas callaron por décadas. En agosto de 1991, en Seúl, **Kim Hak-sun**, de 67 años, contó ante la prensa que a los 17 la habían llevado a uno en China. Meses después demandó al Estado japonés con su nombre. Detrás de ella hablaron cientos.",
+                        "r": "Así las llamaba el ejército japonés. El nombre tapa lo que fue: mujeres encerradas en burdeles militares y violadas por soldados, día tras día. Los primeros se abrieron en Shanghái en 1932, y después de Nankín se multiplicaron. Los jefes querían evitar las enfermedades y el odio que provocaban las violaciones.\nVenían de Corea, China, Taiwán, el Japón, Filipinas, Indonesia y otros lugares. A muchas les habían prometido un trabajo. Un informe del Ministerio de Guerra contaba 400 locales en septiembre de 1942.\nCasi todas callaron por décadas. En agosto de 1991, en Seúl, **Kim Hak-sun**, nacida en 1924, contó ante la prensa que a los 17 la habían llevado a uno en China. Meses después demandó al Estado japonés con su nombre. Detrás de ella hablaron cientos.",
                         "warn": "No hay registros completos. El historiador Ikuhiko Hata calculó 90.000 mujeres y después bajó a 20.000; Yoshiaki Yoshimi, entre 45.000 y 200.000; Su Zhiliang, entre 360.000 y 410.000. Cambia cuántos soldados calculan por mujer y cada cuánto las reemplazaban.",
                     },
                     {
@@ -77,7 +77,7 @@ WEEK = {
                     },
                     {
                         "h": "Por qué Nankín",
-                        "r": "Los historiadores juntan varias razones. Los soldados venían de tres meses feroces en Shanghái. Los jefes trataban la guerra como un «incidente», sin declararla, y eso les servía para decir que las leyes de la guerra no regían. El desprecio hacia los chinos estaba muy extendido.\nY hubo decisiones. Matar a prisioneros en grupo necesita órdenes, guardias y ametralladoras. El general Iwane Matsui, que mandaba la campaña, admitió en el juicio que se había enterado de las atrocidades. El tribunal lo condenó a muerte por no frenarlas. Al príncipe Asaka, que comandó en el lugar, nunca lo juzgaron: era de la familia imperial y tuvo inmunidad.",
+                        "r": "Los historiadores juntan varias razones. Los soldados venían de tres meses feroces en Shanghái. Los jefes trataban la guerra como un «incidente», sin declararla, y eso les servía para decir que las leyes de la guerra no regían. El desprecio hacia los chinos estaba muy extendido.\nY hubo decisiones. Matar a prisioneros en grupo necesita órdenes, guardias y ametralladoras. El general Iwane Matsui, que mandaba la campaña, admitió en el juicio que le habían avisado de cierta mala conducta de sus tropas. El tribunal entendió que no podía ignorar lo que pasaba: estuvo varios días en la ciudad en pleno horror. Lo condenó a muerte por no haberlo frenado. Al príncipe Asaka, que comandó en el lugar, nunca lo juzgaron: era de la familia imperial y tuvo inmunidad.",
                     },
                     {
                         "h": "Aguantar con tierra y con gente",
@@ -111,14 +111,14 @@ WEEK = {
         "dp", "propia",
         [["el diario digitalizado por Yale, páginas 112 a 118, 123 y 127 del año 1937; la traducción es nuestra, del inglés", VAUTRIN]],
         "Minnie Vautrin tenía 51 años y llevaba más de veinte en China. Cuando casi todos los extranjeros se fueron de Nankín, ella se quedó a cargo de la universidad de mujeres de Ginling, dentro de la zona de seguridad. Había preparado el edificio para recibir refugiadas. Llegaron a ser unas diez mil, durmiendo en pasillos, galerías y altillos. Cada noche, cuando podía, escribía lo que había pasado.",
-        "Una mujer religiosa, con pasaporte de un país todavía neutral. Esa nacionalidad la protegía un poco: podía gritarle a un soldado y seguir viva. Vio mucho con sus ojos, oyó todavía más de las refugiadas y anota las dos cosas. Quiere a la ciudad y no es imparcial. Tampoco odia: varias veces se acuerda de los japoneses que se horrorizarían si supieran.",
+        "Una mujer religiosa, con pasaporte de un país todavía neutral. Esa nacionalidad la protegía un poco: el 17 un soldado le dio una cachetada a ella y otra, mucho más fuerte, al señor Li, el compañero chino que estaba al lado. Vio mucho con sus ojos, oyó todavía más de las refugiadas y anota las dos cosas. Quiere a la ciudad y no es imparcial. Tampoco odia: varias veces se acuerda de los japoneses que se horrorizarían si supieran.",
         "No lo dice en estas páginas, pero no escribe solo para ella: el 21 de diciembre se dirige a «ustedes», los que vivieron en Nankín, y les dice que no podrían imaginar cómo quedaron las calles. Piensa en conocidos que están lejos. Cuenta lo de cada día sin saber qué iba a pasar al siguiente, y eso le da valor.",
         [
             tramo("*Jueves 16 de diciembre.* «Esta noche pasó un camión en el que iban ocho o diez chicas, y al pasar gritaban “*Gin ming, gin ming*”: sálvennos la vida. Los tiros que oímos cada tanto en las colinas o en la calle nos hacen pensar en la triste suerte de algún hombre, que muy probablemente no era soldado. […] Somos responsables de unas 4.000 mujeres y chicos esta noche. Nos preguntamos cuánto más podremos soportar esta tensión».",
                   [["Gin ming", "así escribe Vautrin, de oído, el pedido de auxilio en chino: «salven la vida»"], ["las colinas", "las que rodean la universidad; ese día había oído ahí los disparos contra cuatro hombres atados entre sí"]]),
             tramo("*Viernes 17, a la mañana.* «Entraba un río de mujeres agotadas, con los ojos desencajados. Decían que la noche había sido un horror, que los soldados habían ido a sus casas una y otra vez. […] Ojalá hubiera acá alguien con tiempo para escribir la triste historia de cada persona, sobre todo la de las más chicas, que se habían ennegrecido la cara y cortado el pelo».",
                   [["ennegrecido la cara", "para parecer viejas, enfermas o varones, y que los soldados no se las llevaran"]]),
-            tramo("*Viernes 17, a la noche.* Unos soldados juntan en el portón a Vautrin y a su gente y los hacen arrodillar mientras otros, adentro, eligen mujeres. Se llevan a doce. «Nunca voy a olvidar esa escena: la gente de rodillas al costado del camino, Mary, la señora Tsen y yo de pie, las hojas secas que crujían, el gemido del viento, el llanto de las mujeres que se llevaban».",
+            tramo("*Viernes 17, a la noche.* Unos soldados retienen en el portón a Vautrin y a los trabajadores chinos de la universidad, a muchos de rodillas, mientras otros, adentro, eligen mujeres. Se llevan a doce. «Nunca voy a olvidar esa escena: la gente de rodillas al costado del camino, Mary, la señora Tsen y yo de pie, las hojas secas que crujían, el gemido del viento, el llanto de las mujeres que se llevaban».",
                   [["Mary", "Mary Twinem, que ayudaba en la universidad"], ["la señora Tsen", "Tsen Shui-fang, compañera china de Vautrin en la universidad; ella también llevó un diario"]]),
             tramo("*Viernes 24.* Un asesor militar japonés pide revisar a las refugiadas para llevarse a las prostitutas: quiere cien para un local autorizado. Vautrin lo permite, con la promesa de que no toquen a las demás. Encuentran veintiuna. «Un grupo de chicas tras otro me pregunta si van a elegir a las otras setenta y nueve entre las chicas decentes, y lo único que puedo contestar es que no lo harán si está en mi poder impedirlo».",
                   [["local autorizado", "un burdel para soldados; el pedido muestra cómo empezaba a armarse el sistema"]]),
@@ -142,7 +142,7 @@ WEEK = {
                 "Un aliado que no daba más"),
             voz("Rana Mitter", "*China's War with Japan, 1937-1945* (2013), en Estados Unidos *Forgotten Ally*",
                 "China resistió ocho años y eso cambió la guerra de todos. El peso mayor lo llevaron los nacionalistas, que pusieron los ejércitos en las grandes batallas. No vencieron solos, pero no se rindieron, y el Japón quedó empantanado. Occidente se olvidó de ese aliado.",
-                "En 1937 y 1938 nadie más peleaba contra el Japón, y Chiang rechazó la paz. Cientos de miles de soldados japoneses quedaron atados a China. Mitter también cuenta lo peor del régimen: los diques, la hambruna de Henan, la policía secreta. Para él, ese Estado se rompió por el esfuerzo de una guerra que le quedaba enorme.",
+                "En 1937 y 1938 ninguna otra potencia le había declarado la guerra al Japón, y Chiang no se rindió. Cientos de miles de soldados japoneses quedaron atados a China. Mitter también cuenta lo peor del régimen: los diques, la hambruna de Henan, la policía secreta. Para él, ese Estado se rompió por el esfuerzo de una guerra que le quedaba enorme.",
                 "Aguantar no es derrotar: en 1945 el ejército japonés seguía ocupando buena parte de China. Y la guerra no explica toda la corrupción ni todo el maltrato a los campesinos y a los reclutas. Hubo decisiones, y otras eran posibles.",
                 "Los nacionalistas, el aliado olvidado"),
         ],
@@ -151,7 +151,7 @@ WEEK = {
     ),
     "decision": decision(
         "principios de junio de 1938", "Wuhan, sede provisoria del gobierno chino",
-        "Sos Chiang Kai-shek, jefe del gobierno y del ejército. Perdiste Shanghái, Nankín y ahora Xuzhou. Los japoneses avanzan por la llanura de Henan hacia Zhengzhou, donde se cruzan dos líneas de tren. Si la toman, pueden bajar en tren hasta Wuhan.\nAl norte de Zhengzhou corre el río Amarillo. Es un río turbio, cargado de barro, que corre entre diques por una llanura muy baja. Tus oficiales te proponen abrirlos. El agua va a correr hacia el sudeste, por una de las llanuras más pobladas del mundo. Es junio: el trigo está maduro o recién cortado.\nSi lo anunciás, se enteran los japoneses. Si no lo anunciás, no se entera nadie.",
+        "Sos Chiang Kai-shek, jefe del ejército y del partido que gobierna China. Perdiste Shanghái, Nankín y ahora Xuzhou. Los japoneses avanzan por la llanura de Henan hacia Zhengzhou, donde se cruzan dos líneas de tren. Si la toman, pueden bajar en tren hasta Wuhan.\nAl norte de Zhengzhou corre el río Amarillo. Es un río turbio, cargado de barro, que corre entre diques por una llanura muy baja. Tus oficiales te proponen abrirlos. El agua va a correr hacia el sudeste, por una de las llanuras más pobladas del mundo. Es junio: el trigo está maduro o recién cortado.\nSi lo anunciás, se enteran los japoneses. Si no lo anunciás, no se entera nadie.",
         "Que río abajo hay miles de aldeas. Que usar el río como arma se hizo otras veces en la historia china. Que un asesor alemán, Alexander von Falkenhausen, lo había recomendado en 1935, y que figuraba en los planes de defensa. Que el ejército no venía pudiendo frenar a los japoneses.",
         "Hasta dónde iba a llegar el agua con las lluvias del verano. Que el río no iba a volver a su cauce hasta 1947. Si los japoneses se iban a detener o iban a buscar otro camino a Wuhan.",
         [
@@ -167,7 +167,7 @@ WEEK = {
         "Chiang dio la orden y llamó por teléfono a los jefes en Henan para que se cumpliera. Dos intentos en Zhaokou fallaron. El 9 de junio, los soldados abrieron el dique en Huayuankou. Solo recibieron aviso los que vivían muy cerca.\nLos japoneses dejaron de avanzar hacia el oeste. Después cambiaron de ruta, fueron por el Yangtsé y tomaron Wuhan en octubre. El agua cruzó Henan, Anhui y Jiangsu. Un informe de posguerra contó más de 800.000 muertos por la inundación, el hambre y las enfermedades; otros cálculos dan entre 400.000 y 500.000. Casi cuatro millones de personas dejaron su casa.\nEl gobierno dijo que los diques los habían roto las bombas japonesas. El Japón lo negó, y en eso decía la verdad. Cuando se supo, las autoridades hablaron de un sacrificio del pueblo por la nación. Al pueblo no le habían preguntado.",
     ),
     "vocab": [
-        ["Cuatro de Mayo", "La protesta de estudiantes de Pekín del 4 de mayo de 1919 y el movimiento de ideas que creció alrededor: contra las potencias y contra la tradición.", "Los estudiantes salieron a la calle porque en París le habían dado Shandong al Japón.", "Tiananmén en 1989: la misma plaza y también estudiantes, pero setenta años después y contra el gobierno comunista."],
+        ["Cuatro de Mayo", "La protesta de estudiantes de Pekín del 4 de mayo de 1919 y el movimiento de ideas que creció alrededor: contra las potencias y contra la tradición.", "Los estudiantes salieron a la calle porque en París le habían dado al Japón los derechos alemanes en Shandong.", "Tiananmén en 1989: la misma plaza y también estudiantes, pero setenta años después y contra el gobierno comunista."],
         ["Kuomintang", "El Partido Nacionalista chino, que condujo Chiang Kai-shek. Gobernó desde Nankín y, después de 1949, desde Taiwán.", "En 1927 el Kuomintang rompió con los comunistas y los persiguió en Shanghái.", "El nacionalismo en general: los comunistas chinos también eran nacionalistas, pero de otro partido."],
         ["Señor de la guerra", "Un general que manda en una región con ejército e impuestos propios, sin obedecer de verdad al gobierno central.", "Después de 1916, varios señores de la guerra se disputaban Pekín.", "Un señor feudal: el poder del señor de la guerra viene de sus tropas y no de un título heredado."],
         ["Larga Marcha", "La retirada del ejército comunista chino entre 1934 y 1935, desde el sur hasta el norte del país.", "De los 86.000 soldados que salieron con el ejército principal llegaron unos 8.000.", "Una ofensiva: escapaban de un cerco. El partido la contó después como una victoria."],
@@ -210,7 +210,7 @@ WEEK = {
                     ruta("El agua de 1938", [[113.68, 34.91], [114.1, 34.5], [114.39, 34.06], [114.65, 33.63], [116.3, 32.6], [117.36, 32.94], [118.6, 33.3]], "por ríos chicos hasta el Huai y el lago Hongze")]),
     ],
     "linea": [
-        hito(1919.34, "4 de mayo de 1919", "Los estudiantes de Pekín protestan porque Shandong pasa al Japón."),
+        hito(1919.34, "4 de mayo de 1919", "Los estudiantes de Pekín protestan porque los derechos alemanes en Shandong pasan al Japón."),
         hito(1927.28, "abril de 1927", "La gente de Chiang detiene y ejecuta a comunistas en Shanghái. Empieza la guerra civil."),
         hito(1931.72, "18 de septiembre de 1931", "Oficiales japoneses fabrican el incidente de Mukden y ocupan Manchuria.", clave=True),
         hito(1934.79, "octubre de 1934", "Los comunistas rompen el cerco y empiezan la Larga Marcha."),
@@ -226,10 +226,10 @@ WEEK = {
     ],
     "seguir": [
         obra("historia", "Iris Chang", "La violación de Nanking", 1997, "El libro que llevó la matanza a los lectores de Occidente, escrito con furia. En castellano salió en 2016. Leelo junto con algo más nuevo: las cifras se discutieron mucho después."),
-        obra("historia", "Rana Mitter", "China's War with Japan, 1937-1945: The Struggle for Survival", 2013, "La guerra contada desde China, con Chiang, Mao y los refugiados en la misma historia. Está en inglés; no confirmamos si hay traducción."),
+        obra("historia", "Rana Mitter", "China's War with Japan, 1937-1945: The Struggle for Survival", 2013, "La guerra contada desde China, con Chiang, Mao y los refugiados en la misma historia. Está en inglés; no encontramos una edición en castellano."),
         obra("novela", "Mo Yan", "Sorgo rojo", 1987, "Una familia, una destilería y la ocupación japonesa en un pueblo del este de China. Es brutal y a la vez llena de vida. El autor ganó el Nobel en 2012. Hay edición en castellano."),
-        obra("novela", "Ba Jin", "La familia", 1933, "Los hijos de una casa rica quieren vivir de otra manera y los mayores no los dejan. Para sentir por dentro los años del Cuatro de Mayo."),
-        obra("historieta", "Keum Suk Gendry-Kim", "Grass", 2017, "La vida de Okseon Lee, una coreana llevada de chica a un burdel militar japonés, dibujada en tinta a partir de charlas con ella. La vimos en inglés."),
+        obra("novela", "Ba Jin", "Familia", 1933, "Los hijos de una casa rica quieren vivir de otra manera y los mayores no los dejan. Para sentir por dentro los años del Cuatro de Mayo. Hay edición en castellano, de Libros del Asteroide."),
+        obra("historieta", "Keum Suk Gendry-Kim", "Hierba", 2017, "La vida de Okseon Lee, una coreana llevada de chica a un burdel militar japonés, dibujada en tinta a partir de charlas con ella. En inglés se llama *Grass*; en castellano la publicó Reservoir Books."),
         obra("película", "Lu Chuan", "Ciudad de vida y muerte", 2009, "Nankín en blanco y negro, con varios puntos de vista, también el de un soldado japonés. Es muy dura: elegí bien el momento."),
         obra("memorias", "Minnie Vautrin y Tsen Shui-fang", "Undaunted Women of Nanking", 2010, "Los diarios de las dos mujeres del portón, editados por Hua-ling Hu y Zhang Lian-hong. En inglés. Sirve para comparar qué vio cada una."),
     ],
@@ -249,6 +249,9 @@ WEEK = {
         ["Wikipedia en inglés, «Kim Hak-sun»", WP + "Kim_Hak-sun"],
         ["Wikipedia en inglés, «Death toll of the Nanjing Massacre»: las cifras y de dónde sale cada una", WP + "Death_toll_of_the_Nanjing_Massacre"],
         ["Wikipedia en inglés, «Nanjing Massacre denial»: Tanaka, el caso de Xia Shuqin y la posición del gobierno japonés", WP + "Nanjing_Massacre_denial"],
+        ["El mismo fallo, capítulo 10: la condena de Matsui", "http://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html"],
+        ["Tsuneishi Keiichi, «Unit 731 and the Japanese Imperial Army's Biological Warfare Program», *The Asia-Pacific Journal*", "https://apjjf.org/Tsuneishi-Keiichi/2194/article"],
+        ["Bibliotecas de la Universidad de Columbia: Zhang Xueliang y el secuestro de Xi'an", "https://exhibitions.library.columbia.edu/exhibits/show/jewels/themes/east_asian/35"],
         ["Wikipedia en inglés, «Unit 731»", WP + "Unit_731"],
         ["Wikipedia en inglés, «1938 Yellow River flood»: los cálculos más bajos y el plan de 1935", WP + "1938_Yellow_River_flood"],
         ["Wikipedia en inglés, «Second Sino-Japanese War»: muertos, batallas y conmemoraciones", WP + "Second_Sino-Japanese_War"],
@@ -266,9 +269,9 @@ WEEK = {
     "dudas": [
         "Los muertos por la inundación de 1938 no tienen una cifra segura. El informe de posguerra da 893.303, pero varios investigadores desconfían de cómo se contó, sobre todo en Anhui.",
         "No encontramos a nadie del mando chino que se haya opuesto por escrito a romper los diques. La segunda opción de la decisión es lo que el ejército venía haciendo, sin un defensor con nombre.",
-        "Los relatos de Kim Hak-sun cambian en algunos detalles: cómo la separaron de su padre adoptivo y si estuvo tres o cuatro meses. No vimos la grabación de 1991; la contamos por otros.",
-        "Lo que contamos de la Unidad 731, de la Larga Marcha y del secuestro de Xi'an lo leímos solo en Wikipedia. Falta confirmarlo con una obra académica.",
-        "A Barbara Tuchman y a Rana Mitter los contamos por reseñas y por lo que otros citan de ellos: no pudimos abrir sus libros. Del de Tuchman circulan dos años de edición, 1970 y 1971.",
+        "Los relatos de Kim Hak-sun cambian en algunos detalles: la edad que tenía cuando se la llevaron (16 o 17), cómo la separaron de su padre adoptivo y si estuvo tres o cuatro meses. No vimos la grabación de 1991; la contamos por otros.",
+        "Las cifras de la Larga Marcha, el paso de Luding y el cálculo de los dos ingleses los leímos solo en Wikipedia. Falta confirmarlos con una obra académica.",
+        "A Barbara Tuchman y a Rana Mitter los contamos por reseñas y por lo que otros citan de ellos: no pudimos abrir sus libros. Del de Tuchman circulan dos años de edición, 1970 y 1971; pusimos el que dan casi todos.",
         "La posición actual del gobierno japonés sobre Nankín la leímos citada en Wikipedia, porque la página del ministerio no nos abrió.",
     ],
 }

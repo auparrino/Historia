@@ -27,7 +27,7 @@ WEEK = {
                     },
                     {
                         "h": "Corea paga la ambición de Hideyoshi",
-                        "r": "Hideyoshi quería conquistar China y el camino pasaba por Corea. En 1592 mandó unos 158.000 hombres, entre soldados y cargadores. Tomaron Seúl en semanas. Después los frenaron la flota del almirante Yi Sun-sin, las guerrillas coreanas y el ejército de los Ming, la dinastía china. Hubo una segunda invasión en 1597. Terminó en 1598, cuando Hideyoshi murió.\nLos soldados japoneses mataron a civiles junto con combatientes. Para cobrar su recompensa les cortaban la nariz, la salaban y la mandaban en barriles. En Kioto sigue en pie el montículo donde se las enterró.\nTambién se llevaron gente. Una estimación habla de 50.000 a 60.000 cautivos, y otras dan cifras distintas. Entre ellos había alfareros: de sus hornos en la isla de Kyushu nació buena parte de la porcelana japonesa.",
+                        "r": "Hideyoshi quería conquistar China y el camino pasaba por Corea. En 1592 mandó unos 158.000 hombres, entre soldados y cargadores. Tomaron Seúl en semanas. Después los frenaron la flota del almirante Yi Sun-sin, las guerrillas coreanas y el ejército de los Ming, la dinastía china. Hubo una segunda invasión en 1597. Terminó en 1598, cuando Hideyoshi murió.\nLos soldados japoneses mataron a civiles junto con combatientes. Para cobrar su recompensa les cortaban la nariz, la salaban y la mandaban en barriles. En Kioto sigue en pie el montículo donde se las enterró.\nTambién se llevaron gente. Una estimación habla de 50.000 a 60.000 cautivos y otras, hechas en Corea, de unos 100.000. Volvieron pocos. Entre ellos había alfareros: de sus hornos en la isla de Kyushu nació buena parte de la porcelana japonesa.",
                     },
                     {
                         "h": "Los Tokugawa se quedan con todo",
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Shimabara: el hambre y la cruz",
-                        "r": "En diciembre de 1637 se levantaron los campesinos de Shimabara y de las islas Amakusa, cerca de Nagasaki. Sus señores les exigían impuestos que no podían pagar, en años de malas cosechas, y además perseguían a los cristianos, que ahí eran muchos.\nSe encerraron con sus familias en el castillo abandonado de Hara. Resistieron tres meses contra más de 100.000 soldados. Un barco holandés bombardeó el castillo a pedido del gobierno. Cuando se quedaron sin comida ni pólvora, peleaban con ollas.\nEn abril de 1638 el ejército tomó el castillo y mató a todos los que quedaban, mujeres y chicos incluidos. Las cuentas van de unos 27.000 a 37.000 rebeldes. Se registra un solo sobreviviente, un pintor que se estaba pasando al otro lado.",
+                        "r": "En diciembre de 1637 se levantaron los campesinos de Shimabara y de las islas Amakusa, cerca de Nagasaki. Sus señores les exigían impuestos que no podían pagar, en años de malas cosechas, y además perseguían a los cristianos, que ahí eran muchos.\nSe encerraron con sus familias en el castillo abandonado de Hara. Resistieron tres meses contra más de 100.000 soldados. Un barco holandés bombardeó el castillo a pedido del gobierno. Cuando se quedaron sin comida ni pólvora, peleaban con ollas.\nEn abril de 1638 el ejército tomó el castillo y mató a todos los que quedaban, mujeres y chicos incluidos. Las cuentas van de unos 20.000 a 37.000 rebeldes, según la fuente y según si se suma a las mujeres y los chicos. Se registra un solo sobreviviente, un pintor que se estaba pasando al otro lado.",
                         "warn": "Muchos libros la llaman «la rebelión cristiana». El gobierno la contó así, y le convenía: culpar a una fe extranjera tapaba los impuestos. Las dos causas estaban ahí, y separarlas del todo no se puede.",
                     },
                     {
@@ -77,7 +77,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cuatro puertas, cuatro tratos distintos",
-                        "r": "Por **Nagasaki** entraban chinos y holandeses, y los chinos comerciaban más. Por la isla de **Tsushima** pasaba el trato con Corea: de ahí llegaron doce embajadas a la corte del shogun entre 1607 y 1811, con músicos y poetas que la gente salía a mirar.\nPor **Satsuma**, en el sur, se manejaba Ryukyu, el reino de la actual Okinawa. Satsuma lo había invadido en 1609 y se había llevado preso al rey Shō Nei. Lo dejó en el trono para que siguiera comerciando con China.\nPor **Matsumae**, en el norte, se trataba con los **ainu**, el pueblo de Hokkaido. Cambiaban salmón seco y pieles por arroz, a un precio que los japoneses empeoraban. En 1669 el jefe Shakushain los llamó a la guerra. Los de Matsumae lo mataron cuando sus fuerzas ya se habían rendido.",
+                        "r": "Por **Nagasaki** entraban chinos y holandeses, y los chinos comerciaban más. Por la isla de **Tsushima** pasaba el trato con Corea: por ahí llegaron doce embajadas entre 1607 y 1811, con músicos y poetas que la gente salía a mirar. La última, para gastar menos, se quedó en la isla y no siguió hasta Edo.\nPor **Satsuma**, en el sur, se manejaba Ryukyu, el reino de la actual Okinawa. Satsuma lo había invadido en 1609 y se había llevado preso al rey Shō Nei. Lo dejó en el trono para que siguiera comerciando con China.\nPor **Matsumae**, en el norte, se trataba con los **ainu**, el pueblo de Hokkaido. Cambiaban salmón seco y pieles por arroz. Por la misma cantidad de pescado, los de Matsumae empezaron a dar mucho menos arroz. En 1669 el jefe Shakushain llamó a los ainu a la guerra. Se rindió, y los de Matsumae lo mataron desarmado en la reunión donde se festejaba la paz.",
                     },
                     {
                         "h": "Leer en una isla de madera",
@@ -90,7 +90,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: el hambre y la protesta",
-                        "r": "Cuando el verano venía frío no había arroz, sobre todo en el norte. En 1783 se sumó la erupción del volcán Asama, que cubrió los campos de ceniza. En esa hambruna, la de Tenmei, murieron decenas de miles de personas y quizás cientos de miles. Muchos señores escondían los números para no quedar mal.\nProtestar en grupo estaba prohibido. Los campesinos lo hicieron igual: mandaban peticiones, se iban en masa a otra provincia o rompían el depósito del prestamista. A veces les bajaban el impuesto y ejecutaban a los jefes.\nDe ahí salió un héroe popular, Sakura Sōgorō, un jefe de aldea que le habría llevado la queja al shogun en persona y murió por eso. Quedan pocas pruebas de lo que pasó. El pueblo le hizo un santuario y el teatro, una obra.",
+                        "r": "Cuando el verano venía frío no había arroz, sobre todo en el norte. En 1783 se sumó la erupción del volcán Asama, que cubrió los campos de ceniza. En esa hambruna, la de Tenmei, murieron más de cien mil personas, y algunos cálculos pasan de trescientas mil. Muchos señores escondían los números para no quedar mal.\nProtestar en grupo estaba prohibido. Los campesinos lo hicieron igual: mandaban peticiones, se iban en masa a otra provincia o rompían el depósito del prestamista. A veces les bajaban el impuesto y ejecutaban a los jefes.\nDe ahí salió un héroe popular, Sakura Sōgorō, un jefe de aldea que le habría llevado la queja al shogun en persona y murió por eso. Quedan pocas pruebas de lo que pasó. El pueblo le hizo un santuario y el teatro, una obra.",
                         "more": ["Con las cosechas justas, muchas familias limitaban los hijos: se casaban más tarde, mandaban chicos a servir lejos y, en algunas zonas, mataban a recién nacidos. Lo llamaban *mabiki*, la palabra que se usa para arrancar las plantitas que sobran en un almácigo. Entre 1720 y 1850 la población quedó cerca de los 30 millones, y se discute cuánto pesó cada causa."],
                     },
                 ],
@@ -122,7 +122,7 @@ WEEK = {
                 [["Emperador", "el shogun Tsunayoshi, que miraba detrás de una celosía"], ["alto alemán", "el alemán del centro y del sur, el de los libros"]],
             ),
         ],
-        no_dice="Kaempfer se cuenta como el que mira, aunque en esa sala lo miran a él. Dice que las preguntas fueron ridículas, pero en la misma página anota unas muy serias: qué enfermedades creía más peligrosas, cómo curaba los tumores, a qué distancia quedaba Batavia, la base holandesa en la actual Indonesia. En el prólogo cuenta que un joven de unos veinticuatro años, su criado y alumno, le conseguía libros y noticias a cambio de un sueldo y de clases de holandés y medicina. No da su nombre. Mucho de lo que sabe viene de él, y el lector se queda sin enterarse de quién era.",
+        no_dice="Kaempfer se cuenta como el que mira, aunque en esa sala lo miran a él. Dice que las preguntas fueron ridículas, pero en la misma página anota unas muy serias: qué enfermedades creía más peligrosas, cómo curaba los tumores, a qué distancia quedaba Batavia, la base holandesa en la actual Indonesia. En el prólogo cuenta que un joven de unos veinticuatro años, su criado y alumno, le conseguía libros y noticias a cambio de un sueldo y de clases de holandés y medicina. No da su nombre, aunque mucho de lo que sabe viene de él. Hoy se lo identifica con Imamura Gen'emon, que trabajó de intérprete en Nagasaki.",
         compara="Con el último capítulo del mismo libro. Después de llamar «cárcel» a Deshima, Kaempfer se pregunta si al Japón le conviene seguir cerrado y contesta que sí: dice que el país nunca estuvo más feliz. En 1801 Shizuki Tadao, un intérprete de Nagasaki, tradujo ese ensayo desde la versión holandesa y armó para el título una palabra nueva: *sakoku*. El nombre japonés del «país cerrado» nació traduciendo a un alemán.",
     ),
     "debate": debate(
@@ -262,6 +262,12 @@ WEEK = {
         ["Wikipedia, «Edo period»: población, bosques, escuelas y hambrunas", "https://en.wikipedia.org/wiki/Edo_period"],
         ["Wikipedia, «Great Fire of Meireki»", "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki"],
         ["Wikipedia, «Invasion of Ryukyu»", "https://en.wikipedia.org/wiki/Invasion_of_Ryukyu"],
+        ["Mike Dash, «Shakushain's revolt» (2013): el precio del arroz y la muerte del jefe, con los estudios de Kiyama, Howell y Walker", "https://mikedashhistory.com/2013/06/20/shakushains-revolt/"],
+        ["Ministerio de Infraestructura y Turismo del Japón, «Korean Missions to Tokugawa Japan»: las doce embajadas y la de 1811", "https://www.mlit.go.jp/tagengo-db/common/001654520.pdf"],
+        ["Ministerio de Infraestructura y Turismo del Japón, oficina de Kyushu: Kaempfer e Imamura Gen'emon", "https://www.qsr.mlit.go.jp/suishin/story2019/english/06_5.html"],
+        ["Universidad del Sur de California, *Premodern Korea in a Global Context*: los cautivos y los alfareros", "https://scalar.usc.edu/works/book1-12/chapter-3.8"],
+        ["Sangwoo Han, «Finding Imjin War Captives and Returnees in Household Registers of the Early Seventeenth Century» (por el resumen)", "https://ddd.uab.cat/record/239952"],
+        ["EBSCO, «Tenmei Famine»: los muertos de la hambruna", "https://www.ebsco.com/research-starters/history/tenmei-famine"],
         ["Wikipedia, «Shakushain's revolt»", "https://en.wikipedia.org/wiki/Shakushain%27s_revolt"],
         ["Wikipedia, «Yoshiwara»", "https://en.wikipedia.org/wiki/Yoshiwara"],
         ["Wikipedia, «Akira Hayami»: los registros de los templos y la revolución industriosa", "https://en.wikipedia.org/wiki/Akira_Hayami"],
@@ -272,7 +278,7 @@ WEEK = {
     ],
     "dudas": [
         "No pudimos abrir los libros de Toby y de Laver: los contamos por la ficha de la editorial, por la presentación de la universidad de Laver y por el artículo de Arano, que sostiene algo cercano a Toby.",
-        "La cantidad de cautivos coreanos, los muertos del incendio de 1657 y los de la hambruna de Tenmei salen de obras de consulta. Son estimaciones y no llegamos a los estudios de donde vienen.",
+        "La cantidad de cautivos coreanos, los muertos del incendio de 1657 y los de la hambruna de Tenmei salen de obras de consulta y de resúmenes. Para Tenmei las cuentas van de 20.000, según un médico de la época, a más de 300.000, según un artículo japonés reciente. No llegamos a los estudios de donde vienen.",
         "El día de la orden contra los portugueses cambia según el libro: el propio Boxer da el 5 de julio de 1639 en uno y el 3 de agosto en otro. Por eso decimos solo el año.",
         "La versión inglesa de Kaempfer, de donde traducimos, la hizo Scheuchzer. No la pudimos comparar con el manuscrito en alemán.",
         "El plan de plantar bosques desde 1666 y las cuentas de Hayami sobre animales y trabajo los tomamos de artículos de enciclopedia, sin ver los estudios originales.",

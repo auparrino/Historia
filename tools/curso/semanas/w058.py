@@ -37,8 +37,8 @@ WEEK = {
                     },
                     {
                         "h": "Una puerta en la muralla",
-                        "r": "Quedaba un ejército entero: el del general **Wu Sangui**, en el paso de Shanhai, donde la Gran Muralla llega al mar. Tenía a los rebeldes de un lado y a los manchúes del otro. Li Zicheng le mandó plata y le hizo escribir una carta a su padre, que era rehén. Wu se negó y les pidió ayuda a los manchúes. El regente **Dorgon** aceptó con una condición: que se sometiera.\nEl 27 de mayo, juntos, derrotaron a los rebeldes en medio de una tormenta de arena. Li hizo matar al padre de Wu, incendió el palacio y se fue. El 5 de junio entró Dorgon en Pekín y dijo que venía a vengar al emperador Ming. Se quedaron hasta 1912.",
-                        "warn": "La leyenda cuenta que Wu abrió la puerta por amor: un general de Li le había robado a su concubina, Chen Yuanyuan. La captura figura en la historia oficial. Que esa fuera la razón es otra cosa, y los dramas de televisión la agrandaron.",
+                        "r": "Quedaba un ejército entero: el del general **Wu Sangui**, en el paso de Shanhai, donde la Gran Muralla llega al mar. Tenía a los rebeldes de un lado y a los manchúes del otro. Li Zicheng le mandó plata y le hizo escribir una carta a su padre, que era rehén. Wu estuvo por entregarse, pero cambió de idea en el camino, se volvió y les pidió ayuda a los manchúes. El regente **Dorgon** aceptó con una condición: que se sometiera.\nEl 27 de mayo, juntos, derrotaron a los rebeldes en medio de una tormenta de arena. Li hizo matar al padre de Wu, incendió el palacio y se fue. El 5 de junio entró Dorgon en Pekín y dijo que venía a vengar al emperador Ming. Se quedaron hasta 1912.",
+                        "warn": "La leyenda cuenta que Wu abrió la puerta por amor: un general de Li le había robado a su concubina, Chen Yuanyuan. No es un invento de la televisión: las historias oficiales ya dicen que Wu iba a rendirse, se enteró de eso y volvió furioso. Pero las escribieron mucho después, y a esa altura también pesaban su ejército, su familia y su futuro.",
                     },
                     {
                         "h": "Yangzhou, mayo de 1645",
@@ -53,7 +53,7 @@ WEEK = {
                     },
                     {
                         "h": "Londres: el rey pide otra camisa",
-                        "r": "Carlos I de Inglaterra quiso gobernar y cobrar sin el Parlamento. En 1642 se fueron a la guerra. Ganó el Parlamento, con un ejército en el que se destacaba **Oliver Cromwell**, un propietario rural muy religioso.\nEl 30 de enero de 1649 llevaron al rey al cadalso. Era una mañana helada. Había pedido una camisa de más, para que nadie creyera que temblaba de miedo. Nunca en Europa se había juzgado en público a un rey, en nombre del pueblo, y se lo había decapitado.\nInglaterra fue una república once años, los últimos bajo el mando casi personal de Cromwell. En **Irlanda**, su ejército mató a la guarnición de Drogheda y a muchos civiles. Entre la guerra, el hambre y la peste, la isla perdió cerca de un quinto de su población. Hubo quien calculó un 40 %. En 1660 volvió la monarquía.",
+                        "r": "Carlos I de Inglaterra quiso gobernar y cobrar sin el Parlamento. En 1642 se fueron a la guerra. Ganó el Parlamento, con un ejército en el que se destacaba **Oliver Cromwell**, un propietario rural muy religioso.\nEl 30 de enero de 1649 llevaron al rey al cadalso. Era una mañana helada. Había pedido una camisa de más, para que nadie creyera que temblaba de miedo. Nunca en Europa se había juzgado en público a un rey, en nombre del pueblo, y se lo había decapitado.\nInglaterra fue una república once años, buena parte de ellos bajo el mando casi personal de Cromwell. En **Irlanda**, su ejército mató a la guarnición de Drogheda y a muchos civiles. Entre la guerra, el hambre y la peste, la isla perdió cerca de un quinto de su población. Hubo quien calculó un 40 %. En 1660 volvió la monarquía.",
                     },
                 ],
             },
@@ -93,7 +93,7 @@ WEEK = {
                     },
                     {
                         "h": "El pelo y el hambre",
-                        "r": "En China cambió la cabeza de la gente, literalmente. En julio de 1645 los Qing ordenaron que todos los varones chinos se afeitaran la frente y se trenzaran el resto, a la manera manchú. Tenían diez días. El que se dejaba el pelo perdía la cabeza, decía un refrán. Ciudades que se habían rendido volvieron a levantarse por eso, y las masacraron. Con el tiempo, la trenza se volvió costumbre.\nLa vida del campesino cambió menos. Seguía dependiendo de la próxima cosecha, y el frío no se fue en 1650. En 1693 y 1694 el hambre mató a más de un millón de franceses. En Finlandia, entre 1695 y 1697, murió cerca de un tercio de la población.\nEl siglo terminó con Estados más fuertes, con ejércitos permanentes y mejores recaudadores. Los vas a ver en la semana 61.",
+                        "r": "En China cambió la cabeza de la gente, literalmente. En julio de 1645 los Qing ordenaron que todos los varones chinos se afeitaran la frente y se trenzaran el resto, a la manera manchú. Tenían diez días. El que se dejaba el pelo perdía la cabeza, decía un refrán. Ciudades que se habían rendido volvieron a levantarse por eso, y las masacraron. Con el tiempo, la trenza se volvió costumbre.\nLa vida del campesino cambió menos. Seguía dependiendo de la próxima cosecha, y el frío no se fue en 1650. En 1693 y 1694 el hambre mató a más de un millón de franceses. En Finlandia, entre 1695 y 1697, murió entre un cuarto y un tercio de la población.\nEl siglo terminó con Estados más fuertes, con ejércitos permanentes y mejores recaudadores. Los vas a ver en la semana 61.",
                     },
                 ],
             },
@@ -111,12 +111,12 @@ WEEK = {
             ["el fragmento de 1625 a 1631, en alemán modernizado, de la edición de Jan Peters (2012, pp. 100-105), en German History Intersections", "https://germanhistory-intersections.org/de/deutschsein/ghis:document-294"],
             ["el pasaje de 1635, en la ortografía original, citado en la tesis de Marco von Müller (2005), p. 23", "http://mvonmueller.de/Magisterarbeit_MvM_01_02_2005.pdf"],
         ],
-        contexto="En mayo de 1631, el ejército católico del emperador asaltó **Magdeburgo**, una ciudad protestante sobre el Elba. Se incendió casi entera y murieron unas 20.000 personas, las cuatro quintas partes de la gente que había adentro. Fue la peor matanza de la guerra y toda Europa habló de ella. Hagendorf estaba entre los que atacaban. Peleó casi veinticinco años, caminó más de 22.000 kilómetros, cambió de bando cuando lo tomaron prisionero y pasó a limpio sus notas hacia el final de la guerra.",
+        contexto="En mayo de 1631, el ejército católico del emperador asaltó **Magdeburgo**, una ciudad protestante sobre el Elba. Se incendió casi entera y murieron unas 20.000 personas, la mayor parte de la gente que había adentro. Fue la peor matanza de la guerra y toda Europa habló de ella. Hagendorf estaba entre los que atacaban. Peleó casi veinticinco años, caminó más de 22.000 kilómetros, cambió de bando cuando lo tomaron prisionero y pasó a limpio sus notas hacia el final de la guerra.",
         quien="Un soldado raso que sabía leer y escribir, algo poco común en su oficio. Su nombre no figura en el cuaderno, porque faltan hojas: lo dedujeron cruzando el nacimiento de una hija con el libro de una parroquia. Viajaba con su mujer, Anna Stadlerin, y sus hijos, como tantos otros: detrás de cada ejército iba un pueblo entero.",
         para_quien="No lo dice. No es una denuncia ni un libro para vender. Parece un cuaderno para él y para los suyos: caminos, pagas, comidas, nacimientos y muertes. Por eso cuenta sin vergüenza cosas que otro habría tapado.",
         tramos=[
             tramo(
-                "El 20 de mayo atacamos en serio, asaltamos y también conquistamos. Entré en la ciudad en el asalto sin ningún daño. Pero adentro, en la puerta de Neustadt, me atravesaron el cuerpo a tiros dos veces: ese fue mi botín. […]\nMe llevaron al campamento medio muerto. […] Me dolió de corazón que la ciudad ardiera de una manera tan espantosa, por lo linda que era y porque es de mi patria.",
+                "El 20 de mayo atacamos en serio, asaltamos y también conquistamos. Entré en la ciudad en el asalto sin ningún daño. Pero adentro, en la puerta de Neustadt, me atravesaron el cuerpo a tiros dos veces: ese fue mi botín. […]\nAsí me llevaron a mi choza, medio muerto. […] Me dolió de corazón que la ciudad ardiera de una manera tan espantosa, por lo linda que era y porque es de mi patria.",
                 [["Neustadt", "«ciudad nueva», un barrio al norte de la muralla"], ["mi patria", "en esa época, la región de uno y no un país. Se cree que nació cerca de ahí"]],
             ),
             tramo(
@@ -165,7 +165,7 @@ WEEK = {
             ),
         ],
         acuerdo="Hubo muchas guerras, revueltas, hambres y pestes entre 1618 y 1660, y la población cayó en buena parte de Europa y de China. Hubo años muy fríos en la década de 1640 y en la de 1690. Ningún historiador serio cree que el clima decida solo: pasa siempre por los precios, los impuestos y los gobiernos.",
-        abierto="Cuánto pesó el clima y cuánto la política en cada caso, y cuánta gente murió de verdad fuera de Europa. Para China circulan cifras de veinticinco millones, pero salen de censos hechos para cobrar impuestos, que dejaban afuera a muchos. También falta contar mejor lo que pasó en África y en América, que en este debate casi no aparecen.",
+        abierto="Cuánto pesó el clima y cuánto la política en cada caso, y cuánta gente murió de verdad fuera de Europa. Para China, un estudio de 2023 habla de un séptimo de la población, y circula también la cifra de veinticinco millones. Son cálculos: los censos se hacían para cobrar impuestos y dejaban afuera a muchos. También falta contar mejor lo que pasó en África y en América, que en este debate casi no aparecen.",
     ),
     "decision": decision(
         cuando="10 de abril de 1644", lugar="Pekín, la Ciudad Prohibida",
@@ -205,7 +205,7 @@ WEEK = {
         ["Soberanía", "El derecho de un Estado a mandar en su territorio sin que otro se meta.",
          "Cuando un país protesta porque otro opina sobre sus leyes, invoca su soberanía.", "La independencia de hecho: un país puede ser soberano en los papeles y depender de otro en la práctica."],
         ["Hambruna", "Una falta de comida tan grande y larga que mata a mucha gente.",
-         "Finlandia, entre 1695 y 1697: dos cosechas perdidas y un tercio de la población muerta.", "El hambre de todos los días de los pobres. También mata, pero despacio y sin que nadie le ponga nombre."],
+         "Finlandia, entre 1695 y 1697: dos cosechas perdidas y entre un cuarto y un tercio de la población muerta.", "El hambre de todos los días de los pobres. También mata, pero despacio y sin que nadie le ponga nombre."],
     ],
     "mapa": [
         mapa("La Europa de las revueltas y las guerras", [-12, 35, 35, 62],
@@ -246,7 +246,7 @@ WEEK = {
         hito(1648, "octubre de 1648", "La paz de Westfalia cierra la guerra de los Treinta Años.", clave=True),
         hito(1649, "enero de 1649", "El Parlamento inglés hace decapitar a Carlos I.", clave=True),
         hito(1658, "febrero de 1658", "El ejército sueco cruza a pie el mar helado hacia Copenhague."),
-        hito(1695, "1695-1697", "El hambre mata a cerca de un tercio de los finlandeses."),
+        hito(1695, "1695-1697", "El hambre mata a entre un cuarto y un tercio de los finlandeses."),
     ],
     "seguir": [
         obra("historia", "Geoffrey Parker", "El siglo maldito. Clima, guerras y catástrofes en el siglo XVII", 2013, "El libro que volvió mundial la discusión. Es un ladrillo lleno de historias: se puede leer por países, empezando por el capítulo que más te llame."),
@@ -260,7 +260,6 @@ WEEK = {
     ],
     "fuentes": [
         ["Peter Hagendorf, diario, fragmento de 1625 a 1631 (edición de Jan Peters, 2012), German History Intersections", "https://germanhistory-intersections.org/de/deutschsein/ghis:document-294"],
-        ["Peter Hagendorf, diario, la campaña de Francia, German History Intersections", "https://germanhistory-intersections.org/de/migration/ghis:document-62"],
         ["Marco von Müller, tesis sobre el diario de Hagendorf (Universidad Libre de Berlín, 2005): el hambre de 1635, la familia, la identificación", "http://mvonmueller.de/Magisterarbeit_MvM_01_02_2005.pdf"],
         ["Wikipedia en inglés, «Peter Hagendorf»", "https://en.wikipedia.org/wiki/Peter_Hagendorf"],
         ["Frauke Adrians, sobre la población civil en la guerra de los Treinta Años, *Aus Politik und Zeitgeschichte* (2018): Magdeburgo, Heberle y las pérdidas", "https://www.bpb.de/shop/zeitschriften/apuz/272820/das-sich-einem-stein-solt-erbarmet-haben/?p=all"],
@@ -276,7 +275,6 @@ WEEK = {
         ["Wikipedia en inglés, «Queue (hairstyle)»: la orden de 1645", "https://en.wikipedia.org/wiki/Queue_(hairstyle)"],
         ["Andreas Osiander, «Sovereignty, International Relations, and the Westphalian Myth», *International Organization* 55 (2001), resumen", "https://doi.org/10.1162/00208180151140577"],
         ["David Parrott, reseña de *Global Crisis*, *London Review of Books* 37 (2015)", "https://www.lrb.co.uk/v37/n05/david-parrott/sad-century"],
-        ["Robert E. Scully, reseña de *Global Crisis*, *America* (2014)", "https://www.americamagazine.org/books/2014/03/12/storm-warning/"],
         ["Andrew Coburn, reseña de *Global Crisis*, Universidad de Cambridge (2014): los volcanes y los límites de la prueba", "https://risk-studies-viewpoint.blog.jbs.cam.ac.uk/2014/12/27/global-crisis-what-if-many-catastrophes-happen-at-once/"],
         ["Wikipedia en inglés, «The General Crisis»: Hobsbawm, Trevor-Roper, Steensgaard", "https://en.wikipedia.org/wiki/The_General_Crisis"],
         ["Wikipedia en inglés, «Hugh Trevor-Roper»: la tesis y sus críticos", "https://en.wikipedia.org/wiki/Hugh_Trevor-Roper"],
@@ -288,9 +286,12 @@ WEEK = {
         ["Wikipedia en inglés, «March Across the Belts»: el cruce del hielo de 1658", "https://en.wikipedia.org/wiki/March_Across_the_Belts"],
         ["Wikipedia en inglés, «Execution of Charles I»", "https://en.wikipedia.org/wiki/Execution_of_Charles_I"],
         ["Wikipedia en inglés, «Cromwellian conquest of Ireland»: las estimaciones de muertos", "https://en.wikipedia.org/wiki/Cromwellian_conquest_of_Ireland"],
+        ["Carol H. Shiue y Wolfgang Keller, «Human Capital Strategies for Big Shocks: The Case of the Fall of the Ming» (2023): un séptimo de la población", "https://conference.nber.org/conf_papers/f186160/f186160.pdf"],
+        ["Wikipedia en inglés, «Great Famine of 1695–1697»: las estimaciones para Finlandia", "https://en.wikipedia.org/wiki/Great_Famine_of_1695%E2%80%931697"],
         ["Wikipedia en inglés, «Khmelnytsky Uprising»: las cifras de Stampfer y otros", "https://en.wikipedia.org/wiki/Khmelnytsky_Uprising"],
     ],
     "dudas": [
+        "Si a Wu Sangui lo movió la captura de Chen Yuanyuan no se puede saber. Lo dicen dos historias oficiales, escritas mucho después de los hechos.",
         "No pudimos abrir los artículos de Hobsbawm y de Trevor-Roper ni el libro de Parker: los contamos por reseñas y resúmenes, sin citas textuales.",
         "Los muertos del hambre japonesa de 1640-1643 (se habla de 50.000 a 100.000) salen de una página sin buena fuente. Por eso decimos «decenas de miles».",
         "Los veinticinco millones de muertos en la caída de los Ming circulan mucho, pero no encontramos una cuenta que los respalde.",

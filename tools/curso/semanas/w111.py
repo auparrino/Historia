@@ -93,7 +93,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: la historia pintada en las paredes",
-                        "r": "Desde los primeros años veinte el Estado encargó **murales**: pinturas enormes en edificios públicos, que se podían leer sin libros. Diego Rivera pintó la escalera del Palacio Nacional entre 1929 y 1935, y puso ahí la historia del país desde antes de la conquista.\nEl relato también servía para gobernar. Romana Falcón recuerda que toda la legitimidad del sistema descansaba en que lo aceptaran como heredero de esa epopeya popular. El partido oficial, que terminó llamándose Partido Revolucionario Institucional, llevaba la palabra en el nombre.",
+                        "r": "Desde los primeros años veinte el Estado encargó **murales**: pinturas enormes en edificios públicos, que se podían leer sin libros. Diego Rivera pintó la escalera del Palacio Nacional entre 1929 y 1935, y puso ahí la historia del país desde antes de la conquista.\nEl relato también servía para gobernar. Según Romana Falcón, toda la legitimidad del sistema descansaba en que lo aceptaran como heredero de esa epopeya popular. El partido oficial, que terminó llamándose Partido Revolucionario Institucional, llevaba la palabra en el nombre.",
                     },
                     {
                         "h": "Siguió igual: las que esperaron",
@@ -115,7 +115,7 @@ WEEK = {
             ["el texto completo en los anexos de David Cienfuegos y Humberto Santos, *Plan de Ayala: pensamiento y lucha campesina*", "https://iepen.congresogro.gob.mx/libros/plan-de-ayala-pensamiento-y-lucha-campesina.pdf"],
             ["la traducción inglesa de John Womack, para comparar", "https://users.pop.umn.edu/~rmccaa/la20c/ayala.htm"],
         ],
-        contexto="Zapata había peleado para Madero y esperaba que las tierras volvieran a los pueblos. El nuevo gobierno pidió que primero entregaran las armas y mandó tropas a Morelos. A las pocas semanas de que Madero asumiera, los jefes del sur firmaron este plan. En México un *plan* era la proclama con la que se empezaba una rebelión: decía contra quién, por qué y con qué programa. Este lo redactaron hombres de pueblo, y uno de ellos, Otilio Montaño, era maestro.",
+        contexto="Madero había prometido en su llamado devolver a las comunidades las tierras usurpadas. Por eso lo siguió Zapata. Cuando Madero llegó a la presidencia, la devolución no llegaba y había tropas federales en Morelos. Entonces los jefes del sur firmaron este plan. En México un *plan* era la proclama con la que se empezaba una rebelión: decía contra quién, por qué y con qué programa. Otilio Montaño, uno de sus autores, ya al sumarse a la rebelión contra Díaz daba discursos contra las haciendas.",
         quien="Jefes rebeldes de Morelos que se sienten traicionados. Conocen de cerca el pleito por la tierra y hablan en nombre de los pueblos. Son parte en la pelea: a Madero lo llaman tirano, aunque había llegado a la presidencia por el voto.",
         para_quien="Para los pueblos del sur, que tenían que seguir peleando, y para el resto de los rebeldes del país. Por eso reconocen como jefe a Pascual Orozco, un hombre del norte, y dejan a Zapata como reemplazo.",
         tramos=[
@@ -195,7 +195,7 @@ WEEK = {
         ["Ejido posrevolucionario", "Tierra que el Estado le entrega a un grupo de campesinos en conjunto. Cada familia la usa, y no era propiedad individual para vender.",
          "Los algodoneros de La Laguna recibieron ejidos en 1936, con Cárdenas.", "El ejido colonial, que era la tierra común de un pueblo; el nuevo tomó el nombre y dependía del gobierno."],
         ["Porfiriato", "El período en que mandó Porfirio Díaz, entre 1876 y 1911: orden a la fuerza, trenes y capital extranjero.",
-         "En el Porfiriato la vía férrea pasó de unos cientos de kilómetros a más de 19.000.", "El maderismo, el movimiento de Madero que lo volteó pidiendo elecciones sin trampas."],
+         "En el Porfiriato la vía férrea pasó de unos 600 kilómetros a cerca de 20.000.", "El maderismo, el movimiento de Madero que lo volteó pidiendo elecciones sin trampas."],
         ["Científicos", "El apodo de los políticos y hombres de negocios que rodeaban a Díaz y decían gobernar con criterios modernos.",
          "El Plan de Ayala los nombra junto a los hacendados y los caciques.", "Los que hacen ciencia: acá es un mote político y, en boca zapatista, un insulto."],
         ["Soldadera", "Mujer que acompañaba a la tropa para conseguir comida, cocinar, lavar y cuidar heridos.",
@@ -251,6 +251,7 @@ WEEK = {
     ],
     "lamina": "Soldados y soldaderas viajan en el techo de un tren. Adentro iban los caballos y la carga. Por las vías del Porfiriato se movieron ejércitos enteros, con las mujeres que conseguían la comida y la cocinaban en marcha.",
     "fuentes": [
+        ["Sandra Kuntz Ficker, «Algunos efectos de la comunicación ferroviaria en el Porfiriato», *Sociológica* 26 (1994)", "https://sociologicamexico.azc.uam.mx/index.php/Sociologica/article/download/701/674"],
         ["Plan de Ayala y sus reformas, en D. Cienfuegos Salgado y H. Santos Bautista, *Plan de Ayala: pensamiento y lucha campesina* (Congreso de Guerrero), anexos", "https://iepen.congresogro.gob.mx/libros/plan-de-ayala-pensamiento-y-lucha-campesina.pdf"],
         ["Plan de Ayala, traducción de John Womack (1969)", "https://users.pop.umn.edu/~rmccaa/la20c/ayala.htm"],
         ["Robert McCaa, «Missing Millions: The Human Cost of the Mexican Revolution» (Universidad de Minnesota, 2001): los muertos, Morelos y la cronología de la guerra", "https://users.pop.umn.edu/~rmccaa/missmill/mxrev.htm"],

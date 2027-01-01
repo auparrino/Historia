@@ -25,11 +25,11 @@ WEEK = {
                     {
                         "h": "El perdón se vende",
                         "r": "En 1517 el fraile Johann Tetzel recorría tierras alemanas vendiendo **indulgencias**: papeles que, según la Iglesia, acortaban el castigo que las almas pagan después de la muerte. Uno podía comprarla para sí o para su madre muerta. La plata era para la basílica de San Pedro, en Roma. Eso se decía. La mitad iba a pagar las deudas del arzobispo Alberto de Brandeburgo, que se había endeudado para conseguir el cargo.\nMartín Lutero, monje y profesor en Wittenberg, le escribió al arzobispo el 31 de octubre y le mandó **95 tesis**, es decir, 95 frases para discutir entre estudiosos. Después fue más lejos: dijo que a la persona la salva la fe, que es un regalo de Dios, y que para saber qué quiere Dios alcanza con la Biblia.",
-                        "warn": "La escena del martillo y la puerta de la iglesia es dudosa. Colgar tesis era un trámite común en la universidad. El primero que lo contó por escrito fue su amigo Melanchthon, años más tarde. Lo firme es la carta al arzobispo.",
+                        "warn": "La escena del martillo y la puerta de la iglesia es dudosa. Colgar tesis era un trámite común en la universidad. La contaron, años más tarde, su amigo Melanchthon y su secretario Georg Rörer. Lo firme es la carta al arzobispo.",
                     },
                     {
                         "h": "Folletos, canciones y un reto al emperador",
-                        "r": "Otros habían dicho cosas parecidas antes y habían terminado en la hoguera. Lutero tuvo a favor dos cosas. Una fue la **imprenta**, que viste en la semana 45: sus textos salían en alemán, en folletos baratos, y el que sabía leer se los leía a los demás. Hacia 1530 había ya más de dos mil ediciones de obras suyas.\nLa otra fue un príncipe que lo cuidaba. En 1521 el papa lo echó de la Iglesia y el emperador Carlos V lo citó en la ciudad de Worms. Lutero no se retractó y quedó fuera de la ley: cualquiera podía matarlo. Federico de Sajonia, su señor, armó un falso secuestro con jinetes enmascarados y lo escondió en un castillo. Ahí empezó a pasar el Nuevo Testamento al alemán.",
+                        "r": "Otros habían dicho cosas parecidas antes y habían terminado en la hoguera. Lutero tuvo a favor dos cosas. Una fue la **imprenta**, que viste en la semana 45: sus textos salían en alemán, en folletos baratos, y el que sabía leer se los leía a los demás. A fines de 1525 las imprentas del Imperio ya habían sacado más de 1.800 ediciones de obras suyas.\nLa otra fue un príncipe que lo cuidaba. En 1521 el papa lo echó de la Iglesia y el emperador Carlos V lo citó en la ciudad de Worms. Lutero no se retractó y quedó fuera de la ley: cualquiera podía matarlo. Federico de Sajonia, su señor, armó un falso secuestro con jinetes enmascarados y lo escondió en un castillo. Ahí empezó a pasar el Nuevo Testamento al alemán.",
                     },
                     {
                         "h": "1525: los del zapato atado",
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Dos monjas",
-                        "r": "**Katharina von Bora** vivía en un convento desde chica. La había dejado ahí su padre. En la Pascua de 1523 se escapó con otras monjas en el carro tapado de un comerciante que llevaba arenques. Ningún pariente las quiso recibir. Lutero les buscó marido o trabajo. Ella puso condiciones, y en junio de 1525 se casó con él.\n**Caritas Pirckheimer**, abadesa de Santa Clara en Núremberg, sabía latín y se escribía con los sabios de su tiempo. Cuando la ciudad se hizo luterana, el concejo quiso vaciar el convento. En 1525 un grupo entró a buscar a tres monjas de entre 19 y 23 años. Ellas se escondieron en la capilla y pidieron quedarse. Cuatro personas por cada una las arrastraron afuera, les arrancaron el hábito y las subieron a un carro.\nA Santa Clara la dejaron seguir, pero sin monjas nuevas. Se apagó con la última.",
+                        "r": "**Katharina von Bora** vivía en un convento desde chica. La había dejado ahí su padre. En la Pascua de 1523 se escapó con otras monjas en el carro tapado de un comerciante que llevaba arenques. Lutero les pidió a las familias que las recibieran y se negaron. Entonces les buscó marido o trabajo. Ella puso condiciones, y en junio de 1525 se casó con él.\n**Caritas Pirckheimer**, abadesa de Santa Clara en Núremberg, sabía latín y se escribía con los sabios de su tiempo. Cuando la ciudad se hizo luterana, el concejo quiso vaciar el convento. En 1525 un grupo entró a buscar a tres monjas de entre 19 y 23 años. Ellas se escondieron en la capilla y pidieron quedarse. Cuatro personas por cada una las arrastraron afuera, les arrancaron el hábito y las subieron a un carro.\nA Santa Clara la dejaron seguir, pero sin monjas nuevas. Se apagó con la última.",
                         "ex": [
                             ["«Casi se me han ido los ojos de tanto llorar».", "Caritas Pirckheimer, unos días después. Traducimos de la versión inglesa de Lina Eckenstein (1896)"],
                         ],
@@ -52,7 +52,7 @@ WEEK = {
                     {
                         "h": "San Bartolomé, 1572",
                         "r": "En Francia, católicos y hugonotes se mataban desde 1562. En agosto de 1572 se casaron en París la hermana del rey, católica, y Enrique de Navarra, protestante. La boda tenía que unir a los dos bandos. La ciudad estaba llena de nobles hugonotes.\nEl 22 alguien le disparó a su jefe, el almirante Coligny, y lo hirió. En la noche del 23 al 24 el rey Carlos IX y su consejo, por miedo a la venganza, mandaron matar a los jefes. Los hombres del duque de Guisa asesinaron a Coligny y tiraron el cuerpo por la ventana. Después la matanza se les fue de las manos: durante días, vecinos católicos mataron a vecinos protestantes, con sus mujeres y sus hijos. Otras doce ciudades hicieron lo mismo hasta octubre.",
-                        "warn": "No hay una lista de muertos. Los cálculos de los especialistas van de unos 5.000 a 10.000 en toda Francia, y otros suben a 20.000 o 30.000. En la época, cada bando achicó o agrandó el número según le convenía.",
+                        "warn": "No hay una lista de muertos. Los cálculos más usados van de unos 5.000 a 10.000 en toda Francia; otros suben a 20.000 o 30.000. En la época, cada bando achicó o agrandó el número según le convenía.",
                     },
                     {
                         "h": "Las brujas: cuántas, dónde, quiénes",
@@ -88,7 +88,7 @@ WEEK = {
                     },
                     {
                         "h": "Cómo se fabrica una bruja",
-                        "r": "La gente creía en maleficios desde siempre. Lo nuevo era la idea de una **secta**: gente que pactaba con el Demonio y se juntaba de noche a planear el mal. Si era una secta, había cómplices. Si había cómplices, había que sacarles los nombres. La tortura los daba.\nEn Bamberg, en 1628, le tocó a Johannes Junius, un burgomaestre, el cargo más alto de la ciudad. Aguantó varios días de tormento. Después inventó una confesión, y lo obligaron a nombrar a otros. Con las manos tan lastimadas que tardó días en terminarla, le escribió una carta a escondidas a su hija Veronica. Lo quemaron en agosto. En esa ciudad las muertes documentadas son cientos, y algunos cálculos llegan a mil.",
+                        "r": "La gente creía en maleficios desde siempre. Lo nuevo era la idea de una **secta**: gente que pactaba con el Demonio y se juntaba de noche a planear el mal. Si era una secta, había cómplices. Si había cómplices, había que sacarles los nombres. La tortura los daba.\nEn Bamberg, en 1628, le tocó a Johannes Junius, uno de los burgomaestres, es decir, de los que gobernaban la ciudad. Aguantó varios días de tormento. Después inventó una confesión, y lo obligaron a nombrar a otros. Con las manos tan lastimadas que tardó días en terminarla, le escribió una carta a escondidas a su hija Veronica. Lo quemaron en agosto. En esa ciudad las muertes documentadas son cientos, y algunos cálculos llegan a mil.",
                         "ex": [
                             ["«Inocente entré en la cárcel, inocente me torturaron, inocente tengo que morir. Porque el que entra en la casa de las brujas tiene que volverse brujo, o lo torturan hasta que se inventa algo de la cabeza».", "Johannes Junius a su hija, 24 de julio de 1628. Traducimos de la versión inglesa de George L. Burr (1897)"],
                         ],
@@ -162,14 +162,14 @@ WEEK = {
                 "Hugh Trevor-Roper", "«The European Witch-craze», en *Religion, the Reformation and Social Change* (1967)",
                 "La locura vino de arriba. Curas y juristas convirtieron creencias sueltas de aldea en un sistema, la secta del Demonio, y lo usaron para perseguir. Las peleas entre católicos y protestantes endurecieron ese sistema y lo llevaron de un lado a otro.",
                 "Mira Europa entera y nota una cosa incómoda: la gran caza ocurre en los años del Renacimiento y la Reforma. La compara con el antisemitismo, un odio viejo que en ciertos momentos se vuelve doctrina y máquina. Sin libros, universidades y tribunales, la sospecha del vecino no pasaba a mayores.",
-                "A la mayoría no la acusó un teólogo, sino alguien de su misma cuadra y de su misma religión. Y si la doctrina era la misma en toda Europa, falta explicar por qué en España y en Italia casi no hubo hogueras.",
+                "A la mayoría no la acusó un teólogo, sino alguien de su misma cuadra y de su misma religión. Y si la doctrina era la misma en toda Europa, falta explicar por qué en España y en Italia hubo muchos menos juicios.",
                 postura="Una doctrina de los que mandaban",
             ),
             voz(
                 "Silvia Federici", "*Calibán y la bruja* (2004)",
                 "La caza fue, escribe, «una guerra contra las mujeres». El capitalismo que nacía necesitaba brazos y obediencia. Había que quitarles a las mujeres el control de su cuerpo y el saber y los lazos que tenían en la aldea, y encerrarlas en la casa y en la crianza.",
                 "Pone las hogueras al lado de otras cosas de la misma época: se cercan las tierras comunes, baja el salario, el aborto y el infanticidio se castigan con la muerte, se echa a las mujeres de los oficios. Junta la aldea europea con la conquista de América. Y pone en el centro el dato que otros dejaban al pasar: las víctimas eran mujeres.",
-                "El mapa no la ayuda: los países más comerciales, Holanda e Inglaterra, mataron a mucha menos gente que los pequeños principados alemanes. Usa además un cálculo de 100.000 mujeres muertas, más alto que el consenso, y muchas acusaciones las hicieron mujeres.",
+                "El mapa no la ayuda: los países más comerciales, Holanda e Inglaterra, mataron a mucha menos gente que los pequeños principados alemanes. Usa además el cálculo de la historiadora Anne Barstow, al menos 100.000 mujeres muertas, más alto que el consenso. Y muchas acusaciones las hicieron mujeres.",
                 postura="Disciplinar a las mujeres",
             ),
             voz(
@@ -203,8 +203,8 @@ WEEK = {
                    "Una confesión no prueba lo imposible. Hace falta un hecho, un daño, un testigo que no sea acusado. Y los sermones y los edictos contagian: donde se empieza a hablar de brujas, aparecen brujas.",
                    "Es admitir, en voz baja, que el Santo Oficio mató por error. Y si en algún pueblo hay de verdad un envenenador, callarse puede costar vidas."),
             opcion("Mirar primero si están en su juicio, y corregirlos sin hoguera.", "el humanista Pedro de Valencia, en su informe de 1611",
-                   "Lo que cuentan, escribe, «parece más de locos que de ereges». Quizás hubo reuniones, pero de gente viciosa, sin vuelos ni milagros. Hay que buscar «cuerpo manifiesto de delito», como en cualquier crimen.",
-                   "Deja en pie la idea de que algo hacían. Y para curarlos propone «açotes y palos»: la acusada se salva del fuego y no del castigo."),
+                   "Lo que cuentan, escribe, «parece más de locos que de herejes». Quizás hubo reuniones, pero de gente viciosa, sin vuelos ni milagros. Hay que buscar «cuerpo manifiesto de delito», como en cualquier crimen.",
+                   "Deja en pie la idea de que algo hacían. Y para curarlos propone «azotes y palos»: la acusada se salva del fuego y no del castigo."),
         ],
         que_paso="La Suprema le dio la razón a Salazar casi en todo. El 29 de agosto de 1614 mandó instrucciones nuevas: no creer sin pruebas de afuera, anotar cuando alguien se desdecía y no agitar a la gente. Ordenó además que no se colgaran en las iglesias las túnicas infamantes de los condenados de Logroño. A los seis quemados no los podía devolver nadie.\nLa Inquisición prácticamente dejó de ejecutar por brujería. No pasó lo mismo con los jueces civiles: en Cataluña, entre 1618 y 1622, ahorcaron a decenas de mujeres, catorce de ellas por el proceso de Viladrau. En uno de sus informes, Salazar había escrito que «no hubo brujas ni embrujados en el lugar hasta que se comenzó a tratar y escribir de ellos».",
     ),
@@ -282,13 +282,12 @@ WEEK = {
     ],
     "fuentes": [
         ["Alfred Götze, «Die zwölf Artikel der Bauern 1525», *Historische Vierteljahrschrift* V (1902): el texto alemán", "https://archive.org/details/bub_gb_xCkcAAAAMAAJ"],
-        ["Ernest Belfort Bax, *The Peasants War in Germany* (1899): los Doce artículos en inglés", "https://archive.org/details/peasantswaringer00baxeuoft"],
         ["David von Mayenburg, «Zwölf Artikel», *Historisches Lexikon Bayerns*: autoría, ediciones, respuesta de Lutero, el tratado de la Ortenau", "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel"],
         ["«Deutscher Bauernkrieg», Wikipedia en alemán: el cálculo de muertos", "https://de.wikipedia.org/wiki/Deutscher_Bauernkrieg"],
         ["«Bundschuh-Bewegung», Wikipedia en alemán", "https://de.wikipedia.org/wiki/Bundschuh-Bewegung"],
         ["«Ninety-five Theses», Wikipedia en inglés: la carta a Alberto y la duda sobre la puerta", "https://en.wikipedia.org/wiki/Ninety-five_Theses"],
         ["«Johann Tetzel», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Johann_Tetzel"],
-        ["«Propaganda during the Reformation», Wikipedia en inglés: las ediciones de Lutero (según Mark Edwards)", "https://en.wikipedia.org/wiki/Propaganda_during_the_Reformation"],
+        ["Reseña (1997) de Mark U. Edwards, *Printing, Propaganda, and Martin Luther* (1994): las ediciones hasta 1525", "https://core.ac.uk/download/85220387.pdf"],
         ["«Martin Luther», Wikipedia en inglés: Worms, el falso secuestro, el libro contra los judíos", "https://en.wikipedia.org/wiki/Martin_Luther"],
         ["Lina Eckenstein, *Woman under Monasticism* (1896), pp. 472-474: el convento de Caritas Pirckheimer", "https://archive.org/details/womanundermonast00eckeuoft"],
         ["«Katharina von Bora», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Katharina_von_Bora"],
@@ -304,14 +303,17 @@ WEEK = {
         ["«Bamberg witch trials», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Bamberg_witch_trials"],
         ["Hugh Trevor-Roper, *The Crisis of the Seventeenth Century* (Liberty Fund), prólogo: su propio resumen del ensayo", "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/719/0098_LFeBk.pdf"],
         ["Silvia Federici, *Calibán y la bruja* (Traficantes de Sueños), capítulo «La gran caza de brujas en Europa»", "https://traficantes.net/sites/default/files/pdfs/Caliban%20y%20la%20bruja-TdS.pdf"],
+        ["James Sharpe, reseña de *Witch Craze*, de Lyndal Roper, en *Times Higher Education*: la fertilidad y las mujeres mayores", "https://www.timeshighereducation.com/node/83065"],
+        ["Pedro de Valencia, *Discurso acerca de los cuentos de las brujas*, *Obras completas* VII, edición de Manuel Antonio Marcos Casquero e Hipólito B. Riesco Álvarez: el texto de Valencia y la frase de Salazar", "https://ihtc.orex.es/52.pdf"],
+        ["Gustav Henningsen, «Los documentos de Alonso de Salazar Frías», *Príncipe de Viana* 278 (2020): la visita, los ochenta que se desdijeron y la prueba de los ungüentos", "https://dialnet.unirioja.es/descarga/articulo/8036276.pdf"],
+        ["«Massacres during the Wars of Religion», Sciences Po: San Bartolomé, con la cuenta de Philip Benedict para las provincias", "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/massacres-during-wars-religion.html"],
+        ["Naciones Unidas, sobre los linchamientos en Malaui (2016), algunos por acusaciones de brujería", "https://news.un.org/en/story/2016/04/526022-surge-mob-killings-malawi-draws-serious-concern-un-human-rights-office"],
         ["Reseñas de *Hexenwahn*, de Lyndal Roper, en Perlentaucher", "https://www.perlentaucher.de/buch/lyndal-roper/hexenwahn.html"],
-        ["Ficha de *The Witch-Hunt in Early Modern Europe*, de Brian Levack (Routledge)", "https://www.routledge.com/The-Witch-Hunt-in-Early-Modern-Europe/Levack/p/book/9781138808102"],
         ["«Brujas de Zugarramurdi», Wikipedia en español: citas de Salazar y de Pedro de Valencia, tomadas de Caro Baroja, Lisón Tolosana, Kamen y Pérez", "https://es.wikipedia.org/wiki/Brujas_de_Zugarramurdi"],
-        ["«Alonso de Salazar Frías», Wikipedia en inglés, a partir de Henningsen", "https://en.wikipedia.org/wiki/Alonso_de_Salazar_Fr%C3%ADas"],
         ["«Caza de brujas en Cataluña», Wikipedia en español", "https://es.wikipedia.org/wiki/Caza_de_brujas_en_Catalu%C3%B1a"],
     ],
     "dudas": [
-        "Las frases de Salazar y de Pedro de Valencia las vimos citadas por otros, no en la edición de sus papeles.",
+        "La frase de Salazar la vimos citada en dos estudios, no en la edición de sus papeles.",
         "De los libros de Levack y de Roper no pudimos abrir el texto: los contamos por un artículo que cita a Levack, por fichas y por reseñas.",
         "Del ensayo de Trevor-Roper leímos el resumen que él mismo hace en un prólogo, no el texto entero.",
         "No hay una cuenta segura de los muertos de la guerra de los campesinos: el cálculo de 70.000 a 75.000 y el de 100.000 se repiten sin una lista que los respalde.",

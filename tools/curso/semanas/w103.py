@@ -13,7 +13,7 @@ WEEK = {
         "La hambruna que siguió mató a **decenas de millones**. Los cálculos más usados van de 15 a 45 millones, y 30 es el que más se repite.",
         "En 1959 el mariscal **Peng Dehuai** le escribió a Mao que las cifras estaban infladas. Mao lo echó, y los planes siguieron cuando la gente ya se moría.",
         "En la **Revolución Cultural** (1966-1976), Mao lanzó a los estudiantes contra maestros y dirigentes. La mayoría de las matanzas las organizaron después autoridades locales, milicias y el ejército.",
-        "Con todo, entre 1949 y 1980 la **esperanza de vida** pasó de unos 35 o 40 años a 65. Pesaron sobre todo la escuela y las campañas de salud.",
+        "Con todo, entre 1949 y 1980 la **esperanza de vida** pasó de unos 35 o 40 años a 65. Según un estudio, pesaron sobre todo la escuela y las campañas de salud.",
     ],
     "lesson": {
         "intro": "El padre de Yang Jisheng recibió un pedacito de tierra hacia 1950. Estaba tan contento que llevó al hijo con él cuando fue a pagar el impuesto. En abril de 1959, un amigo fue a buscar a Yang a la escuela: su padre se moría de hambre. El chico llegó con arroz, pero el hombre ya no podía tragar y murió a los tres días.\nYang creyó durante años que había sido una desgracia de su familia. Después fue periodista de la agencia oficial, entró en los archivos y descubrió que a millones les había pasado lo mismo. Esta semana seguimos ese camino: la tierra que se da y se quita, las cosechas que existían solo en los informes, un mariscal que escribe una carta, una escuela donde las alumnas matan a la vicedirectora. Y una pregunta incómoda: cómo puede ser que, en esos mismos años, los chinos hayan empezado a vivir mucho más.",
@@ -49,12 +49,12 @@ WEEK = {
                     },
                     {
                         "h": "Del tanque al arado",
-                        "r": "En 1967 las facciones peleaban entre sí con fusiles y, en ciudades como Chongqing, con tanques. En el campo hubo pogromos. En el distrito de Dao, en Hunan, y en zonas vecinas, milicianos y jefes locales mataron a unas 7.700 personas y empujaron al suicidio a otras 1.400. Casi todas eran familias con una mala etiqueta, bebés incluidos.\nPara frenar el caos, Mao usó al ejército y mandó a los estudiantes lejos. El 22 de diciembre de 1968 el diario del Partido publicó su orden: los jóvenes de la ciudad debían aprender de los campesinos pobres. Se fueron unos doce millones hasta 1975. Muchos campesinos los veían como bocas de más, y muchos chicos perdieron para siempre la escuela.\nEl final llegó cuando murió Mao, en septiembre de 1976. Al mes, sus rivales detuvieron a su viuda, Jiang Qing, y a su grupo.",
+                        "r": "En 1967 las facciones peleaban entre sí con fusiles y, en ciudades como Chongqing, con tanques. En el campo hubo pogromos. En el distrito de Dao, en Hunan, y en zonas vecinas, milicianos y jefes locales mataron a unas 7.700 personas y empujaron al suicidio a otras 1.400. La gran mayoría venía de familias con una mala etiqueta. Hubo bebés entre los muertos.\nPara frenar el caos, Mao usó al ejército y mandó a los estudiantes lejos. El 22 de diciembre de 1968 el diario del Partido publicó su orden: los jóvenes de la ciudad debían aprender de los campesinos pobres. Se fueron unos doce millones hasta 1975. Muchos campesinos los veían como bocas de más, y muchos chicos perdieron para siempre la escuela.\nEl final llegó cuando murió Mao, en septiembre de 1976. Al mes, sus rivales detuvieron a su viuda, Jiang Qing, y a su grupo.",
                     },
                     {
                         "h": "Tíbet: la versión de cada uno",
                         "r": "En octubre de 1950 el ejército chino entró en el este del Tíbet. En 1951 delegados tibetanos firmaron en Pekín un acuerdo que lo reconocía como parte de China y prometía respetar su gobierno y su religión. Ocho años después, el 10 de marzo de 1959, miles de personas rodearon en Lhasa el palacio del **Dalái Lama**, el jefe religioso y político, porque corría el rumor de que se lo iban a llevar. El ejército aplastó la rebelión en pocos días y el Dalái Lama huyó a la India.\nPekín lo cuenta como la revuelta de una élite que no quería perder a sus siervos. El gobierno tibetano en el exilio, como un levantamiento de todo un pueblo contra una ocupación. Había desigualdad y servidumbre, y hubo también una rebelión popular. En los años siguientes, antes y durante la Revolución Cultural, casi todos los monasterios fueron destruidos.",
-                        "warn": "El exilio habla de 85.000 a 87.000 tibetanos muertos en 1959. Un investigador que estudió el documento chino de donde sale la cifra señala que dice enemigos «eliminados», y que eso puede incluir presos y heridos. Un instituto de Oslo calcula unos 10.000 muertos en combate.",
+                        "warn": "El exilio habla de 85.000 a 87.000 tibetanos muertos en 1959. Un investigador que estudió el documento chino de donde sale la cifra señala que dice enemigos «eliminados», y que eso puede incluir presos y heridos. Un instituto de Oslo calcula unos 10.000 tibetanos muertos en combate, pero su rango es enorme: de 2.000 a 65.000.",
                     },
                 ],
             },
@@ -84,7 +84,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: vivir veinticinco años más",
-                        "r": "En 1949 un recién nacido chino podía esperar vivir entre 35 y 40 años. En 1980, 65 y medio. Pocas veces se vio una suba tan rápida, aun con la hambruna en el medio.\nA partir de 1965 Mao se quejó de que los médicos atendían solo a las ciudades. De ahí salieron los **médicos descalzos**: campesinos y campesinas con unos meses de curso que vacunaban, cuidaban el agua y curaban lo simple. La Organización Mundial de la Salud los puso de ejemplo.\nPero no explican solos el cambio. Un equipo que comparó provincia por provincia encontró que la mayor caída de la mortalidad fue anterior, y que entre la mitad y el 70 % de la baja en los chicos se debe a dos cosas: más escuela y campañas de vacunas, letrinas y limpieza.",
+                        "r": "En 1949 un recién nacido chino podía esperar vivir entre 35 y 40 años. En 1980, 65 y medio. Pocas veces se vio una suba tan rápida, aun con la hambruna en el medio.\nA partir de 1965 Mao se quejó de que los médicos atendían solo a las ciudades. De ahí salieron los **médicos descalzos**: campesinos y campesinas con unos meses de curso que vacunaban, cuidaban el agua y curaban lo simple. La Organización Mundial de la Salud los puso de ejemplo.\nPero no explican solos el cambio. Un equipo que comparó provincia por provincia señala que la mayor caída de la mortalidad fue anterior. Según sus cuentas, que presenta como un primer intento, entre la mitad y el 70 % de la baja en los chicos va junto con dos cosas: más escuela y campañas de salud pública.",
                     },
                     {
                         "h": "Cambió: la familia y las mujeres",
@@ -92,7 +92,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió: el Partido y su versión",
-                        "r": "En 1981 el Partido Comunista dio su veredicto. Llamó a la Revolución Cultural el retroceso más grave desde 1949 y puso a Mao como principal responsable. También dijo que sus méritos pesaban más que sus errores. Del hambre habló con cuidado: nombró errores, calamidades naturales y a los soviéticos, que cortaron contratos.\nMao sigue en los billetes y en el retrato de Tiananmén. El libro de Yang Jisheng sobre la hambruna está prohibido en la China continental y circula en copias. En enero de 2014 Song Binbin, que había sido líder de los guardias rojos en el colegio de Bian Zhongyun, se inclinó ante su busto y pidió perdón, sin decir quién la mató. El viudo, de más de noventa años, no aceptó las disculpas. Al día siguiente los sitios de internet recibieron la orden de bajarle el tono a la noticia.",
+                        "r": "En 1981 el Partido Comunista dio su veredicto. Llamó a la Revolución Cultural el retroceso más grave desde 1949 y puso a Mao como principal responsable. También dijo que sus méritos pesaban más que sus errores. Del hambre habló con cuidado: nombró errores, calamidades naturales y a los soviéticos, que cortaron contratos.\nMao sigue en los billetes y en el retrato de Tiananmén. El libro de Yang Jisheng sobre la hambruna está prohibido en la China continental y circula en copias. En enero de 2014 Song Binbin, que había sido líder de los guardias rojos en el colegio de Bian Zhongyun, se inclinó ante su busto y pidió perdón, sin decir quién la mató. Siempre negó haberle pegado, y eso se discute todavía. El viudo no aceptó las disculpas mientras no se contara la verdad. Al día siguiente los sitios de internet recibieron la orden de bajarle el tono a la noticia.",
                         "more": ["En la semana 124 vas a ver qué hicieron los que vinieron después: las comunas se disolvieron y China se volvió la fábrica del mundo. En la 136, cómo se cuentan los muertos cuando los registros no alcanzan."],
                     },
                 ],
@@ -121,7 +121,7 @@ WEEK = {
                 [["hornos chicos", "los de barro, hechos en los patios para fundir hierro"]],
             ),
             tramo(
-                "La frase que más dolió está en el segundo punto. Habla de un «fanatismo pequeñoburgués» que los hizo caer en errores «de izquierda»: querían «entrar en la sociedad comunista de un solo paso». Peng se incluye: también a él lo marearon los éxitos.\nPoner la política al mando, sigue, no reemplaza a las leyes de la economía. Y termina en paz: no hay que buscar culpables, porque dañaría la unidad; con esfuerzo se va a alcanzar a Gran Bretaña en cuatro años.",
+                "La frase que más dolió está en el segundo punto. Habla de un «fanatismo pequeñoburgués» que los hizo caer en errores «de izquierda»: querían «entrar en la sociedad comunista de un solo paso». Peng se incluye: también a él lo marearon los éxitos.\nPoner la política al mando, sigue, no reemplaza a las leyes de la economía. Y termina en paz: no hay que buscar culpables, porque dañaría la unidad; si el Partido sigue unido, en cuatro años se puede alcanzar, en lo básico, a Gran Bretaña.",
                 [["pequeñoburgués", "en el idioma del Partido, un insulto: la ansiedad del que tiene poco y quiere todo ya"], ["de izquierda", "para ellos, ir demasiado rápido hacia el comunismo"], ["la política al mando", "un lema de Mao: el entusiasmo revolucionario va primero"]],
             ),
         ],
@@ -136,11 +136,11 @@ WEEK = {
                 "Yang Jisheng", "*Tombstone* («Lápida», edición china de 2008; en inglés, 2012)",
                 "Murieron de hambre unos 36 millones de personas, y otros 40 millones no llegaron a nacer. Mao tuvo la mayor responsabilidad, pero la causa de fondo es un sistema en el que nadie podía decirle que no al de arriba y cada jefe era un emperador para el de abajo.",
                 "Trabajó en la agencia oficial de noticias y usó ese acceso para leer archivos de muchas provincias durante más de diez años. Muestra cómo Lushan convirtió una retirada que ya había empezado en una segunda ola. Sigue el grano: había reservas guardadas en depósitos del Estado mientras la gente se moría cerca.",
-                "Cormac Ó Gráda cree que su total es demasiado alto, quizás en unos diez millones. Y, si la culpa es del sistema, falta explicar por qué unas provincias perdieron muchísima más gente que otras con las mismas reglas.",
+                "Cormac Ó Gráda cree que su total es demasiado alto, quizás en unos diez millones, y que cuenta poco lo pobre que era China antes. Y, si la culpa es del sistema, falta explicar por qué unas provincias perdieron muchísima más gente que otras con las mismas reglas.",
                 postura="Lo hizo el sistema, con Mao arriba",
             ),
             voz(
-                "Frank Dikötter", "*Mao's Great Famine* (2010)",
+                "Frank Dikötter", "*La gran hambruna en la China de Mao* (edición original en inglés, 2010)",
                 "Hubo al menos 45 millones de muertos, y no fue solo hambre: a dos millones y medio los mataron a golpes o con torturas. La violencia era parte del plan. En la mayoría de los casos el Partido sabía que estaba matando de hambre a su gente.",
                 "Leyó informes policiales y de provincia que otros no habían visto, llenos de casos con nombre. Señala que se exportó grano en plena hambruna para pagar máquinas. Y destaca una frase de Mao de marzo de 1959: si no alcanza la comida, mejor que muera la mitad para que la otra mitad coma.",
                 "Varios colegas dicen que eligió siempre el número más grande. Anthony Garnaut leyó el mismo documento y sostiene que en esa frase Mao hablaba de recortar proyectos industriales, no personas. Dikötter contesta que sería una metáfora muy rara en medio del hambre.",
@@ -170,9 +170,9 @@ WEEK = {
         sabian="Que las cifras de 1958 eran falsas y que en varias provincias faltaba comida. Que Mao mismo había pedido en los meses anteriores bajar las metas. Que dos años antes los que aceptaron la invitación a criticar terminaron castigados.",
         no_sabian="Que lo peor del hambre todavía no había llegado. Que Mao iba a tomar una carta privada como un ataque. Que casi nadie, ni los que estaban de acuerdo, los iba a defender.",
         opciones=[
-            opcion("Escribirle a Mao en privado, con elogios y todas las críticas.", "Peng Dehuai",
+            opcion("Escribirle a Mao en privado, con elogios y todas las críticas.", "Peng Dehuai, ministro de Defensa",
                    "Mao escucha mejor a solas, y pidió opiniones. Si nadie le dice que los números mienten, el año que viene se va a repetir todo. Un ministro está para eso.",
-                   "Una carta queda. Se puede copiar, leer en voz alta y usar como prueba. Y la dice el ministro de Defensa, que recién vuelve de ver a los soviéticos."),
+                   "Una carta queda. Se puede copiar, leer en voz alta y usar como prueba. Y la firma el ministro de Defensa, que acaba de volver de una gira por los países aliados de Moscú."),
             opcion("Decirlo en voz alta, en la reunión, con argumentos y datos.", "Zhang Wentian, que habló hacia el 20 de julio",
                    "Si el problema es que nadie habla, hay que hablar delante de todos. Así no parece una intriga, y otros que piensan lo mismo se van a animar.",
                    "Contradecir a Mao en público lo obliga a defenderse. Los demás van a mirar hacia dónde sopla el viento antes de abrir la boca."),
@@ -240,7 +240,7 @@ WEEK = {
         obra("película", "Zhang Yimou", "¡Vivir!", 1994, "La novela llevada al cine, con Gong Li y Ge You. Hay un horno en el patio y un comedor comunal. En China no la dejaron estrenar."),
         obra("novela", "Dai Sijie", "Balzac y la joven costurera china", 2000, "Dos chicos mandados a una montaña a reeducarse encuentran una valija de novelas prohibidas. Una historia liviana sobre lo que hace un libro."),
         obra("historia", "Yang Jisheng", "Tombstone: The Great Chinese Famine, 1958-1962", 2012, "La lápida que un hijo le levantó a su padre y a millones más, con los archivos en la mano. Es la edición en inglés; no encontramos una en castellano."),
-        obra("historia", "Frank Dikötter", "Mao's Great Famine", 2010, "El más leído y el más discutido. Ahora sabés qué mirar en sus números. Lo leímos citado en reseñas y en inglés."),
+        obra("historia", "Frank Dikötter", "La gran hambruna en la China de Mao", 2010, "El más leído y el más discutido. Ahora sabés qué mirar en sus números. En castellano lo publicó Acantilado."),
         obra("documental", "Hu Jie", "Though I Am Gone", 2007, "Wang Jingyao cuenta la muerte de su mujer, Bian Zhongyun, y muestra lo que guardó durante cuarenta años. Tiene subtítulos en inglés."),
     ],
     "lamina": "Un gorrión en papel recortado, un arte popular chino, sobre espigas de trigo. En 1958 lo declararon plaga porque comía grano. Cuando faltaron los gorriones sobraron los insectos, y en 1960 lo perdonaron.",
@@ -258,6 +258,8 @@ WEEK = {
         ["Chineseposters.net, «New Marriage Law»", "https://chineseposters.net/themes/marriage-law"],
         ["Chineseposters.net, «Barefoot doctors»", "https://chineseposters.net/themes/barefoot-doctors"],
         ["Chineseposters.net, «Up to the mountains, down to the countryside»", "https://chineseposters.net/themes/up-to-the-mountains"],
+        ["Reseña de *La gran hambruna en la China de Mao* (Acantilado, 2017), de Frank Dikötter, en *Historia y Política*: la edición en castellano", "https://revistas.ucm.es/index.php/HPOL/article/download/73789/4564456555542/4564456604156"],
+        ["Reseña de *Civil War in Guangxi*, de Andrew Walder, en *Pacific Affairs*: quién organizó las matanzas del campo", "https://pacificaffairs.ubc.ca/?p=20763"],
         ["«Great Chinese Famine», Wikipedia: los cálculos de muertos, uno por uno, y las cosechas", "https://en.wikipedia.org/wiki/Great_Chinese_Famine"],
         ["«Mao's Great Famine», Wikipedia: las críticas de Ó Gráda, Garnaut y Wemheuer y la respuesta de Dikötter", "https://en.wikipedia.org/wiki/Mao%27s_Great_Famine"],
         ["«Great Leap Forward», Wikipedia: las comunas", "https://en.wikipedia.org/wiki/Great_Leap_Forward"],
@@ -277,7 +279,7 @@ WEEK = {
     "dudas": [
         "No pudimos abrir los libros de Yang y de Dikötter ni los dos artículos de Ó Gráda: los contamos por reseñas y por citas de otros.",
         "Las cifras de la reforma agraria, de la matanza de Dao y del Tíbet en 1959 descansan en Wikipedia, que cita estudios que no vimos.",
-        "Según otra versión, el hombre que Yang Jisheng llamaba padre era su tío, que lo había criado.",
+        "Según varias fuentes, el hombre que Yang Jisheng llama padre era un tío que lo había criado.",
         "No coinciden las fuentes sobre las cartas retenidas en Xinyang: unas dicen 1.200 y otras más de 12.000.",
         "Tampoco coinciden sobre los jóvenes enviados al campo: unos 12 millones entre 1968 y 1975, o 17 millones si se cuenta hasta 1979.",
     ],

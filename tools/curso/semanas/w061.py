@@ -9,7 +9,7 @@ WEEK = {
     "focus": "En 1645, a un campesino chino lo podían matar por no afeitarse la frente. En 1698, un zar agarró una navaja y les cortó la barba a sus propios nobles. ¿Por qué a dos imperios tan grandes les importaba tanto el pelo? Esta semana miramos cómo se manda sobre millones, y hasta dónde llega de verdad el que manda.",
     "keys": [
         "**Luis XIV** instaló la corte en **Versalles** en 1682. Mandaba mucho, pero gobernaba con los nobles y los funcionarios, no sin ellos.",
-        "**Pedro el Grande** fundó **San Petersburgo** en 1703 con trabajadores forzados. Cuántos murieron se discute: se habló de 30.000 a 100.000, y los archivos sugieren menos.",
+        "**Pedro el Grande** fundó **San Petersburgo** en 1703 con trabajadores forzados. Cuántos murieron se discute: se habló de 30.000 a 100.000, y los papeles que quedan sugieren menos, sin cerrar la cuenta.",
         "En Rusia, la modernización y la **servidumbre** crecieron juntas. En 1773 estalló la rebelión de **Pugachov**, que prometió libertad y tierra.",
         "Entre 1755 y 1758, los Qing destruyeron a los **zúngaros**, un pueblo mongol de Asia Central. Muchos historiadores lo llaman **genocidio**.",
         "China pasó de unos **150 a más de 300 millones** de habitantes en un siglo, mientras su Estado se quedaba casi del mismo tamaño.",
@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Una ciudad en el barro",
-                        "r": "En 1703, en plena guerra con Suecia, Pedro hizo levantar una fortaleza en la boca del río Neva. Era un pantano que se inundaba y que todavía, en los papeles, era sueco. Ahí quiso su puerto al Báltico, y desde 1712 su capital: **San Petersburgo**.\nCada provincia tenía que mandar hombres por turnos, con sus herramientas. Caminaban semanas. Clavaban troncos en el barro, acarreaban tierra y dormían donde podían. Algunos viajeros extranjeros hablaron de 30.000 y hasta de 100.000 muertos, y de ahí viene la fama de ciudad construida sobre huesos.\nNo hay una cuenta completa. La historiadora Yelena Andréyeva calcula que moría entre el 6 y el 8 % por año, algo común en esa época. En la obra de un camino, en 1716, figuran 27 muertos entre 3.262 hombres. Pero ese mismo verano un ministro escribió que en dos palacios cercanos habían muerto más de mil.",
+                        "r": "En 1703, en plena guerra con Suecia, Pedro hizo levantar una fortaleza en la boca del río Neva. Era un pantano que se inundaba y que todavía, en los papeles, era sueco. Ahí quiso su puerto al Báltico, y desde 1712 su capital: **San Petersburgo**.\nCada provincia tenía que mandar hombres por turnos, con sus herramientas. Caminaban semanas. Clavaban troncos en el barro, acarreaban tierra y dormían donde podían. Algunos viajeros extranjeros hablaron de 30.000 y hasta de 100.000 muertos, y de ahí viene la fama de ciudad construida sobre huesos.\nNo hay una cuenta completa. La historiadora Yelena Andréyeva calcula que moría entre el 6 y el 8 % por año, algo común en esa época. En la obra de un camino, en 1716, figuran 27 muertos entre 3.262 hombres. Otros papeles de la época cuentan algo peor: en 1704, de 1.525 campesinos mandados desde un solo distrito a una obra cercana, murieron 202. Y en 1716 el gobernador Ménshikov escribió que en dos palacios de las afueras habían muerto más de mil en un verano.",
                         "tip": "En los años cincuenta un arqueólogo buscó fosas comunes y encontró pozos llenos de huesos de vaca: la comida de los obreros. Eso debilita la leyenda, aunque no prueba que hayan muerto pocos.",
                     },
                     {
@@ -42,9 +42,9 @@ WEEK = {
                     },
                     {
                         "h": "El zar que volvió de la muerte",
-                        "r": "En septiembre de 1773, un cosaco llamado **Yemelián Pugachov** anunció que era el zar Pedro III. El verdadero había muerto en 1762, después de que su esposa, Catalina, le sacara el trono. Muchos querían creerle.\nLo siguieron cosacos que perdían sus derechos, obreros forzados de las fábricas de los Urales, siervos, creyentes perseguidos y los **bashkires**, un pueblo musulmán al que le estaban sacando las tierras. Tomaron fuertes y quemaron Kazán. En el verano de 1774 mataron al menos a 3.000 nobles y funcionarios.\nEl ejército los aplastó. Los propios compañeros de Pugachov lo entregaron, y en enero de 1775 lo ejecutaron en Moscú. Catalina hizo cambiar hasta el nombre del río donde todo había empezado: el Yaik pasó a llamarse Ural.",
+                        "r": "En septiembre de 1773, un cosaco llamado **Yemelián Pugachov** anunció que era el zar Pedro III. El verdadero había muerto en 1762, después de que su esposa, Catalina, le sacara el trono. Muchos querían creerle.\nLo siguieron cosacos que perdían sus derechos, obreros forzados de las fábricas de los Urales, siervos, creyentes perseguidos y los **bashkires**, un pueblo musulmán al que le estaban sacando las tierras. Tomaron fuertes y quemaron Kazán. Se calcula que en toda la rebelión murieron unos 3.000 terratenientes.\nEl ejército los aplastó. Los propios compañeros de Pugachov lo entregaron, y en enero de 1775 lo ejecutaron en Moscú. Catalina hizo cambiar hasta el nombre del río donde todo había empezado: el Yaik pasó a llamarse Ural.",
                         "ex": [
-                            ["«Concedemos […] a todos los que antes eran campesinos y estaban sometidos a los terratenientes […] la cruz y la oración antiguas, las cabezas y las barbas, la libertad, y ser cosacos para siempre, sin exigirles reclutas, ni impuesto por cabeza, ni otros pagos en dinero».", "Manifiesto de Pugachov, 31 de julio de 1774. Traducción nuestra del ruso. Fijate en las barbas"],
+                            ["«Concedemos […] a todos los que antes eran campesinos y estaban sometidos a los terratenientes […] la cruz y la oración antiguas, las cabezas y las barbas, la libertad, y ser cosacos para siempre, sin exigirles reclutas, ni impuesto por cabeza, ni otros pagos en dinero, con la posesión de las tierras, los bosques, los prados […]».", "Manifiesto de Pugachov, 31 de julio de 1774. Traducción nuestra del ruso. Fijate en las barbas"],
                         ],
                     },
                     {
@@ -81,7 +81,7 @@ WEEK = {
                     },
                     {
                         "h": "Un emperador con varias caras",
-                        "r": "Los Qing gobernaban a los chinos con las reglas chinas: exámenes para entrar al Estado, ritos de Confucio, funcionarios letrados. **Kangxi**, que reinó entre 1661 y 1722, estudiaba los clásicos y también matemática con los jesuitas.\nCon los mongoles el mismo emperador era un kan: cazaba con ellos, los casaba con princesas de su familia y los recibía en carpas, en Chengde, al norte de la Gran Muralla. Ante los tibetanos se hacía pintar como una figura sagrada del budismo.\nPara no disolverse, los manchúes guardaron sus diferencias. Vivían en barrios separados, cobraban un sueldo por ser soldados y sus mujeres no se vendaban los pies, como hacían muchas chinas. Un grupo chico podía mandar sobre uno enorme mientras siguiera siendo un grupo.",
+                        "r": "Los Qing gobernaban a los chinos con las reglas chinas: exámenes para entrar al Estado, ritos de Confucio, funcionarios letrados. **Kangxi**, que reinó entre 1661 y 1722, estudiaba los clásicos y también matemática con los jesuitas.\nCon los mongoles el mismo emperador era un kan: cazaba con ellos, los casaba con princesas de su familia y los recibía en carpas, en Chengde, al norte de la Gran Muralla. Su nieto Qianlong fue más lejos: se hizo pintar, al estilo de los cuadros religiosos del Tíbet, como Manjushri, la figura budista de la sabiduría.\nPara no disolverse, los manchúes guardaron sus diferencias. Vivían en barrios separados, cobraban un sueldo por ser soldados y sus mujeres no se vendaban los pies, como hacían muchas chinas. Un grupo chico podía mandar sobre uno enorme mientras siguiera siendo un grupo.",
                     },
                 ],
             },
@@ -90,7 +90,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió el mapa: una «nueva frontera»",
-                        "r": "Después de vencer a los zúngaros, los Qing tomaron las ciudades musulmanas de más al sur, como Kashgar. A todo junto lo fueron llamando **Xinjiang**, «nueva frontera». En las tierras vacías del norte instalaron soldados campesinos, chinos pobres, musulmanes y desterrados. El imperio llegó a tener casi el tamaño de la China de hoy, y algo más.\nEn 1765, la ciudad de Ush se levantó contra los abusos de un gobernador manchú, cuyos hombres violaban a las mujeres del lugar. El ejército mató a los hombres y esclavizó a las mujeres y a los chicos.\nDesde Rusia, en 1771, escapó otro pueblo mongol, los **kalmukos**. Unas 170.000 personas cruzaron la estepa en invierno con sus animales, para no seguir bajo el zar. Cerca de la mitad murió en el camino.",
+                        "r": "Después de vencer a los zúngaros, los Qing tomaron las ciudades musulmanas de más al sur, como Kashgar. A todo junto lo fueron llamando **Xinjiang**, «nueva frontera». En las tierras vacías del norte instalaron soldados campesinos, chinos pobres, musulmanes y desterrados. El imperio llegó a tener casi el tamaño de la China de hoy, y algo más.\nEn 1765, la ciudad de Ush se levantó contra los abusos de un gobernador manchú, cuyos hombres violaban a las mujeres del lugar. El ejército mató a los hombres y esclavizó a las mujeres y a los chicos.\nDesde Rusia, en 1771, escapó otro pueblo mongol, los **kalmukos**. Entre 140.000 y 170.000 personas cruzaron la estepa, en pleno invierno y con sus animales, para no seguir bajo la corona rusa. Unas 85.000 murieron en el camino, de hambre, de sed y por los ataques.",
                     },
                     {
                         "h": "Cambió la cantidad de gente",
@@ -125,7 +125,7 @@ WEEK = {
                 [["por mandato del Cielo", "la fórmula con que empezaban los edictos: el emperador gobierna porque el Cielo se lo encargó"], ["productos de tu tierra", "la expresión habitual para los regalos de un país que rinde homenaje"]],
             ),
             tramo(
-                "En cuanto a tu pedido de que alguien de tu país viva en la corte celeste y se ocupe de tu comercio, no coincide con las normas de la corte celeste y de ninguna manera se puede hacer. […]\nSi la corte celeste quisiera mandar a alguien a vivir para siempre en tu país, ¿acaso podrías aceptarlo? Además, los países de Occidente son muchos, no solo el tuyo. Si todos pidieran, como vos, dejar gente en la capital, ¿cómo se les podría decir que sí a uno por uno?",
+                "En cuanto a tu pedido de que alguien de tu país viva en la corte celeste y se ocupe de tu comercio, no coincide con las normas de la corte celeste y de ninguna manera se puede hacer. […]\nSi la corte celeste quisiera mandar a alguien a vivir de manera permanente en tu país, ¿acaso podrías aceptarlo? Además, los países de Occidente son muchos, no solo el tuyo. Si todos pidieran, como vos, dejar gente en la capital, ¿cómo se les podría decir que sí a uno por uno?",
                 [["corte celeste", "el nombre que se daba a sí mismo el gobierno chino"]],
             ),
             tramo(
@@ -252,25 +252,26 @@ WEEK = {
         ["Edicto de Qianlong a Jorge III (1793), texto en chino clásico, Wikisource", "https://zh.wikisource.org/wiki/%E4%B9%BE%E9%9A%86%E7%9A%87%E5%B8%9D%E9%A0%92%E7%B5%A6%F0%A0%B8%84%E5%92%AD%E5%88%A9%E5%9C%8B%E7%8E%8B%E5%8B%85%E6%9B%B8"],
         ["Las dos cartas en inglés, de E. Backhouse y J. O. P. Bland, *Annals and Memoirs of the Court of Peking* (1914), Fordham", "https://sourcebooks.fordham.edu/mod/1793qianlong.asp"],
         ["Helen Robbins, *Our First Ambassador to China* (1908): el diario de Macartney, la audiencia, los seis pedidos, la charla con Songyun y el navío destartalado", "https://archive.org/details/ourfirstambassad00robbuoft"],
-        ["Two Edicts from the Qianlong Emperor, Asia for Educators, Universidad de Columbia: presentación", "http://afe.easia.columbia.edu/ps/china/qianlong_edicts.pdf"],
         ["Crisis de población en la China Qing, Asia for Educators, Universidad de Columbia: de 150 a más de 300 millones", "http://afe.easia.columbia.edu/special/china_1750_demographic.htm"],
         ["Henrietta Harrison, «The Qianlong Emperor's Letter to George III…», *American Historical Review* 122 (2017): ficha del artículo", "https://doi.org/10.1093/ahr/122.3.680"],
         ["Henrietta Harrison, «Chinese and British Diplomatic Gifts in the Macartney Embassy of 1793», *English Historical Review* 133 (2018): resumen", "https://ora.ox.ac.uk/objects/uuid:4d8b8ce8-ae73-4daf-99ac-0321959a8645"],
         ["Peter Perdue, «Rise and Fall of the Canton Trade System», MIT Visualizing Cultures", "https://visualizingcultures.mit.edu/rise_fall_canton_01/cw_essay01.html"],
         ["«Zunghars», *Encyclopedia of Genocide and Crimes Against Humanity*: las órdenes, las cifras de Lattimore, Perdue y Zlatkin", "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/zunghars"],
         ["Laura Newby, reseña de *China Marches West*, *Times Higher Education*", "https://www.timeshighereducation.com/books/the-final-steppe-for-qianlong/207041.article"],
-        ["Evelyn Rawski, «Reenvisioning the Qing», *Journal of Asian Studies* 55 (1996): resumen", "https://doi.org/10.2307/2646525"],
-        ["Ho Ping-ti, «In Defense of Sinicization», *Journal of Asian Studies* 57 (1998): ficha del artículo", "https://doi.org/10.2307/2659026"],
         ["New Qing History, Wikipedia en inglés: los argumentos de cada parte y las críticas desde China", "https://en.wikipedia.org/wiki/New_Qing_History"],
         ["Tifayifu, Wikipedia en inglés: la orden de 1645 y Jiangyin", "https://en.wikipedia.org/wiki/Tifayifu"],
         ["Xinjiang under Qing rule, Wikipedia en inglés: los colonos y la rebelión de Ush", "https://en.wikipedia.org/wiki/Xinjiang_under_Qing_rule"],
         ["Treaty of Nerchinsk, Wikipedia en inglés", "https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk"],
         ["Kalmyk people, Wikipedia en inglés: la huida de 1771", "https://en.wikipedia.org/wiki/Kalmyk_people"],
         ["Un día de Luis XIV, Palacio de Versalles", "https://en.chateauversailles.fr/discover/history/key-dates/day-life-louis-xiv"],
-        ["Luis XIV, Palacio de Versalles: la instalación de la corte en 1682", "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv"],
         ["Louis XIV, Wikipedia en inglés: la frase apócrifa", "https://en.wikipedia.org/wiki/Louis_XIV"],
         ["Grande famine de 1693-1694, Wikipedia en francés: el cálculo de Marcel Lachiver", "https://fr.wikipedia.org/wiki/Grande_famine_de_1693-1694"],
         ["Historia de San Petersburgo, Wikipedia en ruso: los obreros, Andréyeva, Agéyeva, la carta de Ménshikov y las excavaciones de Grach", "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0"],
+        ["«По улицам мертвые валялись», или Цена Петербурга («Los muertos yacían por las calles, o el precio de Petersburgo»), capítulo de libro en ruso publicado por la Academia Cristiana Rusa de Humanidades: las listas de obreros, los viajeros y la carta de Ménshikov", "https://peter-great.rhga.ru/upload/iblock/b29/%C2%AB%D0%9F%D0%BE%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%D0%BC%20%D0%BC%D0%B5%D1%80%D1%82%D0%B2%D1%8B%D0%B5%20%D0%B2%D0%B0%D0%BB%D1%8F%D0%BB%D0%B8%D1%81%D1%8C%C2%BB,%20%D0%B8%D0%BB%D0%B8%20%D0%A6%D0%B5%D0%BD%D0%B0%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0.pdf"],
+        ["«Pugachev Revolt (1773–1775)», *Encyclopedia.com*: los terratenientes muertos y la ejecución", "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pugachev-revolt-1773-1775"],
+        ["Qianlong como Manjushri, Museo Nacional de Arte Asiático, Smithsonian", "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F2000.4"],
+        ["William Beik, «The Absolutism of Louis XIV as Social Collaboration», *Past & Present* 188 (2005): ficha y resumen", "https://muse.jhu.edu/article/188590"],
+        ["Dzungar genocide, Wikipedia en inglés: el recuento de Wei Yuan", "https://en.wikipedia.org/wiki/Dzungar_genocide"],
         ["*Smithsonian Magazine*: el impuesto a la barba", "https://www.smithsonianmag.com/smart-news/why-russian-tsar-peter-great-established-beard-tax-180964693/"],
         ["«Serfdom, Russia», *Encyclopedia.com*: la ley de 1649 y la venta de siervos", "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/serfdom-russia"],
         ["La servidumbre en Rusia, Wikipedia en ruso: la prohibición de 1767", "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"],
@@ -281,7 +282,7 @@ WEEK = {
     ],
     "dudas": [
         "No pudimos abrir los libros de Perdue, Elliott y Beik ni los artículos completos de Rawski, Ho y Harrison: contamos sus ideas por resúmenes, reseñas y obras de consulta. Habría que cotejarlas con los originales.",
-        "Las cuentas de muertos en la construcción de San Petersburgo y la carta de 1716 las tomamos de una página en ruso que cita a Andréyeva y a Agéyeva; no vimos sus libros.",
+        "Las cuentas de muertos en la construcción de San Petersburgo y el cálculo de Andréyeva los tomamos de una página en ruso que la cita; no vimos sus trabajos. Otro estudio, que sí leímos en parte, cree que la lista del camino de 1716 muestra un caso demasiado benigno. El total sigue sin saberse.",
         "Macartney dice que apoyó una sola rodilla. Hay indicios de que los ingleses también agacharon la cabeza de alguna manera, y los historiadores no terminan de ponerse de acuerdo.",
         "Los porcentajes sobre los zúngaros vienen de Wei Yuan, que escribió varias décadas después. No hay un censo de ese pueblo.",
     ],

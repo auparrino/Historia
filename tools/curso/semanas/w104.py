@@ -24,7 +24,7 @@ WEEK = {
                     {
                         "h": "Un puerto, una fruta y una idea nueva",
                         "r": "A mediados del siglo XIX, los agricultores árabes de Jaffa notaron que un naranjo daba una fruta distinta: casi sin semillas y de cáscara gruesa, que aguantaba el viaje en barco. Hacia 1870 exportaban unos 38 millones de naranjas al año. La tierra era del Imperio otomano. Hacia 1890 vivían ahí algo más de medio millón de personas: una gran mayoría musulmana, cristianos y unos 43.000 judíos.\nParte de esos judíos acababa de llegar. Escapaban de la pobreza y la violencia en el Imperio ruso y en Rumania. En 1897, en Basilea, el periodista vienés Theodor Herzl reunió el primer congreso del **sionismo**, el movimiento que quería un país para los judíos.\nEn 1899 Yusuf al-Khalidi, que había sido alcalde de Jerusalén, le mandó una carta por medio del gran rabino de Francia. La idea le parecía natural, hermosa y justa. Pero en Palestina ya vivía otra gente, avisaba, y pedía que la dejaran en paz. Herzl contestó que a nadie se le ocurriría echarlos.",
-                        "warn": "«Una tierra sin pueblo para un pueblo sin tierra» es un lema que vas a oír. Había pueblo: más de medio millón de personas, con ciudades, diarios y exportaciones. También había judíos desde siempre, en Jerusalén, Hebrón y otras ciudades.",
+                        "warn": "«Una tierra sin pueblo para un pueblo sin tierra» es un lema que vas a oír. Había pueblo: más de medio millón de personas, con ciudades, aldeas, puertos y exportaciones. También había judíos desde siempre, en Jerusalén, Hebrón y otras ciudades.",
                     },
                     {
                         "h": "Treinta años de gobierno británico",
@@ -45,9 +45,9 @@ WEEK = {
                     },
                     {
                         "h": "1948: un Estado nace y un pueblo se va",
-                        "r": "Al principio las milicias árabes cortaban los caminos y el lado judío estaba en apuros. En abril la **Haganá**, su principal fuerza armada, pasó al ataque. El 9, dos grupos más extremos, el Irgún y el Lehi, mataron en la aldea de Deir Yassin a más de cien personas, también mujeres y chicos. El 13, combatientes árabes atacaron un convoy que iba al hospital Hadassah y mataron a casi ochenta, entre ellos médicos y enfermeras.\nHaifa cayó ese mes y Jaffa en mayo. De más de 50.000 habitantes de Jaffa quedaron unos 4.000.\nEl 14 de mayo David Ben-Gurión proclamó en Tel Aviv el Estado de Israel. Al otro día entraron ejércitos de los países árabes vecinos. Israel resistió, ganó terreno y en julio expulsó a los habitantes de Lydda y Ramle, entre 50.000 y 70.000, a pie y con más de treinta grados.\nEn 1949, Israel tenía el 77 % del territorio. Jordania se quedó con Cisjordania y Egipto con Gaza.",
+                        "r": "Al principio las milicias árabes cortaban los caminos y el lado judío estaba en apuros. En abril la **Haganá**, su principal fuerza armada, pasó al ataque. El 9, dos grupos más extremos, el Irgún y el Lehi, mataron en la aldea de Deir Yassin a más de cien personas, también mujeres y chicos. El 13, combatientes árabes atacaron un convoy que iba al hospital Hadassah y mataron a casi ochenta, entre ellos médicos y enfermeras.\nHaifa cayó ese mes y Jaffa en mayo. De los más de 70.000 árabes de Jaffa quedaron entre 3.000 y 4.000.\nEl 14 de mayo David Ben-Gurión proclamó en Tel Aviv el Estado de Israel. Al otro día entraron ejércitos de los países árabes vecinos. Israel resistió, ganó terreno y en julio expulsó a los habitantes de Lydda y Ramle, entre 50.000 y 70.000, a pie y con más de treinta grados.\nEn 1949, Israel tenía el 77 % del territorio. Jordania se quedó con Cisjordania y Egipto con Gaza.",
                         "ex": [
-                            ["«There was no way of avoiding the use of force and warning shots in order to make the inhabitants march.» (No hubo manera de evitar la fuerza y los tiros de advertencia para hacer marchar a los habitantes.)", "Yitzhak Rabin, oficial en Lydda y futuro primer ministro, en sus memorias; leímos la frase citada en un artículo sobre la expulsión"],
+                            ["«There was no way of avoiding the use of force and warning shots in order to make the inhabitants march the 10 to 15 miles to the point where they met up with the legion.» (No hubo manera de evitar el uso de la fuerza y los tiros de advertencia para hacer marchar a los habitantes las 10 a 15 millas, entre 16 y 24 kilómetros, hasta donde estaba la Legión, el ejército jordano.)", "Yitzhak Rabin, oficial en Lydda y futuro primer ministro, en el manuscrito de sus memorias. La censura israelí quitó el pasaje y el *New York Times* lo publicó en octubre de 1979"],
                         ],
                     },
                     {
@@ -70,7 +70,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Dos pueblos que se volvieron nación a la vez",
-                        "r": "En el siglo XIX se expandió por el mundo la idea de que cada pueblo debía tener su Estado. Los judíos de Europa la escucharon en países que los trataban como extranjeros. Muchos buscaron la igualdad donde vivían, otros emigraron a América y una parte se hizo sionista.\nLos árabes de Palestina escucharon lo mismo. Con el fin del Imperio otomano esperaban independencia, como sus vecinos. Irak, Siria, el Líbano y Jordania la tuvieron. Palestina, no.\n¿Qué fue entonces el choque? Para la mayoría de los sionistas, el regreso de un pueblo perseguido a su tierra antigua. Para los palestinos, la llegada de colonos protegidos por un imperio. El historiador Rashid Khalidi lo llama una guerra colonial; otros lo describen como la pelea de dos movimientos nacionales. Hay quienes creen que fue las dos cosas.",
+                        "r": "En el siglo XIX se expandió por el mundo la idea de que cada pueblo debía tener su Estado. Los judíos de Europa la escucharon en países que los trataban como extranjeros. Muchos buscaron la igualdad donde vivían, otros emigraron a América y una parte se hizo sionista.\nLos árabes de Palestina escucharon lo mismo. Con el fin del Imperio otomano esperaban independencia, como sus vecinos. Irak, Siria, el Líbano y Jordania la tuvieron, aunque tarde, entre 1932 y 1946. Palestina, no.\n¿Qué fue entonces el choque? Para la mayoría de los sionistas, el regreso de un pueblo perseguido a su tierra antigua. Para los palestinos, la llegada de colonos protegidos por un imperio. El historiador Rashid Khalidi lo llama una guerra colonial; otros lo describen como la pelea de dos movimientos nacionales. Hay quienes creen que fue las dos cosas.",
                     },
                     {
                         "h": "Europa cerraba las puertas",
@@ -96,12 +96,12 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: los refugiados esperan",
-                        "r": "En diciembre de 1948 la ONU aprobó la resolución 194: los refugiados que quisieran volver y vivir en paz con sus vecinos debían poder hacerlo, y los demás, recibir una compensación. Israel se negó. Dijo que un regreso en masa pondría en peligro al Estado. Entre 400 y 600 aldeas fueron destruidas, y en muchas casas se instalaron inmigrantes judíos.\nLos refugiados quedaron en campamentos de Gaza, Cisjordania, Jordania, Siria y el Líbano. Jordania les dio ciudadanía; otros países, no. La condición pasa de padres a hijos: hacia 2004 las listas de la ONU tenían entre 3,5 y 4 millones de personas.\nAlgunas familias todavía guardan la llave. La naranja de Jaffa se sigue cultivando, también en Israel, y conserva el nombre del puerto.",
+                        "r": "En diciembre de 1948 la ONU aprobó la resolución 194: los refugiados que quisieran volver y vivir en paz con sus vecinos debían poder hacerlo, y los demás, recibir una compensación. Israel se negó. Dijo que un regreso en masa pondría en peligro al Estado. Entre 400 y 600 aldeas fueron destruidas, y en muchas casas se instalaron inmigrantes judíos.\nLos refugiados quedaron en campamentos de Gaza, Cisjordania, Jordania, Siria y el Líbano. Jordania les dio ciudadanía; otros países, no. La condición pasa de padres a hijos: en 2023 las listas de la ONU tenían unos 5,9 millones de personas.\nAlgunas familias todavía guardan la llave. La naranja de Jaffa se sigue cultivando, también en Israel, y conserva el nombre del puerto.",
                         "more": ["Los refugiados palestinos tienen una agencia propia de la ONU, la UNRWA. Para Israel, contar también a los descendientes alarga el problema. Para los palestinos, lo que lo alarga es que no los dejen volver."],
                     },
                     {
                         "h": "Después de Oslo: una cronología",
-                        "r": "Acá van los hechos con su fecha y poca explicación. Falta muchísimo: los historiadores todavía están lejos de poder ordenar estos años, y los archivos siguen cerrados.\nDos datos ayudan a leer la tabla. En 2023 vivían en asentamientos de Cisjordania y Jerusalén Este unos 670.000 israelíes. Casi todos los países consideran ilegales esos asentamientos; Israel no está de acuerdo. Y desde 2007 los palestinos tienen dos gobiernos: la Autoridad Palestina, en partes de Cisjordania, y Hamás, en Gaza.",
+                        "r": "Acá van los hechos con su fecha y poca explicación. Falta muchísimo: los historiadores todavía están lejos de poder ordenar estos años, y los archivos siguen cerrados.\nDos datos ayudan a leer la tabla. En 2023 vivían en asentamientos de Cisjordania y Jerusalén Este casi 700.000 israelíes. Casi todos los países consideran ilegales esos asentamientos; Israel no está de acuerdo. Y desde 2007 los palestinos tienen dos gobiernos: la Autoridad Palestina, en partes de Cisjordania, y Hamás, en Gaza.",
                         "table": {
                             "head": ["Cuándo", "Qué pasó"],
                             "rows": [
@@ -109,7 +109,7 @@ WEEK = {
                                 ["2000-2005", "Segunda intifada, con atentados suicidas y operaciones militares. Mueren unos 3.000 palestinos y 1.000 israelíes"],
                                 ["2005", "Israel retira de Gaza a sus soldados y colonos"],
                                 ["2006-2007", "Hamás gana las elecciones y después toma Gaza por la fuerza. Israel impone un bloqueo"],
-                                ["2008-2021", "Cuatro guerras en Gaza: unos 6.400 palestinos y 300 israelíes muertos en esos años"],
+                                ["2008-2021", "Cuatro guerras en Gaza. Entre 2008 y septiembre de 2023 la ONU cuenta 6.407 palestinos y 308 israelíes muertos en todo el conflicto, no solo en esas guerras"],
                                 ["7 de octubre de 2023", "Hamás ataca el sur de Israel: unos 1.200 muertos, en su mayoría civiles, y 251 rehenes. Israel empieza la guerra en Gaza"],
                                 ["Julio de 2024", "La Corte Internacional de Justicia opina que la ocupación es ilegal y debe terminar"],
                                 ["10 de octubre de 2025", "Entra en vigor una tregua promovida por Estados Unidos"],
@@ -118,7 +118,7 @@ WEEK = {
                     },
                     {
                         "h": "Hasta donde se sabe: 1 de enero de 2027",
-                        "r": "El Ministerio de Salud de Gaza, que depende del gobierno de Hamás, contaba a fines de diciembre de 2026 unos 75.000 palestinos muertos desde octubre de 2023. No separa civiles de combatientes, y dice que alrededor de la mitad eran mujeres y chicos. La ONU y expertos independientes consideran confiables sus registros. Casi toda la población tuvo que dejar su casa, y en agosto de 2025 un organismo internacional confirmó hambruna en la ciudad de Gaza y sus alrededores.\nEn septiembre de 2025 una comisión investigadora de la ONU concluyó que Israel cometió genocidio. Israel lo rechaza. La Corte Internacional de Justicia tiene abierta una causa de Sudáfrica y todavía no dictó sentencia. La Corte Penal Internacional pidió en 2024 la detención de Benjamin Netanyahu, de su ex ministro de Defensa Yoav Gallant y de un jefe de Hamás, ya muerto, por crímenes de guerra y de lesa humanidad.\nCon la tregua siguieron los ataques: 1.850 palestinos murieron desde que empezó, según el mismo ministerio. En diciembre de 2026 asumió en Israel un gobierno nuevo, el de Gadi Eisenkot.",
+                        "r": "El Ministerio de Salud de Gaza, que depende del gobierno de Hamás, contaba a fines de diciembre de 2026 unos 75.000 palestinos muertos desde octubre de 2023. No separa civiles de combatientes, y dice que alrededor de la mitad eran mujeres y chicos. La ONU y expertos independientes consideran confiables sus registros. Casi toda la población tuvo que dejar su casa, y en agosto de 2025 un organismo internacional confirmó hambruna en la ciudad de Gaza y sus alrededores.\nEn septiembre de 2025 una comisión investigadora de la ONU concluyó que Israel cometió genocidio. Israel lo rechaza. La Corte Internacional de Justicia tiene abierta una causa de Sudáfrica y todavía no dictó sentencia. La Corte Penal Internacional ordenó en 2024 la detención de Benjamin Netanyahu, de su ex ministro de Defensa Yoav Gallant y de un jefe de Hamás, ya muerto, por crímenes de guerra y de lesa humanidad.\nCon la tregua siguieron los ataques: 1.850 palestinos murieron desde que empezó, según el mismo ministerio. En diciembre de 2026 asumió en Israel un gobierno nuevo, el de Gadi Eisenkot.",
                         "warn": "Esto va a envejecer rápido. Si lo leés más tarde, buscá el dato al día y fijate siempre quién cuenta, qué cuenta y hasta qué fecha.",
                     },
                 ],
@@ -147,7 +147,7 @@ WEEK = {
                 [["en Palestina", "«en», y no «Palestina como hogar»: el cambio fue a propósito"], ["hogar nacional", "una expresión sin antecedentes en el derecho. No dice «Estado»"], ["comunidades no judías", "alrededor del 90 % de la población, casi toda árabe"], ["estatus político", "aparece solo para los judíos de otros países"]],
             ),
         ],
-        no_dice="No dice «Estado» ni aclara qué es un hogar nacional. Tampoco dice «árabes»: a nueve de cada diez habitantes los llama por lo que no son. Les promete derechos civiles y religiosos, y los políticos, como votar o decidir el futuro del país, no aparecen. En 2018 el gobierno británico reconoció que la declaración debió haberlos incluido.",
+        no_dice="No dice «Estado» ni aclara qué es un hogar nacional. Tampoco dice «árabes»: a nueve de cada diez habitantes los llama por lo que no son. Les promete derechos civiles y religiosos, y los políticos, como votar o decidir el futuro del país, no aparecen. En 2017 el gobierno británico reconoció que la declaración debió haber pedido que también se protegieran.",
         compara="Con lo que escribió en agosto de 1917 Edwin Montagu, el único ministro judío del gobierno. Estaba en contra: temía que a los judíos los trataran como extranjeros en sus países y que en Palestina se terminara echando a los habitantes. También con la resolución 181 de la ONU, treinta años posterior, que ya habla de un «Estado árabe» y un «Estado judío».",
     ),
     "debate": debate(
@@ -260,7 +260,7 @@ WEEK = {
         hito(1897, "1897", "Theodor Herzl reúne en Basilea el primer congreso sionista."),
         hito(1917.84, "2 de noviembre de 1917", "Gran Bretaña promete un hogar nacional judío en Palestina.", clave=True),
         hito(1936.3, "abril de 1936", "Empieza la huelga general palestina, que sigue en rebelión hasta 1939."),
-        hito(1936.55, "julio de 1936", "Estalla la Guerra Civil. Faltan naranjas españolas y sube el precio de las de Palestina.", mientras="en España"),
+        hito(1936.55, "julio de 1936", "Estalla la Guerra Civil. La guerra va a trastornar la cosecha de naranjas española, y las de Palestina se van a pagar más.", mientras="en España"),
         hito(1947.62, "agosto de 1947", "Los británicos se van de la India y la dejan dividida en dos Estados.", mientras="en la India"),
         hito(1947.91, "29 de noviembre de 1947", "La ONU recomienda dos Estados, uno judío y uno árabe."),
         hito(1948.37, "14 de mayo de 1948", "Nace Israel. Es el año de la Nakba: unos 700.000 palestinos pierden su casa.", clave=True),
@@ -274,7 +274,7 @@ WEEK = {
         obra("historia", "Rashid Khalidi", "Palestina. Cien años de colonialismo y resistencia", 2020, "El relato palestino más leído de hoy, contado con los papeles de su propia familia. El que le escribió a Herzl en 1899 era un pariente suyo."),
         obra("historia", "Benny Morris", "1948: A History of the First Arab-Israeli War", 2008, "La guerra día por día, por el historiador israelí que más trabajó los archivos. Leelo sabiendo que toma partido. Está en inglés."),
         obra("novela", "S. Yizhar", "Hirbet Hiza. Un pueblo árabe", 1949, "Un soldado israelí recibe la orden de vaciar una aldea y no puede callarse lo que siente. Se escribió apenas terminada la guerra."),
-        obra("novela", "Ghassan Kanafani", "Hombres en el sol", 1962, "Tres refugiados palestinos quieren cruzar el desierto escondidos en un camión cisterna. Es breve y no se olvida. En castellano está en el volumen *Una trilogía palestina*."),
+        obra("novela", "Ghassan Kanafani", "Hombres en el sol", 1963, "Tres refugiados palestinos quieren cruzar el desierto escondidos en un camión cisterna. Es breve y no se olvida. En castellano está en el volumen *Una trilogía palestina*."),
         obra("memorias", "Amos Oz", "Una historia de amor y oscuridad", 2002, "Un chico judío crece en la Jerusalén de los británicos, entre parientes que huyeron de Europa. Ayuda a entender qué significaba tener un Estado."),
         obra("película", "Ari Folman", "Vals con Bashir", 2008, "Un documental animado: un veterano israelí busca el recuerdo que le falta, el de Sabra y Shatila. El final es muy duro."),
         obra("documental", "Emad Burnat y Guy Davidi", "5 Broken Cameras", 2011, "Un campesino palestino filma a su hijo y las protestas de su aldea contra la barrera israelí, hasta que le rompen cinco cámaras. Lo hizo con un director israelí."),
@@ -282,11 +282,9 @@ WEEK = {
     "lamina": "Una naranja de Jaffa, con el puerto detrás. La fruta la desarrollaron agricultores árabes en el siglo XIX, y después la cultivaron árabes y judíos. En 1948 casi todos los vecinos árabes de la ciudad se fueron, muchos desde ese mismo puerto.",
     "fuentes": [
         ["La Declaración Balfour, Proyecto Avalon (Yale)", "https://avalon.law.yale.edu/20th_century/balfour.asp"],
-        ["El Mandato de Palestina (1922), Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/palmanda.asp"],
         ["El Libro Blanco de 1939, Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/brwh1939.asp"],
         ["Resolución 181 de la Asamblea General (1947), Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/res181.asp"],
         ["Resolución 194 de la Asamblea General (1948), Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/decad171.asp"],
-        ["Resolución 242 del Consejo de Seguridad (1967), Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/un242.asp"],
         ["Declaración de principios de Oslo (1993), Proyecto Avalon", "https://avalon.law.yale.edu/20th_century/isrplo.asp"],
         ["Memorándum de Edwin Montagu (agosto de 1917)", "https://www.jewishvirtuallibrary.org/montagu-memo-on-british-government-s-anti-semitism"],
         ["ONU, comunicado sobre el discurso de Jamal Husseini, 29 de septiembre de 1947", "https://www.un.org/unispal/document/auto-insert-197054/"],
@@ -296,11 +294,15 @@ WEEK = {
         ["Efraim Karsh, «Were the Palestinians Expelled?», *Commentary* (2000)", "https://www.commentary.org/articles/efraim-karsh/were-the-palestinians-expelled/"],
         ["Informe de la comisión Kahan sobre Sabra y Shatila (1983)", "https://www.jewishvirtuallibrary.org/the-kahan-commission-of-inquiry"],
         ["B'Tselem, muertos en la primera intifada", "https://www.btselem.org/statistics/first_intifada_tables"],
-        ["Corte Internacional de Justicia, causa de Sudáfrica contra Israel", "https://www.icj-cij.org/case/192"],
         ["Associated Press, 28 de diciembre de 2026: las cifras de Gaza y el nuevo gobierno israelí", "https://www.wpxi.com/news/world/palestinian-death/TJTRB7OEIQ3TDLFQWTWP4N62HA/"],
+        ["Gobierno británico, respuesta a un petitorio sobre la Declaración Balfour (2017)", "https://petition.parliament.uk/petitions/184398"],
+        ["La nota del *New York Times* de octubre de 1979 con el pasaje censurado de Rabin, reproducida por Jewish Voice for Peace", "https://www.jewishvoiceforpeace.org/1979/10/israel-bars-rabin-from-relating-48-eviction-of-arabs/"],
+        ["ONU (OCHA), muertos y heridos del conflicto desde 2008", "https://www.ochaopt.org/data/casualties"],
+        ["ONU, informe sobre los asentamientos israelíes (A/HRC/55/72, 2024)", "https://digitallibrary.un.org/record/4039853/files/A_HRC_55_72-EN.pdf"],
+        ["Oficina Central Palestina de Estadísticas: refugiados registrados en la UNRWA en 2023", "https://pcbs.gov.ps/portals/_pcbs/PressRelease/Press_En_WorldRefugeeDay2025E.pdf"],
         ["Wikipedia, «Causes of the 1948 Palestinian expulsion and flight»: el resumen del debate, con sus citas", "https://en.wikipedia.org/wiki/Causes_of_the_1948_Palestinian_expulsion_and_flight"],
         ["Wikipedia, «United Nations Partition Plan for Palestine»: población, tierras y votación", "https://en.wikipedia.org/wiki/United_Nations_Partition_Plan_for_Palestine"],
-        ["Wikipedia, «1948 Palestinian expulsion from Lydda and Ramle»: la frase de Rabin", "https://en.wikipedia.org/wiki/1948_Palestinian_expulsion_from_Lydda_and_Ramle"],
+        ["Wikipedia, «1948 Palestinian expulsion from Lydda and Ramle»: la expulsión y sus muertos", "https://en.wikipedia.org/wiki/1948_Palestinian_expulsion_from_Lydda_and_Ramle"],
         ["Wikipedia, «Plan Dalet»: el texto del plan y los artículos de Walid Khalidi", "https://en.wikipedia.org/wiki/Plan_Dalet"],
         ["Wikipedia, «The Ethnic Cleansing of Palestine»: la tesis de Pappé y sus críticos", "https://en.wikipedia.org/wiki/The_Ethnic_Cleansing_of_Palestine"],
         ["Wikipedia, «Jewish exodus from the Muslim world»", "https://en.wikipedia.org/wiki/Jewish_exodus_from_the_Muslim_world"],
@@ -311,6 +313,8 @@ WEEK = {
         ["Wikipedia, «Gaza war»: el recuento de las guerras anteriores y las órdenes de la Corte Penal", "https://en.wikipedia.org/wiki/Gaza_war"],
     ],
     "dudas": [
+        "Yigal Allon, que había mandado la operación en Lydda y Ramle, dijo en 1979 que el relato de Rabin era falso y negó haber dado una orden de expulsión.",
+        "Cuántos árabes quedaron en Jaffa varía según el autor: de unos 3.000 a unos 4.000.",
         "No pudimos abrir los libros de Morris, Walid Khalidi y Pappé. A Morris lo contamos por un artículo suyo; a los otros dos, por resúmenes, reseñas y las citas que recogen otros autores.",
         "El número de muertos palestinos de la guerra de 1948 no lo encontramos en una fuente segura, y por eso no lo damos.",
         "En Lydda los muertos de julio de 1948 van de unos 250 a más de 400, según el historiador. No hay acuerdo sobre cuántos murieron en la marcha.",
