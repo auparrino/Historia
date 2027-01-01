@@ -55,7 +55,7 @@ WEEK = {
                     },
                     {
                         "h": "1536: la ciudad que se moría de hambre",
-                        "r": "A comienzos de febrero de 1536 llegó **Pedro de Mendoza** con una flota grande y el título de **adelantado**: el rey le daba el gobierno y él ponía la plata. Hizo levantar un caserío con techos de paja y un muro de tierra que se caía solo.\nEl soldado alemán **Ulrico Schmidl** cuenta que los querandíes les llevaron carne y pescado durante dos semanas. Un día no fueron. Mendoza mandó a un juez a reclamar y volvió golpeado. Entonces mandó trescientos hombres a caballo y a pie, con la orden de matar o tomar presos a todos. En el combate murieron su hermano Diego y muchísimos querandíes.\nDespués no hubo quien trajera comida. Comieron ratas, víboras y zapatos. A tres hombres los ahorcaron por robar un caballo, y a la noche otros les cortaron carne de las piernas. En junio, varios pueblos aliados incendiaron el caserío y cuatro barcos.",
+                        "r": "A comienzos de febrero de 1536 llegó **Pedro de Mendoza** con una flota grande y el título de **adelantado**: el rey le daba el gobierno y él ponía la plata. Hizo levantar un caserío con techos de paja y un muro de tierra que se caía solo.\nEl soldado alemán **Ulrico Schmidl** cuenta que los querandíes les llevaron carne y pescado durante dos semanas. Un día no fueron. Mendoza mandó a un juez a reclamar y volvió golpeado. Entonces mandó más de trescientos hombres, a caballo y a pie, con la orden de matar o tomar presos a todos. En el combate murieron su hermano Diego y muchísimos querandíes.\nDespués no hubo quien trajera comida. Comieron ratas, víboras y zapatos. A tres hombres los ahorcaron por robar un caballo, y a la noche otros les cortaron carne de las piernas. En junio, varios pueblos aliados incendiaron el caserío y cuatro barcos.",
                         "warn": "Los números bailan. Schmidl habla de 2.500 españoles y 150 alemanes y flamencos, y dice que quedaron 560. Isabel de Guevara cuenta 1.500 hombres y mil muertos en tres meses. Y Schmidl, que publicó en 1567, pone todo un año antes.",
                     },
                     {
@@ -69,7 +69,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "No había un imperio que tomar",
-                        "r": "En México y en el Perú los conquistadores encontraron Estados con depósitos, caminos y gente acostumbrada a pagar tributo. Se hicieron dueños de esa máquina y la usaron (semanas 47 y 48).\nEn la llanura no había máquina. Los querandíes no guardaban maíz para un señor ni tenían una capital que se pudiera capturar. Cuando se cansaron de alimentar a los recién llegados, levantaron el campamento y se fueron. Río arriba, según Schmidl, otros pueblos quemaron su propia comida antes de que llegaran los barcos.\nDos mil personas que no sabían pescar en ese río ni cazar en ese campo dependían de sus vecinos. Los atacaron, y se quedaron sin comer.",
+                        "r": "En México y en el Perú los conquistadores encontraron Estados con depósitos, caminos y gente acostumbrada a pagar tributo. Se hicieron dueños de esa máquina y la usaron (semanas 47 y 48).\nEn la llanura no había máquina. Los querandíes no guardaban maíz para un señor ni tenían una capital que se pudiera capturar. Cuando se cansaron de alimentar a los recién llegados, levantaron el campamento y se fueron. Río arriba, según Schmidl, otros pueblos quemaron su propia comida antes de que llegaran los barcos.\nMás de mil personas que no conocían ese río ni ese campo dependían de sus vecinos. Los atacaron, y se quedaron sin comer.",
                         "tip": "Fijate en el orden de los hechos en Schmidl: primero la ayuda, después la orden de matar o apresar a todos, y recién después el hambre grande.",
                     },
                     {
@@ -121,8 +121,8 @@ WEEK = {
         para_quien="Para la princesa gobernadora, otra mujer con poder. Aun así, mide las palabras: dice que calla cosas por «la honra de los hombres». La carta es una *relación de méritos*, el pedido en que un conquistador enumeraba sus servicios para cobrarlos. Los hombres mandaban muchísimas; las de mujeres son raras.",
         tramos=[
             tramo(
-                "[…] como la armada llegase al puerto de Buenos Aires, con mil e quinientos hombres, y les faltase el bastimento, fue tamaña la hambre, que, a cabo de tres meses, murieron los mil […]. Vinieron los hombres en tanta flaqueza, que todos los trabajos cargaban de las pobres mujeres, así en lavarles las ropas, como en curarles, hacerles de comer lo poco que tenían, alimpiarlos, hacer centinela, rondar los fuegos, armar las ballestas, cuando algunas veces los indios les venían a dar guerra, hasta cometer a poner fuego en los versos, y a levantar los soldados, los que estaban para ello, dar arma por el campo a voces, sargenteando y poniendo en orden los soldados; porque en este tiempo, como las mujeres nos sustentamos con poca comida, no habíamos caído en tanta flaqueza como los hombres.",
-                [["bastimento", "la comida"], ["tamaña", "tan grande"], ["cometer a poner fuego en los versos", "animarse a disparar los *versos*, unos cañones chicos"], ["dar arma", "dar la alarma"], ["sargenteando", "mandando como un sargento"]],
+                "[…] como la armada llegase al puerto de Buenos Aires, con mil e quinientos hombres, y les faltase el bastimento, fue tamaña la hambre, que, a cabo de tres meses, murieran los mil […]. Vinieron los hombres en tanta flaqueza, que todos los trabajos cargaban de las pobres mujeres, así en lavarles las ropas, como en curarles, hacerles de comer lo poco que tenían, alimpiarlos, hacer centinela, rondar los fuegos, armar las ballestas, cuando algunas veces los indios les venían a dar guerra, hasta cometer a poner fuego en los versos, y a levantar los soldados, los que estaban para ello, dar arma por el campo a voces, sargenteando y poniendo en orden los soldados; porque en este tiempo, como las mujeres nos sustentamos con poca comida, no habíamos caído en tanta flaqueza como los hombres.",
+                [["bastimento", "la comida"], ["tamaña", "tan grande"], ["murieran", "murieron"], ["cometer a poner fuego en los versos", "animarse a disparar los *versos*, unos cañones chicos"], ["dar arma", "dar la alarma"], ["sargenteando", "mandando como un sargento"]],
             ),
             tramo(
                 "Así llegaron a esta ciudad de la Asunción, que aunque ahora está muy fértil de bastimentos, entonces estaba de ellos muy necesitada, que fue necesario que las mujeres volviesen de nuevo a sus trabajos, haciendo rozas con sus propias manos, rozando y carpiendo y sembrando y recogiendo el bastimento, sin ayuda de nadie, hasta tanto que los soldados guarecieron de sus flaquezas y comenzaron a señorear la tierra y adquirir indios e indias de su servicio, hasta ponerse en el estado en que ahora está la tierra.",
@@ -143,12 +143,12 @@ WEEK = {
             voz(
                 "Salvador Canals Frau", "*Las poblaciones indígenas de la Argentina* (1953) y, antes, el *Handbook of South American Indians* (1946)",
                 "Fue un reemplazo. Grupos araucanos cruzaron la cordillera desde Chile, se impusieron a los antiguos habitantes de la llanura y terminaron ocupando su lugar. Los pueblos originales de la pampa dejaron de existir como tales.",
-                "Compara los nombres, las palabras y los objetos de las crónicas viejas con los del siglo XIX, y encuentra dos cuadros muy distintos. La lengua cambió, los nombres de los caciques cambiaron, y hubo grupos que de verdad cruzaron y se instalaron. Si uno mira solo la foto del principio y la del final, el reemplazo parece la explicación más simple.",
+                "Los que defienden esta idea ponen lado a lado los pueblos que nombran las crónicas viejas y los del siglo XIX, con sus lenguas y sus objetos, y ven dos cuadros muy distintos. Además hubo grupos que de verdad cruzaron y se instalaron. Si uno mira solo la foto del principio y la del final, el reemplazo parece la explicación más simple.",
                 "Trata a los pueblos como bloques que se corren unos a otros, sin casamientos, alianzas ni gente que aprende otra lengua. Y piensa con la frontera de hoy: llama extranjeros a los que cruzaban una cordillera que entonces no separaba ningún país.",
                 postura="Un pueblo reemplazó a otro",
             ),
             voz(
-                "Raúl Mandrini y Sara Ortelli", "«Repensando viejos problemas: observaciones sobre la araucanización de las pampas», revista *Runa* (1996)",
+                "Raúl Mandrini y Sara Ortelli", "«Repensando los viejos problemas: observaciones sobre la araucanización de las pampas», revista *Runa* (1996)",
                 "Fue un proceso largo, con dos ritmos. Primero viajaron las cosas y las costumbres: en el siglo XVIII los pueblos de la pampa adoptaron tejidos, palabras y símbolos de la Araucanía porque les servían. El asentamiento grande de grupos del otro lado recién se ve en las primeras décadas del siglo XIX.",
                 "Mandrini leyó las fuentes buscando la economía. Encontró criadores que juntaban ganado, lo engordaban y lo arreaban a Chile; los arqueólogos hallaron los corrales de piedra en las sierras bonaerenses. Con ese comercio viajaban parientes, mantas y palabras. La gente de la pampa eligió qué tomar: participó del cambio.",
                 "Al fechar tarde la llegada de grupos, el argumento se puede usar, contra la intención de los autores, para decir que los mapuches son recién llegados. Y los papeles coloniales con que se fecha registran mal a quienes vivían lejos de los fuertes.",
@@ -213,7 +213,7 @@ WEEK = {
          "De la misma raíz viene *puelche*, «gente del este».", "El Ngulumapu, la tierra del oeste, del lado chileno. Juntos forman el Wallmapu."],
     ],
     "mapa": [
-        mapa("Antes de que hubiera un país", [-76, -56, -52, -21],
+        mapa("Antes de que hubiera un país", [-81, -56, -47, -21],
              [punto("Arroyo Seco 2", -60.24, -38.36, "gente hace unos 14.000 años, al lado de Tres Arroyos", "fuerte"),
               punto("Quilmes", -66.03, -26.47, "pueblo de piedra de los valles Calchaquíes, en Tucumán"),
               punto("Cerro Colorado", -63.93, -30.09, "aleros pintados en las sierras de Córdoba"),
@@ -260,7 +260,7 @@ WEEK = {
         ["Isabel de Guevara, carta a la princesa Juana (1556), en *Cartas de Indias* (Madrid, 1877), pp. 619-621", "https://archive.org/details/adq6885.0001.001.umich.edu"],
         ["Ulrico Schmidl, *Historia y descubrimiento del Río de la Plata y Paraguay* (Buenos Aires, 1881), capítulos 7 a 11", "https://archive.org/details/historiaydescub00herngoog"],
         ["*The Conquest of the River Plate* (Hakluyt Society, 1891): Schmidl y los *Comentarios* de Cabeza de Vaca, con notas", "https://www.gutenberg.org/ebooks/48058"],
-        ["Pero Hernández, *Relación de las cosas sucedidas en el Río de la Plata* (1545), edición digital del HD Lab del CONICET, páginas 6 a 15: la despoblación de 1541", "https://hdlab.space/Relacion-de-las-cosas-sucedidas/pero_pages/pg_0007"],
+        ["Pero Hernández, *Relación de las cosas sucedidas en el Río de la Plata* (1545), edición digital del HD Lab del CONICET, páginas 7 a 15: la despoblación de 1541", "https://hdlab.space/Relacion-de-las-cosas-sucedidas/pero_pages/pg_0007"],
         ["Guillaume Candela, «Las mujeres indígenas en la conquista del Paraguay entre 1541 y 1575», *Nuevo Mundo Mundos Nuevos* (2014): la relación de Irala y las rancheadas", "https://journals.openedition.org/nuevomundo/67133"],
         ["Pedro de Angelis, *Colección de obras y documentos…*, tomo 3: la fundación de 1580 y el repartimiento de indios de 1582", "https://archive.org/details/coleccindeobra03ange"],
         ["Gustavo Politis, sobre el diario de Pero Lopes de Sousa (1531), *Revista del Museo de Antropología* 7 (2014)", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1852-48262014000200014"],
