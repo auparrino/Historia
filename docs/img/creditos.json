@@ -94,5 +94,29 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:US_Declaration_of_Independence_draft_4.jpg",
   "licencia": "Public domain",
   "credito": "Wikimedia Commons, dominio público; Thomas Jefferson."
+ },
+ "w074-carta-lin": {
+  "archivo": "w074-carta-lin.jpg",
+  "ancho": 333,
+  "alto": 491,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Letter_by_Lin_Zexu_to_Queen_Victoria_of_the_United_Kingdom.jpg",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; la carta es de Lin Zexu y sus colegas (1839)."
+ },
+ "w077-waitangi": {
+  "archivo": "w077-waitangi.jpg",
+  "ancho": 625,
+  "alto": 1170,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Treatyofwaitangi.jpg",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; William Hobson, James Freeman, and James Busby (English version); Henry Williams and Edwar."
+ },
+ "w078-mapa": {
+  "archivo": "w078-mapa.jpg",
+  "ancho": 900,
+  "alto": 844,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; John Snow."
  }
 }
