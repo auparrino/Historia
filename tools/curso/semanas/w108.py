@@ -31,7 +31,7 @@ WEEK = {
                     },
                     {
                         "h": "La heladera llega por partes",
-                        "r": "Los años que siguieron fueron los de mayor crecimiento que Europa occidental había conocido. En Francia los llaman los **Treinta Gloriosos**, por un libro de Jean Fourastié de 1979. Entre 1950 y 1973, lo que producía el país por habitante se multiplicó por dos y medio, y casi no había desempleo.\nEn las casas se notaba en los enchufes. En 1963, cuatro de cada diez hogares franceses tenían heladera, uno de cada tres tenía lavarropas y la tele era lo que más rápido se vendía: la proporción de hogares con televisor casi se había triplicado en cuatro años.\nEl promedio esconde mucho. Ese año había heladera en la mitad de las casas de ciudad y en una de cada cuatro del campo. Entre los agricultores casi nadie tenía tele: en varias regiones la señal había tardado años en llegar.",
+                        "r": "Los años que siguieron fueron los de mayor crecimiento que Europa occidental había conocido. En Francia los llaman los **Treinta Gloriosos**, por un libro de Jean Fourastié de 1979. Entre 1950 y 1973, lo que producía el país por habitante se multiplicó por dos y medio, y casi no había desempleo.\nEn las casas se notaba en los enchufes. En 1963, cuatro de cada diez hogares franceses tenían heladera, uno de cada tres tenía lavarropas y la tele era lo que más rápido se vendía: la proporción de hogares con televisor casi se había triplicado en cuatro años.\nEl promedio esconde mucho. Ese año había heladera en la mitad de las casas de ciudad y en una de cada cuatro del campo. Entre los agricultores, apenas uno de cada ocho tenía tele: en varias regiones la señal había tardado años en llegar.",
                         "table": {
                             "head": ["Hogares con lavarropas en 1961", "De cada 100"],
                             "rows": [
@@ -49,12 +49,12 @@ WEEK = {
                     },
                     {
                         "h": "1968, tres ciudades",
-                        "r": "En mayo, en **París**, la policía reprimió a los estudiantes y la protesta saltó a las fábricas. Unos diez millones de trabajadores pararon. El 27 se negoció un aumento del 35 % en el salario mínimo; las bases lo rechazaron. Un mes después, el partido del presidente De Gaulle arrasó en las elecciones.\nEn **Praga**, el gobierno comunista de Alexander Dubček había eliminado la censura sin querer salirse del sistema. En la noche del 20 de agosto entraron las tropas de la Unión Soviética y sus aliados.\nEn **México**, el 2 de octubre, con periodistas extranjeros ya en la ciudad para los Juegos Olímpicos, fuerzas del gobierno atacaron un acto de estudiantes en la plaza de **Tlatelolco**. Entre los muertos hubo estudiantes, obreros, un ama de casa, una empleada doméstica de quince años y también soldados.",
+                        "r": "En mayo, en **París**, la policía reprimió a los estudiantes y la protesta saltó a las fábricas. Pararon entre siete y diez millones de trabajadores, según quién cuente. El 27 se negoció un aumento del 35 % en el salario mínimo; las bases lo rechazaron. Un mes después, el partido del presidente De Gaulle arrasó en las elecciones.\nEn **Praga**, el gobierno comunista de Alexander Dubček había eliminado la censura sin querer salirse del sistema. En la noche del 20 de agosto entraron las tropas de la Unión Soviética y sus aliados.\nEn **México**, el 2 de octubre, con periodistas extranjeros ya en la ciudad para los Juegos Olímpicos, fuerzas del gobierno atacaron un acto de estudiantes en la plaza de **Tlatelolco**. Entre los muertos hubo estudiantes, obreros, un ama de casa, una empleada doméstica de quince años y también soldados.",
                         "warn": "¿Cuántos murieron en Tlatelolco? Un periodista inglés que estaba ahí habló de 325. En los archivos del Estado mexicano, la investigadora Kate Doyle encontró pruebas de 44 muertes, 34 con nombre, y aclaró que podía haber más.",
                     },
                     {
                         "h": "El cuerpo entra en la política",
-                        "r": "En 1963 la estadounidense Betty Friedan publicó *La mística de la feminidad*, sobre el malestar sin nombre de las amas de casa de clase media. Fue uno de los libros que empujaron la **segunda ola** del feminismo. La primera había peleado por el voto; esta discutía el sueldo, los platos, la violencia y el cuerpo.\nEn Francia los anticonceptivos eran legales desde 1967, pero abortar seguía siendo delito. En abril de 1971, 343 mujeres firmaron que lo habían hecho. Es la fuente de esta semana.\nTres años después, la ministra de Salud, **Simone Veil**, defendió ante el parlamento una ley que lo permitía. Un diputado comparó las futuras clínicas con mataderos. Se aprobó el 29 de noviembre de 1974, a las 3.40 de la mañana, por 284 votos contra 189, y al principio por cinco años, a prueba.",
+                        "r": "En 1963 la estadounidense Betty Friedan publicó *La mística de la feminidad*, sobre el malestar sin nombre de las amas de casa de clase media. Fue uno de los libros que empujaron la **segunda ola** del feminismo. La primera había peleado por el voto; esta discutía el sueldo, los platos, la violencia y el cuerpo.\nEn Francia los anticonceptivos eran legales desde 1967, pero abortar seguía siendo delito. En abril de 1971, 343 mujeres firmaron que lo habían hecho. Es la fuente de esta semana.\nTres años después, la ministra de Salud, **Simone Veil**, defendió ante el parlamento una ley que lo permitía. Dijo que cada año había unos 300.000 abortos clandestinos. Jean Foyer, que había sido ministro de Justicia, comparó las futuras clínicas con mataderos. La Asamblea la aprobó el 29 de noviembre de 1974, a las 3.40 de la mañana, por 284 votos contra 189, y al principio por cinco años, a prueba.",
                     },
                     {
                         "h": "Colas en la estación de servicio",
@@ -91,17 +91,17 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: quién lava",
-                        "r": "El lavarropas sacó del medio la tabla y el agua hervida, y eso fue un alivio enorme. Pero la ropa se empezó a cambiar más seguido. La historiadora Ruth Schwartz Cowan lo vio en los estudios sobre uso del tiempo: entre 1920 y 1970, las amas de casa estadounidenses sin otro empleo seguían dedicando a la casa unas cincuenta horas por semana.\nCuando además salían a trabajar por un sueldo, la casa las esperaba a la vuelta. A eso se lo llama **doble jornada**.\nEl sueldo tampoco se emparejó solo. En la Islandia de principios de los setenta, las mujeres ganaban un 40 % menos que los hombres, y en 1975 ocupaban apenas 3 bancas del parlamento.",
+                        "r": "El lavarropas sacó del medio la tabla y el agua hervida, y eso fue un alivio enorme. Pero la ropa se empezó a cambiar más seguido. La historiadora Ruth Schwartz Cowan lo vio en los estudios sobre uso del tiempo: entre 1920 y 1970, las amas de casa estadounidenses sin otro empleo seguían dedicando a la casa unas cincuenta horas por semana.\nCuando además salían a trabajar por un sueldo, la casa las esperaba a la vuelta. A eso se lo llama **doble jornada**.\nEl sueldo tampoco se emparejó solo. En la Islandia de principios de los setenta, las mujeres ganaban mucho menos que los hombres, y en 1975 ocupaban apenas 3 bancas del parlamento.",
                     },
                     {
                         "h": "Cambió, despacio: pegarle a un chico",
-                        "r": "El 1 de julio de **1979**, Suecia fue el primer país del mundo en prohibir de manera expresa que los padres les pegaran a sus hijos. En la escuela ya estaba prohibido desde 1958. Más de la mitad de los suecos pensaba entonces que un castigo físico era necesario para criar. Hoy casi nadie lo defiende ahí.\nEse mismo 1979 fue el Año Internacional del Niño. Diez años más tarde, el 20 de noviembre de 1989, las Naciones Unidas aprobaron la **Convención sobre los Derechos del Niño**, que trata a los chicos como personas con derechos propios.\nLa casa, que parecía un asunto privado, había entrado en la ley.",
+                        "r": "El 1 de julio de **1979**, Suecia fue el primer país del mundo en prohibir de manera expresa que los padres les pegaran a sus hijos. En la escuela ya estaba prohibido desde 1958. Una reforma anterior, de 1966, había sacado de la ley el deber de castigar, pero muchos padres seguían creyendo que lo tenían. La de 1979 no dejó lugar a dudas: ni siquiera un golpe en la mano.\nEse mismo 1979 fue el Año Internacional del Niño. Diez años más tarde, el 20 de noviembre de 1989, las Naciones Unidas aprobaron la **Convención sobre los Derechos del Niño**, que trata a los chicos como personas con derechos propios.\nLa casa, que parecía un asunto privado, había entrado en la ley.",
                     },
                     {
                         "h": "¿Se terminó el Estado que cuida?",
-                        "r": "Thatcher sostenía que la gente se había acostumbrado a pasarle todos sus problemas al gobierno y que cada uno tenía que hacerse cargo de sí mismo y ayudar al vecino. Beveridge, cuarenta años antes, había puesto el acento en otro lado: la seguridad la construyen juntos el Estado y cada persona, y el Estado pone un piso sin quitarle a nadie las ganas de llegar más arriba.\nEl giro fue fuerte, y el hospital gratis quedó en pie. Lo que cambió fue la pregunta. En 1945 se discutía qué más podía garantizar el Estado. En los ochenta, cuánto tenía que achicarse. Seguimos ahí.",
+                        "r": "Thatcher sostenía que la gente se había acostumbrado a pasarle todos sus problemas al gobierno y que cada uno tenía que hacerse cargo de sí mismo y ayudar al vecino. Beveridge, cuarenta años antes, había puesto el acento en otro lado: la seguridad la construyen juntos el Estado y cada persona, y el Estado pone un piso sin quitarle a nadie las ganas de llegar más arriba.\nEl giro fue fuerte, y el hospital gratis quedó en pie. Lo que cambió fue la pregunta. En 1945 se discutía qué más podía garantizar el Estado. En los ochenta, cuánto tenía que achicarse. Esa discusión sigue abierta.",
                         "ex": [
-                            ["«No existe tal cosa como la sociedad. Hay un tapiz vivo de hombres y mujeres».", "Margaret Thatcher, entrevista para la revista *Woman's Own*, 23 de septiembre de 1987. Traducción propia. Suele citarse solo la primera mitad; enseguida habla de ayudar a los que tienen menos suerte"],
+                            ["«No existe tal cosa como la sociedad. Hay un tapiz vivo de hombres y mujeres […]».", "Margaret Thatcher, entrevista para la revista *Woman's Own*, 23 de septiembre de 1987, según la transcripción completa; la revista la publicó retocada el 31 de octubre. Traducción propia. Suele citarse solo la primera mitad; enseguida habla de ayudar a los que tienen menos suerte"],
                         ],
                     },
                 ],
@@ -126,11 +126,11 @@ WEEK = {
                 [["Declaro", "el verbo de un trámite o de un juzgado. Cada firma lo dice por sí misma, en primera persona"]],
             ),
             tramo(
-                "Después viene un texto más largo y más enojado, que acompaña al manifiesto. Dice que el aborto parece un tema de mujeres, algo sucio, como la cocina o los pañales. Rechaza el proyecto que pedía buenas razones para dar permiso: «No queremos una ley mejor, queremos su supresión pura y simple».\nRepite tres veces una misma fórmula: «Tendré un hijo si tengo ganas». La tercera agrega condiciones: que la sociedad sea buena para ella y para él.",
+                "Después viene un texto más largo y más enojado, que acompaña al manifiesto. Dice que el aborto parece un tema de mujeres, algo sucio, como la cocina o los pañales. Rechaza el proyecto que pedía buenas razones para dar permiso: «No queremos una ley mejor, queremos su supresión pura y simple».\nRepite tres veces una misma fórmula: «Tendré un hijo si tengo ganas». La segunda vez agrega una condición: una sociedad que no la convierta en esclava de ese hijo. La tercera, que sea buena también para él.",
                 [["supresión", "que se borre la ley, en lugar de reformarla"]],
             ),
         ],
-        no_dice="No dice de dónde sale el millón, y el texto que lo acompaña habla de un millón y medio: son cifras de militantes sobre algo clandestino. Tampoco cuenta ninguna historia en particular ni dice quiénes corrían más riesgo de ir presas. No discute con quienes creían, por razones religiosas o morales, que el aborto termina con una vida: los llama fascistas y los acusa de hipócritas.",
+        no_dice="No dice de dónde sale el millón, y el texto que lo acompaña habla de un millón y medio: son cifras de militantes sobre algo clandestino. Tres años después, la ministra Simone Veil habló de 300.000 por año. El texto de la revista dice también que morían 5.000 mujeres por año, sin explicar de dónde sale. Tampoco cuenta ninguna historia en particular ni dice quiénes corrían más riesgo de ir presas. No discute con quienes creían, por razones religiosas o morales, que el aborto termina con una vida: los llama fascistas y les niega el derecho a hablar de respeto a la vida.",
         compara="Con el debate de noviembre de 1974 en la Asamblea francesa, donde Simone Veil defendió una ley con plazos y condiciones, justo lo que este texto rechazaba, y donde sus opositores expusieron sus razones. Y con *El acontecimiento*, de Annie Ernaux, que cuenta un aborto clandestino de 1963 paso a paso, sin consignas.",
     ),
     "debate": debate(
@@ -242,13 +242,14 @@ WEEK = {
     ],
     "lamina": "El pastillero redondo de la píldora, con una pastilla para cada día, sobre flores como las que estaban de moda en los sesenta. Entraba en una cartera. Detrás de ese disco de plástico están las mujeres de Río Piedras, que la tomaron sin saber que era una prueba.",
     "fuentes": [
+        ["Public Sénat: el debate de la ley Veil, los 300.000 abortos que dio la ministra, la frase de Jean Foyer y la votación", "https://www.publicsenat.fr/actualites/politique/il-y-a-un-peu-plus-de-40-ans-le-rude-combat-de-simone-veil-en-faveur-de-l-ivg"],
+        ["Xavier Vigna, *L'insubordination ouvrière dans les années 68*, cap. 1: el informe sindical que habla de casi diez millones de huelguistas", "https://books.openedition.org/pur/5965"],
+        ["Bruno Astarian, *The French Strikes of May-June 1968*: el cálculo de siete millones y el aumento del salario mínimo", "https://files.libcom.org/files/Bruno%20Astarian-%20The%20French%20strikes%20of%20May-June%201968.pdf"],
         ["El manifiesto de las 343 y el texto que lo acompaña, en la página de *Le Nouvel Obs*", "https://www.nouvelobs.com/societe/20071127.OBS7018/le-manifeste-des-343-salopes-paru-dans-le-nouvel-obs-en-1971.html"],
         ["«Manifeste des 343», Wikipedia en francés: cómo surgió la idea y el proyecto Peyret", "https://fr.wikipedia.org/wiki/Manifeste_des_343"],
         ["«Loi Veil», Wikipedia en francés: el debate, la votación y la ley de 1967 sobre anticonceptivos", "https://fr.wikipedia.org/wiki/Loi_Veil"],
         ["William Beveridge, *Social Insurance and Allied Services* (1942), en Fordham", "https://sourcebooks.web.fordham.edu/mod/1942beveridge.asp"],
-        ["«Beveridge Report», Wikipedia en inglés: la publicación y las leyes que siguieron", "https://en.wikipedia.org/wiki/Beveridge_Report"],
         ["Gobierno británico, Clement Attlee: la ley del Servicio Nacional de Salud", "https://www.gov.uk/government/history/past-prime-ministers/clement-attlee"],
-        ["«National Health Service», Wikipedia en inglés: el 5 de julio de 1948", "https://en.wikipedia.org/wiki/National_Health_Service"],
         ["CREDOC, informe de 1964 sobre heladeras, lavarropas, autos y televisores en los hogares franceses", "https://www.credoc.fr/download/pdf/Sou/Sou1964-3076.pdf"],
         ["Nicholas Crafts y Gianni Toniolo, «Postwar Growth: An Overview», resumen", "https://cepr.org/chapters/postwar-growth-overview"],
         ["«Trente Glorieuses», Wikipedia en francés: el crecimiento por habitante y el desempleo", "https://fr.wikipedia.org/wiki/Trente_Glorieuses"],
@@ -262,7 +263,6 @@ WEEK = {
         ["Ruth Schwartz Cowan, «The “Industrial Revolution” in the Home», *Technology and Culture* (1976)", "https://hss.sas.upenn.edu/sites/default/files/Industrial%20Revolution%20in%20the%20Home.pdf"],
         ["Valerie Ramey, «Time Spent in Home Production in the 20th Century», NBER (2008)", "https://www.nber.org/papers/w13985.pdf"],
         ["Angela Davis, *Women, Race and Class* (1981), caps. 12 y 13", "https://archive.org/stream/WomenRaceClassAngelaDavis/Women%2C%20Race%2C%20%26%20Class%20-%20Angela%20Y.%20Davis_djvu.txt"],
-        ["Laura Briggs, *Reproducing Empire*, presentación de la editorial", "https://www.ucpress.edu/books/reproducing-empire/paper"],
         ["Archivo de Historia de las Mujeres de Islandia: el artículo de Else Mia Einarsdóttir y Gerður Steinþórsdóttir (1977), organizadoras", "https://kvennasogusafn.is/index.php?page=womens-day-off-1975"],
         ["BBC, «The day Iceland's women went on strike» (2015)", "https://www.bbc.com/news/magazine-34602822"],
         ["*National Geographic*, sobre los cincuenta años del día libre (2025)", "https://www.nationalgeographic.com/history/article/icelandic-womens-strike"],
@@ -274,9 +274,9 @@ WEEK = {
         ["Biblioteca del Congreso de los Estados Unidos: la prohibición sueca de 1979", "https://blogs.loc.gov/law/2019/07/on-this-day-40-years-of-prohibition-on-disciplinary-corporal-punishment-of-children-in-sweden/"],
     ],
     "dudas": [
-        "No encontramos un cálculo independiente de cuántos abortos clandestinos había en Francia en 1971: el millón del manifiesto es una cifra de sus autoras.",
+        "Nadie sabe bien cuántos abortos clandestinos había en Francia: el manifiesto dice un millón por año y Simone Veil, en 1974, dijo 300.000. No dimos con el estudio detrás de ninguna de las dos cifras, ni de las 5.000 muertes que menciona la revista.",
         "El 90 % de Islandia lo repiten las organizadoras y la prensa, pero no dimos con el recuento. Para la plaza, unas fuentes dicen 25.000 y las organizadoras, 30.000.",
-        "Las cifras del mayo francés las tomamos de Wikipedia y falta confirmarlas con un estudio.",
-        "El libro de Laura Briggs lo contamos por su presentación y por comentarios ajenos.",
+        "Los huelguistas del mayo francés no se contaron bien: los sindicatos hablaron de casi diez millones y un trabajo de 1998 calcula siete, más otros tres que no pudieron llegar al trabajo por falta de transporte.",
+        "El libro de Laura Briggs lo contamos por la presentación de su editorial (University of California Press) y por comentarios ajenos.",
     ],
 }

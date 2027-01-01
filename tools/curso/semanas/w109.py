@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "Un otoño, país por país",
-                        "r": "Hungría empezó a sacar el alambrado de su frontera con Austria en mayo. Miles de alemanes del este que estaban de vacaciones encontraron por ahí una salida. Otros se quedaron y marcharon: el 9 de octubre, 70.000 personas caminaron por **Leipzig** con miedo a una masacre, y nadie disparó.\nEl 9 de noviembre se abrió el Muro. Al día siguiente cayó el jefe búlgaro. Después siguió Praga, donde una huelga general de dos horas ayudó a que el partido soltara el poder. En diciembre eligieron presidente a un dramaturgo que había sido perseguido, Václav Havel.\nEn **Rumania** hubo sangre. El ejército y la policía de Nicolae Ceaușescu dispararon en Timișoara el 17 de diciembre, y luego en otras ciudades. Mataron a cientos. El 25, tras un juicio armado a las apuradas, lo fusilaron junto con su mujer, Elena.",
+                        "r": "Hungría empezó a sacar el alambrado de su frontera con Austria en mayo. Miles de alemanes del este que estaban de vacaciones encontraron por ahí una salida. Otros se quedaron y marcharon: el 9 de octubre, 70.000 personas caminaron por **Leipzig** con miedo a una masacre, y nadie disparó.\nEl 9 de noviembre se abrió el Muro. Al día siguiente cayó el jefe búlgaro. Después siguió Praga, donde una huelga general de dos horas ayudó a que el partido soltara el poder. En diciembre eligieron presidente a un dramaturgo que había sido perseguido, Václav Havel.\nEn **Rumania** hubo sangre. El ejército y la policía de Nicolae Ceaușescu dispararon en Timișoara el 17 de diciembre, y luego en otras ciudades. El 22 huyó de Bucarest. El 25, tras un juicio armado a las apuradas, lo fusilaron junto con su mujer, Elena. En total murieron 1.165 personas, según el instituto rumano que estudia la revolución. La mayoría, 895, cayó después del 22, en los tiroteos confusos que siguieron a la huida.",
                         "table": {
                             "head": ["País", "Cómo cambió en 1989"],
                             "rows": [
@@ -62,7 +62,7 @@ WEEK = {
                     },
                     {
                         "h": "1991: un golpe, un voto y una cabaña",
-                        "r": "Alemania se unificó en 1990. Mientras, adentro de la Unión Soviética, las repúblicas querían irse. Era un país formado por quince, y las del Báltico iban primeras. En enero de 1991, en Vilna, la capital lituana, las tropas soviéticas mataron a catorce civiles.\nEl 19 de agosto, un grupo de jefes del partido, el ejército y la policía secreta encerró a Gorbachov en su casa de descanso y dio un golpe. Fracasó. El que salió ganando fue Borís **Yeltsin**, presidente de la república rusa, que le habló a la gente subido a un tanque.\nEl 1 de diciembre, más del 90 por ciento de los votantes de **Ucrania** eligió la independencia. Una semana después, los jefes de Rusia, Ucrania y Bielorrusia se juntaron en un bosque bielorruso, en una residencia de caza, y declararon terminada la Unión. El 25, Gorbachov renunció y bajó la bandera roja del Kremlin.",
+                        "r": "Alemania se unificó en 1990. Mientras, adentro de la Unión Soviética, las repúblicas querían irse. Era un país formado por quince, y las del Báltico iban primeras. En enero de 1991, en Vilna, la capital lituana, las tropas soviéticas mataron a catorce civiles.\nEl 19 de agosto, un grupo de jefes del partido, el ejército y la policía secreta encerró a Gorbachov en su casa de descanso y dio un golpe. Fracasó. El que salió ganando fue Borís **Yeltsin**, presidente de la república rusa, que le habló a la gente subido a un tanque.\nEl 1 de diciembre, más del 90 por ciento de los votantes de **Ucrania** eligió la independencia. Una semana después, los jefes de Rusia, Ucrania y Bielorrusia se juntaron en un bosque bielorruso, en una residencia de caza, y declararon terminada la Unión. El 25, Gorbachov renunció y en el Kremlin se arrió la bandera roja.",
                     },
                 ],
             },
@@ -83,7 +83,7 @@ WEEK = {
                     },
                     {
                         "h": "Las repúblicas tenían la puerta dibujada",
-                        "r": "La Unión Soviética estaba hecha de repúblicas con nombre, lengua, bandera y parlamento propios. Durante décadas fueron casi un adorno, porque mandaba el partido. Cuando el partido aflojó, esos parlamentos empezaron a decidir.\nLos pueblos del Báltico recordaban que habían sido países hasta la Segunda Guerra Mundial. En agosto de 1989 armaron una cadena humana de unos 675 kilómetros, que cruzó sus tres repúblicas.\nEn Ucrania se sumaron los mineros, hartos de la falta de todo. En marzo de 1991 la mayoría todavía votó por una Unión renovada. Después del golpe de agosto cambió de idea: en diciembre ganó la independencia en todas las regiones, aunque en Crimea por poco, con el 54 por ciento.",
+                        "r": "La Unión Soviética estaba hecha de repúblicas con nombre, lengua, bandera y parlamento propios. Durante décadas fueron casi un adorno, porque mandaba el partido. Cuando el partido aflojó, esos parlamentos empezaron a decidir.\nLos pueblos del Báltico recordaban que habían sido países hasta la Segunda Guerra Mundial. En agosto de 1989 armaron una cadena humana de más de 600 kilómetros, que cruzó sus tres repúblicas.\nEn Ucrania se sumaron los mineros, hartos de la falta de todo. En marzo de 1991 la mayoría todavía votó por una Unión renovada. Después del golpe de agosto cambió de idea: en diciembre ganó la independencia en todas las regiones, aunque en Crimea por poco, con el 54 por ciento.",
                     },
                 ],
             },
@@ -92,15 +92,15 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El mercado llega de golpe",
-                        "r": "En enero de 1992 el gobierno de Yeltsin soltó la mayoría de los precios. Ese año se multiplicaron por unas veintiséis veces. Lo que costaba 100 rublos pasó a costar alrededor de 2.600. Los ahorros de toda una vida se hicieron humo.\nPara repartir las empresas del Estado, cada habitante recibió un **váucher**, un papel que se cambiaba por acciones. En los papeles, todos pasaban a ser un poco dueños. En los hechos, los que ya manejaban las fábricas corrían con ventaja.\nEn 1995 vino el plan de **préstamos por acciones**: unos pocos empresarios bien conectados le prestaron dinero al Estado y terminaron con pedazos de las petroleras y las minas. El economista Daniel Treisman acepta que pareció corrupto, pero sostiene que los grandes ganadores de la década fueron los viejos directores soviéticos.",
+                        "r": "En enero de 1992 el gobierno de Yeltsin soltó la mayoría de los precios. Ese año se multiplicaron por unas veintiséis veces. Lo que costaba 100 rublos pasó a costar alrededor de 2.600. Los ahorros de toda una vida se hicieron humo.\nPara repartir las empresas del Estado, cada habitante recibió un **váucher**, un papel que se cambiaba por acciones. En los papeles, todos pasaban a ser un poco dueños. En los hechos, los que ya manejaban las fábricas corrían con ventaja.\nEn 1995 vino el plan de **préstamos por acciones**: unos pocos empresarios bien conectados le prestaron dinero al Estado y terminaron con pedazos de las petroleras y las minas. El economista Daniel Treisman acepta que pareció corrupto, pero sostiene que los más beneficiados por el plan fueron los viejos directores soviéticos, y que los empresarios nuevos se llevaron una parte menor de lo que se cree.",
                     },
                     {
                         "h": "Siete años menos de vida",
-                        "r": "Entre 1990 y 1994 la tasa de muertes de Rusia subió un 40 por ciento. La esperanza de vida de los varones, o sea, cuánto viviría en promedio un recién nacido si todo siguiera igual, bajó casi siete años: quedó en 57,6. Morían sobre todo hombres en edad de trabajar.\n¿Por qué? Un grupo de investigadores apunta a la privatización veloz. En un estudio de 2017 sobre ciudades rusas, la mortalidad de los varones era más alta donde las empresas se privatizaron rápido.\nOtro grupo mira el alcohol. Según un trabajo de Jay Bhattacharya y otros dos economistas, la campaña de Gorbachov había evitado muertes, y cuando terminó volvieron todas juntas. Las dos cosas pueden ser parte de la respuesta. Lo que no se discute es la cantidad de gente que faltó en la mesa.",
+                        "r": "Entre 1990 y 1994 la tasa de muertes de Rusia subió un 40 por ciento. La esperanza de vida de los varones, o sea, cuánto viviría en promedio un recién nacido si todo siguiera igual, bajó casi siete años: quedó en 57,6. Morían sobre todo hombres en edad de trabajar.\n¿Por qué? Un grupo de investigadores apunta a la privatización veloz. En un estudio de 2017 sobre ciudades rusas que vivían de una sola industria, la mortalidad de los varones era más alta donde las empresas se privatizaron rápido.\nOtro grupo mira el alcohol. Según un trabajo de Jay Bhattacharya y otros dos economistas, la campaña de Gorbachov había evitado muertes, y cuando terminó volvieron todas juntas. Las dos cosas pueden ser parte de la respuesta. Lo que no se discute es la cantidad de gente que faltó en la mesa.",
                     },
                     {
                         "h": "¿Se lo prometieron a Moscú?",
-                        "r": "El 9 de febrero de 1990, el canciller estadounidense James Baker le dijo a Gorbachov que, si una Alemania unida quedaba en la OTAN, la alianza militar de Occidente, su jurisdicción no se movería «ni una pulgada hacia el este». Consta en las actas de los dos lados.\nEl Archivo de Seguridad Nacional, un centro de investigación privado de Washington, publicó esos papeles en 2017 y sostiene que hubo una cascada de garantías que iba más allá de Alemania. El historiador Mark Kramer, que en 2009 llamó «mito» a esa promesa, contesta que se hablaba solo del territorio de la RDA, y que nadie preguntó por Polonia o Hungría.\nEl tratado firmado el 12 de septiembre de 1990 limitó las tropas extranjeras en Alemania oriental. No dice nada de otros países. La pelea importa porque Vladímir Putin la usó para justificar su política hacia Ucrania (semana 127).",
+                        "r": "El 9 de febrero de 1990, el canciller estadounidense James Baker le dijo a Gorbachov que, si una Alemania unida quedaba en la OTAN, la alianza militar de Occidente, su jurisdicción no se movería «ni una pulgada hacia el este». Consta en las actas de los dos lados.\nEl Archivo de Seguridad Nacional, un centro de investigación privado de Washington, publicó esos papeles en 2017 y sostiene que hubo una cascada de garantías que iba más allá de Alemania. El historiador Mark Kramer, que en 2009 llamó «mito» a esa promesa, contesta que se hablaba solo del territorio de la RDA, y que la entrada de otros países ni se mencionó en esas charlas.\nEl tratado firmado el 12 de septiembre de 1990 limitó las tropas extranjeras en Alemania oriental. No dice nada de otros países. La pelea importa porque Vladímir Putin la usó para justificar su política hacia Ucrania (semana 127).",
                         "warn": "Hay dos preguntas distintas: qué se dijo en una charla y qué se firmó. Y ninguna de las dos respuestas vuelve legal la invasión de un país.",
                     },
                     {
@@ -123,7 +123,7 @@ WEEK = {
             ["la transcripción en alemán que publica el gobierno de Alemania, tomada del libro de Hertle *Die Berliner Mauer* (2009). Las frases entre comillas las tradujimos nosotros", "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/ausschnitt-aus-der-pressekonferenz-von-sed-politbuero-mitglied-guenter-schabowski-am-9-november-1989-in-berlin-403860"],
             ["los papeles internos de ese día y la misma conferencia en inglés, en el boletín del proyecto de historia de la Guerra Fría del Wilson Center", "https://www2.gwu.edu/~nsarchiv/NSAEBB/NSAEBB490/docs/1989-11-09%20Schabowski%20press%20conference.pdf"],
         ],
-        contexto="La RDA se vaciaba. Miles de personas se iban a Occidente a través de Checoslovaquia, y el gobierno checoslovaco se quejaba. Esa tarde, el nuevo jefe del partido, Egon Krenz, les leyó a sus compañeros una regla provisoria de viajes y les avisó que cualquier cosa que hicieran iba a salir mal. El comunicado debía difundirse el 10 de noviembre. Schabowski se llevó el papel a la conferencia de prensa, que se transmitía en vivo.",
+        contexto="La RDA se vaciaba. Miles de personas se iban a Occidente a través de Checoslovaquia, y el gobierno checoslovaco se quejaba. Esa tarde, el nuevo jefe del partido, Egon Krenz, les leyó a sus compañeros una regla provisoria de viajes y les avisó que, hicieran lo que hicieran, iba a ser un paso en falso. El comunicado debía difundirse el 10 de noviembre. Schabowski se llevó el papel a la conferencia de prensa, que se transmitía en vivo.",
         quien="Un dirigente de primera línea, encargado de hablar con la prensa. Lee un texto que no escribió y que conoce mal. A su lado están otros funcionarios, a los que mira buscando ayuda. Uno de ellos murmura que eso lo tiene que decidir el Consejo de Ministros.",
         para_quien="Para periodistas de todo el mundo, sentados en la sala. Y, como era en vivo, también para los alemanes de los dos lados del Muro, que lo miraban en la cocina, en el bar o en la cantina de un puesto de frontera.",
         tramos=[
@@ -137,7 +137,7 @@ WEEK = {
                  ["Irse del todo", "La «salida permanente»: emigrar, sin volver. El comunicado la separa de los viajes de visita."]],
             ),
             tramo(
-                "Un periodista insiste: ¿cuándo entra en vigor? Schabowski revuelve sus papeles y dice: «Eso entra en vigor, según tengo entendido… es de inmediato, sin demora». Un compañero repite en voz baja la última palabra. Otro murmura que lo debe decidir el Consejo de Ministros.\n¿Y vale para Berlín occidental? Se encoge de hombros, tuerce la boca, mira el papel. «Sí, sí», contesta, y lee que se puede salir por todos los puestos hacia Alemania Federal «o a Berlín occidental».",
+                "Un periodista insiste: ¿cuándo entra en vigor? Schabowski revuelve sus papeles y dice: «Eso entra en vigor, según tengo entendido… es de inmediato, sin demora». Un compañero repite en voz baja la última palabra. Otro murmura que lo debe decidir el Consejo de Ministros.\n¿Y vale para Berlín occidental? Se encoge de hombros, tuerce la boca, mira el papel. «Sí, sí», contesta, y lee que la salida permanente se puede hacer por todos los puestos hacia Alemania Federal «o a Berlín occidental». Esa frase hablaba de los que se iban para siempre, pero casi nadie se detuvo en la diferencia.",
                 [["Alemania Federal", "El Estado alemán del oeste, capitalista y aliado de los Estados Unidos. Berlín occidental quedaba rodeada por territorio de la RDA."]],
             ),
         ],
@@ -242,7 +242,7 @@ WEEK = {
         hito(1989.42, "4 de junio de 1989", "Solidaridad arrasa en las elecciones polacas."),
         hito(1989.43, "4 de junio de 1989", "El ejército mata a manifestantes y vecinos alrededor de la plaza de Tiananmén, en Pekín.", mientras="en China"),
         hito(1989.86, "9 de noviembre de 1989", "Se abre el Muro de Berlín.", clave=True),
-        hito(1989.98, "25 de diciembre de 1989", "En Rumania fusilan a Nicolae y Elena Ceaușescu después de una semana de matanzas."),
+        hito(1989.98, "25 de diciembre de 1989", "En Rumania fusilan a Nicolae y Elena Ceaușescu. En la revolución murieron más de 1.100 personas."),
         hito(1990.7, "12 de septiembre de 1990", "Las dos Alemanias y las cuatro potencias que ganaron la guerra firman el tratado que permite la unificación."),
         hito(1991.63, "19 de agosto de 1991", "Golpe contra Gorbachov en Moscú. Fracasa en pocos días."),
         hito(1991.92, "1 de diciembre de 1991", "Ucrania vota por la independencia."),
@@ -264,13 +264,12 @@ WEEK = {
         ["Gobierno de Alemania: transcripción de la conferencia de prensa de Schabowski, según Hans-Hermann Hertle", "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/ausschnitt-aus-der-pressekonferenz-von-sed-politbuero-mitglied-guenter-schabowski-am-9-november-1989-in-berlin-403860"],
         ["Cold War International History Project, *Bulletin* 12/13: el borrador de la regla de viajes, la sesión del Comité Central y la conferencia", "https://www2.gwu.edu/~nsarchiv/NSAEBB/NSAEBB490/docs/1989-11-09%20Schabowski%20press%20conference.pdf"],
         ["Gobierno de Alemania: «Die Mauer ist offen»", "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-mauer-ist-offen--403858"],
-        ["Tom Strohschneider, entrevista a Harald Jäger, *der Freitag*", "https://www.freitag.de/autoren/tstrohschneider/ich-dachte-ist-der-verruckt"],
+        ["Steffen Reichert, sobre Harald Jäger, *der Freitag* (2009)", "https://www.freitag.de/autoren/tstrohschneider/ich-dachte-ist-der-verruckt"],
         ["Derek Scally, sobre Harald Jäger, *The Irish Times* (2014)", "https://www.irishtimes.com/news/world/europe/border-guard-s-snap-decision-ensured-joyful-end-to-wall-1.1992745"],
         ["*South China Morning Post* (2014): Jäger recuerda la noche", "https://www.scmp.com/news/world/article/1633617/former-border-guard-harald-jaeger-recalls-how-he-opened-berlin-wall"],
         ["Fundación Muro de Berlín: las víctimas del Muro", "https://www.stiftung-berliner-mauer.de/en/topics/victims-berlin-wall"],
         ["Instituto de la Memoria Nacional de Polonia: las elecciones del 4 de junio de 1989", "https://eng.ipn.gov.pl/en/news/4206,The-elections-of-4-June-1989-The-defeat-of-the-communist-system-and-the-triumph-.html"],
         ["Oficina del Historiador, Departamento de Estado de los Estados Unidos: la caída del comunismo en Europa del Este", "https://history.state.gov/milestones/1989-1992/fall-of-communism"],
-        ["Oficina del Historiador, Departamento de Estado: el final de la Unión Soviética", "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"],
         ["*Seventeen Moments in Soviet History* (Universidad Estatal de Michigan): la independencia de Ucrania", "https://soviethistory.msu.edu/1991/ukrainian-independence/"],
         ["UNSCEAR (comité científico de la ONU): el accidente de Chernóbil", "https://www.unscear.org/unscear/en/areas-of-work/chernobyl.html"],
         ["Organización Mundial de la Salud (2005): la escala del accidente de Chernóbil", "https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident"],
@@ -285,16 +284,19 @@ WEEK = {
         ["Bhattacharya, Gathmann y Miller, sobre la campaña contra el alcohol y la mortalidad en Rusia", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3818525"],
         ["Azarova y otros (2017), sobre privatización y mortalidad en ciudades rusas", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459934"],
         ["Daniel Treisman, «\"Loans for Shares\" Revisited», NBER", "https://www.nber.org/papers/w15819"],
-        ["Boycko, Shleifer y Vishny, «Privatizing Russia», Brookings (1993): los váuchers", "https://www.brookings.edu/wp-content/uploads/1993/06/1993b_bpea_boycko_shleifer_vishny_fischer_sachs.pdf"],
         ["*The Moscow Times* (2018): la encuesta del Centro Levada sobre la nostalgia", "https://www.themoscowtimes.com/2018/12/19/nostalgia-for-soviet-union-hits-14-year-high-russia-poll-says-a63884"],
         ["*The Moscow Times* (2019): balance de la guerra de Afganistán", "https://www.themoscowtimes.com/2019/12/23/seven-lessons-russian-strategists-inferred-from-soviet-intervention-in-afghanistan-a68726"],
+        ["Centro Federal para la Educación Política de Alemania (bpb): la revolución rumana y sus muertos", "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/301988/vor-30-jahren-revolution-in-rumaenien/"],
+        ["Radio Free Europe/Radio Liberty: Vilna, enero de 1991, treinta años después", "https://www.rferl.org/a/lithuania-soviet-crackdown-1991-kremlin-rewriting-history/31043914.html"],
+        ["Human Rights in China: las víctimas que documentaron las Madres de Tiananmén", "https://truth30.hrichina.org/unforgotten"],
         ["Wikipedia, para orientarse: las revoluciones de 1989", "https://en.wikipedia.org/wiki/Revolutions_of_1989"],
         ["Wikipedia, para orientarse: la economía de Rusia en los noventa", "https://en.wikipedia.org/wiki/Economic_history_of_the_Russian_Federation"],
-        ["Wikipedia, para orientarse: Tiananmén, 1989, con la lista de las Madres", "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre"],
     ],
     "dudas": [
         "La hora exacta en que se abrió la barrera de Bornholmer no es segura: los relatos dicen entre las 23.20 y las 23.30. El gobierno alemán pone las 21.20, que parece ser cuando salieron los primeros, con el documento sellado.",
+        "El largo de la cadena humana del Báltico varía según la fuente: entre 600 y 675 kilómetros.",
+        "Los catorce civiles muertos en Vilna incluyen, según varias fuentes, a uno que murió de un ataque al corazón.",
         "A Kotkin, Zubok y Plokhy los leímos a través de reseñas largas, no en sus libros.",
-        "Las cifras de la inflación rusa de 1992, los 202 nombres de las Madres de Tiananmén, los casi diez millones de afiliados de Solidaridad y los catorce muertos de Vilna los tomamos de Wikipedia: falta confirmarlos en otra fuente.",
+        "Las cifras de la inflación rusa de 1992, los casi diez millones de afiliados de Solidaridad y las 70.000 personas de Leipzig los tomamos de Wikipedia: falta confirmarlos en otra fuente.",
     ],
 }

@@ -36,7 +36,7 @@ WEEK = {
                     },
                     {
                         "h": "El que estuvo y publicó enseguida",
-                        "r": "Xerez había escrito como secretario de la expedición y publicó en Sevilla en 1534, menos de dos años después de los hechos. Tenía todo fresco y tenía un jefe. En su relato, Atahualpa es soberbio y los españoles son pocos, valientes y ayudados por Dios.\nAun así se le escapan cosas. Cuenta que un enviado avisó que los indígenas traían armas escondidas debajo de la ropa. Unas líneas más abajo escribe que en toda la tarde ninguno levantó un arma contra un español. Su propio libro debilita la excusa de la defensa propia.\nTambién anota que Pizarro terminó con una herida pequeña en la mano. No dice quién se la hizo.",
+                        "r": "Xerez había escrito como secretario de la expedición y publicó en Sevilla en 1534, menos de dos años después de los hechos. Tenía todo fresco y tenía un jefe. En su relato, Atahualpa es soberbio y los españoles son pocos, valientes y ayudados por Dios.\nAun así se le escapan cosas. Cuenta que un enviado avisó que los indígenas traían armas escondidas debajo de la ropa. Unas líneas más abajo escribe que en toda la tarde ninguno levantó un arma contra un español. Su propio libro debilita la excusa de la defensa propia.\nTambién anota que Pizarro terminó con una herida pequeña en la mano, por defender a Atahualpa. No dice quién se la hizo.",
                         "ex": [
                             ["«En todo esto no alzó indio armas contra español».", "Francisco de Xerez, *Verdadera relación de la conquista del Perú* (1534)"],
                         ],
@@ -44,7 +44,7 @@ WEEK = {
                     },
                     {
                         "h": "El que estuvo y lo contó de viejo",
-                        "r": "Pedro Pizarro había entrado de paje con su primo Francisco a los quince años. Fechó su crónica en Arequipa en 1571. Habían pasado casi cuarenta años, y en el medio se habían publicado otros libros sobre la conquista que pudo haber leído.\nCon el tiempo se pierden detalles y se acomodan otros. También se va el miedo a decir ciertas cosas. Pedro cuenta que oyó a muchos españoles que, sin sentirlo, se orinaban de puro temor. Y cuenta de dónde salió la herida de la mano: un español tiró una cuchillada para matar a Atahualpa, el jefe la paró y se cortó. Xerez lo había dejado en blanco.\nÉl mismo avisa qué vio y qué le contaron, y eso ayuda a usarlo.",
+                        "r": "Pedro Pizarro había entrado de paje con su primo Francisco a los quince años. Fechó su crónica en Arequipa en 1571. Habían pasado casi cuarenta años, y en el medio se habían publicado otros libros sobre la conquista que pudo haber leído.\nCon el tiempo se pierden detalles y se acomodan otros. También se va el miedo a decir ciertas cosas. Pedro cuenta que oyó a muchos españoles que, sin sentirlo, se orinaban de puro temor. Y cuenta de dónde salió la herida de la mano: un español tiró una cuchillada para matar a Atahualpa, el jefe la paró y salió herido. El golpe había venido de su propia gente, y eso Xerez no lo había aclarado.\nÉl mismo avisa qué vio y qué le contaron, y eso ayuda a usarlo.",
                         "ex": [
                             ["«Esto hasta aquí digo de oídas, y lo demás de vista, y algunas cosas de oídas, porque es imposible poderse hallar en todas partes uno».", "Pedro Pizarro, *Relación del descubrimiento y conquista de los reinos del Perú* (1571)"],
                         ],
@@ -97,7 +97,7 @@ WEEK = {
                     },
                     {
                         "h": "Wikipedia por dentro",
-                        "r": "Cada artículo de Wikipedia tiene una trastienda: el **historial**, donde quedan los cambios, y la **página de discusión**, donde los que escriben se pelean. Casi nadie las abre y son lo más instructivo.\nEn enero de 2009, en la versión en inglés, dos usuarios discutieron las bajas de Cajamarca. Uno quería sacar a Guaman Poma, que habla de cinco españoles muertos, porque no estuvo presente. El otro le contestó que el autor moderno que proponía en su lugar tampoco. Años después, un tercero dejó escrito «0 a 5», con referencia. Todavía en 2026 había quien preguntaba si se puede llamar «batalla» a eso.\nEl punto de vista neutral, una regla de la casa, pide mostrar las posiciones importantes que tengan fuentes fiables. Por eso Wikipedia es un buen lugar para empezar: las notas al pie te dicen adónde seguir.",
+                        "r": "Cada artículo de Wikipedia tiene una trastienda: el **historial**, donde quedan los cambios, y la **página de discusión**, donde los que escriben se pelean. Casi nadie las abre y son lo más instructivo.\nEn enero de 2009, en la versión en inglés, dos usuarios discutieron las bajas de Cajamarca. Uno quería sacar a Guaman Poma, que habla de cinco españoles muertos, porque no estuvo presente. El otro le contestó que el autor moderno que proponía en su lugar tampoco. Años después, un tercero dejó escrito «0 a 5», con referencia. En 2014 otro preguntó si se puede llamar «batalla» a eso, y en 2026 le seguían contestando.\nEl punto de vista neutral, una regla de la casa, pide mostrar las posiciones importantes que tengan fuentes fiables. Por eso Wikipedia es un buen lugar para empezar: las notas al pie te dicen adónde seguir.",
                         "warn": "«Lo dice Wikipedia» no es una fuente. Lo que importa es el libro o el documento que está en la nota, y a veces la nota no dice lo que el artículo afirma.",
                     },
                     {
@@ -156,7 +156,7 @@ WEEK = {
         voces=[
             voz(
                 "Hayden White", "*Metahistoria* (1973)",
-                "Los hechos sueltos no traen su significado puesto. El historiador los ordena en una trama, con un comienzo, un final y un tono, como hace un novelista. Una misma serie de hechos admite más de una trama. Entre dos visiones del pasado se elige, en el fondo, por razones morales o políticas.",
+                "Los hechos sueltos no traen su significado puesto. El historiador los ordena en una trama, con un comienzo, un final y un tono, como hace un novelista. Una misma serie de hechos admite más de una trama. Entre dos visiones del pasado se elige, en el fondo, por razones estéticas o morales, más que por pruebas.",
                 "Estudió a los grandes historiadores del siglo XIX y vio que usaban figuras y géneros de la literatura sin confesarlo. Cajamarca le da la razón en algo: mover el comienzo cambia al culpable. Además, pide honestidad. Quien admite que su relato es una construcción puede discutir los valores que puso en él, en lugar de esconderse atrás de «los hechos hablan solos».",
                 "Si los relatos se eligen por valores, ¿con qué se frena al que cuenta una mentira bien armada? El propio White, según Evans, terminó aceptando que Auschwitz fue una tragedia y que no se puede contar como comedia. Entonces los hechos ponen algún límite.",
                 postura="Todo relato es una construcción",
@@ -195,7 +195,7 @@ WEEK = {
                    "Sentarse juntos mientras sigue la violencia puede parecer que se la acepta. Un texto escrito ahora va a cargar con la bronca de ahora, y puede poner en peligro a quien lo enseñe.",
                    "Mientras tanto, los chicos siguen estudiando una sola versión. La paz puede tardar décadas, y para entonces otra generación ya habrá aprendido a no creerle nada al otro."),
         ],
-        que_paso="Siguieron con las dos versiones. En esos encuentros entendieron que no bastaba con pegarlas: cada grupo fue cambiando expresiones para que el otro pudiera leerlas. Lo probaron en sus aulas. Muchos alumnos reaccionaron mal al principio.\nEl libro completo, *Learning Each Other's Historical Narrative*, tenía tres columnas, con la del medio vacía. En 2010 lo usaba un solo colegio israelí, Sha'ar Hanegev, cerca de Sderot. El Ministerio de Educación israelí lo prohibió y citó al director. En octubre, el ministerio palestino supo que se usaba en dos de sus escuelas y también lo prohibió. El *Jerusalem Post* apoyó el veto: dijo que el libro negaba que hubiera verdades históricas. Casi toda la tirada, unos dos mil ejemplares, quedó en un depósito de Beit Jala.\nLa historia que discutían está en la semana 104.",
+        que_paso="Siguieron con las dos versiones. En esos encuentros entendieron que no bastaba con pegarlas: cada grupo fue cambiando expresiones para que el otro pudiera leerlas. Lo probaron en sus aulas. Muchos alumnos reaccionaron mal al principio.\nEl libro completo, *Learning Each Other's Historical Narrative*, tenía tres columnas, con la del medio vacía. En 2010 lo usaba un solo colegio israelí, Sha'ar Hanegev, cerca de Sderot. El Ministerio de Educación israelí lo prohibió y citó al director. Del lado palestino las noticias se contradicen. En octubre, la prensa contó que el ministerio lo había aceptado para dos escuelas secundarias cerca de Jericó. En noviembre, el periódico *The Forward* publicó que también lo había prohibido. El *Jerusalem Post* apoyó el veto: dijo que el libro negaba que hubiera verdades históricas. Casi toda la tirada, unos dos mil ejemplares, quedó en un depósito de Beit Jala.\nLa historia que discutían está en la semana 104.",
     ),
     "vocab": [
         ["Testigo de vista", "El que cuenta lo que vio con sus ojos. En las crónicas de Indias era el mejor argumento para que te creyeran.",
@@ -213,7 +213,7 @@ WEEK = {
         ["Relativismo", "La idea de que ninguna versión es más verdadera que otra, porque todo depende de quién mira.",
          "Evans acusa de relativismo a algunos autores posmodernos. White prefería hablar de varias tramas posibles.", "Reconocer que todos tienen un punto de vista. Se puede aceptar eso y demostrar que una versión es falsa."],
         ["Página de discusión", "La trastienda de cada artículo de Wikipedia. Ahí los que lo escriben debaten qué poner, con qué fuente y con qué palabras.",
-         "En la de Cajamarca se discute desde 2014 si corresponde decir «batalla» cuando un solo lado pelea.", "El historial, que guarda los cambios del artículo, uno por uno y con su fecha."],
+         "En la de Cajamarca, en inglés, alguien preguntó en 2014 si se puede decir «batalla» cuando un solo lado pelea.", "El historial, que guarda los cambios del artículo, uno por uno y con su fecha."],
         ["Narrativa puente", "Un relato único que dos grupos enfrentados escriben juntos y pueden aceptar los dos.",
          "Los profesores de Jerusalén pensaron que en 2002 no estaban dadas las condiciones para una.", "Dos relatos lado a lado, que dejan el desacuerdo a la vista para que lo trabaje el que lee."],
     ],
@@ -271,12 +271,15 @@ WEEK = {
         ["Nathan Jeffay, «Banned Textbook Offers a Lesson in Mideast Politics», *The Forward*, 24 de noviembre de 2010", "https://forward.com/news/133422/banned-textbook-offers-a-lesson-in-mideast-politic/"],
         ["Catrina Stewart, *The Christian Science Monitor*, 29 de septiembre de 2010: el director citado por el ministerio", "https://www.csmonitor.com/World/Middle-East/2010/0929/Israeli-principal-summoned-over-history-textbook-that-adds-Palestinian-view"],
         ["Ficha de *Civilizaciones*, de Laurent Binet, Planeta de Libros", "https://www.planetadelibros.com/libro-civilizaciones/318194"],
+        ["Jon Levisohn, artículo de 2002 en *Philosophy of Education*, que cita a White sobre las razones estéticas o morales (visto en extracto)", "https://educationjournal.web.illinois.edu/archive/index.php/pes/article/view/1859.pdf"],
+        ["Marcy Oster, Jewish Telegraphic Agency, 11 de octubre de 2010: el ministerio palestino acepta el libro de las dos versiones", "https://www.jta.org/?p=436958"],
+        ["Marc Bloch, «Critique historique et critique du témoignage» (1914), reeditado en *Annales*: el caso Marbot", "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/2C6C3C07E768063829633D3DF7C2DA50/S0395264900137710a.pdf/critique-historique-et-critique-du-temoignage.pdf"],
     ],
     "dudas": [
         "No abrimos *Metahistoria*, de White, ni el libro de Evans ni «Unus testis» completo: los contamos por un estudio académico, una reseña, un artículo del propio Evans y su respuesta a los críticos.",
         "La versión del Inca Garcilaso y el informe de Hernando Pizarro los conocemos por el artículo de Patricia Seed, que los cita y los resume.",
         "No vimos la tapa original de *Crítica* del 17 de octubre de 1945: el título lo tomamos de un estudio sobre las fotos de ese día.",
         "Las notas periodísticas no coinciden en la fecha exacta en que el ministerio israelí prohibió el libro de las dos versiones: una lo ubica en 2010 y otras lo dan por prohibido desde antes.",
-        "El año de «En el bosque» aparece como 1921 o 1922 según quién lo cite.",
+        "Que el ministerio palestino haya prohibido el libro lo cuenta solo *The Forward*. Otras noticias de octubre de 2010 dicen que lo había aceptado para dos escuelas.",
     ],
 }

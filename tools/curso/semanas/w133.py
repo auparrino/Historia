@@ -41,7 +41,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que guardaban la memoria de oficio",
-                        "r": "Escuchar para saber del pasado es mucho más viejo que el grabador. En África occidental, los ***griots*** son familias de músicos y consejeros que guardan de memoria las genealogías y las hazañas de los reyes (semana 36).\nEn 1960 el historiador guineano **Djibril Tamsir Niane** publicó en francés la epopeya de Sundiata, el fundador de Malí, tal como se la había contado el griot Mamadou Kouyaté. Mucho de lo que se sabe de ese reino contado desde adentro llegó así.\nUn griot hace otra cosa que una abuela. Ella cuenta lo que vivió. Él transmite lo que aprendió de otros, a lo largo de muchas generaciones, y lo hace ante un público y ligado a ciertas familias. A los dos hay que preguntarles de dónde sacaron lo que dicen.",
+                        "r": "Escuchar para saber del pasado es mucho más viejo que el grabador. En África occidental, los ***griots*** son familias de músicos y consejeros que guardan de memoria las genealogías y las hazañas de los reyes (semana 36).\nEn 1960 el historiador guineano **Djibril Tamsir Niane** publicó en francés la epopeya de Sundiata, el fundador del imperio de Malí. Se la había contado el griot Mamadou Kouyaté, y él le dio forma de libro. En esas páginas está la voz de Kouyaté y también la mano de Niane: otra vez, una fuente hecha de a dos.\nUn griot hace otra cosa que una abuela. Ella cuenta lo que vivió. Él transmite lo que aprendió de otros, a lo largo de muchas generaciones, y lo hace ante un público y ligado a ciertas familias. A los dos hay que preguntarles de dónde sacaron lo que dicen.",
                     },
                     {
                         "h": "Dos mil trescientas voces de la esclavitud",
@@ -49,12 +49,12 @@ WEEK = {
                     },
                     {
                         "h": "Declarar ante un juez",
-                        "r": "Hay relatos que se dicen para que alguien sea castigado. En la Argentina, los militares destruyeron u ocultaron sus registros (semana 117), así que las voces de sobrevivientes y familiares fueron una prueba central. Un **testimonio judicial** tiene reglas propias: se promete decir la verdad, la otra parte puede preguntar y el tribunal lo cruza con el resto.\nEl albañil **Jorge Julio López** había estado secuestrado desde octubre de 1976. El 28 de junio de 2006 contó en La Plata lo que vio en los centros clandestinos, incluidos asesinatos, y nombró al comisario Miguel Etchecolatz. El 18 de septiembre, cuando iban a leerse los alegatos finales, desapareció. En septiembre de 2026, veinte años después, la causa seguía sin avances importantes.\nRecordar en voz alta puede tener un costo altísimo. Por eso se cuida al que habla.",
+                        "r": "Hay relatos que se dicen para que alguien sea castigado. En la Argentina, los militares destruyeron u ocultaron sus registros (semana 117), así que las voces de sobrevivientes y familiares fueron una prueba central. Un **testimonio judicial** tiene reglas propias: se promete decir la verdad, la otra parte puede preguntar y el tribunal lo cruza con el resto.\nEl albañil **Jorge Julio López** fue secuestrado en octubre de 1976, pasó casi seis meses en centros clandestinos y siguió preso hasta junio de 1979. El 28 de junio de 2006 contó en La Plata lo que había visto, incluidos asesinatos, y señaló como responsable a Miguel Etchecolatz, que había sido jefe de Investigaciones de la policía bonaerense. El 18 de septiembre, cuando iban a leerse los alegatos finales, desapareció. En septiembre de 2026, veinte años después, la causa seguía sin avances importantes.\nRecordar en voz alta puede tener un costo altísimo. Por eso se cuida al que habla.",
                         "warn": "Que un testigo confunda una hora o un color no vuelve falso lo que vivió. Tampoco lo prueba todo por sí solo. Un tribunal busca coincidencias entre muchos relatos, lugares y papeles.",
                     },
                     {
                         "h": "Lo que nadie preguntó",
-                        "r": "Un testimonio contesta lo que le preguntan y lo que su época está lista para oír. La socióloga argentina **Elizabeth Jelin** dio un ejemplo que duele. En los años ochenta, varias personas contaron ante la CONADEP, la comisión que investigó las desapariciones, que las habían violado en cautiverio. Aquello quedó anotado como una parte más de la tortura.\nNadie insistió en preguntar por la violación como un crimen con rasgos propios. La información estaba dicha, pero faltaba quien la escuchara como tal. Con los años cambiaron las leyes y las preguntas, y esas mismas historias se volvieron visibles.\nJelin notó otra cosa: muchas mujeres que declaran empiezan por lo que sufrieron sus parientes, o cuentan que algo les pasó «a otras». Un buen entrevistador presta atención a eso y no fuerza la puerta.",
+                        "r": "Un testimonio contesta lo que le preguntan y lo que su época está lista para oír. La socióloga argentina **Elizabeth Jelin** dio un ejemplo que duele. En los años ochenta, mujeres y también hombres contaron que los habían violado en cautiverio. La CONADEP, la comisión que investigó las desapariciones, no estaba preparada para verlo. Aquello quedó anotado como una parte más de la tortura.\nNadie insistió en preguntar por la violación como un crimen con rasgos propios. La información estaba dicha, pero faltaba quien la escuchara como tal. Con los años cambiaron las leyes y las preguntas, y esas mismas historias se volvieron visibles.\nJelin notó otra cosa: muchas mujeres que declaran hablan de lo que sufrieron sus parientes y de cómo se les rompió la vida de todos los días, antes que de sí mismas. Un buen entrevistador presta atención a eso y no fuerza la puerta.",
                     },
                 ],
             },
@@ -120,8 +120,8 @@ WEEK = {
         derechos="dp",
         traduccion="propia",
         vista=[["la edición digital de Project Gutenberg, en inglés. Traducimos del original; los entrevistadores imitaron la pronunciación de Susan y nosotros no", "https://www.gutenberg.org/cache/epub/21508/pg21508.txt"]],
-        contexto="Susan Hamlin había nacido esclavizada y era una mujer adulta cuando empezó la Guerra Civil, en 1861. Su dueño era Edward Fuller, presidente de un banco. Setenta y tantos años después vivía en el 17 de la calle Henrietta y decía tener 104 años, o 101, según la entrevista. Los dos relatos están en el mismo tomo, uno detrás del otro. En el segundo figura como Susan Hamilton. Son el mismo domicilio, el mismo dueño y los mismos siete dólares por mes que ganaba cuidando chicos y que cobraba su amo.",
-        quien="A Butler, Susan la trata de «señora». Creyó que venía de la oficina de ayuda social, y Butler lo anotó sin corregirla. A Ladson lo llama «hijo». Todo indica que ella era blanca y él, afroamericano. Ninguno dejó una grabación: lo que leemos es lo que cada uno escribió, y el segundo borró sus preguntas.",
+        contexto="Susan Hamlin había nacido esclavizada y era una mujer adulta cuando empezó la Guerra Civil, en 1861. Su dueño era Edward Fuller, presidente de un banco. Setenta y tantos años después vivía en el 17 de la calle Henrietta y decía tener 104 años, o 101, según la entrevista. Los dos relatos están en el mismo tomo, uno detrás del otro. En el segundo figura como Susan Hamilton. Coinciden el domicilio, el dueño y los siete dólares por mes que ganaba cuidando chicos y que cobraba su amo.",
+        quien="A Butler, Susan la trata de «señora». Creyó que venía de la oficina de ayuda social, y Butler lo anotó sin corregirla. A Ladson lo llama «hijo». Ella era blanca. De él no quedó anotado, pero por la franqueza con que Susan le habla se supone que era afroamericano. Ninguno dejó una grabación: lo que leemos es lo que cada uno escribió, y el segundo borró sus preguntas.",
         para_quien="Para un proyecto del gobierno que pensaba publicar los relatos. Susan, en cambio, le hablaba a la persona que tenía adelante. Con la primera podía estar en juego una ayuda que necesitaba. Eso no alcanza para decir que mintió, pero hay que tenerlo presente en cada frase.",
         tramos=[
             tramo(
@@ -134,11 +134,11 @@ WEEK = {
             ),
             tramo(
                 "**A Augustus Ladson.** «Siempre me voy a acordar de Clory, la lavandera. […] Un día la patrona fue al lavadero y le encontró defectos a la ropa. Clory no hizo otra cosa que levantarla en brazos y tirarla por la puerta. […] La azotaron hasta que no le quedó un lugar blanco en el cuerpo. Fue la peor paliza que vi recibir a un ser humano. […]\nTodo el tiempo, de noche y de día, se oía a hombres y mujeres gritar con toda la voz cuando se llevaban a la madre, al padre, a la hermana o al hermano, sin aviso, para venderlos. […] La gente se moría todo el tiempo con el corazón roto».",
-                [["Clory", "Susan la describe como mulata, de piel clara: por eso habla de un «lugar blanco»"], ["la patrona", "la esposa del dueño; en el original, *missus*"]],
+                [["Clory", "Susan la describe como mulata, es decir, con antepasados negros y blancos; quizá por eso habla de un «lugar blanco»"], ["la patrona", "la esposa del dueño; en el original, *missus*. En lo que salteamos, Susan cuenta que estaba embarazada y que tuvo al bebé menos de dos horas después"]],
             ),
         ],
-        no_dice="Ninguna de las dos transcripciones aclara quién azotó a Clory ni qué pensaba Susan del que la entrevistaba. Butler sí deja ver sus preguntas, y algunas empujan: le dice a Susan que, si el amo la alimentaba y la vestía, ¿no era justo que se quedara con su sueldo? Tampoco sabemos con certeza si el hombre de los diez centavos era Ladson. Las fechas completas no figuran, así que no se puede asegurar cuál entrevista fue primero.",
-        compara="Una con otra, renglón por renglón. Muchos datos coinciden: el banco, la casa, los tres varones y las tres nenas, el traslado a Aiken durante la guerra. Aun en la versión amable aparece un bebé vendido mientras la madre no estaba. Después conviene sumar otros relatos del mismo tomo y documentos del dueño, como registros de ventas o testamentos.",
+        no_dice="Ninguna de las dos transcripciones aclara quién azotó a Clory ni qué pensaba Susan del que la entrevistaba. Butler sí deja ver sus preguntas, y algunas empujan: ¿no le parecía justo que el amo cobrara su sueldo, si la alimentaba y la vestía? Tampoco sabemos con certeza si el hombre de los diez centavos era Ladson. Butler anotó «6 de julio», sin el año, y Ladson no puso fecha, así que no se puede asegurar cuál entrevista fue primero.",
+        compara="Una con otra, renglón por renglón. Muchos datos coinciden: el banco, la casa, los tres varones y las tres nenas, el traslado a Aiken durante la guerra. También algo que sorprende: a los dos les dice que Fuller no vendía, o no quería vender, a su gente. Cuando le cuenta a Ladson las otras ventas, no dice que fueran de él. La diferencia grande es la paliza a Clory, que pasó en la casa del amo «bueno» y que a Butler no le mencionó. Aun en la versión amable aparece un bebé vendido mientras la madre no estaba. Después conviene sumar otros relatos del mismo tomo y documentos del dueño, como registros de ventas o testamentos.",
     ),
     "debate": debate(
         pregunta="¿Hasta dónde hay que creerle al que dice «yo estuve ahí»?",
@@ -160,7 +160,7 @@ WEEK = {
             ),
             voz(
                 "Elizabeth Jelin", "*Los trabajos de la memoria* (2002)",
-                "Ningún testimonio es la experiencia en crudo. Llega armado por las palabras disponibles, por las preguntas y por lo que una sociedad acepta oír. Recordar es un trabajo, y hay una pelea pública por el sentido del pasado. Haber sufrido da una autoridad que merece respeto y que no debería volverse un monopolio.",
+                "Ningún testimonio es la experiencia en crudo. Llega armado por las palabras disponibles, por las preguntas y por lo que una sociedad acepta oír. Recordar es un trabajo, y hay una pelea pública por el sentido del pasado. Haber sufrido da una autoridad que merece respeto y que no debería dejar callados a los demás.",
                 "Estudió las memorias de las dictaduras del Cono Sur. Vio que las víctimas directas y sus familiares tenían la voz más legítima, y que eso podía dejar sin lugar a los que no lo vivieron y también quieren pensarlo. Propone mirar quién habla, a quién, cuándo y con qué permiso.",
                 "Su enfoque explica muy bien cómo se recuerda. Queda del lado del lector, o del juez, la otra pregunta: si lo contado pasó. Y pedirles a las víctimas que compartan la palabra puede sonar injusto donde el Estado tardó años en escucharlas.",
                 postura="Importa quién habla y quién escucha",
@@ -178,7 +178,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="26 de junio de 1979", lugar="Terni, Italia",
-        situacion="Estás grabando a Antonina Colombi, nacida en 1913, ama de casa y antigua obrera. Su marido fue uno de los despedidos de la acería. Le preguntás por qué era la manifestación en que mataron a Trastulli. Contesta sin dudar que había despidos, que los obreros estaban en huelga y bajaban por la calle Brin.\nVos sabés que no fue así. Leíste los diarios de marzo de 1949. Pero ella no es la única: su cuñada y su sobrino dicen lo mismo, y otros antes que ellos. Para ubicar el año, la mujer recuerda cuándo se curó su hija. Está contando su vida, y la cinta sigue girando. ¿Qué hacés con lo que acaba de decir?",
+        situacion="Estás grabando a Antonina Colombi, nacida en 1913, ama de casa y antigua obrera. Su marido fue uno de los despedidos de la acería. Le preguntás por qué era la manifestación en que mataron a Trastulli. Contesta que había despidos, que los obreros estaban en huelga y bajaban por la calle Brin.\nVos sabés que no fue así. Leíste los diarios de marzo de 1949. Pero ella no es la única: su cuñada y su sobrino dicen lo mismo, y otros antes que ellos. Para ubicar el año, la mujer recuerda cuándo se curó su hija. Está contando su vida, y la cinta sigue girando. ¿Qué hacés con lo que acaba de decir?",
         sabian="La fecha y el motivo verdaderos, por los diarios y las actas judiciales. Que varias personas repetían la misma versión. Que la familia había sufrido los despidos en carne propia.",
         no_sabian="Por qué coincidían tantos. Si corregirla iba a cortar la charla o a despertar otro recuerdo. Que el caso se iba a volver un ejemplo estudiado en muchos países.",
         opciones=[
@@ -220,7 +220,7 @@ WEEK = {
          "En *Los rubios*, Albertina Carri filma lo que sabe y lo que no sabe de sus padres desaparecidos.", "La memoria directa del que estuvo. Sarlo cree que la diferencia es menor de lo que parece."],
     ],
     "mapa": [
-        mapa("Lugares donde alguien prendió un grabador o sacó un cuaderno", [-100, -45, 45, 60],
+        mapa("Los lugares de esta semana: dónde se recordó, se grabó y se discutió", [-100, -45, 45, 60],
              [punto("Terni", 12.64, 42.56, "la ciudad de las acerías, donde murió Luigi Trastulli", "fuerte"),
               punto("Roma", 12.5, 41.9, "las Fosas Ardeatinas: 335 fusilados en 1944 y un aviso que nunca existió"),
               punto("París", 2.35, 48.86, "Halbwachs y Nora pensaron desde Francia la diferencia entre memoria e historia"),
@@ -243,7 +243,7 @@ WEEK = {
         hito(1944.2, "24 de marzo de 1944", "Los nazis fusilan a 335 personas en las Fosas Ardeatinas, en Roma."),
         hito(1949.2, "17 de marzo de 1949", "La policía mata al obrero Luigi Trastulli en Terni."),
         hito(1953, "1952-1953", "La acería de Terni despide a miles de obreros y hay barricadas. La memoria va a mudar a Trastulli a esos días."),
-        hito(1960, "1960", "El historiador Djibril Tamsir Niane publica la epopeya de Sundiata contada por el griot Mamadou Kouyaté.", mientras="en Guinea"),
+        hito(1960, "1960", "El historiador Djibril Tamsir Niane publica la epopeya de Sundiata que escuchó del griot Mamadou Kouyaté.", mientras="en Guinea"),
         hito(1979.5, "26 de junio de 1979", "Portelli graba a Antonina Colombi, que recuerda la muerte en otra fecha."),
         hito(1984, "1984", "Nora empieza a publicar *Los lugares de la memoria*.", mientras="en Francia"),
         hito(1985, "1985", "Svetlana Alexiévich publica los relatos de las mujeres soviéticas en la guerra.", mientras="en la Unión Soviética"),
@@ -276,12 +276,13 @@ WEEK = {
         ["Norman Cheadle, «Memory and the “subjective turn”», *A Contracorriente* 5, 3 (2008): las tesis de Sarlo y la posmemoria", "https://acontracorriente.chass.ncsu.edu/index.php/acontracorriente/article/download/949/1592/3443"],
         ["Alejandra Oberti, «Memorias y testigos. Una discusión actual», *Políticas de la Memoria* 8/9 (2008-2009)", "https://ojs.politicasdelamemoria.cedinci.org/index.php/PM/article/download/411/387"],
         ["Reseña de *La orden ya fue ejecutada*, *Sociohistórica* 15/16 (2004): las Fosas Ardeatinas", "https://sociohistorica.fahce.unlp.edu.ar/article/download/SHn15-16a13/1854/2710"],
+        ["Vicente Enrique Montes Nogales, «Soundjata ou l’épopée mandingue: de la transmisión oral a la publicación en francés», *Anales de Filología Francesa* 26 (2018)", "https://revistas.um.es/analesff/article/view/analesff.26.1.352571"],
         ["Memoria Abierta, *Testimonio y archivo*, segunda edición (2023): cómo se entrevista y se pide permiso", "https://memoriaabierta.org.ar/wp/wp-content/uploads/2023/12/Manual-Testimonio-y-archivo-WEB.pdf"],
         ["Oral History Association, buenas prácticas (2025)", "https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf"],
         ["*Ámbito*, «A 20 años de la desaparición de Jorge Julio López» (septiembre de 2026)", "https://www.ambito.com/a-20-anos-la-desaparicion-jorge-julio-lopez-testigo-clave-la-condena-al-genocida-miguel-etchecolatz-n6323920"],
     ],
     "dudas": [
-        "Que Jessie Butler era blanca y Augustus Ladson afroamericano se deduce de cómo les habla Susan Hamlin y de los comentarios de la Universidad George Mason; no encontramos una ficha que lo diga.",
+        "La Universidad George Mason afirma que Jessie Butler era blanca. De Augustus Ladson aclara que no se sabe, y supone que era afroamericano por cómo le habla Susan Hamlin.",
         "No leímos el libro de Nora ni el de Sarlo enteros: los contamos por reseñas y artículos académicos que los citan.",
         "Las cifras del proyecto de relatos (2.300 entrevistas, un 2 % de los sobrevivientes, 140 empleados negros) las tomamos de una tesis de grado; no pudimos abrir la página de la Biblioteca del Congreso.",
     ],

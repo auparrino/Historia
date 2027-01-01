@@ -6,7 +6,7 @@ WEEK = {
     "week": 127,
     "title": "Rusia y Ucrania",
     "tema": "La Rus que los dos reclaman, los cosacos, 1991, las armas nucleares entregadas, Maidán, Crimea y la invasión de 2022",
-    "focus": "En la primavera de 2022, en Borodianka, cerca de Kyiv, una fotógrafa levantó la vista hacia un edificio partido por las bombas. El piso de una cocina ya no estaba. El armario seguía colgado de la pared y, arriba, intacto, había un gallo de cerámica. ¿Cómo llegó la guerra hasta esa cocina?",
+    "focus": "En la primavera de 2022, en Borodianka, cerca de Kyiv, la fotógrafa Yelizaveta Servatinska levantó la vista hacia un edificio partido por las bombas. El piso de una cocina ya no estaba. El armario seguía colgado de la pared y, arriba, intacto, había un gallo de cerámica. ¿Cómo llegó la guerra hasta esa cocina?",
     "keys": [
         "La **Rus de Kiev** fue un Estado medieval con centro en Kyiv. De ahí arrancan su historia los dos países, pero en el siglo X no había ni «rusos» ni «ucranianos» en el sentido de hoy.",
         "El **1 de diciembre de 1991**, el 90 % de los que votaron en Ucrania eligió la independencia. Ganó el sí en todas las regiones, también en Donetsk y, por poco, en Crimea.",
@@ -32,7 +32,7 @@ WEEK = {
                     },
                     {
                         "h": "Leópolis y Donetsk, dos maneras de ser Ucrania",
-                        "r": "Leópolis, Lviv en ucraniano, fue una ciudad de alemanes, armenios, polacos, judíos y ucranianos. Estuvo en Polonia y después en el Imperio austríaco, que dejaba publicar en ucraniano. Del lado ruso, en 1876, un decreto secreto del zar prohibió imprimir casi cualquier libro en esa lengua. Por eso muchas revistas ucranianas salían en Leópolis.\nDonetsk nació en 1869 al lado de una fábrica de rieles. La levantó un galés, John Hughes, y el pueblo se llamó Yúzivka por él. A las minas llegaron sobre todo obreros rusos; los campesinos ucranianos de la zona preferían no bajar.\nEn el siglo XX las dos terminaron en la Ucrania soviética. En el medio hubo un intento de independencia en 1918, la hambruna de Stalin (semana 94) y la ocupación nazi.",
+                        "r": "Leópolis, Lviv en ucraniano, fue una ciudad de alemanes, armenios, polacos, judíos y ucranianos. Estuvo en Polonia y después en el Imperio austríaco, que dejaba publicar en ucraniano. Del lado ruso, en 1876, un decreto secreto del zar prohibió imprimir casi cualquier libro en esa lengua. Por eso muchas revistas ucranianas salían en Leópolis.\nDonetsk nació en 1869 al lado de una fábrica de rieles. La levantó un galés, John Hughes, y el pueblo se llamó Yúzivka por él. A las minas llegaron sobre todo obreros rusos; los campesinos ucranianos de la zona preferían no bajar.\nEn el siglo XX las dos terminaron en la Ucrania soviética. En el medio hubo un intento de independencia en 1918, la hambruna de Stalin (semana 94) y la ocupación nazi.\nCrimea siguió otro camino. En 1944 el gobierno soviético deportó en masa a los tártaros, que pudieron empezar a volver a fines de los años ochenta. En 1954 Moscú pasó la península de la república rusa a la ucraniana.",
                         "tip": "De ahí sale la idea de «dos Ucranias», una que mira a Europa y otra a Rusia. Sirve para empezar y engaña si uno se queda ahí: en 1991 Donetsk también votó por irse, y en 2022 Zelenski, el presidente ucraniano, les habló a los rusos en ruso.",
                     },
                     {
@@ -48,7 +48,7 @@ WEEK = {
                     },
                     {
                         "h": "Crimea, el Donbás y ocho años de guerra",
-                        "r": "El 16 de marzo de 2014, con las tropas rusas en la península, las autoridades de Crimea hicieron un referéndum. Anunciaron un 97 % a favor de unirse a Rusia, que la anexó. La Asamblea General de la ONU dijo que esa votación no tenía validez: 100 votos contra 11, y 58 abstenciones.\nEn abril, separatistas apoyados por Rusia tomaron Donetsk. Empezó la guerra del **Donbás**, la cuenca del carbón. Hasta fines de 2021 la ONU calculaba algo más de 14.000 muertos, sumando a los dos bandos; casi uno de cada cuatro era un civil.\nEsa es la razón por la que Plokhy y otros dicen que la guerra no empezó en 2022: ese año se agrandó una que ya llevaba ocho.",
+                        "r": "El 16 de marzo de 2014, con las tropas rusas en la península, las autoridades de Crimea hicieron un referéndum. Anunciaron un 97 % a favor de unirse a Rusia, que la anexó. La Asamblea General de la ONU dijo que esa votación no tenía validez: 100 votos contra 11, y 58 abstenciones.\nEn abril, separatistas apoyados por Rusia tomaron Donetsk. Empezó la guerra del **Donbás**, la cuenca del carbón. Hasta fines de 2021 la ONU calculaba algo más de 14.000 muertos, sumando a los dos bandos; casi uno de cada cuatro era un civil.\nPor eso el historiador Serhii Plokhy y otros dicen que la guerra no empezó en 2022: ese año se agrandó una que ya llevaba ocho.",
                     },
                     {
                         "h": "24 de febrero de 2022",
@@ -61,7 +61,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una historia convertida en argumento",
-                        "r": "En julio de 2021 Putin firmó un ensayo largo. Su idea: rusos, ucranianos y bielorrusos vienen de la misma Rus, y la Ucrania actual es un producto de la época soviética, hecho con tierras que eran de Rusia.\nEl historiador Serhii Plokhy le contesta la parte de Lenin con ironía. A comienzos de 1918 ya había un gobierno ucraniano que declaró la independencia; si Lenin la «creó», fue porque los bolcheviques la atacaron. Después tuvieron que hacerle concesiones a un movimiento nacional que ya estaba.\nTener un origen común tampoco decide a qué Estado pertenece nadie hoy. En el discurso de la noche anterior a la invasión, Zelenski lo dijo en ruso: los vecinos se enriquecen entre sí y eso no los vuelve una sola cosa.",
+                        "r": "En julio de 2021 Putin firmó un ensayo largo. Su idea: rusos, ucranianos y bielorrusos vienen de la misma Rus, y la Ucrania actual es un producto de la época soviética, hecho con tierras que eran de Rusia.\nPlokhy le contesta la parte de Lenin con ironía. A comienzos de 1918 ya había un gobierno ucraniano que declaró la independencia; si Lenin la «creó», fue porque los bolcheviques la atacaron. Después tuvieron que hacerle concesiones a un movimiento nacional que ya estaba.\nTener un origen común tampoco decide a qué Estado pertenece nadie hoy. En el discurso de la noche anterior a la invasión, Zelenski lo dijo en ruso: los vecinos se enriquecen entre sí y eso no los vuelve una sola cosa.",
                     },
                     {
                         "h": "La OTAN: una promesa a medias",
@@ -69,7 +69,7 @@ WEEK = {
                     },
                     {
                         "h": "Cifras en guerra: por qué no creerlas del todo",
-                        "r": "Cada gobierno cuenta a los enemigos muertos y esconde a los propios. Por eso vale más saber el método que el número.\nLa misión de la ONU solo anota civiles que puede verificar uno por uno: casi 18.000 muertos hasta noviembre de 2026. Es un **piso**, porque no puede entrar a las zonas ocupadas. El medio ruso independiente Mediazona y la BBC juntan nombres de soldados rusos en avisos fúnebres y redes: pasaron los 300.000 en diciembre.\nCon registros de herencias y datos oficiales filtrados, Mediazona y Meduza **estiman** más: al menos 490.000 soldados rusos con la muerte ya registrada hasta septiembre, y unos 720.000 si se suman los desaparecidos que dan por muertos.",
+                        "r": "Cada gobierno cuenta a los enemigos muertos y esconde a los propios. Por eso vale más saber el método que el número.\nLa misión de la ONU solo anota civiles que puede verificar uno por uno: casi 18.000 muertos desde febrero de 2022, según su informe de noviembre de 2026. Es un **piso**, porque no puede entrar a las zonas ocupadas. El medio ruso independiente Mediazona y la BBC juntan nombres de soldados rusos en avisos fúnebres y redes: pasaron los 300.000 en diciembre de 2026.\nCon registros de herencias y datos oficiales filtrados, Mediazona y Meduza **estiman** más: al menos 490.000 soldados rusos con la muerte ya registrada hasta septiembre, y unos 720.000 si se suman los desaparecidos que dan por muertos.",
                         "table": {
                             "head": ["Quién cuenta", "Qué es", "Cuánto"],
                             "rows": [
@@ -87,16 +87,16 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Los chicos que se llevaron",
-                        "r": "El 17 de marzo de 2023 la Corte Penal Internacional, que juzga a personas por crímenes de guerra, ordenó detener a Putin y a su comisionada para la infancia, Maria Lvova-Belova. El cargo: deportar a chicos de las zonas ocupadas a Rusia. Una orden de arresto no es una condena, y Rusia no reconoce a esa corte.\nA fines de 2026 Ucrania decía haber verificado caso por caso a 20.775 chicos. Un equipo de la Universidad de Yale que sigue fotos, documentos y traslados en grupo calcula hasta 38.601. Algunos fueron a campamentos; otros, a familias rusas.\nEl Kremlin respondió que la orden era inaceptable y que para Rusia no tenía ningún valor. Funcionarios rusos presentaron parte de los traslados como temporarios. El equipo de Yale encontró poca información de que esos chicos hubieran vuelto a su casa.",
+                        "r": "El 17 de marzo de 2023 la Corte Penal Internacional, que juzga a personas por crímenes de guerra, ordenó detener a Putin y a su comisionada para la infancia, Maria Lvova-Belova. El cargo: deportar a chicos de las zonas ocupadas a Rusia. Una orden de arresto no es una condena, y Rusia no reconoce a esa corte.\nEn noviembre de 2026 Ucrania decía haber verificado caso por caso a 20.775 chicos. Un equipo de la Universidad de Yale que sigue fotos, documentos y traslados en grupo calcula hasta 38.601 desde febrero de 2022. Algunos fueron a campamentos; otros, a familias rusas.\nEl Kremlin respondió que la orden era inaceptable y que para Rusia no tenía ningún valor. Funcionarios rusos presentaron parte de los traslados como temporarios. El equipo de Yale encontró poca información de que esos chicos hubieran vuelto a su casa.",
                     },
                     {
-                        "h": "Un país que se volvió más uno",
-                        "r": "Putin escribió que millones de ucranianos rechazaban el rumbo de Kyiv. Plokhy cree que el ejército ruso esperaba encontrar la Ucrania de 2014, más dividida, y encontró otra. Kyiv no cayó, y el gobierno tampoco.\nEl precio lo paga la gente común. En abril de 2026 había unos 5,8 millones de refugiados ucranianos en el mundo, sin contar a los que están en Rusia, y otros 3,7 millones vivían lejos de su casa dentro del país.\nEl gallo de Borodianka cuenta algo de eso. Era una jarra de serie, hecha en época soviética en la fábrica de Vasylkiv, cerca de Kyiv. La podía tener cualquiera. Después de la foto bajaron el armario con la jarra y los llevaron al museo de la revolución de Maidán.",
+                        "h": "Un país menos dividido",
+                        "r": "Putin escribió que millones de ucranianos rechazaban el rumbo de Kyiv. Plokhy cree que el ejército ruso esperaba encontrar la Ucrania de 2014, más dividida, y encontró otra. Kyiv no cayó, y el gobierno tampoco.\nEl precio lo paga la gente común. En abril de 2026 había unos 5,8 millones de refugiados ucranianos en el mundo, sin contar a los que están en Rusia, y otros 3,7 millones vivían lejos de su casa dentro del país, según el informe de la ONU sobre 2025.\nEl gallo de Borodianka cuenta algo de eso. Era una jarra de serie, hecha en época soviética en la fábrica de Vasylkiv, cerca de Kyiv. La podía tener cualquiera. Después de la foto bajaron el armario con la jarra y los llevaron al museo de la revolución de Maidán.",
                         "tip": "Al principio se le atribuyó el gallo a un ceramista, Prokip Bidasiuk. Después el artista principal de la fábrica señaló a otro, Valeri Protóriev, y a su mujer, Nadia. Hasta una jarra tiene su debate.",
                     },
                     {
                         "h": "Siguió igual: la pelea por quién decide",
-                        "r": "Meses después de la invasión, Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. A fines de 2026 ocupa cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos, por primera vez en nueve meses. En diciembre el Kremlin dijo que no había otra ronda prevista antes de fin de año. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania quiere que primero se deje de combatir, se niega a entregar tierras que todavía defiende y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
+                        "r": "Meses después de la invasión, Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. En noviembre de 2026 ocupaba cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos, por primera vez en nueve meses. El 30 de diciembre un asesor de Putin dijo que podía haber otra ronda ahí mismo en enero. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania quiere que primero se deje de combatir, se niega a entregar tierras que todavía defiende y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
                     },
                 ],
             },
@@ -133,7 +133,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿Por qué Rusia invadió Ucrania?",
-        contexto="La pregunta empezó en 2014, con Crimea, y se volvió urgente en 2022. Explicar una decisión no es justificarla, y eso vale para todas las voces. Lo que cambia es dónde pone cada una la causa principal: en la alianza de enfrente, en una vieja idea imperial o en el miedo de un gobierno a perder el poder. De la respuesta depende qué paz parece posible. Las voces trabajan en universidades de Estados Unidos; Plokhy, además, se formó en Ucrania. La versión del propio Putin está en la fuente de esta semana.",
+        contexto="La pregunta empezó en 2014, con Crimea, y se volvió urgente en 2022. Explicar una decisión no es justificarla, y eso vale para todas las voces. Lo que cambia es dónde pone cada una la causa principal: en la alianza de enfrente, en una vieja idea imperial o en el miedo de un gobierno a perder el poder. De la respuesta depende qué paz parece posible. Todas las voces hicieron carrera en universidades de Estados Unidos, aunque Snyder enseña ahora en Canadá y Plokhy se formó en Ucrania. La versión del propio Putin está en la fuente de esta semana.",
         voces=[
             voz(
                 "John Mearsheimer", "«Why the Ukraine Crisis Is the West's Fault», *Foreign Affairs* (2014)",
@@ -244,8 +244,10 @@ WEEK = {
     ],
     "lamina": "Una cocina sin piso en Borodianka, abril de 2022: el armario sigue colgado y arriba está el gallo de cerámica de Vasylkiv. La foto dio la vuelta al mundo y el mueble terminó en un museo de Kyiv.",
     "fuentes": [
-        ["Vladímir Putin, «On the Historical Unity of Russians and Ukrainians» (12 de julio de 2021), versión oficial en inglés", "http://en.kremlin.ru/events/president/news/66181"],
-        ["Vladímir Putin, discurso del 24 de febrero de 2022, versión oficial en inglés", "http://en.kremlin.ru/events/president/news/67843"],
+        ["*Global News*, sobre el informe de la ONU de diciembre de 2022: Bucha y los 441 civiles", "https://globalnews.ca/news/9331352/un-russia-civilian-deaths-ukraine-report"],
+        ["*Encyclopedia of Ukraine* (Instituto Canadiense de Estudios Ucranianos): Crimea; en el mismo sitio, la Rus de Kiev, el tratado de Pereiáslav, Leópolis, Donetsk y «Ems Ukase»", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CR%5CCrimea.htm"],
+        ["Interfax-Ukraine: el Kremlin habla de una posible ronda en enero (30 de diciembre de 2026); en el mismo sitio, los refugiados en abril de 2026", "https://en.interfax.com.ua/news/general/1260171.html"],
+        ["Vladímir Putin, «On the Historical Unity of Russians and Ukrainians» (12 de julio de 2021), versión oficial en inglés; en el mismo sitio, el discurso del 24 de febrero de 2022", "http://en.kremlin.ru/events/president/news/66181"],
         ["Memorándum de Budapest (5 de diciembre de 1994), texto completo", "https://en.wikisource.org/wiki/Ukraine._Memorandum_on_Security_Assurances"],
         ["Volodímir Zelenski, discurso del 23 de febrero de 2022, traducción completa al inglés, *Lawfare*", "https://www.lawfaremedia.org/article/full-translation-ukrainian-president-volodymyr-zelenskyys-feb-23-speech"],
         ["Maria Domańska, análisis del ensayo de Putin, Centro de Estudios Orientales (OSW, Varsovia)", "https://osw.waw.pl/en/publikacje/analyses/2021-07-13/putins-article-historical-unity-russians-and-ukrainians"],
@@ -256,25 +258,17 @@ WEEK = {
         ["Robert Person y Michael McFaul, «What Putin Fears Most», *Journal of Democracy* (2022)", "https://www.journalofdemocracy.org/articles/what-putin-fears-most/"],
         ["Timothy Snyder, «The War in Ukraine Is a Colonial War», *The New Yorker* (2022)", "https://www.newyorker.com/news/essay/the-war-in-ukraine-is-a-colonial-war"],
         ["Entrevista a Serhii Plokhy, *The Kyiv Independent*: el imperio, 1918 y Lenin", "https://kyivindependent.com/acclaimed-historian-serhii-plokhy-explains-why-russia-is-so-obsessed-with-ukraine"],
-        ["Presentación de *La guerra ruso-ucraniana*, de Serhii Plokhy (Península)", "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/382340/la-guerra-ruso-ucraniana.pdf"],
-        ["*Encyclopedia of Ukraine* (Instituto Canadiense de Estudios Ucranianos): la Rus de Kiev", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CY%5CKyivanRushDA.htm"],
-        ["*Encyclopedia of Ukraine*: el tratado de Pereiáslav", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPereiaslavTreatyof1654.htm"],
         ["Shaul Stampfer, sobre las pérdidas de la población judía en el levantamiento de Jmelnitski, *Judaica Ukrainica* 4 (2015)", "https://judaicaukrainica.ukma.edu.ua/node/175"],
-        ["*Encyclopedia of Ukraine*: Leópolis; en el mismo sitio, las entradas «Donetsk» y «Ems Ukase»", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CV%5CLviv.htm"],
         ["Resultados del referéndum de 1991 por región, *Seventeen Moments in Soviet History*", "https://soviethistory.msu.edu/1991/ukrainian-independence/ukrainian-independence-texts/ukrainian-independence-referendum/"],
         ["Declaración de la cumbre de la OTAN en Bucarest (abril de 2008)", "https://www.nato.int/cps/en/natolive/official_texts_8443.htm"],
-        ["ONU: la Asamblea General y el referéndum de Crimea (marzo de 2014)", "https://news.un.org/en/story/2014/03/464812"],
-        ["ONU: la votación del 2 de marzo de 2022", "https://news.un.org/en/story/2022/03/1113152"],
+        ["ONU: la Asamblea General y el referéndum de Crimea (marzo de 2014); en el mismo sitio, la votación del 2 de marzo de 2022", "https://news.un.org/en/story/2014/03/464812"],
         ["ONU: víctimas civiles hasta noviembre de 2026", "https://news.un.org/en/story/2026/11/1168828"],
         ["Corte Penal Internacional: las órdenes de arresto del 17 de marzo de 2023", "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and"],
         ["Human Rights Watch, informes sobre Mariúpol y Bucha", "https://www.hrw.org/feature/russia-ukraine-war-mariupol/report"],
-        ["*Global News*, sobre el informe de la ONU de diciembre de 2022: Bucha y los 441 civiles", "https://globalnews.ca/news/9331352/un-russia-civilian-deaths-ukraine-report"],
-        ["Mediazona: las pérdidas rusas de 2026, 300.000 nombres y 720.000 estimados (18 de diciembre de 2026)", "https://en.zona.media/article/2026/12/18/russian_losses_2026"],
-        ["Mediazona y Meduza: los 490.000 muertos registrados en los datos filtrados (23 de noviembre de 2026)", "https://en.zona.media/article/2026/11/23/rosstat_leaked"],
+        ["Mediazona: las pérdidas rusas de 2026, 300.000 nombres y 720.000 estimados (18 de diciembre de 2026); en el mismo sitio, los 490.000 muertos registrados (23 de noviembre)", "https://en.zona.media/article/2026/12/18/russian_losses_2026"],
         ["CNN, por KEYT: las estimaciones del CSIS para los dos ejércitos (julio de 2026)", "https://keyt.com/news/national-world/cnn-world/2026/07/02/bloodier-than-stalingrad-number-of-casualties-in-russias-war-on-ukraine-reaches-2-million/"],
         ["ONU, Derechos Humanos: muertos y heridos en el Donbás, 2014-2021", "https://ukraine.un.org/sites/default/files/2022-02/Conflict-related%20civilian%20casualties%20as%20of%2031%20December%202021%20%28rev%2027%20January%202022%29%20corr%20EN_0.pdf"],
-        ["Misión de la ONU en Ucrania: los muertos del Maidán, seis años después", "https://ukraine.un.org/en/90307-six-years-after-killings-ukraine-justice-remains-elusive"],
-        ["Interfax-Ukraine, con datos de ACNUR: refugiados ucranianos en abril de 2026", "https://en.interfax.com.ua/news/general/1186730.html"],
+        ["Misión de la ONU en Ucrania: los muertos del Maidán, seis años después; los 13 policías, también en *UN News* (julio de 2016)", "https://ukraine.un.org/en/90307-six-years-after-killings-ukraine-justice-remains-elusive"],
         ["ACNUR: panorama de Ucrania en el informe global 2025, con los desplazados internos", "https://www.unhcr.org/sites/default/files/2026-06/global-report-2025-situation-overview-ukraine.pdf"],
         ["*The Kyiv Independent*: los chicos trasladados, según Yale y según Ucrania", "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/"],
         ["Reuters, por *bdnews24*: las negociaciones de Abu Dabi (11 de noviembre de 2026)", "https://bdnews24.com/world/9bekx59xtn"],
@@ -282,11 +276,13 @@ WEEK = {
         ["American Craft Council: el gallo de Vasylkiv", "https://www.craftcouncil.org/magazine/article/vasylkiv-cockerel"],
     ],
     "dudas": [
-        "La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de diciembre, sin fecha para otra ronda.",
-        "No abrimos el libro de Plokhy: contamos su tesis por entrevistas y por la presentación de la editorial.",
+        "La votación de 328 a 0 que destituyó a Yanukóvich la encontramos solo en Wikipedia; la destitución del 22 de febrero de 2014 sí está en otras fuentes.",
+        "La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es del 30 de diciembre, cuando Moscú habló de una posible ronda en enero.",
+        "No abrimos el libro de Plokhy: contamos su tesis por una entrevista y por la presentación de la editorial.",
         "Nadie publica una cifra completa de soldados ucranianos muertos. La de 125.000 a 150.000 es una estimación de un centro de estudios de Washington, el CSIS, que la prensa publicó en julio de 2026.",
         "Cuántos judíos murieron en las matanzas de 1648 se discute: las crónicas de la época dan números mucho más altos que los cálculos de los historiadores.",
         "La autoría del gallo de Borodianka no está confirmada.",
-        "Los muertos del Maidán varían según la fuente: la ONU contó 83 manifestantes entre el 21 de enero y el 20 de febrero de 2014, y otras listas pasan de cien.",
+        "Los muertos del Maidán varían según la fuente: la ONU contó 83 manifestantes entre el 21 de enero y el 20 de febrero de 2014, y otras listas pasan de cien. Tampoco coinciden las cuentas de policías: la ONU habla de 13 y la asamblea del Consejo de Europa, de 17.",
+        "Los 3,7 millones de desplazados dentro de Ucrania salen de un informe de la ONU sobre 2025: a fines de 2026 el número puede ser otro.",
     ],
 }

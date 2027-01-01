@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "Hacé la cuenta: la Argentina de 1869",
-                        "r": "El 15, 16 y 17 de septiembre de 1869 el país contó a su gente por primera vez (semana 87). El resumen publicado trae varios totales, y se entienden sumando. Las catorce provincias dan 1.736.923 habitantes. Agregale 93.291 del Chaco, Misiones, la Pampa y la Patagonia, y llegás a 1.830.214. Sumale 6.276 soldados que estaban en la guerra del Paraguay y 41.000 argentinos en el extranjero: 1.877.490.\nEn los libros vas a encontrar cualquiera de esos números como «la población de 1869». Ninguno está mal copiado. Cada uno contesta una pregunta distinta.\nAhora mirá los 93.291. A esa gente nadie la visitó: eran pueblos indígenas en tierras que el Estado no gobernaba, y se puso un cálculo a ojo. Está en la misma columna que los contados casa por casa.",
+                        "r": "El 15, 16 y 17 de septiembre de 1869 el país contó a su gente por primera vez (semana 87). El resumen publicado trae varios totales, y se entienden sumando. Las catorce provincias dan 1.736.923 habitantes. Agregale 93.291 del Chaco, Misiones, la Pampa y la Patagonia, y llegás a 1.830.214. Sumale 6.276 soldados que estaban en la guerra del Paraguay y 41.000 argentinos en el extranjero: 1.877.490.\nEn los libros vas a encontrar cualquiera de esos tres totales como «la población de 1869». Los tres salen del mismo resumen, y cada uno contesta una pregunta distinta.\nAhora mirá los 93.291. A esa gente no la contaron casa por casa: eran sobre todo pueblos indígenas, en tierras que el Estado no gobernaba, y se puso un cálculo a ojo. Está en la misma columna que los contados casa por casa.",
                         "tip": "En el dibujo de la semana cada figura vale unas cien mil personas. Dieciocho figuras son el país de 1869. Las dos rojas son los nacidos en el extranjero: unos 210.000, doce de cada cien.",
                     },
                     {
@@ -88,7 +88,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: la computadora entró al archivo",
-                        "r": "Desde los años sesenta, los historiadores pudieron cargar miles de papeles y preguntarles cosas que nadie podía contestar leyendo de a uno. En Francia se trabajó con precios, cosechas y registros parroquiales. En los Estados Unidos, el cruce de historia con economía y estadística se llamó **cliometría**, por Clío, la musa de la historia.\nEl ejemplo más conocido es la base de la trata atlántica que David Eltis y David Richardson presentaron en 1998, con casi treinta mil viajes (semana 54). Muchos daban por hecho que a las mujeres y a los chicos se los llevaban poco. Los registros mostraron que cruzaron el océano bastantes más de lo que se creía. Ese error había durado porque los traficantes los anotaban mal, como fracciones de un hombre adulto.",
+                        "r": "Desde los años sesenta, los historiadores pudieron cargar miles de papeles y preguntarles cosas que nadie podía contestar leyendo de a uno. En Francia se trabajó con precios, cosechas y registros parroquiales. En los Estados Unidos, el cruce de historia con economía y estadística se llamó **cliometría**, por Clío, la musa de la historia.\nEl ejemplo más conocido es la base de la trata atlántica que David Eltis, David Richardson, Stephen Behrendt y Herbert Klein presentaron en 1998 y publicaron al año siguiente, con casi treinta mil viajes (semana 54). Muchos daban por hecho que a las mujeres y a los chicos se los llevaban poco. Los registros mostraron que cruzaron el océano bastantes más de lo que se creía. Ese error había durado porque los traficantes los anotaban mal, como fracciones de un hombre adulto.",
                     },
                     {
                         "h": "Cambió: se empezó a publicar la duda",
@@ -152,7 +152,7 @@ WEEK = {
             voz(
                 "Herbert Gutman", "*Slavery and the Numbers Game* (1975)",
                 "El problema empieza antes de la suma: en la pregunta que se hace. Fogel y Engerman midieron mal y, además, midieron otra cosa. Un promedio de azotes por persona no dice cómo funcionaba el miedo en una plantación.",
-                "Volvió a las fuentes de ellos, en especial al diario de Barrow, y mostró que con el mismo papel se llega a otra conclusión. Contó de nuevo, así que no rechazaba los números. Le reprochaba al modelo que mezclaba dos cosas: cómo aprendían las personas esclavizadas y qué aprendían.",
+                "Volvió a las fuentes de ellos, en especial al diario de Barrow, y mostró que con el mismo papel se llega a otra conclusión. Contó de nuevo, así que no rechazaba los números. También le dio vuelta el sentido al dato: si Barrow pegaba tan seguido, era porque esas personas no habían hecho suya la disciplina de trabajo que el dueño quería imponerles.",
                 "Su crítica se apoya mucho en una sola plantación, y no está claro que fuera típica. Señalar los errores de una cuenta no alcanza para saber cuál es la cuenta buena.",
                 postura="La pregunta manda sobre la cuenta",
             ),
@@ -186,11 +186,11 @@ WEEK = {
             opcion("Publicar la estimación como cifra principal: 69.280.", "David Sulmont y el equipo estadístico, que propusieron hacer el cálculo",
                    "Si existe una forma seria de calcular cuántos faltan, callarse es esconder el tamaño de la tragedia. La cuenta se repitió y se hizo revisar.",
                    "Un número tan preciso parece un recuento. Cuando alguien pida los 69.280 nombres, no los vas a tener, y van a decir que mentiste."),
-            opcion("Publicar las dos, con el rango adelante: «alrededor de 70.000».", "lo que Daniel Manrique y Sulmont escribieron años después que habría sido más adecuado",
+            opcion("Publicar las dos, con el rango adelante: «alrededor de 70.000».", "en parte, Daniel Manrique y Sulmont, que en 2007 escribieron que «alrededor de 70 mil víctimas» habría sido una frase más adecuada que la cifra exacta",
                    "Dice lo que se sabe y cómo se sabe. Separa a los muertos con nombre de los calculados, y no promete una exactitud que nadie tiene.",
                    "Es más difícil de contar en un titular. Un rango puede sonar a que la comisión no está segura, justo cuando necesita que le crean."),
         ],
-        que_paso="El informe se entregó el 28 de agosto de 2003. La conclusión número 2 dice que la cifra más probable es de 69.280 víctimas fatales. El margen quedó en una nota al pie, y el método, en un anexo. Los diarios se llevaron el número.\nEn 2012, Rendón calculó unas 28.000; en 2019, con otro procedimiento, 48.000, y le atribuyó al Estado una parte mucho mayor. Manrique-Vallier y Ball le contestaron ese mismo año que su resultado para Sendero quedaba por debajo de las muertes ya documentadas. También en 2019, Manrique-Vallier, Ball y Sulmont rehicieron su propia cuenta con más listas, que sumaban 34.962 personas identificadas. Recomendaron una cifra más baja que la de 2003: 58.234, entre 56.741 y 61.289. Siguen sosteniendo que Sendero mató a más gente que el Estado. Los crímenes de los dos están probados; lo que se discute es la cantidad.",
+        que_paso="El informe se entregó el 28 de agosto de 2003. La conclusión número 2 dice que la cifra más probable es de 69.280 víctimas fatales. El margen quedó en una nota al pie, y el método, en un anexo. Los diarios se llevaron el número.\nEn 2012, Rendón calculó unas 28.000; en 2019, con otro procedimiento, 48.000, y en las dos cuentas le atribuyó más muertes al Estado que a Sendero. Manrique-Vallier y Ball le contestaron ese mismo año que su resultado para Sendero quedaba por debajo de las muertes ya documentadas. También en 2019, Manrique-Vallier, Ball y Sulmont rehicieron su propia cuenta con más listas, que sumaban 34.962 personas identificadas. Dieron dos resultados, los dos más bajos que el de 2003: uno prudente de 58.234 (entre 56.741 y 61.289) y otro más amplio de 65.958 (entre 61.462 y 75.387). Siguen sosteniendo que Sendero mató a más gente que el Estado. Los crímenes de los dos están probados; lo que se discute es la cantidad.",
     ),
     "vocab": [
         ["Subregistro", "La parte de los casos que ocurrieron y nadie anotó en la lista que estás mirando.",
@@ -276,14 +276,15 @@ WEEK = {
         ["Hugh Small, «Florence Nightingale's Statistical Diagrams», Universidad de York: el ala de murciélago y Neison", "https://www.york.ac.uk/depts/maths/histstat/small.htm"],
         ["Artículo sobre el estudio de Messerli (2012), chocolate y premios Nobel, PubMed Central", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3544694"],
         ["Thomas Haskell, «The True & Tragical History of \"Time on the Cross\"», *The New York Review of Books*, 2 de octubre de 1975: el diario de Barrow y las críticas", "https://www.nybooks.com/articles/1975/10/02/the-true-tragical-history-of-time-on-the-cross/"],
+        ["Reseña de *The Trans-Atlantic Slave Trade: A Database on CD-ROM* (Eltis, Behrendt, Richardson y Klein, 1999), en EH.net", "https://eh.net/book_reviews/the-trans-atlantic-slave-trade-a-database-on-cd-rom/"],
         ["Lawrence Stone, «The Revival of Narrative», *Past & Present* 85 (1979)", "https://perso.univ-lyon2.fr/~jkempf/articles_m2/narrative.pdf"],
         ["Jessica Marie Johnson, «Markup Bodies», *Social Text* 137 (2018)", "https://dssrf2023.blogs.bucknell.edu/files/2023/06/Johnson-2018-Markup-Bodies-Black-Life-Studies-and-Slavery-D.pdf"],
         ["*The Joy of Stats* (BBC, 2010), en Gapminder", "https://www.gapminder.org/videos/the-joy-of-stats/"],
         ["Daniel Defoe, *A Journal of the Plague Year* (1722), Project Gutenberg", "https://www.gutenberg.org/ebooks/376"],
     ],
     "dudas": [
-        "No pudimos abrir los libros de Fogel y Engerman, de Gutman ni de Henige: los contamos por reseñas y por otros historiadores. Los críticos dan distintas cifras corregidas de azotes por persona (alrededor de 1 por año).",
-        "Los totales del censo de 1869 los tomamos de un trabajo que copia sus cuadros, no del libro original de 1872. La copia tiene algún error de suma: el total de extranjeros de las provincias, sumado por nosotros, da 210.185.",
+        "No pudimos abrir los libros de Fogel y Engerman, de Gutman ni de Henige: los contamos por reseñas y por otros historiadores. Los críticos dan distintas cifras corregidas de azotes por persona (alrededor de 1 por año). La idea de que mostró otra cosa con el diario de Barrow la tomamos de la reseña de Thomas Haskell.",
+        "Los totales del censo de 1869 los tomamos de un trabajo que copia sus cuadros, no del libro original de 1872. La copia tiene errores: en otras páginas da 1.734.923 y 1.743.353 para las provincias. El 1.736.923 sale de sumar las cuatro regiones del cuadro, y cierra con el total general. El total de extranjeros de las provincias, sumado por nosotros, da 210.185.",
         "Leímos los resúmenes, y no el texto completo, del artículo de Rendón de 2019 y de la respuesta de Manrique-Vallier y Ball. La respuesta de Hobsbawm a Stone también la conocemos por un resumen.",
     ],
 }

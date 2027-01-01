@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El regalo que Constantino no hizo",
-                        "r": "Durante siglos circuló un documento asombroso. En él, el emperador Constantino, recién bautizado, le entregaba al papa Silvestre y a sus sucesores el palacio de Letrán, las insignias imperiales, Roma, Italia y las regiones de Occidente. Es la **Donación de Constantino**. Le servía al papado para reclamar poder político, además del religioso.\nEn 1440, el humanista Lorenzo Valla la desarmó. Preguntó si un emperador haría algo así, por qué ningún historiador lo contaba y por qué no quedaba rastro de un papa gobernando Occidente. Y miró las palabras: el texto nombraba cargos y lugares que en tiempos de Constantino no existían.\nHoy se cree que lo escribieron en Roma, probablemente entre 757 y 767, cuando los papas se estaban separando del emperador de Constantinopla.",
+                        "r": "Durante siglos circuló un documento asombroso. En él, el emperador Constantino, recién bautizado, le entregaba al papa Silvestre y a sus sucesores el palacio de Letrán, las insignias imperiales, Roma, Italia y las regiones de Occidente. Es la **Donación de Constantino**. Le servía al papado para reclamar poder político, además del religioso.\nEn 1440, el humanista Lorenzo Valla la desarmó. Preguntó si un emperador haría algo así, por qué ningún historiador lo contaba y por qué no quedaba rastro de un papa gobernando Occidente. Y miró las palabras: el texto nombraba cargos y lugares que en tiempos de Constantino no existían.\nLa datación clásica la ubica en Roma a mediados del siglo VIII, probablemente entre 757 y 767, cuando los papas se estaban separando del emperador de Constantinopla. El lugar y la fecha exactos se siguen discutiendo.",
                         "warn": "Valla no fue el primero en dudar. Unos siete años antes, Nicolás de Cusa ya había adelantado parte de los argumentos. El de Valla fue el ataque más completo y el que terminó convenciendo a todos.",
                     },
                     {
@@ -33,26 +33,26 @@ WEEK = {
                     },
                     {
                         "h": "Un libro falso que alimentó matanzas",
-                        "r": "En 1903, un diario de San Petersburgo publicó por entregas las supuestas actas de una reunión secreta de dirigentes judíos que planeaban dominar el mundo. Son los ***Protocolos de los sabios de Sion***. Esa reunión nunca existió.\nEn agosto de 1921, el periodista Philip Graves puso en el *Times* de Londres dos columnas, una al lado de la otra. De un lado, los *Protocolos*; del otro, una sátira francesa de 1864 en la que Maurice Joly hacía conversar a Maquiavelo y Montesquieu en el infierno. Pasajes enteros estaban copiados. El libro de Joly ni siquiera menciona a los judíos.\nLa prueba no frenó el daño. Para entonces el empresario Henry Ford ya los había difundido en los Estados Unidos. La editorial del partido nazi sacó veintidós ediciones entre 1919 y 1938. En 1943, con millones de judíos ya asesinados, los alemanes todavía imprimían versiones en ruso, ucraniano y bielorruso.",
-                        "warn": "En 1929, Joseph Goebbels anotó en su diario que creía que los *Protocolos* eran falsos, pero que valoraba su verdad «interior». Sabía, y los usó igual.",
+                        "r": "En 1903, un diario de San Petersburgo publicó por entregas las supuestas actas de una reunión secreta de dirigentes judíos que planeaban dominar el mundo. Son los ***Protocolos de los sabios de Sion***. Esa reunión nunca existió.\nEn agosto de 1921, el periodista Philip Graves puso en el *Times* de Londres dos columnas, una al lado de la otra. De un lado, los *Protocolos*; del otro, una sátira francesa de 1864 en la que Maurice Joly hacía conversar a Maquiavelo y Montesquieu en el infierno. Pasajes enteros estaban copiados. El libro de Joly ni siquiera menciona a los judíos.\nLa prueba no frenó el daño. Para entonces el empresario Henry Ford ya los había difundido en los Estados Unidos. El partido nazi compró en 1929 los derechos de la edición alemana, y para 1938 su editorial ya llevaba veintidós tiradas. En 1943, con millones de judíos ya asesinados, los alemanes todavía imprimían versiones en ruso, ucraniano y bielorruso.",
+                        "warn": "En 1924, nueve años antes de ser ministro de Propaganda de Hitler, Joseph Goebbels anotó en su diario que creía que los *Protocolos* eran falsos, pero que valoraba su verdad «interior». Sabía, y los usó igual.",
                     },
                     {
                         "h": "El Plan Andinia, la versión local",
-                        "r": "La Argentina tuvo su propia adaptación. El **Plan Andinia** acusa a los judíos de querer separar la Patagonia para fundar ahí otro Estado. Es falso: una teoría conspirativa antisemita, sin ningún plan detrás.\nSegún la Liga Antidifamación, una organización judía que estudia el antisemitismo, la primera versión salió de un grupito nazi local, después de la captura de Adolf Eichmann en 1960. En 1971 la relanzó Walter Beveraggi Allende, profesor de la Universidad de Buenos Aires. Lo hizo en una carta abierta a José Rucci, el jefe de la CGT, con un rabino de Nueva York que supuestamente dirigía todo. Un diario de Tucumán la reprodujo entera y un abogado pidió a la justicia que investigara a los acusados.\nNo quedó en los diarios. El periodista Jacobo Timerman, secuestrado en 1977 por la dictadura, contó que sus torturadores le exigían detalles del plan.",
+                        "r": "La Argentina tuvo su propia adaptación. El **Plan Andinia** acusa a los judíos de querer separar la Patagonia para fundar ahí otro Estado. Es falso: una teoría conspirativa antisemita, sin ningún plan detrás.\nSegún la Liga Antidifamación, una organización judía que estudia el antisemitismo, la primera versión salió de un grupito nazi local creado por los hijos de Adolf Eichmann, uno de los organizadores del Holocausto, después de que lo capturaran en Buenos Aires en 1960. En 1971 la relanzó Walter Beveraggi Allende, profesor de la Universidad de Buenos Aires. A comienzos de 1972 circulaba de a miles su carta abierta a José Rucci, el jefe de la CGT, la central de los sindicatos. Hablaba de un rabino de Nueva York que supuestamente dirigía todo. Un diario de Tucumán la reprodujo entera y un abogado pidió a la justicia que investigara a los acusados.\nNo quedó en los diarios. El periodista Jacobo Timerman, secuestrado en 1977 por la dictadura, contó que sus torturadores le exigían detalles del plan.",
                     },
                     {
                         "h": "El comisario que se volvió agua",
-                        "r": "También se puede mentir sacando cosas. En una foto de los años treinta, Stalin camina junto al canal Moscú-Volga. A su lado va Nikolái Yezhov, el jefe de la policía secreta durante los años del terror (semana 94). Después Yezhov cayó en desgracia y lo ejecutaron. En la versión retocada, donde estaba él hay agua.\nEra un oficio. Los retocadores tapaban una cara con un arbusto, una columna o la ventanilla de un avión. De una foto de 1917, en la que Lenin le habla a una multitud, borraron a Trotski y a Kámenev.\nEl inglés David King juntó durante años las versiones de cada imagen y las publicó una al lado de la otra en 1997. Es el mismo método del *Times*: para ver el truco hace falta el original.",
+                        "r": "También se puede mentir sacando cosas. En una foto de los años treinta, Stalin camina junto al canal Moscú-Volga. A su lado va Nikolái Yezhov, el jefe de la policía secreta durante los años del terror (semana 94). Después Yezhov cayó en desgracia y lo ejecutaron. En la versión retocada, donde estaba él hay agua.\nEra un oficio. Los retocadores tapaban una cara con un arbusto, una columna o la ventanilla de un avión. De una foto del 5 de mayo de 1920, en la que Lenin le habla a una multitud, borraron a Trotski y a Kámenev.\nEl inglés David King juntó durante años las versiones de cada imagen y las publicó una al lado de la otra en 1997. Es el mismo método del *Times*: para ver el truco hace falta el original.",
                         "tip": "El falsificador de fotos depende de que no aparezca otra copia. El que investiga hace lo contrario: busca la versión más vieja que exista.",
                     },
                     {
                         "h": "Los diarios de Hitler",
-                        "r": "El 22 de abril de 1983, la revista alemana *Stern* anunció que tenía los diarios secretos de Hitler: unos sesenta cuadernos, supuestamente rescatados de un avión caído en 1945. Había pagado más de nueve millones de marcos. Los había escrito Konrad Kujau, un falsificador de Stuttgart. Las primeras iniciales que pegó en una tapa eran de plástico y decían «FH»: había confundido la letra gótica.\nTres peritos en caligrafía los habían dado por buenos. A dos de ellos les dieron, mezclados entre los papeles auténticos para comparar, otros que también había hecho Kujau.\nEl 6 de mayo, el Archivo Federal alemán informó el resultado. El papel tenía un blanqueador que no existía en vida de Hitler, y los hilos de los sellos, poliéster. El texto seguía tan de cerca un libro con los discursos de Hitler que le copiaba hasta los errores.",
-                        "tip": "En un cuaderno, «Hitler» anota que un general lo felicitó por sus cincuenta años en el ejército. Era al revés: Hitler había felicitado al general. El libro que usó Kujau traía la misma equivocación.",
+                        "r": "El 22 de abril de 1983, la revista alemana *Stern* anunció que tenía los diarios secretos de Hitler: unos sesenta cuadernos, supuestamente rescatados de un avión caído en 1945. Había pagado más de nueve millones de marcos. Los había escrito Konrad Kujau, un falsificador de Stuttgart. Las primeras iniciales que pegó en una tapa eran de plástico y decían «FH»: había confundido la letra gótica.\nTres peritos en caligrafía los habían dado por buenos. A dos de ellos les dieron, mezclados entre los papeles auténticos para comparar, otros que también había hecho Kujau.\nEl 6 de mayo, el Archivo Federal alemán informó el resultado. El papel tenía un blanqueador que no existía en vida de Hitler, y los hilos de los sellos, poliéster. El texto seguía tan de cerca un libro con los discursos de Hitler que le copiaba hasta varios errores.",
+                        "tip": "En un cuaderno, «Hitler» anota que un general lo felicitó por sus cincuenta años en el ejército. Era al revés: Hitler había felicitado al general. Y en 1937, la fecha de la anotación, Hitler tenía cuarenta y ocho años.",
                     },
                     {
                         "h": "Una carta a Jango, a días de votar",
-                        "r": "En septiembre de 1955, diecisiete días antes de las elecciones, el periodista y diputado brasileño Carlos Lacerda mostró una carta por televisión. La firmaba Antonio Jesús Brandi, un diputado peronista de Corrientes, e iba dirigida a João «Jango» Goulart, candidato a vicepresidente. Hablaba de brigadas obreras de choque y de mercadería de la Fábrica Militar de Córdoba disfrazada de alimentos.\nLos amigos de Goulart notaron algo raro: para ser secreta, la carta daba todos los nombres y explicaba todo. Un general brasileño viajó a Corrientes y a Buenos Aires a investigar. Un perito comparó la firma con muchas auténticas y concluyó que era falsa. Dos argentinos que vivían en Río, Alberto Mestre Cordero y Fernando Malfussi, confesaron y fueron condenados en 1956.\nGoulart ganó igual.",
+                        "r": "En septiembre de 1955, diecisiete días antes de las elecciones, el periodista y diputado brasileño Carlos Lacerda mostró una carta por televisión. La firmaba Antonio Jesús Brandi, un diputado peronista de Corrientes, e iba dirigida a João «Jango» Goulart, candidato a vicepresidente. Hablaba de brigadas obreras de choque y de mercadería de la Fábrica Militar de Córdoba disfrazada de alimentos.\nLos amigos de Goulart notaron algo raro: para ser secreta, la carta daba casi todos los nombres y explicaba todo. Un general brasileño viajó a Corrientes y a Buenos Aires a investigar. Un perito comparó la firma con muchas auténticas y concluyó que era falsa. Dos argentinos que vivían en Río, Alberto Mestre Cordero y Fernando Malfussi, confesaron y fueron condenados en 1956.\nGoulart ganó igual.",
                         "ex": [["Lacerda, cuando la firma ya no se sostenía: «Puede ser falsa la carta, y verdaderos los hechos […]».", "*Tribuna da Imprensa*, 20 de octubre de 1955, citada por Rodolpho Gauthier Cardoso dos Santos (2017). Traducción nuestra"]],
                     },
                 ],
@@ -84,7 +84,7 @@ WEEK = {
                         "table": {
                             "head": ["Qué preguntar", "Dónde saltó la alarma"],
                             "rows": [
-                                ["¿De dónde salió y quién lo tuvo?", "La carta Brandi: «apareció» y no se dijo cómo"],
+                                ["¿De dónde salió y quién lo tuvo?", "La carta Brandi: la habrían sacado de un hotel, y nadie dijo quién"],
                                 ["¿Los materiales son de la época?", "Diarios de Hitler: papel, hilo y tinta"],
                                 ["¿Las palabras son de la época?", "Donación: «sátrapas» en Roma"],
                                 ["¿Copia a otro?", "*Protocolos*: la sátira de Joly"],
@@ -95,7 +95,7 @@ WEEK = {
                     },
                     {
                         "h": "Ahora también habla y se mueve",
-                        "r": "Un **deepfake** es un video, una foto o un audio fabricado con inteligencia artificial para que parezca que alguien hizo o dijo algo. Antes hacía falta un retocador con oficio. Ahora alcanza con un programa.\nMirar fijo no basta. En un estudio de 2022 con unas 15.000 personas, hubo pares de videos en los que menos del 65 por ciento reconoció cuál era el falso. Los programas detectores fallan más con técnicas nuevas.\nY hay un efecto al revés. Los juristas Bobby Chesney y Danielle Citron lo llaman **dividendo del mentiroso**: si todo puede ser falso, el que fue grabado de verdad puede decir que es un montaje. En 2023, un político indio aseguró que unos audios suyos estaban hechos con inteligencia artificial. Los especialistas que los analizaron coincidieron en que al menos uno era auténtico.",
+                        "r": "Un **deepfake** es un video, una foto o un audio fabricado con inteligencia artificial para que parezca que alguien hizo o dijo algo. Antes hacía falta un retocador con oficio. Ahora alcanza con un programa.\nMirar fijo no basta. En un estudio de 2022 con unas 15.000 personas, una prueba mostraba dos videos y pedía elegir el falso. Con la mitad de los pares acertó la gran mayoría. Pero en uno de cada cinco acertó menos del 65 por ciento, y tirando una moneda se acierta la mitad. Los programas detectores fallan más con técnicas nuevas.\nY hay un efecto al revés. Los juristas Bobby Chesney y Danielle Citron lo llaman **dividendo del mentiroso**: si todo puede ser falso, el que fue grabado de verdad puede decir que es un montaje. En 2023, un político indio aseguró que unos audios suyos estaban hechos con inteligencia artificial. Los especialistas que los analizaron coincidieron en que al menos uno era auténtico.",
                         "warn": "Desconfiar de todo no te protege: le hace el trabajo al mentiroso. Lo útil es volver a las preguntas viejas: quién lo publicó primero, dónde está completo y qué otra fuente lo confirma.",
                     },
                     {
@@ -160,7 +160,7 @@ WEEK = {
                 postura="Lo sorprendente viaja más rápido",
             ),
         ],
-        acuerdo="Nadie discute que estos documentos son falsos: la Donación, Piltdown, los *Protocolos*, los diarios y la carta Brandi tienen su prueba. También hay acuerdo en que la calidad del engaño explica poco, y en que la gente instruida cae igual que la demás cuando el papel le da la razón.",
+        acuerdo="Nadie discute que estos documentos son falsos: la Donación, Piltdown, los *Protocolos*, los diarios y la carta Brandi tienen su prueba. También hay acuerdo en que la calidad del engaño no alcanza para explicar el éxito, y en que la gente instruida también cae cuando el papel le da la razón.",
         abierto="Sigue sin resolverse cuánto cambian las cosas con la inteligencia artificial: si es la vieja carrera con herramientas nuevas o si fabricar tan fácil rompe el equilibrio. Tampoco está claro cuál es la mejor manera de desmentir. En Piltdown, el equipo de 2016 señala a Dawson, pero deja abierto si alguien lo ayudó.",
     ),
     "decision": decision(
@@ -200,7 +200,7 @@ WEEK = {
         ["Datación por flúor", "Un método que compara cuánto flúor absorbieron del suelo varios huesos del mismo lugar, para saber si estuvieron enterrados el mismo tiempo.",
          "Oakley la usó en 1949 con los restos de Piltdown.", "El carbono 14, que mide otra cosa y da una fecha en años."],
         ["Blanqueador óptico", "Una sustancia que se le agrega al papel para que se vea más blanco y que brilla bajo la luz ultravioleta.",
-         "La encontraron en los diarios de Hitler. Es posterior a la guerra.", "El papel envejecido con té, que es un truco para el ojo y no cambia la composición."],
+         "La encontraron en los diarios de Hitler. Según los peritos, la de esos cuadernos era posterior a la guerra.", "El papel envejecido con té, que es un truco para el ojo y no cambia la composición."],
         ["Primicia", "La noticia que un medio publica antes que todos los demás.",
          "El *Sunday Times* la anunció en tapa, con letras enormes.", "La verdad de la noticia: llegar primero no prueba nada sobre lo que se cuenta."],
         ["Deepfake", "Un video, una imagen o un audio hecho con inteligencia artificial para que parezca real.",
@@ -229,7 +229,7 @@ WEEK = {
               punto("Tucumán", -65.22, -26.82, "un diario local reprodujo entera la carta del Plan Andinia")]),
     ],
     "linea": [
-        hito(760, "hacia 757-767", "Fecha probable en que se escribió la Donación de Constantino, en Roma."),
+        hito(760, "hacia 757-767", "Fecha más aceptada para la escritura de la Donación de Constantino, en Roma."),
         hito(1433, "1433", "Terminan las grandes expediciones de Zheng He por el océano Índico.", mientras="en China"),
         hito(1440, "1440", "Lorenzo Valla demuestra que la Donación de Constantino es falsa.", clave=True),
         hito(1517, "1517", "Ulrich von Hutten imprime el discurso de Valla."),
@@ -250,7 +250,7 @@ WEEK = {
         obra("historia", "David King", "The Commissar Vanishes", 1997, "Las fotos soviéticas antes y después del retoque, una al lado de la otra. Está en inglés, pero se entiende mirando."),
         obra("novela", "Umberto Eco", "El cementerio de Praga", 2010, "Un falsificador sin escrúpulos del siglo XIX participa en la fabricación de los *Protocolos*. El protagonista es odioso a propósito."),
         obra("historieta", "Will Eisner", "La conspiración", 2005, "La historia de los *Protocolos* en dibujos, con las páginas copiadas a Joly puestas al lado. Fue el último libro de Eisner."),
-        obra("película", "Helmut Dietl", "Schtonk!", 1992, "Una comedia alemana sobre los diarios de Hitler. El director contó que tuvo que dejar afuera hechos reales por demasiado increíbles."),
+        obra("película", "Helmut Dietl", "Schtonk!", 1992, "Una comedia alemana sobre los diarios de Hitler, con los nombres cambiados: se ríe del falsificador, del periodista y de la revista que quiso creerles."),
         obra("documental", "Orson Welles", "F for Fake", 1973, "Welles retrata a Elmyr de Hory, un falsificador de cuadros que engañó a los expertos, y de paso le hace trampa al espectador."),
     ],
     "fuentes": [
@@ -259,10 +259,12 @@ WEEK = {
         ["Isabelle De Groote y otros, «New genetic and morphological evidence suggests a single hoaxer created “Piltdown man”», *Royal Society Open Science* 3 (2016)", "https://doi.org/10.1098/rsos.160328"],
         ["Museo de Historia Natural de Londres, «Piltdown Man»: el flúor y el examen de 1953", "https://www.nhm.ac.uk/our-science/services/library/collections/piltdown-man.html"],
         ["Museo del Holocausto de los Estados Unidos, «Protocols of the Elders of Zion»", "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion"],
+        ["Museo del Holocausto de los Estados Unidos, «Protocols of the Elders of Zion: Key Dates»: la anotación de Goebbels (1924) y las tiradas nazis", "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion-key-dates"],
         ["Liga Antidifamación, «Plan Andinia»", "https://www.adl.org/es/resources/backgrounder/plan-andinia"],
         ["Agencia Telegráfica Judía, 11 de febrero de 1972: la carta a Rucci y el diario de Tucumán", "https://www.jta.org/archive/jewish-community-alarmed-accusations-spreading-that-jews-plotting-to-take-over-argentina"],
         ["Nicolas Allen, «Latin America's Very Own Protocols of the Elders of Zion», *Jacobin* (2023): el testimonio de Timerman", "https://jacobin.com/2023/05/latin-americas-very-own-protocols-of-the-elders-of-zion"],
         ["Robert Conquest, «Inside Stalin's Darkroom», *Hoover Digest* (1998): reseña del libro de David King", "https://www.hoover.org/research/inside-stalins-darkroom"],
+        ["Wikimedia Commons, la foto de Lenin en la plaza Sverdlov, 5 de mayo de 1920", "https://commons.wikimedia.org/wiki/File:19200505-lenin_speech_sverdlov_square.jpg"],
         ["Josef Henke, «Revealing the Forged Hitler Diaries», *Archivaria* 19: el relato del archivista que los examinó", "https://archivaria.ca/index.php/archivaria/article/download/11132/12069"],
         ["Robert Harris, *Selling Hitler*: la compra, la noche del 23 de abril y los resultados", "https://moodle2.units.it/pluginfile.php/467641/mod_resource/content/3/Harris_Selling%20Hitler.pdf"],
         ["Rodolpho Gauthier Cardoso dos Santos, «Uma missiva contra o peronismo tupiniquim», *Antíteses* 10 (2017): la carta Brandi", "https://dialnet.unirioja.es/descarga/articulo/6068695.pdf"],
@@ -270,11 +272,15 @@ WEEK = {
         ["Julia Gaisser, reseña de *Forgers and Critics*, *Bryn Mawr Classical Review* (1991)", "https://bmcr.brynmawr.edu/?p=19669"],
         ["Hugh Trevor-Roper, «The Uses of Fakery», *The New York Review of Books* (1990)", "https://www.nybooks.com/articles/1990/12/06/the-uses-of-fakery/"],
         ["MIT News, «Study: On Twitter, false news travels faster than true stories» (2018)", "https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308"],
+        ["Matthew Groh y otros, «Deepfake detection by human crowds, machines, and machine-informed crowds», *PNAS* 119 (2022), versión previa en arXiv", "https://arxiv.org/abs/2105.06496"],
         ["Brennan Center, «Deepfakes, Elections, and Shrinking the Liar's Dividend»", "https://www.brennancenter.org/our-work/research-reports/deepfakes-elections-and-shrinking-liars-dividend"],
     ],
     "lamina": "El cráneo de Piltdown: yeso blanco, pedazos de hueso humano y una mandíbula de orangután teñida de marrón. La lima recuerda el truco: gastaron los dientes del mono para que parecieran de persona.",
     "dudas": [
         "El primer origen del Plan Andinia, atribuido a un grupo nazi de los años sesenta, lo tomamos de la Liga Antidifamación; no vimos el documento original.",
+        "Del testimonio de Timerman sobre el Plan Andinia vimos el resumen que hace la revista *Jacobin*, no el libro *Preso sin nombre, celda sin número*.",
+        "Sobre el telegrama del general, las fuentes no coinciden: el archivista Josef Henke dice que el libro de discursos traía bien el dato y que Kujau lo entendió al revés; Robert Harris dice que el error ya estaba en el libro. Seguimos a Henke, que revisó los cuadernos.",
+        "La fecha de la foto de Lenin con Trotski y Kámenev (5 de mayo de 1920) la tomamos de la ficha del archivo de imágenes; la reseña del libro de King que usamos la ubica en 1917.",
         "El lugar de la foto de Stalin y Yezhov figura casi siempre como el canal Moscú-Volga; alguna publicación nombra otro canal.",
         "No pudimos confirmar el año de la edición castellana del libro de Grafton.",
     ],
