@@ -39,7 +39,7 @@ WEEK = {
                     },
                     {
                         "h": "Tombuctú y sus libros",
-                        "r": "**Tombuctú** estaba donde el desierto toca el río Níger. Llegaban camellos con sal y barcas con grano. Cuando Malí perdió fuerza, el reino de **Songhay**, con capital en Gao, ocupó la ciudad y se hizo más grande todavía.\nAhí vivían juristas, maestros y copistas. Guardaban tratados de derecho, matemática, astronomía y medicina, y poemas. Algunos los habían traído de lejos y otros los habían escrito en el lugar. Muchas bibliotecas eran de familias, y los libros pasaban de abuelos a nietos.\nEn 1591 un ejército del sultán de Marruecos, con armas de fuego, derrotó a Songhay en Tondibi. Al jurista **Ahmed Baba** lo llevaron preso a Marrakech con otros sabios. Volvió más de diez años después.",
+                        "r": "**Tombuctú** estaba donde el desierto toca el río Níger. Llegaban camellos con sal y barcas con grano. Cuando Malí perdió fuerza, el reino de **Songhay**, con capital en Gao, ocupó la ciudad y se hizo más grande todavía.\nAhí vivían juristas, maestros y copistas. Guardaban tratados de derecho, matemática, astronomía y medicina, y poemas. Algunos los habían traído de lejos y otros los habían escrito en el lugar. Muchas bibliotecas eran de familias, y los libros pasaban de abuelos a nietos.\nEn 1591 un ejército del sultán de Marruecos, con armas de fuego, derrotó a Songhay en Tondibi. Un par de años después, al jurista **Ahmed Baba** lo llevaron preso a Marrakech con otros sabios. Volvió más de diez años después.",
                     },
                     {
                         "h": "Kilwa, la ciudad de coral",
@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "Ife: caras de metal",
-                        "r": "En **Ife**, ciudad sagrada de los yorubas, en la actual Nigeria, hubo artistas que modelaban cabezas humanas en cera, las cubrían de barro y volcaban metal fundido en el hueco. Entre los siglos XII y XV hicieron retratos de una calma asombrosa, con los labios y los párpados exactos.\nEn 1910 el alemán Leo Frobenius vio una de esas cabezas y creyó que venía de la Atlántida, la isla perdida de la leyenda griega. En 1938, unos obreros que cavaban para una casa encontraron más de una docena. Diez años después nadie serio dudaba: eran obra de yorubas.\nEn el vecino reino de Benín cuentan que un maestro de Ife les enseñó a fundir. Ahí el oficio pasó a un gremio que trabajaba para el rey.",
+                        "r": "En **Ife**, ciudad sagrada de los yorubas, en la actual Nigeria, hubo artistas que modelaban cabezas humanas en cera, las cubrían de barro y volcaban metal fundido en el hueco. Entre los siglos XII y XV hicieron retratos de una calma asombrosa, con los labios y los párpados exactos.\nEn 1910 el alemán Leo Frobenius vio una de esas cabezas y creyó que venía de la Atlántida, la isla perdida de la leyenda griega. En 1938, unos obreros que cavaban para una casa encontraron más de una docena. Con tantas juntas, la Atlántida dejó de hacer falta: eran obra de yorubas.\nEn el vecino reino de Benín cuentan que un maestro de Ife les enseñó a fundir. Ahí el oficio pasó a un gremio que trabajaba para el rey.",
                     },
                 ],
             },
@@ -60,7 +60,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Nadie vive sin sal",
-                        "r": "En el calor de la sabana el cuerpo pierde sal, y en el sur casi no había. En el desierto sobraba. Una carga de camello que valía 8 o 10 mitcales de oro (unos cuatro gramos cada uno) en la entrada del país se vendía a 20, 30 y hasta 40 en la capital de Malí.\nEsa diferencia pagaba reyes, caballos y mezquitas. Para cobrarla hacía falta que el mercader llegara vivo. Por eso los mansas castigaban a los ladrones y dejaban en paz a los extranjeros.\nNo mandaban en todos lados. A Musa le preguntaron en El Cairo por qué no conquistaba a los que sacaban el oro. Contestó, según un cronista egipcio, que si los gobernaba él, la tierra dejaba de darlo. Prefería el tributo.",
+                        "r": "En el calor de la sabana el cuerpo pierde sal, y en el sur casi no había. En el desierto sobraba. Una carga de camello que valía 8 o 10 mitcales de oro (unos cuatro gramos cada uno) en la entrada del país se vendía a 20, 30 y hasta 40 en la capital de Malí.\nEsa diferencia pagaba reyes, caballos y mezquitas. Para cobrarla hacía falta que el mercader llegara vivo. Por eso los mansas castigaban a los ladrones y dejaban en paz a los extranjeros.\nNo mandaban en todos lados. A Musa le preguntaron en El Cairo por qué no gobernaba él mismo las tierras del oro. Contestó, según el cronista egipcio Ibn al-Dawadari, que si las conquistaba, la tierra dejaba de darlo. Prefería el tributo.",
                     },
                     {
                         "h": "Una carga que no quería viajar",
@@ -86,7 +86,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: de prueba incómoda a nombre de un país",
-                        "r": "En 1965 la minoría blanca de Rhodesia se declaró independiente para no compartir el gobierno. Para ella, una ciudad hecha por africanos era un problema. Su inspector de monumentos, **Peter Garlake**, sostuvo lo que mostraban las excavaciones y tuvo que irse en 1970. El gobierno de Ian Smith contrató a otros para contradecirlo.\nDel otro lado, los que peleaban por el voto de la mayoría tomaron el nombre de la ruina. En 1980, con la independencia, el país pasó a llamarse **Zimbabue** y puso el pájaro de piedra en la bandera.\nEl último de los ocho pájaros que se habían llevado volvió el 14 de abril de 2026. Había estado en la casa de Rhodes, en Ciudad del Cabo.",
+                        "r": "En 1965 la minoría blanca de Rhodesia se declaró independiente para no compartir el gobierno. Para ella, una ciudad hecha por africanos era un problema. Su inspector de monumentos, **Peter Garlake**, sostuvo lo que mostraban las excavaciones y tuvo que irse en 1970. Las autoridades blancas encargaron a otros que lo contradijeran.\nDel otro lado, los que peleaban por el voto de la mayoría tomaron el nombre de la ruina. En 1980, con la independencia, el país pasó a llamarse **Zimbabue** y puso el pájaro de piedra en la bandera.\nEl último de los pájaros que faltaba lo entregó Sudáfrica el 14 de abril de 2026. Había estado en la casa de Rhodes, en Ciudad del Cabo.",
                     },
                     {
                         "h": "Siguió igual: la palabra y el papel",
@@ -112,7 +112,7 @@ WEEK = {
         para_quien="Para el sultán de Marruecos y su corte, que querían maravillas y también noticias de un vecino que mandaba oro. El secretario pulió el texto. A ese público le convenía escuchar que su propio rey era más generoso que el de Malí.",
         tramos=[
             tramo(
-                "Llegamos a Taghaza, un pueblo sin cultivos y con pocos recursos. Una de las cosas curiosas que se ven ahí es que las casas y la mezquita están hechas con piedras de sal, y los techos, con cueros de camello. No hay ningún árbol; el terreno es pura arena, y en la arena hay una mina de sal. […] En Taghaza viven solamente los esclavos de los massufa, que se ocupan de sacar la sal. Comen los dátiles que les traen del Dra y de Sijilmasa, carne de camello y una especie de mijo que viene del país de los negros.",
+                "Llegamos a Taghaza, un pueblo sin cultivos y con pocos recursos. Una de las cosas curiosas que se ven ahí es que las casas y la mezquita están hechas con piedras de sal, o de sal gema, y los techos, con cueros de camello. No hay ningún árbol; el terreno es pura arena, y en la arena hay una mina de sal. […] En Taghaza viven solamente los esclavos de los massufa, que se ocupan de sacar la sal. Comen los dátiles que les traen del Dra y de Sijilmasa, carne de camello y una especie de mijo que viene del país de los negros.",
                 [["massufa", "un pueblo bereber del desierto, que guiaba las caravanas"], ["Dra y Sijilmasa", "oasis del sur de Marruecos, a semanas de viaje"], ["país de los negros", "en árabe, *bilad as-sudán*: así llamaban los del norte a toda la franja al sur del Sahara"]],
             ),
             tramo(
@@ -179,7 +179,7 @@ WEEK = {
                    "El cuerpo hace lo que pide el sultán y la palabra dice otra cosa. Cada uno puede contarlo a su manera.",
                    "Alguno va a decir que te prosternaste y punto. Y usás a Dios para salir de un apuro de etiqueta."),
         ],
-        que_paso="Musa subió. Cuando le ordenaron besar el suelo, se negó: «¿Cómo puede ser?». Un hombre de su séquito le habló al oído. Entonces dijo que se inclinaba ante Dios, que lo había creado, y se prosternó. El sultán se levantó a medias y lo sentó a su lado. Hablaron un largo rato.\nDespués hubo ropas de honor y caballos ensillados para él y su gente, y siguió a La Meca. Gastó tanto que a la vuelta tuvo que pedir prestado a mercaderes de Egipto.\nTodo esto lo contó el emir, que era parte interesada, y lo escribió al-Umari unos doce años más tarde. De la versión que se contó en Malí no conocemos ningún escrito de la época.",
+        que_paso="Musa subió. Cuando le ordenaron besar el suelo, se negó: «¿Cómo puede ser?». Un hombre de su séquito le habló al oído. Entonces dijo que se inclinaba ante Dios, que lo había creado, y se prosternó. El sultán se levantó a medias y lo sentó a su lado. Hablaron un largo rato.\nDespués hubo ropas de honor y caballos ensillados para él y su gente, y siguió a La Meca. Gastó tanto que tuvo que pedir prestado. Ibn Battuta cuenta que uno de los que le prestaron, un gran mercader de Alejandría, viajó a Malí a cobrar y murió en Tombuctú; el hijo siguió viaje y cobró.\nLa escena del palacio la contó el emir, que era parte interesada, y la escribió al-Umari unos doce años más tarde. De la versión que se contó en Malí no conocemos ningún escrito de la época.",
     ),
     "vocab": [
         ["Griot", "En África occidental, el que guarda y canta la historia de las familias y los reyes. En mandinga se dice *djali* o *djeli*. Es un oficio de familia, y hay también mujeres.",
@@ -246,7 +246,7 @@ WEEK = {
     "seguir": [
         obra("crónica", "Ibn Battuta", "A través del islam", 1355, "La traducción de Serafín Fanjul y Federico Arbós, con notas. Las páginas sobre Malí están al final y se leen como una novela de mal humor."),
         obra("novela", "Amin Maalouf", "León el Africano", 1986, "La vida novelada de un granadino exiliado que llegó a Tombuctú en tiempos de Songhay. Se consigue fácil en castellano."),
-        obra("novela", "Djibril Tamsir Niane", "Soundjata ou l'épopée mandingue", 1960, "La epopeya de Sundiata contada por un griot y puesta en prosa por un historiador. Corta y emocionante; está en francés y en inglés."),
+        obra("novela", "Djibril Tamsir Niane", "Sunyata, o la epopeya mandinga", 1960, "La epopeya de Sundiata contada por un griot y puesta en prosa por un historiador. Corta y emocionante. En castellano la publicó Bellaterra."),
         obra("historia", "François-Xavier Fauvelle", "Le rhinocéros d'or", 2013, "Treinta y pico de capítulos breves, cada uno con un objeto o un texto de la Edad Media africana, y con lo que no se sabe. Hay traducción inglesa."),
         obra("historia", "Peter Garlake", "Great Zimbabwe", 1973, "El libro del arqueólogo que tuvo que irse de Rhodesia. Sigue siendo la base para entender los muros. Solo en inglés."),
         obra("película", "Dani Kouyaté", "Keïta! L'héritage du griot", 1995, "Un griot viejo llega a la ciudad a contarle a un chico de dónde viene su apellido. La epopeya y la escuela moderna, frente a frente."),
@@ -276,10 +276,13 @@ WEEK = {
         ["TrowelBlazers: Caton-Thompson, Norie y Kenyon en 1929", "https://trowelblazers.com/?p=160"],
         ["Museo Metropolitano de Nueva York, «Great Zimbabwe»", "https://www.metmuseum.org/essays/great-zimbabwe"],
         ["Africanews: Sudáfrica devuelve el último pájaro (14 de abril de 2026)", "https://www.africanews.com/2026/04/14/south-africa-returns-looted-human-remains-and-sacred-carving-to-zimbabwe/"],
+        ["Catálogo de la librería Tipos Infames: *Sunyata, o la epopeya mandinga* (Bellaterra)", "https://www.tiposinfames.com/libros/sunyata-o-la-epopeya-mandinga/9776/"],
+        ["National Geographic: las cabezas de Ife, Frobenius y el hallazgo de 1938", "https://www.nationalgeographic.com/history/history-magazine/article/nigerian-treasures-ife-heads-bronze"],
+        ["Obituario de Peter Garlake en *The Standard* (2011)", "https://www.thestandard.co.zw/2011/12/31/obituary-peter-garlake-1934-2011"],
         ["Wikipedia, «Bronze Head from Ife», «Songhai Empire», «Ahmad Baba al-Timbukti» y «Mansa Musa», como orientación", "https://en.wikipedia.org/wiki/Bronze_Head_from_Ife"],
     ],
     "dudas": [
-        "El préstamo que Musa habría pedido a mercaderes de Egipto a la vuelta lo conocemos por resúmenes modernos; no pudimos leer la crónica de la que sale.",
+        "Lo que Musa contestó sobre las tierras del oro lo tomamos de un estudio moderno que resume a Ibn al-Dawadari; no pudimos leer la crónica.",
         "El artículo de Warren Schultz sobre el precio del oro en El Cairo lo citamos por una revisión que lo leyó entero, no por el original.",
         "Las razones de Huffman las tomamos del resumen de su artículo de 2010 y de cómo las presentan sus críticos; no pudimos leer su libro de 1996.",
         "Cuántas personas fueron llevadas por el Sahara es una estimación con un margen enorme; damos la de Lovejoy porque explica cómo se reparte por siglos.",

@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "Guerra, radio y machetes",
-                        "r": "En octubre de 1990 entró desde Uganda el Frente Patriótico Ruandés (FPR), un ejército formado sobre todo por hijos de exiliados tutsis. El presidente Juvénal Habyarimana, hutu, llevaba casi dos décadas en el poder y perdía apoyo. Su círculo eligió presentar a todos los tutsis del país como cómplices del enemigo.\nEl partido del gobierno entrenó a sus jóvenes como milicia: los ***interahamwe***. En agosto de 1993, el mismo mes en que se firmó la paz con el FPR, salió al aire la **RTLM**, una radio divertida, con buena música y llamados de los oyentes, que mezclaba chismes con odio. Empresarios cercanos al presidente importaron machetes en enormes cantidades.\nPara vigilar la paz llegó una misión de la ONU, la UNAMIR, al mando del general canadiense Roméo Dallaire.",
+                        "r": "En octubre de 1990 entró desde Uganda el Frente Patriótico Ruandés (FPR), un ejército formado sobre todo por hijos de exiliados tutsis. El presidente Juvénal Habyarimana, hutu, llevaba casi dos décadas en el poder y perdía apoyo. Su círculo eligió presentar a todos los tutsis del país como cómplices del enemigo.\nEl partido del gobierno entrenó a sus jóvenes como milicia: los ***interahamwe***. A mediados de 1993, cuando se estaba por firmar la paz con el FPR, salió al aire la **RTLM**, una radio divertida, con buena música y llamados de los oyentes, que mezclaba chismes con odio. Empresarios cercanos al presidente importaron machetes en enormes cantidades.\nPara vigilar la paz llegó una misión de la ONU, la UNAMIR, al mando del general canadiense Roméo Dallaire.",
                         "tip": "Una táctica que Des Forges encontró en un texto de propaganda ruandés se llama «acusación en espejo»: decir que el otro está planeando lo que uno mismo prepara.",
                     },
                     {
@@ -38,7 +38,7 @@ WEEK = {
                     },
                     {
                         "h": "Se rompe Yugoslavia",
-                        "r": "Yugoslavia era una federación socialista de seis repúblicas, con ortodoxos, católicos y musulmanes. A fines de los ochenta tenía una crisis económica y un poder central cada vez más débil. Varios dirigentes usaron el nacionalismo para ganar apoyo y sembrar miedo.\nEn junio de 1991 se independizaron Eslovenia y Croacia. En Croacia, serbios locales y el ejército federal tomaron casi un tercio del territorio, expulsaron a los no serbios y destruyeron la ciudad de Vukovar. En 1995 la ofensiva croata hizo huir a decenas de miles de serbios.\nBosnia era la más mezclada: 43 % de musulmanes, 33 % de serbios y 17 % de croatas. Votó su independencia en marzo de 1992, en un referéndum que los serbobosnios boicotearon. En abril empezó la guerra. Después los bosniocroatas pelearon también por su propio territorio, con apoyo de Croacia.",
+                        "r": "Yugoslavia era una federación socialista de seis repúblicas, con ortodoxos, católicos y musulmanes. A fines de los ochenta tenía una crisis económica y un poder central cada vez más débil. Varios dirigentes usaron el nacionalismo para ganar apoyo y sembrar miedo.\nEn junio de 1991 se independizaron Eslovenia y Croacia. En Croacia, serbios locales y el ejército federal tomaron casi un tercio del territorio, expulsaron a los no serbios y destruyeron la ciudad de Vukovar. En agosto de 1995 la ofensiva croata hizo huir a unos 200.000 serbios, según Human Rights Watch, y hubo asesinatos de civiles que se habían quedado.\nBosnia era la más mezclada: 43 % de musulmanes, 33 % de serbios y 17 % de croatas. Votó su independencia en marzo de 1992, en un referéndum que los serbobosnios boicotearon. En abril empezó la guerra. Después los bosniocroatas pelearon también por su propio territorio, con apoyo de Croacia.",
                         "warn": "«Musulmán» nombra acá a un pueblo, también llamado bosníaco, y no solo una religión. «Serbobosnio» es un serbio de Bosnia; no es lo mismo que un ciudadano de Serbia.",
                     },
                     {
@@ -64,7 +64,7 @@ WEEK = {
                     },
                     {
                         "h": "Lo que el mundo sabía",
-                        "r": "Bélgica, Francia, Estados Unidos y la ONU tenían información desde los primeros días. Sus tropas llegaron rápido, para evacuar a los extranjeros. Después se fueron.\nPesaba el recuerdo de Somalia, donde en 1993 habían muerto cascos azules: nadie quería repetirlo. Francia, además, había sido aliada del gobierno de Habyarimana y siguió respaldando en la ONU a las autoridades que lo reemplazaron. En los despachos se hablaba de caos, de guerra civil o de tribus. Durante semanas los dirigentes esquivaron la palabra **genocidio**, que los habría obligado a dar explicaciones.\nEl Consejo de Seguridad tenía entonces entre sus miembros a la Argentina. Votó con todos la reducción de las tropas, el 21 de abril. Diez días después, con Chequia, Nueva Zelanda y España, empujó para que la ONU hiciera algo.",
+                        "r": "Bélgica, Francia, Estados Unidos y la ONU tenían información desde los primeros días. Soldados franceses, belgas e italianos llegaron rápido, evacuaron a los extranjeros y se fueron. Para ayudar en eso salieron los belgas de la escuela de Kigali: Dallaire había mandado reagrupar las tropas y los jefes belgas autorizaron la partida. Sabían que quedaban dos mil personas y milicias afuera.\nPesaba el recuerdo de Somalia, donde en 1993 habían muerto cascos azules: nadie quería repetirlo. Francia, además, había sido aliada del gobierno de Habyarimana y siguió respaldando en la ONU a las autoridades que lo reemplazaron. En los despachos se hablaba de caos, de guerra civil o de tribus. Durante semanas los dirigentes esquivaron la palabra **genocidio**, que los habría obligado a dar explicaciones.\nEl Consejo de Seguridad tenía entonces entre sus miembros a la Argentina. Votó con todos la reducción de las tropas, el 21 de abril. Diez días después, con Chequia, Nueva Zelanda y España, empujó para que la ONU hiciera algo.",
                         "ex": [["«Mándenme tropas.»", "El general Dallaire, cuando un periodista le preguntó qué podía hacer la ONU. Está en el documental *Ghosts of Rwanda*; la traducción es nuestra"]],
                     },
                 ],
@@ -74,11 +74,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la ley: genocidio y violación ante los jueces",
-                        "r": "La ONU creó dos tribunales, uno para la antigua Yugoslavia, en La Haya, y otro para Ruanda, en Arusha, Tanzania. El 2 de septiembre de 1998 el de Ruanda condenó a Jean-Paul Akayesu, intendente de Taba. Fue la primera sentencia de un tribunal internacional por genocidio. Los jueces dijeron, además, que la violación puede ser una forma de cometerlo.\nEn 2001 llegó la condena por Foča, que trató la violación y la esclavización de mujeres como crímenes contra la humanidad. Ese mismo año hubo una condena por el genocidio de Srebrenica, confirmada en 2004. En 2021 quedó firme la prisión perpetua para Mladić.\nEn 2007 la Corte Internacional de Justicia coincidió en que Srebrenica fue genocidio. Dijo que Serbia violó su obligación de prevenirlo. Sobre las otras matanzas de Bosnia, no dio por probada la intención de destruir al grupo.",
+                        "r": "La ONU creó dos tribunales, uno para la antigua Yugoslavia, en La Haya, y otro para Ruanda, en Arusha, Tanzania. El 2 de septiembre de 1998 el de Ruanda condenó a Jean-Paul Akayesu, intendente de Taba. Fue la primera sentencia de un tribunal internacional por genocidio. Los jueces dijeron, además, que la violación puede ser una forma de cometerlo.\nEn 2001 llegó la condena por Foča, que trató la violación y la esclavización de mujeres como crímenes contra la humanidad. Ese mismo año fue condenado por el genocidio de Srebrenica el general Radislav Krstić. En 2004 la apelación confirmó que hubo genocidio, pero a él lo consideró cómplice y no autor. En 2021 quedó firme la prisión perpetua para Mladić.\nEn 2007 la Corte Internacional de Justicia coincidió en que Srebrenica fue genocidio. Dijo que Serbia violó su obligación de prevenirlo. Sobre las otras matanzas de Bosnia, no dio por probada la intención de destruir al grupo.",
                     },
                     {
                         "h": "Juzgar en el pasto",
-                        "r": "En Ruanda había unos 130.000 presos en cárceles hechas para 12.000. El gobierno adaptó una costumbre vieja, la ***gacaca***: vecinos que se sentaban en el pasto a resolver pleitos. Desde 2005, más de doce mil de estos tribunales, con jueces elegidos por la comunidad, trataron más de un millón de casos. Cerraron en junio de 2012.\nAlgunas familias supieron por fin dónde estaban sus muertos. Human Rights Watch reconoce que la gacaca ayudó a las comunidades a enfrentar lo ocurrido, y señala corrupción, acusaciones falsas y defensas débiles. También quedó afuera un tema entero: las matanzas del FPR, que gobierna desde entonces.",
+                        "r": "En Ruanda había unos 130.000 presos en cárceles hechas para 12.000. El gobierno adaptó una costumbre vieja, la ***gacaca***: vecinos que se sentaban en el pasto a resolver pleitos. Desde 2005, más de doce mil de estos tribunales, con jueces elegidos por la comunidad, trataron entre 1,2 y 2 millones de casos, según la fuente. Cerraron en junio de 2012.\nAlgunas familias supieron por fin dónde estaban sus muertos. Human Rights Watch reconoce que la gacaca ayudó a las comunidades a enfrentar lo ocurrido, y señala corrupción, acusaciones falsas y defensas débiles. También quedó afuera un tema entero: las matanzas del FPR, que gobierna desde entonces.",
                         "more": ["Se puede hablar de los crímenes del FPR sin igualarlos al genocidio. La teoría del «doble genocidio», que pone las dos cosas en la misma balanza, se usa para negar o achicar lo que les hicieron a los tutsis."],
                     },
                     {
@@ -87,7 +87,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que salvaron",
-                        "r": "**Mbaye Diagne** era capitán del ejército de Senegal y observador de la ONU en Kigali. No llevaba armas. El 7 de abril escondió a los hijos de la primera ministra mientras a ella la mataban. Siguió todo abril y todo mayo: cargaba gente en su vehículo y pasaba las barreras con bromas y paciencia. No tenía orden de hacerlo. El periodista Mark Doyle, de la BBC, lo sospechaba y no lo contó al aire para no condenarlo.\nEl 31 de mayo lo mató un mortero, doce días antes de volver a casa. Nadie sabe a cuántos salvó: entre cien y mil, calculan. Desde 2014 la medalla de la ONU al coraje lleva su nombre.\nTambién hubo ruandeses hutus que escondieron a vecinos tutsis durante semanas. Muchos sobrevivientes les deben la vida.",
+                        "r": "**Mbaye Diagne** era capitán del ejército de Senegal y observador de la ONU en Kigali. No llevaba armas. El 7 de abril escondió a los hijos de la primera ministra mientras a ella la mataban. Siguió todo abril y todo mayo: cargaba gente en su vehículo y pasaba las barreras con bromas y paciencia. No tenía orden de hacerlo. El periodista Mark Doyle, de la BBC, lo sospechaba y no lo contó al aire para no condenarlo.\nEl 31 de mayo lo mató un mortero, doce días antes de volver a casa. Nadie sabe a cuántos salvó; la ONU habla de cientos. Desde 2014 la medalla de la ONU al coraje lleva su nombre.\nTambién hubo ruandeses hutus que escondieron a vecinos tutsis durante semanas. Muchos sobrevivientes les deben la vida.",
                     },
                 ],
             },
@@ -132,7 +132,7 @@ WEEK = {
             voz(
                 "Robert D. Kaplan", "*Balkan Ghosts* (1993)",
                 "Es un libro de viajes que presenta los Balcanes como un mundo atrapado en su pasado, donde las viejas matanzas siguen vivas. Muchos lectores entendieron que la guerra salía de odios heredados, imposibles de apagar desde afuera. Se dijo que influyó en el presidente Clinton.",
-                "Parte de algo real: la gente recordaba. En los Balcanes y en Ruanda había muertos en la memoria de las familias, y los dirigentes los nombraban todo el tiempo. Una explicación que no dijera nada de esos recuerdos quedaría coja. Kaplan contó después que le sorprendió que su libro se usara para justificar la falta de intervención.",
+                "Parte de algo real: la gente recordaba. En los Balcanes y en Ruanda había muertos en la memoria de las familias, y los dirigentes los nombraban todo el tiempo. Una explicación que no dijera nada de esos recuerdos quedaría coja. Kaplan escribió después que le dolía que el libro se hubiera usado como excusa para no intervenir: él estaba a favor de hacerlo.",
                 "Si el odio era eterno, no explica por qué hubo décadas de convivencia ni por qué estalló justo en esos años. Vesna Goldsworthy, que estudió cómo se escribe sobre los Balcanes, señala que la idea les sirvió a los de afuera para sacarse la culpa de encima.",
                 postura="El pasado pesa demasiado",
             ),
@@ -147,7 +147,7 @@ WEEK = {
                 "Scott Straus", "*The Order of Genocide* (2006)",
                 "El plan de arriba no alcanza. En los pueblos, la mayoría participó por el miedo que trajo la guerra, por la presión de otros hutus y por la orden de las autoridades. La pertenencia étnica era un fondo; el odio previo no fue el motor principal.",
                 "Fue a preguntarles a los que mataron. Entrevistó a más de doscientos presos confesos y estudió cinco comunidades. Encontró hombres comunes, parecidos al promedio del país, y una violencia que crecía por contagio: el que ya había participado empujaba al que dudaba.",
-                "Los presos tenían razones para mostrarse como mandados y callar el odio o la ambición. Un reseñador le marcó, además, que obedecer una orden y seguir al grupo son cosas distintas y convendría separarlas mejor.",
+                "Los presos tenían razones para mostrarse como mandados y callar el odio o la ambición. Lars Waldorf, en una reseña de 2007, le marcó además que obedecer una orden, seguir al grupo y actuar bajo amenaza son cosas distintas, y que convenía separarlas mejor.",
                 postura="La guerra y la presión de los vecinos",
             ),
             voz(
@@ -167,7 +167,7 @@ WEEK = {
         sabian="Que morían miles de civiles. Que la misión protegía a miles de refugiados en un estadio, un hotel y otros edificios. Que casi ningún país ofrecía soldados y que en Somalia una operación de la ONU había terminado mal.",
         no_sabian="Cuánto iba a durar. Que el FPR ganaría la guerra en julio. Cuántos muertos habría. Si una fuerza mayor podía llegar a tiempo, algo que todavía hoy se discute.",
         opciones=[
-            opcion("Reforzar la misión y permitirle usar la fuerza.", "era la primera opción del informe. Dallaire pedía tropas; los países no alineados preferían una fuerza más grande",
+            opcion("Reforzar la misión y permitirle usar la fuerza.", "era la primera opción del informe. Dallaire pedía tropas; los países no alineados querían mantener más soldados, pero creían que esta opción no tenía apoyo ni recursos",
                    "Las milicias se frenan donde hay soldados con cascos azules, aunque sean pocos. Irse ahora les avisa a los asesinos que tienen vía libre.",
                    "Nadie puso los soldados sobre la mesa. El embajador británico avisó que significaba tomar el país entero y pelear contra dos ejércitos."),
             opcion("Dejar unos 270 hombres para mediar y ayudar en lo que se pueda.", "Francia, China y el Reino Unido; Nigeria y otros la aceptaron sin entusiasmo",
@@ -193,7 +193,7 @@ WEEK = {
         ["Zona segura", "Lugar que el Consejo de Seguridad declaró a salvo de ataques durante la guerra de Bosnia.",
          "Srebrenica lo era desde abril de 1993, y cayó en julio de 1995.", "Un lugar realmente defendido: la declaración no venía con las tropas necesarias."],
         ["Fosa secundaria", "Entierro al que se llevan cuerpos sacados de otra fosa, para esconder un crimen.",
-         "En el otoño de 1995 se movieron con máquinas los restos de Srebrenica; por eso se los encontró incompletos.", "Una fosa común original, donde los cuerpos quedan en el lugar en que los enterraron primero."],
+         "Desde septiembre de 1995 se movieron con máquinas los restos de Srebrenica; por eso se los encontró incompletos.", "Una fosa común original, donde los cuerpos quedan en el lugar en que los enterraron primero."],
         ["Gacaca", "Tribunal de vecinos, al aire libre, que Ruanda adaptó para juzgar a los acusados del genocidio. Se pronuncia «gachacha».",
          "La palabra viene del pasto donde se sentaba la comunidad a resolver sus pleitos.", "El tribunal de la ONU en Arusha, con jueces internacionales, que juzgó a dirigentes."],
         ["Umuganda", "Trabajo comunitario obligatorio en Ruanda: arreglar caminos, cavar zanjas, limpiar malezas.",
@@ -253,7 +253,6 @@ WEEK = {
         ["Cable de la misión británica ante la ONU sobre la resolución 912, 22 de abril de 1994: las tres opciones y las posiciones", "https://francegenocidetutsi.org/fgtshow.php?num=23736"],
         ["*Ghosts of Rwanda*, guion del documental de *Frontline* (PBS): Dallaire y Mbaye Diagne", "https://www.pbs.org/wgbh/pages/frontline/shows/ghosts/etc/script.html"],
         ["Noticias ONU, la familia de Mbaye Diagne recibe la medalla (2016)", "https://news.un.org/en/story/2016/05/529702-feature-family-un-peacekeeper-who-saved-hundreds-lives-rwanda-shares-memories"],
-        ["Martin Shaw, reseña de *The Order of Genocide*, de Scott Straus, *Perspectives on Politics* (2007), fragmento abierto", "https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/order-of-genocide/87B4E79EAC742679DFFAC7CE4EF11BCA"],
         ["Universidad de Wisconsin, nota sobre las entrevistas de Scott Straus en las cárceles de Ruanda", "https://news.wisc.edu/?p=9625"],
         ["David Yanagizawa-Drott, «Propaganda and Conflict: Evidence from the Rwandan Genocide» (2014), resumen de Harvard", "https://www.hks.harvard.edu/publications/propaganda-and-conflict-evidence-rwandan-genocide"],
         ["V. P. Gagnon Jr., *The Myth of Ethnic War* (Cornell, 2004), presentación y fragmento en Project MUSE", "https://muse.jhu.edu/book/53007"],
@@ -270,11 +269,15 @@ WEEK = {
         ["Human Rights Watch, sobre los tribunales gacaca (2011)", "https://www.hrw.org/news/2011/05/31/rwanda-mixed-legacy-community-based-genocide-courts"],
         ["Junta de Inmigración y Refugio de Canadá, informe sobre el cierre de las gacaca (junio de 2012)", "https://www.ecoi.net/en/document/2011272.html"],
         ["Human Rights Watch, preguntas y respuestas sobre el informe de la ONU acerca del Congo (2010)", "https://www.hrw.org/news/2010/10/01/dr-congo-q-united-nations-human-rights-mapping-report"],
+        ["Tribunal para Ruanda, sentencia Nahimana y otros (2003): los comienzos de la RTLM", "https://static.un.org/en/preventgenocide/rwanda/pdf/NAHIMANA%20ET%20AL%20-%20JUDGEMENT%20AND%20SENTENCE.pdf"],
+        ["Human Rights Watch, informe sobre la operación Tormenta, en Croacia (1996)", "https://www.refworld.org/reference/countryrep/hrw/1996/en/39823"],
+        ["Robert D. Kaplan, reflexiones sobre sus libros: el uso político de *Balkan Ghosts*", "https://robertdkaplan.com/robert_d_kaplan_reflections/"],
+        ["Lars Waldorf, reseña de *The Order of Genocide*, *Genocide Studies and Prevention* (2007)", "https://digitalcommons.usf.edu/gsp/vol2/iss3/8"],
         ["BBC, el peritaje francés sobre el avión de Habyarimana (2012)", "https://www.bbc.com/news/world-africa-16472013"],
     ],
     "dudas": [
         "Un estudio académico en francés sostiene que bajo el dominio belga hubo libretas de identidad y que los carnés propiamente dichos llegaron después de la independencia. Lo vimos solo citado.",
         "Los libros de Kaplan, Straus y Gagnon los contamos por reseñas, presentaciones y notas: no pudimos abrirlos enteros.",
-        "Los años de la novela de Gaël Faye y de la historieta de Joe Sacco son los de la primera edición. Confirmamos que las obras existen en castellano, no esas fechas.",
+        "La fecha exacta en que empezó a transmitir la RTLM varía: una encuesta de la época citada por el tribunal para Ruanda dice julio de 1993, y Alison Des Forges, agosto.",
     ],
 }

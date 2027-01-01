@@ -39,7 +39,7 @@ WEEK = {
                     },
                     {
                         "h": "El enemigo en casa",
-                        "r": "En febrero de 1950 el senador Joseph McCarthy dijo en Wheeling, en Virginia Occidental, que había comunistas metidos en el gobierno. Hasta a algunos senadores les parecieron acusaciones temerarias. Igual siguió cuatro años, con el Departamento de Estado, la prensa y el ejército en la mira. Cayó en 1954, cuando sus audiencias contra el ejército se vieron por televisión.\nEn esos mismos años miles de empleados federales fueron echados por ser homosexuales. Los jefes decían que se los podía chantajear. Hoy se lo llama «el susto lavanda».\nEn el Este el miedo mataba. En Praga, en 1952, un tribunal juzgó a catorce dirigentes del propio partido comunista. Once fueron ejecutados. La mayoría eran de familia judía, y la acusación lo usó en su contra.",
+                        "r": "En febrero de 1950 el senador Joseph McCarthy dijo en Wheeling, en Virginia Occidental, que había comunistas metidos en el gobierno. Hasta a algunos senadores les parecieron acusaciones temerarias. Igual siguió cuatro años, con el Departamento de Estado, la prensa y el ejército en la mira. Cayó en 1954, cuando sus audiencias contra el ejército se vieron por televisión.\nEn esos mismos años miles de empleados federales fueron echados por ser homosexuales. El argumento era que se los podía chantajear, aunque no había pruebas firmes de que eso pasara. Hoy se lo llama «el susto lavanda».\nEn el Este el miedo mataba. En Praga, en 1952, un tribunal juzgó a catorce dirigentes del propio partido comunista. Once fueron ejecutados. La mayoría eran de familia judía, y la acusación lo usó en su contra.",
                         "warn": "Las dos cosas pasaron y no son iguales. En Estados Unidos se perdían el trabajo y el nombre, y había prensa y jueces donde pelearla. En el bloque soviético el Estado armaba confesiones y ejecutaba.",
                     },
                     {
@@ -52,7 +52,7 @@ WEEK = {
                     },
                     {
                         "h": "Cuba, octubre de 1962",
-                        "r": "En 1961 Estados Unidos había organizado un desembarco de exiliados cubanos en Bahía de Cochinos, que fracasó. Al año siguiente Jrushchov, el jefe soviético, acordó en secreto con Fidel Castro llevar misiles nucleares a la isla para impedir otra invasión.\nUn avión espía los fotografió el 14 de octubre. Los jefes militares le pidieron a Kennedy bombardear e invadir. Él eligió cercar la isla con barcos y lo llamó «cuarentena», porque un bloqueo es un acto de guerra.\nEl 28 Jrushchov anunció que retiraba los misiles. A cambio, Kennedy prometió no invadir. Hubo una parte secreta: Estados Unidos sacaría los suyos de Turquía. Salieron en abril de 1963.",
+                        "r": "En 1961 Estados Unidos había organizado un desembarco de exiliados cubanos en Bahía de Cochinos, que fracasó. Al año siguiente Jrushchov, el jefe soviético, acordó en secreto con Fidel Castro llevar misiles nucleares a la isla para impedir otra invasión.\nUn avión espía los fotografió el 14 de octubre. Los jefes militares le pidieron a Kennedy bombardear e invadir. Él eligió cercar la isla con barcos y lo llamó «cuarentena», porque un bloqueo es un acto de guerra.\nEl 28 Jrushchov anunció que retiraba los misiles. A cambio, Kennedy prometió no invadir. Hubo una parte secreta: Estados Unidos sacaría los suyos de Turquía. Salieron en abril de 1963. A Castro no lo consultaron. Se enojó, y no dejó que inspectores de afuera controlaran en la isla la salida de los misiles.",
                         "ex": [["«Si no se muestra sensatez, al final vamos a chocar como topos ciegos, y entonces empezará el exterminio mutuo».", "Carta de Jrushchov a Kennedy, 26 de octubre de 1962. Traducción nuestra de la versión inglesa de la embajada"]],
                     },
                 ],
@@ -79,7 +79,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la vida en Bikini y Rongelap",
-                        "r": "Un domingo de febrero de 1946, después de misa, un comodoro estadounidense juntó a los 167 habitantes del atolón de **Bikini**, un anillo de islas del Pacífico. Les pidió que se fueran «por el bien de la humanidad». Les dijo que era por un tiempo. El jefe, Juda, contestó que irían creyendo que todo estaba en manos de Dios.\nEl 1 de marzo de 1954 la bomba *Bravo* salió unas dos veces y media más potente de lo calculado: 15 megatones. Cinco horas después cayó un polvo blanco sobre **Rongelap**. Los chicos jugaron con él como si fuera nieve. A la gente la evacuaron a los dos días, con quemaduras, y en 1957 la devolvieron a una isla todavía contaminada.\nEstados Unidos hizo 67 ensayos en la zona. En 1969 algunos de Bikini empezaron a volver, y en 1978 hubo que sacarlos otra vez.",
+                        "r": "Un domingo de febrero de 1946, después de misa, un comodoro estadounidense juntó a los 167 habitantes del atolón de **Bikini**, un anillo de islas del Pacífico. Les pidió que se fueran «por el bien de la humanidad». Les dijo que era por un tiempo. El jefe, Juda, contestó que irían creyendo que todo estaba en manos de Dios.\nEl 1 de marzo de 1954 la bomba *Bravo* salió unas dos veces y media más potente de lo calculado: 15 megatones. Pocas horas después cayó un polvo blanco sobre **Rongelap**. Los chicos jugaron con él como si fuera nieve. A la gente la evacuaron a los dos días, con quemaduras, y en 1957 la devolvieron a una isla todavía contaminada.\nEstados Unidos hizo 67 ensayos en la zona. En 1969 algunos de Bikini empezaron a volver, y en 1978 hubo que sacarlos otra vez.",
                         "ex": [["«Nos vamos creyendo que todo está en manos de Dios».", "El jefe Juda, según la historia de los habitantes de Bikini recogida por Jack Niedenthal, *For the Good of Mankind* (2.ª ed., 2001)"]],
                     },
                     {
@@ -119,7 +119,7 @@ WEEK = {
                   [["vigor", "fuerza, energía"]]),
         ],
         no_dice="Casi no habla de los millones de soviéticos muertos en la guerra que acababa de terminar, que ayudan a entender ese miedo. Tampoco se pregunta cómo se veía desde Moscú que Estados Unidos tuviera la única bomba. Y presenta su lectura como un diagnóstico, igual que un médico frente a un paciente difícil: la comparación es suya.",
-        compara="Con el telegrama de Nikolái Nóvikov, embajador soviético en Washington, del 27 de septiembre de 1946. Es casi un espejo: dice que la política de Estados Unidos refleja al capital monopolista y busca la supremacía mundial. Cada uno explica al otro como una máquina que solo sabe avanzar. Años después, Kennan se quejó de que su idea se hubiera aplicado de una manera demasiado militar.",
+        compara="Con el telegrama de Nikolái Nóvikov, embajador soviético en Washington, del 27 de septiembre de 1946. Es casi un espejo: dice que la política de Estados Unidos refleja al capital monopolista y busca la supremacía mundial. Cada uno explica al otro como un rival que avanza por su propia naturaleza, aunque Kennan agrega que los soviéticos retroceden si encuentran resistencia. Años después, Kennan se quejó de que su idea se hubiera aplicado de una manera demasiado militar.",
     ),
     "debate": debate(
         pregunta="¿Quién empezó la Guerra Fría?",
@@ -132,7 +132,7 @@ WEEK = {
                 postura="Stalin no dejó otra salida"),
             voz("William Appleman Williams", "*The Tragedy of American Diplomacy* (1959)",
                 "Abrió el camino de los *revisionistas*. Estados Unidos tuvo más responsabilidad que la Unión Soviética. Era un imperio que no se reconocía como tal: necesitaba mercados abiertos en todo el mundo y trató como amenaza a quien los cerrara.",
-                "Sigue una línea larga, desde fines del siglo XIX, en la que los dirigentes buscan afuera la solución a sus problemas de adentro. Sostiene que los políticos de su país exageraron la amenaza soviética por miedo a perder los mercados de Europa. Y compara lo que Moscú hacía en Hungría con lo que Washington hizo en Bahía de Cochinos.",
+                "Sigue una línea larga, desde fines del siglo XIX, en la que los dirigentes buscan afuera la solución a sus problemas de adentro. Sostiene que los políticos de su país exageraron la amenaza soviética por miedo a perder los mercados de Europa. En la edición ampliada de 1962 condena lo que Moscú hizo en Hungría y lo pone al lado de lo que Washington acababa de hacer en Bahía de Cochinos.",
                 "Lo criticaron por meter toda la política en un solo molde, el económico, y por dejar en segundo plano la seguridad y las ideas. Otros le discutieron el uso de los documentos. También le reprocharon no distinguir moralmente entre Stalin y los gobiernos de Washington.",
                 postura="Estados Unidos buscaba mercados"),
             voz("John Lewis Gaddis", "*We Now Know* (1997)",
@@ -151,7 +151,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="noche del 27 de octubre de 1962", lugar="el Atlántico, cerca de Cuba, a bordo del submarino soviético B-59",
-        situacion="Sos Vasili Arjípov, jefe de estado mayor de la brigada de submarinos. Viajás en el B-59, que tiene como comandante a Valentín Savitski. El submarino salió del norte de Rusia el 1 de octubre y no está hecho para mares cálidos. Adentro hay más de 45 grados, falta agua y varios marineros se desmayaron.\nDurante horas los barcos estadounidenses los persiguieron con cargas de aviso, explosiones chicas para obligarlos a subir. Sin batería, salieron a la superficie. En la torre, los reflectores de un avión los encandilan y se oyen disparos de cañón. Savitski cree que los atacan. Entre los 22 torpedos hay uno con carga nuclear.",
+        situacion="Sos Vasili Arjípov, jefe de estado mayor de la brigada de submarinos. Viajás en el B-59, que tiene como comandante a Valentín Savitski. El submarino salió del norte de Rusia el 1 de octubre y no está hecho para mares cálidos. Adentro hace unos 50 grados, y más al lado de los motores; falta agua y varios marineros se desmayaron.\nDurante horas los barcos estadounidenses los persiguieron con cargas de aviso, explosiones chicas para obligarlos a subir. Sin batería, salieron a la superficie. En la torre, los reflectores de un avión los encandilan y se oyen disparos de cañón. Savitski cree que los atacan. Entre los 22 torpedos hay uno con carga nuclear.",
         sabian="Que la situación por Cuba era muy tensa: lo habían oído en radios estadounidenses. Que no lograban hablar con Moscú. Que sus instrucciones les permitían usar las armas comunes si los atacaban.",
         no_sabian="Si la guerra había empezado. Que esa misma noche Washington y Moscú buscaban un arreglo. Y del otro lado, los marinos estadounidenses no sabían que el submarino llevaba un arma nuclear.",
         opciones=[
@@ -171,11 +171,11 @@ WEEK = {
         ["Contención", "La política de Estados Unidos de frenar el avance soviético con alianzas, plata y armas, sin atacar a la Unión Soviética.", "El Plan Marshall y la defensa de Corea del Sur se justificaron con esta idea.", "La *liberación* o *rollback*, que proponía hacer retroceder al comunismo donde ya gobernaba."],
         ["Disuasión", "Evitar que otro ataque por miedo a la respuesta que va a recibir.", "Desde los años cincuenta, cada potencia sabía que un ataque nuclear podía volverle.", "El *desarme*: la disuasión necesita que las armas existan y que se crea que pueden usarse."],
         ["Megatón", "La fuerza de un millón de toneladas de explosivo común. Sirve para medir bombas nucleares.", "La bomba *Bravo*, probada en Bikini en 1954, fue de 15 megatones.", "El *kilotón*, mil toneladas, la medida que se usa para bombas como la de Hiroshima."],
-        ["Lluvia radiactiva", "El polvo contaminado que levanta una explosión nuclear y que el viento deja caer lejos.", "En Rongelap cayó como un polvo blanco unas cinco horas después de la explosión.", "La radiación del estallido mismo, que dura un instante y alcanza a los que están cerca."],
+        ["Lluvia radiactiva", "El polvo contaminado que levanta una explosión nuclear y que el viento deja caer lejos.", "En Rongelap cayó como un polvo blanco pocas horas después de la explosión.", "La radiación del estallido mismo, que dura un instante y alcanza a los que están cerca."],
         ["Macartismo", "Acusar a alguien de traidor sin pruebas para arruinarlo. Viene del senador Joseph McCarthy.", "Un empleado del Estado podía perder el puesto por una lista que nadie mostraba.", "El juicio a un espía, donde hay que mostrar pruebas y el acusado se puede defender."],
         ["No alineado", "El país que durante la Guerra Fría no quiso sumarse a ninguno de los dos bloques.", "La India de Nehru y el Egipto de Nasser estuvieron entre los que fundaron el movimiento en 1961.", "*Neutral*: los no alineados opinaban y presionaban, sobre todo contra el colonialismo."],
         ["Tercer Mundo", "Nombre que se les dio a los países de Asia, África y América Latina que habían estado bajo el dominio europeo.", "En Bandung se reunieron dirigentes de muchos de esos países en 1955.", "Un sinónimo de «pobre». Nació comparando a esos países con el tercer estado de la Revolución francesa."],
-        ["Puente aéreo", "Llevar por avión, sin parar, lo que una ciudad o un ejército necesita porque los caminos están cortados.", "En Berlín, en los mejores momentos, aterrizaba un avión cada treinta segundos.", "El *puente aéreo* de las aerolíneas, los vuelos muy seguidos entre dos ciudades."],
+        ["Puente aéreo", "Llevar por avión, sin parar, lo que una ciudad o un ejército necesita porque los caminos están cortados.", "En Berlín, en los días de más movimiento, al aeropuerto de Tempelhof llegaba un avión cada 45 segundos.", "El *puente aéreo* de las aerolíneas, los vuelos muy seguidos entre dos ciudades."],
         ["Cuarentena (1962)", "El nombre que Kennedy le dio al cerco naval de Cuba, para no llamarlo bloqueo.", "Los barcos estadounidenses paraban a los que llevaran armas ofensivas a la isla.", "El aislamiento por una enfermedad. También el embargo económico a Cuba, que es otra medida."],
     ],
     "mapa": [
@@ -215,7 +215,7 @@ WEEK = {
     "seguir": [
         obra("historia", "Odd Arne Westad", "La Guerra Fría", 2017, "Una historia del mundo entero, no solo de Washington y Moscú. Está en castellano, editada por Galaxia Gutenberg."),
         obra("historia", "John Lewis Gaddis", "Nueva historia de la Guerra Fría", 2005, "Más corta y con una mirada distinta de la de Westad. La tradujo el Fondo de Cultura Económica en 2011."),
-        obra("memorias", "Robert F. Kennedy", "Thirteen Days", 1969, "La crisis de los misiles contada por el hermano del presidente. Leela sabiendo que cuida la imagen de los dos. El título quiere decir «Trece días»."),
+        obra("memorias", "Robert F. Kennedy", "Trece días", 1969, "La crisis de los misiles contada por el hermano del presidente. Leela sabiendo que cuida la imagen de los dos. Hay edición en castellano, de Torres de Papel (2015)."),
         obra("novela", "John le Carré", "El espía que surgió del frío", 1963, "Espías cansados a los dos lados del Muro, sin glamour ni buenos muy claros. Se publicó cuando el Muro tenía dos años."),
         obra("historieta", "Nick Abadzis", "Laika", 2007, "La vida de la perra y de la gente que la entrenó, con algo de ficción. En inglés; no comprobamos si hay traducción."),
         obra("película", "Stanley Kubrick", "Dr. Insólito", 1964, "Una comedia negra sobre un general que manda atacar por su cuenta. Después de leer lo del B-59 da menos risa. En España se llamó *¿Teléfono rojo? Volamos hacia Moscú*."),
@@ -225,7 +225,6 @@ WEEK = {
     "lamina": "Laika, una perra callejera de Moscú, en la cabina del *Sputnik 2*, con su arnés y la Tierra del otro lado de la ventana. Salió el 3 de noviembre de 1957. No había forma de traerla de vuelta.",
     "fuentes": [
         ["George Kennan, telegrama del 22 de febrero de 1946, *Foreign Relations of the United States*, 1946, VI, doc. 475", "https://history.state.gov/historicaldocuments/frus1946v06/d475"],
-        ["Oficina del Historiador del Departamento de Estado: Kennan y la contención", "https://history.state.gov/milestones/1945-1952/kennan"],
         ["Telegrama de Nikolái Nóvikov, 27 de septiembre de 1946, en inglés (Brooklyn College)", "https://academic.brooklyn.cuny.edu/history/johnson/novikov.htm"],
         ["Acuerdos de Yalta, febrero de 1945, Proyecto Avalon (Yale)", "https://avalon.law.yale.edu/wwii/yalta.asp"],
         ["Oficina del Historiador: el Plan Marshall", "https://history.state.gov/milestones/1945-1952/marshall-plan"],
@@ -238,13 +237,16 @@ WEEK = {
         ["Archivo de Seguridad Nacional: la revolución húngara de 1956", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/"],
         ["Centro Federal de Educación Política de Alemania (bpb), «Der Volksaufstand von 1956»: las cifras de Hungría", "https://www.bpb.de/shop/zeitschriften/apuz/ungarn-2026/582213/der-volksaufstand-von-1956/"],
         ["Crónica del Muro: las víctimas", "http://www.chronik-der-mauer.de/en/victims/"],
-        ["Ciudad de Berlín, la construcción del Muro: los 2,7 millones que se fueron", "https://berlin.de/mauer/en/history/construction-of-the-berlin-wall"],
+        ["German History in Documents and Images, Instituto Histórico Alemán: los 2,7 millones que se fueron entre 1949 y 1961", "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/refugee-movement-1950-1963"],
         ["Museo Nacional de Ciencia e Historia Nuclear (Estados Unidos): las islas Marshall", "https://ahf.nuclearmuseum.org/ahf/location/marshall-islands/"],
         ["Brookings, «Castle Bravo: The Largest U.S. Nuclear Explosion»", "https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion"],
-        ["NASA, «60 years ago: The First Animal in Orbit»", "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/"],
         ["*Smithsonian*, la historia de Laika: su elección, su muerte y Gazenko", "https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/"],
         ["Senado de Estados Unidos: McCarthy y las audiencias del ejército", "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm"],
-        ["Wikipedia en inglés, «Korean War» y «Bombing of North Korea», con las cuentas de Cumings, Lewy y Armstrong", "https://en.wikipedia.org/wiki/Korean_War"],
+        ["Wikipedia en inglés, «Korean War» y «Bombing of North Korea», con las cuentas de Cumings, Lewy y Armstrong; también «Baby Tooth Survey» y «Daigo Fukuryū Maru»", "https://en.wikipedia.org/wiki/Korean_War"],
+        ["Bruce Cumings, sobre la guerra aérea en Corea, *The Asia-Pacific Journal*: las 18 ciudades de 22", "https://apjjf.org/bruce-cumings/2055/article"],
+        ["Archivo de Seguridad Nacional: Castro, Mikoyán y la salida de los misiles", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB393/"],
+        ["Encyclopedia.com, «Slánský Trial»: el proceso de Praga", "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slansky-trial"],
+        ["Jewish Women's Archive: la huelga de mujeres por la paz, 1 de noviembre de 1961", "https://jwa.org/thisweek/nov/01/1961/wsfp"],
         ["Arthur Schlesinger Jr., «Origins of the Cold War», *Foreign Affairs* (octubre de 1967), primeras páginas", "https://dh.scu.edu/exhibits/files/original/5043/Origins_of_the_Cold_War.pdf"],
         ["Jonathan Steele, «Who started it?», *London Review of Books* (2018): Gaddis, Westad y los revisionistas", "https://www.lrb.co.uk/v40/n02/jonathan-steele/who-started-it"],
         ["John W. Young, reseña de *The Global Cold War*, Institute of Historical Research (2006)", "https://archives.history.ac.uk/history-in-focus/cold/reviews/westad.html"],
@@ -252,12 +254,11 @@ WEEK = {
         ["Our World in Data: las armas nucleares", "https://ourworldindata.org/nuclear-weapons"],
         ["Archivos Nacionales de Estados Unidos, «These People Are Frightened to Death»: los despidos por homosexualidad", "https://www.archives.gov/publications/prologue/2016/summer/lavender.html"],
         ["Jack Niedenthal, historia breve de la gente de Bikini", "https://www.bikiniatoll.com/history.html"],
-        ["Wikipedia en inglés, «Women Strike for Peace», «Baby Tooth Survey» y «Daigo Fukuryū Maru»", "https://en.wikipedia.org/wiki/Women_Strike_for_Peace"],
-        ["Wikipedia en inglés, «Slánský trial»: el proceso de Praga", "https://en.wikipedia.org/wiki/Sl%C3%A1nsk%C3%BD_trial"],
     ],
     "dudas": [
         "Lo que pasó en el B-59 se sabe por recuerdos contados más de treinta años después, que no coinciden entre sí. No vimos un documento de 1962 que nombre la orden sobre el torpedo.",
-        "Los libros de Williams, Gaddis y Westad los contamos por reseñas: no pudimos abrirlos.",
-        "Las cifras de bombas y de muertos en Corea las tomamos de una enciclopedia que cita a historiadores; falta verlas en sus libros. Lo mismo vale para el proceso de Praga y las marchas de mujeres de 1961.",
+        "Los libros de Williams, Gaddis y Westad los contamos por reseñas: no pudimos abrirlos. Del artículo de Schlesinger vimos solo las primeras páginas.",
+        "El polvo de *Bravo* llegó a Rongelap entre tres y cinco horas después de la explosión, según la fuente.",
+        "Las cifras de bombas y de muertos en Corea las tomamos de una enciclopedia que cita a historiadores; falta verlas en sus libros. La destrucción de las ciudades sí la vimos en un artículo de Bruce Cumings.",
     ],
 }

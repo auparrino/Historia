@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "Gigantes de piedra que caminan",
-                        "r": "**Rapa Nui**, la isla de Pascua, está a 3.700 kilómetros de Sudamérica y a 1.900 de la isla habitada más cercana. Ahí, desde el siglo XIII, los rapanui tallaron más de novecientas estatuas de sus antepasados: los **moáis**. Miden en promedio cuatro metros. Miraban hacia las casas, de espaldas al mar.\nA algunos les ponían un tocado de piedra volcánica roja. En 1978 apareció en la playa de Anakena un ojo de coral blanco con la pupila roja. Las cuencas vacías que vemos hoy habían tenido mirada.\nLa tradición de la isla dice que las estatuas caminaron. En un experimento, dieciocho personas con tres sogas hicieron avanzar una copia de más de cuatro toneladas, bamboleándola parada como quien mueve una heladera. Recorrió cien metros en cuarenta minutos.",
+                        "r": "**Rapa Nui**, la isla de Pascua, está a 3.700 kilómetros de Sudamérica y a unos 2.000 de Pitcairn, la isla habitada más cercana. Ahí, desde el siglo XIII o XIV, los rapanui tallaron más de novecientas estatuas de sus antepasados: los **moáis**. Miden en promedio cuatro metros. Miraban hacia las casas, de espaldas al mar.\nA algunos les ponían un tocado de piedra volcánica roja. En 1978 apareció en la playa de Anakena un ojo de coral blanco con la pupila roja. Las cuencas vacías que vemos hoy habían tenido mirada.\nLa tradición de la isla dice que las estatuas caminaron. En un experimento, dieciocho personas con tres sogas hicieron avanzar una copia de más de cuatro toneladas, bamboleándola parada como quien mueve una heladera. Recorrió cien metros en cuarenta minutos.",
                         "warn": "Los moáis no son cabezas. Tienen cuerpo. En la cantera muchos quedaron enterrados hasta el cuello por la tierra que bajó de la ladera, y son los de las fotos.",
                     },
                     {
@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "Mientras tanto, en Australia",
-                        "r": "Cuando la primera canoa llegó a Tahití, en Australia había gente desde hacía decenas de miles de años (semana 3). Eran cientos de pueblos, con sus lenguas y sus leyes.\nEn el sudeste, los **gunditjmara** aprovecharon un campo de lava. Con las piedras hicieron canales, diques y trampas para criar y atrapar anguilas, que ellos llaman *kooyang*. Ponían canastos largos en la salida y el agua hacía el resto. Una parte de la obra tiene unos 6.600 años. También levantaron casas con base de piedra.\nEs una de las instalaciones para criar peces más antiguas que se conocen. La colonización inglesa trató a Australia como una tierra sin dueño. Lo que pasó después está en la semana 77.",
+                        "r": "Cuando la primera canoa llegó a Tahití, en Australia había gente desde hacía decenas de miles de años (semana 3). Eran cientos de pueblos, con sus lenguas y sus leyes.\nEn el sudeste, los **gunditjmara** aprovecharon un campo de lava. Con las piedras hicieron canales, diques y trampas para criar y atrapar anguilas, que ellos llaman *kooyang*. Ponían canastos largos en la salida y el agua hacía el resto. Una parte de la obra tiene unos 6.600 años. También quedan restos de unas trescientas construcciones de piedra, que pudieron ser casas.\nEs una de las instalaciones para criar peces más antiguas que se conocen. La colonización británica trató a Australia como una tierra sin dueño. Lo que pasó después está en la semana 77.",
                     },
                 ],
             },
@@ -78,7 +78,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: las islas mismas",
-                        "r": "Los polinesios llegaron a islas donde los animales nunca habían visto a una persona. En Aotearoa vivían los **moas**, aves sin alas; las más grandes eran más altas que un hombre. Había once especies, según la cuenta que se daba hace unos años. Desaparecieron todas, quizás en uno o dos siglos.\nCon las canoas viajaban ratas, que se comían huevos y semillas. También hubo fuego y hachas. En Rapa Nui no quedó ninguna de las palmeras que cubrían la isla.\nHubo también arreglos muy finos. Los rapanui cubrieron huertas enteras con piedras rotas: el suelo guardaba la humedad, el viento no se lo llevaba y crecía la batata. Así vivieron varios siglos en una isla sin bosque.",
+                        "r": "Los polinesios llegaron a islas donde los animales nunca habían visto a una persona. En Aotearoa vivían los **moas**, aves sin alas; las más grandes eran más altas que un hombre. Había nueve especies. Desaparecieron todas, quizás en uno o dos siglos.\nCon las canoas viajaban ratas, que se comían huevos y semillas. También hubo fuego y hachas. En Rapa Nui no quedó ninguna de las palmeras que cubrían la isla.\nHubo también arreglos muy finos. Los rapanui cubrieron huertas enteras con piedras rotas: el suelo guardaba la humedad, el viento no se lo llevaba y crecía la batata. Así vivieron varios siglos en una isla sin bosque.",
                     },
                     {
                         "h": "Cambió: llegaron otros barcos",
@@ -86,7 +86,7 @@ WEEK = {
                     },
                     {
                         "h": "Volvió: una estrella llamada Hōkūle‘a",
-                        "r": "En 1973, en Hawái, el antropólogo Ben Finney, el pintor Herb Kāne y el remero Tommy Holmes fundaron una sociedad para construir una canoa como las antiguas. La llamaron *Hōkūle‘a*, «estrella de la alegría», el nombre hawaiano de Arturo, que pasa justo por encima de Hawái. Les faltaba quien supiera guiarla, porque en Hawái ese saber se había cortado. Lo encontraron en Satawal, un atolón de la Micronesia, en la persona de Mau Piailug.\nSalieron el 1.º de mayo de 1976. A los treinta días Mau dijo que al siguiente verían tierra. Aparecieron unos pájaros blancos, y al otro día, el atolón de Mataiva. El 4 de junio entraron en Papeete. En el puerto esperaban más de 17.000 personas, más de la mitad de la isla.\nA bordo había habido peleas, hasta con golpes: para unos era un experimento y para otros, recuperar lo propio. Mau se volvió a su casa. La historia sigue en la decisión de esta semana.",
+                        "r": "En 1973, en Hawái, el antropólogo Ben Finney, el pintor Herb Kāne y el remero Tommy Holmes fundaron una sociedad para construir una canoa como las antiguas. La llamaron *Hōkūle‘a*, «estrella de la alegría», el nombre hawaiano de Arturo, que pasa justo por encima de Hawái. Les faltaba quien supiera guiarla, porque en Hawái ese saber se había cortado. Lo encontraron en Satawal, un atolón de la Micronesia, en la persona de Mau Piailug.\nSalieron el 1.º de mayo de 1976. A los treinta días Mau dijo que al siguiente verían tierra. Aparecieron unos pájaros blancos, y al otro día, el atolón de Mataiva. El 4 de junio entraron en Papeete. En el puerto esperaban más de 17.000 personas, más de la mitad de la isla.\nA bordo había habido peleas, que después de ver tierra llegaron a los golpes: para unos era un experimento y para otros, recuperar lo propio. Mau se volvió a su casa. La historia sigue en la decisión de esta semana.",
                     },
                 ],
             },
@@ -148,9 +148,9 @@ WEEK = {
             ),
             voz(
                 "Cedric Puleston y otros", "«Rain, Sun, Soil, and Sweat», *Frontiers in Ecology and Evolution* (2017)",
-                "La isla pudo alimentar a mucha más gente que la que vieron los europeos: hasta unas 17.500 personas, en el cálculo más alto. Si alguna vez hubo tantas, algo pasó con ellas antes de 1722.",
+                "La isla pudo alimentar a mucha más gente que la que vieron los europeos: unas 17.500 en promedio si el suelo era rico en nitrógeno, y unas 3.500 si era pobre. Si alguna vez hubo tantas, algo pasó con ellas antes de 1722.",
                 "En lugar de discutir estatuas, midieron. Pusieron estaciones meteorológicas durante dos años, analizaron suelos y calcularon cuánta batata daba la tierra. Encontraron que llovía más de lo que se pensaba y que una quinta parte de la isla servía para plantar. Comparada con otras islas polinesias, una población de varios miles no es rara.",
-                "Calculan un máximo posible, y eso no prueba que se haya alcanzado. El resultado cambia muchísimo según cuánto nitrógeno tuviera el suelo, un dato que no conocemos. Hunt, Lipo y Robert DiNapoli les contestaron que no hay rastros arqueológicos de tanta gente.",
+                "Calculan un máximo posible, y eso no prueba que se haya alcanzado. El resultado cambia muchísimo según cuánto nitrógeno tuviera el suelo, un dato que no conocemos. En 2024, Davis, Hunt, Lipo y otros contestaron que las huertas de piedra ocupan cerca de una quinta parte de lo que se suponía en ese cálculo, y que alcanzaban para unas 4.000 personas como mucho.",
                 postura="Pudo haber muchos más habitantes",
             ),
             voz(
@@ -161,7 +161,7 @@ WEEK = {
                 postura="Los genes no muestran el derrumbe",
             ),
         ],
-        acuerdo="El bosque desapareció, y tuvieron que ver tanto las personas como las ratas que llegaron con ellas. Los moáis los hicieron los antepasados de los rapanui actuales. El golpe más grande que está documentado es el del siglo XIX: el secuestro de cerca de la mitad de la población y las epidemias que siguieron.",
+        acuerdo="El bosque desapareció, y tuvieron que ver tanto las personas como las ratas que llegaron con ellas. Los moáis los hicieron los antepasados de los rapanui actuales. El golpe más grande que está documentado es el del siglo XIX: el secuestro de entre un tercio y la mitad de la población, según quién lo calcule, y las epidemias que siguieron.",
         abierto="Cuánta gente hubo en el mejor momento. Cuánto pesaron las ratas, las hachas y las sequías en la pérdida del bosque. Por qué se voltearon los moáis: guerra, abandono del culto o las dos cosas. Y si sirve usar a un pueblo vivo, de unos miles de personas, como fábula sobre el fin del mundo.",
     ),
     "decision": decision(
@@ -173,7 +173,7 @@ WEEK = {
             opcion("Ir a Hawái y enseñarle todo lo que pueda aprender.", "Mau Piailug, unos meses después",
                    "Si nadie les enseña, se van a morir. Y un saber que nadie aprende desaparece igual, por más secreto que sea. Plantado en otra isla, quizás vuelva algún día a la tuya.",
                    "Rompés una prohibición fuerte de los navegantes. Una vez contado, no hay manera de saber quién lo va a usar ni para qué."),
-            opcion("Guardar el saber para los de tu familia y tu isla.", "mayores de las islas Carolinas, que después lo criticaron",
+            opcion("Guardar el saber para los de tu familia y tu isla.", "los jefes de Satawal, que después se enojaron con él",
                    "No es información suelta: es una responsabilidad con la gente a la que el navegante le da de comer. Se recibe en una ceremonia, junto con las obligaciones.",
                    "Los chicos de Satawal no estaban aprendiendo. Cuidar un secreto que nadie quiere heredar es otra forma de perderlo."),
             opcion("Navegar vos la canoa otra vez y volverte, sin enseñar.", "la sociedad de la canoa, en el arreglo de 1976",
@@ -183,7 +183,7 @@ WEEK = {
                    "Ya lo estaban haciendo. Nainoa pasó cientos de horas mirando el cielo artificial del museo de Honolulu, y así puede nacer una navegación hawaiana propia, sin pedirle nada a nadie.",
                    "El planetario enseña las estrellas, pero no las olas. Y ya habían visto lo que pasa cuando se sale al mar sin estar listos."),
         ],
-        que_paso="Mau contestó que iba a pensarlo. Pasaron meses. Un día llamó: llegaba a Honolulu con su hijo. Según Nainoa, le dijo: «Te voy a entrenar para que encuentres Tahití porque no quiero que te mueras». Le permitió tomar notas, algo que él nunca había hecho, y salieron a mirar el mar juntos todos los días.\nEn 1980 Nainoa llevó la *Hōkūle‘a* a Tahití y la trajo de vuelta sin instrumentos. Hubo mayores de las Carolinas que criticaron a Mau. Él siguió enseñando.\nEn 2007 hizo en Satawal la ceremonia de los navegantes, que no se celebraba ahí desde hacía más de cincuenta años. La recibieron once micronesios, entre ellos su hijo, y cinco hawaianos. Murió en 2010.",
+        que_paso="Mau contestó que iba a pensarlo. Pasaron meses. Un día llamó: llegaba a Honolulu con su hijo. Según Nainoa, le dijo: «Te voy a entrenar para que encuentres Tahití porque no quiero que te mueras». Le mandó que anotara todo en papel, aunque él había aprendido de memoria, y salieron a mirar el mar juntos todos los días.\nEn 1980 Nainoa llevó la *Hōkūle‘a* a Tahití y la trajo de vuelta sin instrumentos. Los jefes de Satawal se enojaron con Mau, según contó él mismo: le preguntaban por qué les enseñaba a los hawaianos. Él siguió enseñando.\nEn 2007 hizo en Satawal la ceremonia de los navegantes, que no se celebraba ahí desde hacía más de cincuenta años. La recibieron once micronesios, entre ellos su hijo, y cinco hawaianos. Murió en 2010.",
     ),
     "vocab": [
         ["Lenguas austronesias", "Una familia de más de mil lenguas que va de Madagascar a Rapa Nui y de Taiwán a Nueva Zelanda. Incluye el malayo, el tagalo, el hawaiano y el maorí.",
@@ -280,11 +280,13 @@ WEEK = {
         ["Rosalind Murray-McIntosh y otros, sobre las mujeres fundadoras de Aotearoa, *PNAS* (1998); el cálculo de unas 190 es de «Human Evolution in Polynesia», *Human Biology* (2005)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC21200"],
         ["National Museum of Australia, «Budj Bim Cultural Landscape»", "https://nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"],
         ["Biblioteca del Congreso de los Estados Unidos, sobre los mapas de varillas de las islas Marshall", "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/"],
+        ["Kū Holo Mau, el viaje a Satawal de 2007 y la ceremonia, archivo de Hōkūle‘a", "https://archive.hokulea.com/holokai/2007/mau_1_intro.html"],
+        ["Morten Allentoft y otros, sobre la extinción de los moas y sus nueve especies, *PNAS* (2014)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3977255"],
         ["Wikipedia, «History of Easter Island», «Moai», «Tupaia (navigator)», «Lapita culture» y «Mau Piailug», como orientación", "https://en.wikipedia.org/wiki/History_of_Easter_Island"],
     ],
     "dudas": [
         "Las fechas del poblamiento de la Polinesia dependen de qué muestras de carbono 14 se acepten. Usamos las de Wilmshurst (2011); otros especialistas proponen llegadas más tempranas.",
-        "La cantidad de rapanui secuestrados en 1862 y 1863 cambia según la fuente, entre unos 1.400 y 1.500, y para 1877 se lee 110 o 111 habitantes.",
+        "La cantidad de rapanui secuestrados en 1862 y 1863 cambia según la fuente, entre unos 1.400 y 1.500. Como tampoco se sabe bien cuántos vivían en la isla, unos hablan de un tercio de la población y otros de la mitad. Para 1877 se lee 110 o 111 habitantes.",
         "La forma de leer el mapa de Tupaia es una propuesta de 2019, con correcciones posteriores de los propios autores. No todos los especialistas la aceptan.",
         "El libro *Colapso* lo resumimos a partir del artículo de Diamond de 1995 y de lo que citan otros. Los libros de Hunt y Lipo y de Kirch también los conocemos por reseñas y artículos, sin haberlos leído enteros.",
         "No encontramos dónde se reunieron exactamente Nainoa Thompson y Mau Piailug en 1979: Thompson cuenta solo que voló a buscarlo.",

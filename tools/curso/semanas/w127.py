@@ -44,15 +44,15 @@ WEEK = {
                     },
                     {
                         "h": "Dos plazas, 2004 y 2014",
-                        "r": "En noviembre de 2004 la elección presidencial se la adjudicaron a Víktor Yanukóvich, el candidato que apoyaba el Kremlin. Hubo fraude. La gente llenó el centro de Kyiv vestida de naranja, la Corte Suprema anuló la votación y en la repetición ganó Víktor Yúshchenko.\nYanukóvich volvió y llegó a presidente más tarde. En noviembre de 2013 frenó un acuerdo con la Unión Europea y se acercó a Moscú. Otra vez la plaza, el **Maidán**. En los choques de enero y febrero de 2014 murieron 108 manifestantes y 13 policías. El 21 de febrero, Yanukóvich firmó un acuerdo con la oposición y esa misma noche huyó. Al otro día el parlamento lo destituyó, 328 a 0.\nPara unos fue una revolución; el gobierno ruso lo llama golpe de Estado. En esos días, soldados rusos se desplegaron en Crimea.",
+                        "r": "En noviembre de 2004 la elección presidencial se la adjudicaron a Víktor Yanukóvich, el candidato que apoyaba el Kremlin. Hubo fraude. La gente llenó el centro de Kyiv vestida de naranja, la Corte Suprema anuló la votación y en la repetición ganó Víktor Yúshchenko.\nYanukóvich volvió y llegó a presidente más tarde. En noviembre de 2013 frenó un acuerdo con la Unión Europea y se acercó a Moscú. Otra vez la plaza, el **Maidán**. En los choques de enero y febrero de 2014 murieron 13 policías y entre unos 80 y algo más de cien manifestantes, según qué días y qué casos se cuenten. El 21 de febrero, Yanukóvich firmó un acuerdo con la oposición y esa misma noche huyó. Al otro día el parlamento lo destituyó, 328 a 0.\nPara unos fue una revolución; el gobierno ruso lo llama golpe de Estado. En esos días, soldados rusos se desplegaron en Crimea.",
                     },
                     {
                         "h": "Crimea, el Donbás y ocho años de guerra",
-                        "r": "El 16 de marzo de 2014, con las tropas rusas en la península, las autoridades de Crimea hicieron un referéndum. Anunciaron un 97 % a favor de unirse a Rusia, que la anexó. La Asamblea General de la ONU dijo que esa votación no tenía validez: 100 votos contra 11, y 58 abstenciones.\nEn abril, separatistas apoyados por Rusia tomaron Donetsk. Empezó la guerra del **Donbás**, la cuenca del carbón. Hasta comienzos de 2019 la ONU contaba unos 13.000 muertos; uno de cada cuatro era un civil.\nEsa es la razón por la que Plokhy y otros dicen que la guerra no empezó en 2022: ese año se agrandó una que ya llevaba ocho.",
+                        "r": "El 16 de marzo de 2014, con las tropas rusas en la península, las autoridades de Crimea hicieron un referéndum. Anunciaron un 97 % a favor de unirse a Rusia, que la anexó. La Asamblea General de la ONU dijo que esa votación no tenía validez: 100 votos contra 11, y 58 abstenciones.\nEn abril, separatistas apoyados por Rusia tomaron Donetsk. Empezó la guerra del **Donbás**, la cuenca del carbón. Hasta fines de 2021 la ONU calculaba algo más de 14.000 muertos, sumando a los dos bandos; casi uno de cada cuatro era un civil.\nEsa es la razón por la que Plokhy y otros dicen que la guerra no empezó en 2022: ese año se agrandó una que ya llevaba ocho.",
                     },
                     {
                         "h": "24 de febrero de 2022",
-                        "r": "Esa madrugada Vladímir Putin anunció por televisión una «operación militar especial». Habló primero de la expansión de la OTAN y después dijo que quería «desmilitarizar y desnazificar» Ucrania y frenar un «genocidio» en el Donbás. Agregó que no planeaba ocupar el país. Las tropas ya entraban por el norte, el este y el sur.\nA Kyiv no la pudieron tomar. En **Bucha**, un suburbio que los rusos ocuparon del 5 al 30 de marzo, quedaron cuerpos en las calles. La ONU documentó ahí 73 civiles muertos por soldados rusos, y 441 en tres regiones del norte, con muchas ejecuciones. Moscú dijo que era un montaje.\n**Mariúpol**, un puerto del sur, resistió ocho semanas de sitio. El 16 de marzo los rusos bombardearon el teatro donde se refugiaban familias. Human Rights Watch calcula que al menos 8.000 personas murieron en la ciudad, en un año, por causas ligadas a la guerra.",
+                        "r": "Esa madrugada Vladímir Putin anunció por televisión una «operación militar especial». Habló primero de la expansión de la OTAN y después dijo que quería «desmilitarizar y desnazificar» Ucrania y frenar un «genocidio» en el Donbás. Agregó que no planeaba ocupar el país. Las tropas ya entraban por el norte, el este y el sur.\nA Kyiv no la pudieron tomar. En **Bucha**, un suburbio que los rusos ocuparon del 5 al 30 de marzo, quedaron cuerpos en las calles. La ONU documentó ahí 73 civiles muertos por soldados rusos, y 441 en tres regiones del norte, con muchas ejecuciones. Moscú dijo que era un montaje.\n**Mariúpol**, un puerto del sur, resistió ocho semanas de sitio, y los últimos defensores, encerrados en una acería, se rindieron en mayo. El 16 de marzo los rusos bombardearon el teatro donde se refugiaban familias. Human Rights Watch calcula que al menos 8.000 personas murieron en la ciudad, en un año, por causas ligadas a la guerra.",
                     },
                 ],
             },
@@ -69,14 +69,14 @@ WEEK = {
                     },
                     {
                         "h": "Cifras en guerra: por qué no creerlas del todo",
-                        "r": "Cada gobierno cuenta a los enemigos muertos y esconde a los propios. Por eso vale más saber el método que el número.\nLa misión de la ONU solo anota civiles que puede verificar uno por uno: casi 18.000 muertos hasta noviembre de 2026. Es un **piso**, porque no puede entrar a las zonas ocupadas. El medio ruso independiente Mediazona y la BBC juntan nombres de soldados rusos en avisos fúnebres y redes: pasaron los 300.000 en diciembre.\nCon registros de herencias y datos oficiales filtrados, Mediazona y Meduza **estiman** más: unos 490.000 rusos muertos hasta septiembre, y 720.000 si se suman los desaparecidos.",
+                        "r": "Cada gobierno cuenta a los enemigos muertos y esconde a los propios. Por eso vale más saber el método que el número.\nLa misión de la ONU solo anota civiles que puede verificar uno por uno: casi 18.000 muertos hasta noviembre de 2026. Es un **piso**, porque no puede entrar a las zonas ocupadas. El medio ruso independiente Mediazona y la BBC juntan nombres de soldados rusos en avisos fúnebres y redes: pasaron los 300.000 en diciembre.\nCon registros de herencias y datos oficiales filtrados, Mediazona y Meduza **estiman** más: al menos 490.000 soldados rusos con la muerte ya registrada hasta septiembre, y unos 720.000 si se suman los desaparecidos que dan por muertos.",
                         "table": {
                             "head": ["Quién cuenta", "Qué es", "Cuánto"],
                             "rows": [
                                 ["ONU (nov. 2026)", "Civiles verificados en Ucrania", "Casi 18.000 muertos"],
                                 ["Mediazona y BBC (dic. 2026)", "Soldados rusos con nombre", "Más de 300.000"],
                                 ["Meduza y Mediazona (sept. 2026)", "Estimación, soldados rusos", "490.000, o 720.000 con desaparecidos"],
-                                ["CSIS, Washington (enero 2026)", "Estimación, soldados ucranianos", "Hasta 140.000"],
+                                ["CSIS, Washington (julio 2026)", "Estimación, soldados ucranianos", "Entre 125.000 y 150.000"],
                             ],
                         },
                     },
@@ -91,12 +91,12 @@ WEEK = {
                     },
                     {
                         "h": "Un país que se volvió más uno",
-                        "r": "Putin escribió que millones de ucranianos rechazaban el rumbo de Kyiv. Plokhy cree que el ejército ruso esperaba encontrar la Ucrania de 2014, más dividida, y encontró otra. Kyiv no cayó, y el gobierno tampoco.\nEl gallo de Borodianka cuenta algo de eso. Era una jarra de serie, hecha en época soviética en la fábrica de Vasylkiv, cerca de Kyiv. La podía tener cualquiera. El dueño del departamento permitió que los bomberos lo bajaran, y hoy el armario y la jarra están en el museo de la revolución de Maidán.",
-                        "tip": "Al principio se le atribuyó el gallo a un ceramista, Prokip Bidasiuk. Después un antiguo jefe de la fábrica señaló a otro, Valeri Protóriev, que trabajaba con su mujer, Nadia. Hasta una jarra tiene su debate.",
+                        "r": "Putin escribió que millones de ucranianos rechazaban el rumbo de Kyiv. Plokhy cree que el ejército ruso esperaba encontrar la Ucrania de 2014, más dividida, y encontró otra. Kyiv no cayó, y el gobierno tampoco.\nEl precio lo paga la gente común. En abril de 2026 había unos 5,8 millones de refugiados ucranianos en el mundo, sin contar a los que están en Rusia, y otros 3,7 millones vivían lejos de su casa dentro del país.\nEl gallo de Borodianka cuenta algo de eso. Era una jarra de serie, hecha en época soviética en la fábrica de Vasylkiv, cerca de Kyiv. La podía tener cualquiera. Después de la foto bajaron el armario con la jarra y los llevaron al museo de la revolución de Maidán.",
+                        "tip": "Al principio se le atribuyó el gallo a un ceramista, Prokip Bidasiuk. Después el artista principal de la fábrica señaló a otro, Valeri Protóriev, y a su mujer, Nadia. Hasta una jarra tiene su debate.",
                     },
                     {
                         "h": "Siguió igual: la pelea por quién decide",
-                        "r": "Meses después de la invasión, Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. A fines de 2026 ocupa cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania ofrece frenar la guerra donde está el frente y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
+                        "r": "Meses después de la invasión, Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. A fines de 2026 ocupa cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos, por primera vez en nueve meses. En diciembre el Kremlin dijo que no había otra ronda prevista antes de fin de año. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania quiere que primero se deje de combatir, se niega a entregar tierras que todavía defiende y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
                     },
                 ],
             },
@@ -133,7 +133,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿Por qué Rusia invadió Ucrania?",
-        contexto="La pregunta empezó en 2014, con Crimea, y se volvió urgente en 2022. Explicar una decisión no es justificarla, y eso vale para todas las voces. Lo que cambia es dónde pone cada una la causa principal: en la alianza de enfrente, en una vieja idea imperial o en el miedo de un gobierno a perder el poder. De la respuesta depende qué paz parece posible.",
+        contexto="La pregunta empezó en 2014, con Crimea, y se volvió urgente en 2022. Explicar una decisión no es justificarla, y eso vale para todas las voces. Lo que cambia es dónde pone cada una la causa principal: en la alianza de enfrente, en una vieja idea imperial o en el miedo de un gobierno a perder el poder. De la respuesta depende qué paz parece posible. Las voces trabajan en universidades de Estados Unidos; Plokhy, además, se formó en Ucrania. La versión del propio Putin está en la fuente de esta semana.",
         voces=[
             voz(
                 "John Mearsheimer", "«Why the Ukraine Crisis Is the West's Fault», *Foreign Affairs* (2014)",
@@ -193,7 +193,7 @@ WEEK = {
         ["Cosaco", "Hombre armado de la estepa, libre de señor, que vivía de la guerra, la pesca y el campo.",
          "Los cosacos de Zaporiyia se levantaron contra Polonia en 1648.", "Los cosacos de los siglos siguientes al servicio del zar, que eran tropas del Imperio ruso."],
         ["Maidán", "La plaza central de Kyiv y, por extensión, las protestas que la ocuparon en 2013 y 2014.",
-         "En febrero de 2014 murieron más de cien manifestantes en los choques del Maidán.", "La Revolución Naranja de 2004, que se hizo en la misma plaza y terminó con una elección repetida."],
+         "En los choques del Maidán, a comienzos de 2014, murieron decenas de manifestantes y 13 policías.", "La Revolución Naranja de 2004, que se hizo en la misma plaza y terminó con una elección repetida."],
         ["Donbás", "La cuenca del carbón del este de Ucrania: las regiones de Donetsk y Luhansk.",
          "Un galés fundó ahí en 1869 la fábrica de la que salió la ciudad de Donetsk.", "Crimea, que es una península al sur y que Rusia anexó antes de la guerra del Donbás."],
         ["Seguridades y garantías", "Una garantía obliga a defender al otro; una seguridad es un compromiso político, sin decir qué se hará si se rompe.",
@@ -269,17 +269,24 @@ WEEK = {
         ["Corte Penal Internacional: las órdenes de arresto del 17 de marzo de 2023", "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and"],
         ["Human Rights Watch, informes sobre Mariúpol y Bucha", "https://www.hrw.org/feature/russia-ukraine-war-mariupol/report"],
         ["*Global News*, sobre el informe de la ONU de diciembre de 2022: Bucha y los 441 civiles", "https://globalnews.ca/news/9331352/un-russia-civilian-deaths-ukraine-report"],
-        ["Mediazona: soldados rusos muertos, con nombre y estimados (18 de diciembre de 2026)", "https://en.zona.media/article/2026/12/18/casualties_eng-trl"],
+        ["Mediazona: las pérdidas rusas de 2026, 300.000 nombres y 720.000 estimados (18 de diciembre de 2026)", "https://en.zona.media/article/2026/12/18/russian_losses_2026"],
+        ["Mediazona y Meduza: los 490.000 muertos registrados en los datos filtrados (23 de noviembre de 2026)", "https://en.zona.media/article/2026/11/23/rosstat_leaked"],
+        ["CNN, por KEYT: las estimaciones del CSIS para los dos ejércitos (julio de 2026)", "https://keyt.com/news/national-world/cnn-world/2026/07/02/bloodier-than-stalingrad-number-of-casualties-in-russias-war-on-ukraine-reaches-2-million/"],
+        ["ONU, Derechos Humanos: muertos y heridos en el Donbás, 2014-2021", "https://ukraine.un.org/sites/default/files/2022-02/Conflict-related%20civilian%20casualties%20as%20of%2031%20December%202021%20%28rev%2027%20January%202022%29%20corr%20EN_0.pdf"],
+        ["Misión de la ONU en Ucrania: los muertos del Maidán, seis años después", "https://ukraine.un.org/en/90307-six-years-after-killings-ukraine-justice-remains-elusive"],
+        ["Interfax-Ukraine, con datos de ACNUR: refugiados ucranianos en abril de 2026", "https://en.interfax.com.ua/news/general/1186730.html"],
+        ["ACNUR: panorama de Ucrania en el informe global 2025, con los desplazados internos", "https://www.unhcr.org/sites/default/files/2026-06/global-report-2025-situation-overview-ukraine.pdf"],
         ["*The Kyiv Independent*: los chicos trasladados, según Yale y según Ucrania", "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/"],
         ["Reuters, por *bdnews24*: las negociaciones de Abu Dabi (11 de noviembre de 2026)", "https://bdnews24.com/world/9bekx59xtn"],
-        ["Corte Internacional de Justicia, orden del 16 de marzo de 2022", "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-ord-01-00-en.pdf"],
+        ["Corte Internacional de Justicia, orden del 16 de marzo de 2022 (párrafo 59), texto completo", "https://en.wikisource.org/wiki/Order_of_16_March_2022"],
         ["American Craft Council: el gallo de Vasylkiv", "https://www.craftcouncil.org/magazine/article/vasylkiv-cockerel"],
     ],
     "dudas": [
-        "La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de mediados de noviembre.",
+        "La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de diciembre, sin fecha para otra ronda.",
         "No abrimos el libro de Plokhy: contamos su tesis por entrevistas y por la presentación de la editorial.",
-        "Nadie publica una cifra completa de soldados ucranianos muertos. La de «hasta 140.000» es de un centro de estudios de Washington, de enero de 2026.",
+        "Nadie publica una cifra completa de soldados ucranianos muertos. La de 125.000 a 150.000 es una estimación de un centro de estudios de Washington, el CSIS, que la prensa publicó en julio de 2026.",
         "Cuántos judíos murieron en las matanzas de 1648 se discute: las crónicas de la época dan números mucho más altos que los cálculos de los historiadores.",
         "La autoría del gallo de Borodianka no está confirmada.",
+        "Los muertos del Maidán varían según la fuente: la ONU contó 83 manifestantes entre el 21 de enero y el 20 de febrero de 2014, y otras listas pasan de cien.",
     ],
 }

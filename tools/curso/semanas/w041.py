@@ -24,11 +24,11 @@ WEEK = {
                     {
                         "h": "Los últimos en llegar",
                         "r": "El valle de México es una olla de montañas, a más de dos mil metros de altura, que tenía lagos en el fondo. Cuando llegaron los mexicas, las orillas ya estaban ocupadas por otros pueblos que hablaban su misma lengua, el **náhuatl**.\nEllos contaban que venían de Aztlan, un lugar del norte que nadie pudo ubicar con seguridad. Y que se quedaron donde vieron un águila parada sobre un tunal, el cactus que da las tunas. Es la escena de la bandera mexicana.\nEl *Códice Mendoza*, un libro pintado del siglo XVI, da además una razón práctica. El lugar tenía caza y pesca, y el agua y los juncos servían de muralla contra los vecinos.",
-                        "warn": "La historia de un pueblo pobre y elegido la contaron los mexicas cuando ya mandaban. Según los ancianos que hablaron con el fraile Bernardino de Sahagún, el rey Itzcóatl había hecho quemar libros viejos porque no convenía que todos los leyeran. Se discute cuánto se quemó y qué quiere decir el relato.",
+                        "warn": "La historia de un pueblo pobre y elegido la contaron los mexicas cuando ya mandaban. Según los ancianos que hablaron con el fraile Bernardino de Sahagún, el rey Itzcóatl había hecho quemar libros viejos porque no convenía que todo el mundo los conociera y porque guardaban muchas mentiras. Se discute cuánto se quemó y qué quiere decir el relato.",
                     },
                     {
                         "h": "Plantar en el agua",
-                        "r": "Una **chinampa** se hacía marcando un rectángulo en la parte baja del lago y amontonando barro del fondo y plantas hasta que asomaba. En los bordes se plantaban sauces, y sus raíces sujetaban la tierra. El agua de los canales la mantenía húmeda aunque no lloviera, y se podía cosechar varias veces por año.\nNo las inventaron los mexicas: en la cuenca hay algunas más viejas que su ciudad. Ellos las extendieron muchísimo. Un cálculo habla de unas 9.000 hectáreas hacia 1500, suficientes para alimentar a unas 180.000 personas.\nEl lago también era un peligro. En 1449 inundó la ciudad. Moctezuma I, su rey, le pidió consejo a Nezahualcóyotl, el rey de Tetzcoco, y levantaron un dique de unos quince kilómetros que además separó el agua salada de la dulce.",
+                        "r": "Una **chinampa** se hacía marcando un rectángulo en la parte baja del lago y amontonando barro del fondo y plantas hasta que asomaba. En los bordes se plantaban sauces, y sus raíces sujetaban la tierra. El agua de los canales la mantenía húmeda aunque no lloviera, y se podía cosechar varias veces por año.\nNo las inventaron los mexicas: en la cuenca hay algunas más viejas que su ciudad. Ellos las extendieron muchísimo. Un cálculo habla de unas 9.000 hectáreas hacia 1500, suficientes para alimentar a unas 180.000 personas.\nEl lago también era un peligro. En 1449 inundó la ciudad. Moctezuma I, su rey, le pidió consejo a Nezahualcóyotl, el rey de Tetzcoco, y levantaron un dique de quince o dieciséis kilómetros que además separó el agua salada de la dulce.",
                         "tip": "La canoa resolvía un problema enorme. En Mesoamérica, la región que va del centro de México a Centroamérica, no había caballos, mulas ni bueyes: por tierra, todo viajaba en la espalda de alguien. Por el lago, un solo hombre podía mover una carga grande.",
                     },
                     {
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "La Triple Alianza cobra",
-                        "r": "Durante un siglo los mexicas fueron soldados y tributarios de otros. En 1428 se rebelaron contra Azcapotzalco, la ciudad que mandaba en el valle, junto con Tetzcoco y Tlacopan. Ganaron y formaron lo que llamamos la **Triple Alianza**. Con los años, Tenochtitlan quedó como la socia principal.\nEra un imperio barato. Por lo general no ponía gobernadores ni soldados en cada pueblo: dejaba al señor local, siempre que pagara a tiempo. El *Códice Mendoza* trae la cuenta. Veintidós pueblos de la zona de Tochtepec, tierra caliente, daban miles de cargas de ropa, plumas de colores, doscientas cargas de cacao y dieciséis mil pelotas de hule.\nEl arqueólogo Michael Smith excavó casas campesinas de las provincias y cree que, en varios pueblos, el tributo no los arruinaba. Otros lo sentían de otro modo, y en 1519 se iba a notar.",
+                        "r": "Durante un siglo los mexicas fueron soldados y tributarios de otros. En 1428 se rebelaron contra Azcapotzalco, la ciudad que mandaba en el valle, junto con Tetzcoco y Tlacopan. Ganaron y formaron lo que llamamos la **Triple Alianza**. Con los años, Tenochtitlan quedó como la socia principal.\nEra un imperio barato. Por lo general no ponía gobernadores ni soldados en cada pueblo: dejaba al señor local, siempre que pagara a tiempo. El *Códice Mendoza* trae la cuenta. Veintidós pueblos de la zona de Tochtepec, tierra caliente, daban miles de cargas de ropa, plumas de colores, doscientas cargas de cacao y dieciséis mil pelotas de hule.\nEl arqueólogo Michael Smith excavó casas campesinas de las provincias. Cree que la carga era pesada, pero se repartía entre muchísima gente, y que esas familias además vendían y compraban bastante en los mercados. Varios pueblos sometidos la sentían como un abuso, y en 1519 se iba a notar.",
                     },
                     {
                         "h": "Criar a un hijo",
@@ -90,7 +90,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: de recién llegados a dueños",
-                        "r": "En menos de cien años, entre 1428 y 1519, los mexicas pasaron de pagar a cobrar. Su influencia llegó de un océano al otro y, por el sur, hasta cerca de la actual Guatemala. Al oeste los frenaron los purépechas, a los que los españoles llamaron tarascos.\nAdentro creció la distancia. Había nobles, los ***pipiltin***, con palacios, tierras y derecho a usar ciertas ropas; y gente común, los ***macehualtin***, que daba trabajo y tributo. Smith vio algo parecido en las casas que excavó: en las aldeas creció la población, y al final casi todos eran un poco más pobres que sus abuelos. Las casas más pobres eran las que más algodón hilaban.",
+                        "r": "En menos de cien años, entre 1428 y 1519, los mexicas pasaron de pagar a cobrar. Su influencia llegó de un océano al otro y, por el sur, hasta cerca de la actual Guatemala. Al oeste los frenaron los purépechas, a los que los españoles llamaron tarascos.\nAdentro creció la distancia. Había nobles, los ***pipiltin***, con palacios, tierras y derecho a usar ciertas ropas; y gente común, los ***macehualtin***, que daba trabajo y tributo. Smith vio algo parecido en las casas que excavó: en las aldeas creció la población, y al final nobles y campesinos eran más pobres que sus abuelos. Las casas más pobres eran las que más algodón hilaban.",
                     },
                     {
                         "h": "Siguió: el barrio, el maíz, el mercado",
@@ -129,11 +129,11 @@ WEEK = {
                 "**Doce años, segunda franja.** El varón está acostado, atado de pies y manos, sobre tierra mojada, «donde todo un día lo tenía así». Del otro lado, la nena barre. El semicírculo gris con puntos que tiene arriba es el cielo con estrellas: todavía es de noche, y su madre ya la levantó para limpiar la casa y la calle.\nFijate en la voluta azul que sale de la boca de cada adulto. Quiere decir que está hablando. Los hijos no tienen ninguna.",
             ),
             tramo(
-                "**Trece y catorce años, abajo.** Se terminaron los castigos y la ración sube a dos tortillas. Un muchacho carga un atado de juncos en la espalda; otro lleva más en una canoa. A los catorce pesca solo en la laguna con una red.\nLa chica de trece muele maíz arrodillada, con el *comal* y la olla al lado. La de catorce teje en un telar que tiene una punta atada a un poste y la otra a su cintura.",
+                "**Trece y catorce años, abajo.** Se terminaron los castigos y la ración sube a dos tortillas por comida. Un muchacho carga un atado de juncos en la espalda; otro lleva más en una canoa. A los catorce pesca solo en la laguna con una red.\nLa chica de trece muele maíz arrodillada, con el *comal* y la olla al lado. La de catorce teje en un telar que tiene una punta atada a un poste y la otra a su cintura.",
                 [["comal", "el disco de barro donde se cocinan las tortillas"]],
             ),
         ],
-        no_dice="Es un modelo, no un registro: muestra lo que un buen padre debía hacer, no lo que pasaba en cada casa. No se ve un abrazo ni un juego. Tampoco dice si vale para un hijo de noble o de cargador. Y la palabra «cruel» es del intérprete, que escribía para lectores cristianos; el dibujo no opina. Cuesta creer, además, que un chico que remaba todo el día viviera con dos tortillas: puede que se haya dibujado solo el pan, y no el resto de la comida.",
+        no_dice="Es un modelo, no un registro: muestra lo que un buen padre debía hacer, no lo que pasaba en cada casa. No se ve un abrazo ni un juego. Tampoco dice si vale para un hijo de noble o de cargador. Y la palabra «cruel» es del intérprete, que escribía para lectores cristianos; el dibujo no opina. Tampoco cuenta toda la comida: las dos tortillas eran por vez, no por día, y el texto habla solo del pan. Qué más había en el plato, no lo dice.",
         compara="Con los discursos que juntó Sahagún unos años después, donde los padres les hablan a los hijos con ternura, y la partera recibe al recién nacido como «hijo mío muy amado». Son las mismas familias, en otro tono. También con los huesos: la mitad de los chicos de una ofrenda del Templo Mayor tenía señales de mala alimentación.",
     ),
     "debate": debate(
@@ -265,6 +265,8 @@ WEEK = {
         ["*Códice Mendoza*, folio 60 recto, imagen", "https://commons.wikimedia.org/wiki/File:Codex_Mendoza_folio_60r.jpg"],
         ["Bibliotecas Bodleianas, catálogo de manuscritos, MS. Arch. Selden. A. 1: las fechas y André Thevet", "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_8834"],
         ["Bernardino de Sahagún, libro VI (la partera, el parto y las muertas de parto), en el mismo tomo de Kingsborough, pp. 457-464", "https://archive.org/details/AntiquitiesMexi5King"],
+        ["Clementina Battcock, «Acerca de las pinturas que se quemaron y la reescritura de la historia en tiempos de Itzcóatl», *Estudios de Cultura Náhuatl* 43 (2012)", "https://www.scielo.org.mx/pdf/ecn/v43/v43a4.pdf"],
+        ["Universidad de Cornell, «When Money Grew on Trees»: la lista de precios en cacao de Tlaxcala, 1545", "https://exhibits-container-int.library.cornell.edu/chocolate-food-of-the-gods/feature/when-money-grew-on-trees"],
         ["Hernán Cortés, *Cartas y relaciones al emperador Carlos V* (ed. Gayangos, 1866), segunda carta: la ciudad, el mercado, el acueducto y Tlaxcala", "https://archive.org/details/gri_cartasyrelac00cort"],
         ["Diego Durán, *Historia de las Indias de Nueva España* (ed. 1867), tomo I, capítulos XXVIII a XXX: las guerras cercanas y el hambre de 1454", "https://archive.org/details/historiadelasind01dur"],
         ["Michael Harner, «The Ecological Basis for Aztec Sacrifice», *American Ethnologist* 4 (1977)", "https://www.latinamericanstudies.org/aztecs/aztec_sacrifice.pdf"],
@@ -286,7 +288,7 @@ WEEK = {
     "dudas": [
         "La cifra de chinampas (9.000 hectáreas, comida para 180.000 personas) viene de un cálculo de Pedro Armillas que leímos citado por otro autor.",
         "El dique de 1449 y su largo los tomamos de resúmenes de libros de la UNAM: las fuentes dan entre quince y dieciséis kilómetros.",
-        "La quema de libros de Itzcóatl la conocemos por resúmenes de un artículo; no leímos el pasaje de Sahagún.",
+        "La quema de libros de Itzcóatl la cuenta una sola fuente, los informantes de Sahagún. Leímos el pasaje citado y traducido en un artículo de Clementina Battcock.",
         "Los precios en cacao de 1545 salen de una muestra de la Universidad de Cornell que vimos resumida. Para el pavo, las fuentes no coinciden, y por eso no lo pusimos.",
         "De Jansen y Pérez Jiménez leímos el resumen del capítulo. La respuesta de sus críticos la vimos solo resumida.",
         "El relato de Ixtlilxóchitl sobre los sacerdotes y Nezahualcóyotl lo leímos citado por Isaac, y es la única fuente conocida de esa escena.",

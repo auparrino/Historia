@@ -6,7 +6,7 @@ WEEK = {
     "week": 35,
     "title": "Los mongoles",
     "tema": "Un chico abandonado en la estepa, ciudades arrasadas, mujeres que gobernaron un imperio y un correo a caballo que cruzaba Asia",
-    "focus": "En 1254, en la capital mongola, un fraile flamenco vio un árbol de plata del que salían vino, hidromiel y leche de yegua. Lo había hecho un orfebre de París. También lo ayudó una mujer de Metz, capturada en Hungría. ¿Cómo habían terminado los dos en medio de la estepa?",
+    "focus": "En 1254, en la capital mongola, un fraile flamenco vio un árbol de plata del que salían vino, hidromiel y leche de yegua. Lo había hecho un orfebre de París. Del orfebre le había hablado una mujer de Metz, capturada en Hungría, que le dio de comer al fraile. ¿Cómo habían terminado los dos en medio de la estepa?",
     "keys": [
         "En **1206** Temujin reunió a los pueblos de la estepa y tomó el título de **Gengis Kan**. Repartió a la gente en unidades de mil que mezclaban a las viejas tribus.",
         "Sus ejércitos mataron a poblaciones enteras, como la de **Merv** en 1221. Los números de las crónicas son imposibles de comprobar; las matanzas no están en duda.",
@@ -37,17 +37,17 @@ WEEK = {
                     },
                     {
                         "h": "¿Cuántos murieron?",
-                        "r": "Vas a leer que los mongoles mataron a cuarenta millones de personas. Nadie pudo contarlas. Las crónicas dan cifras que no entran en ciudades de ese tamaño, y los registros de impuestos anotaban a los que pagaban, no a todos los vivos.\nEl norte de China muestra bien el problema. En 1207 había 53 millones de personas anotadas. En 1235, menos de cinco. Entre una fecha y la otra hubo guerra, hambre y epidemias. También gente que huyó al sur, que se escondió o que quedó como dependiente de un jefe militar, fuera de la lista.\nLa caída fue enorme. Cuántos murieron y cuántos dejaron de figurar no se puede separar con los datos que tenemos.",
+                        "r": "Vas a leer que los mongoles mataron a cuarenta millones de personas. Nadie pudo contarlas. Las crónicas dan cifras que no entran en ciudades de ese tamaño, y los registros de impuestos anotaban a los que pagaban, no a todos los vivos.\nEl norte de China muestra bien el problema. En 1207 había entre 45 y 53 millones de personas anotadas: la historia oficial de la dinastía Jin da un total y, al lado, una suma que no coincide. En 1235, menos de cinco millones. Entre una fecha y la otra hubo guerra, hambre y epidemias. También gente que huyó al sur, que se escondió o que quedó como dependiente de un jefe militar, fuera de la lista.\nLa caída fue enorme. Cuántos murieron y cuántos dejaron de figurar no se puede separar con los datos que tenemos.",
                         "table": {"head": ["Dónde", "Qué dice la fuente", "Por qué dudar"], "rows": [
                             ["Merv, 1221", "700.000 muertos (Ibn al-Athir); más de 1.300.000 (Juvaini)", "No parece posible que vivieran ahí tantas personas, ni con refugiados"],
-                            ["Norte de China, 1235", "4.754.975 personas anotadas; en 1207 eran unos 53 millones", "Es una lista para cobrar: faltan los escondidos, los huidos y los cautivos"],
+                            ["Norte de China, 1235", "4.754.975 personas anotadas; en 1207 eran entre 45 y 53 millones", "Es una lista para cobrar: faltan los escondidos, los huidos y los cautivos"],
                             ["Todas las conquistas", "40 millones o más, en libros modernos", "Suma estimaciones y toma los registros chinos como si fueran censos completos"],
                         ]},
                     },
                     {
                         "h": "Las que gobernaron",
                         "r": "Gengis murió en 1227 y lo siguió su hijo **Ögödei**. Cuando este murió, a fines de 1241, su viuda **Töregene** tomó el mando. Hasta 1246 dio órdenes, cambió a los ministros y negoció apoyos hasta que eligieron a su hijo Güyük. Su consejera era Fátima, una mujer de Irán. Cuando Töregene perdió el poder, a Fátima la acusaron de brujería, la torturaron y la tiraron a un río.\n**Sorghaghtani**, cristiana y viuda de Tolui, jugó más callada. Ögödei quiso casarla con Güyük, y ella contestó que solo pensaba en criar a sus hijos. Cuidó sus tropas y se alió con Batu, el jefe del oeste.\nEn 1251 su hijo Möngke fue gran kan. Otro, Kublai, gobernó China, y Hulegu, Irán.",
-                        "tip": "Rashid al-Din, ministro de los mongoles en Irán, escribió que Sorghaghtani superaba a todas las mujeres del mundo. Trabajaba para sus descendientes: el elogio es sincero o es conveniente, o las dos cosas.",
+                        "tip": "Rashid al-Din, ministro de los mongoles en Irán, escribió que Sorghaghtani era la mujer más inteligente del mundo. Trabajaba para sus descendientes: el elogio es sincero o es conveniente, o las dos cosas.",
                     },
                     {
                         "h": "Un correo para medio mundo",
@@ -68,7 +68,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Ayudó la lluvia?",
-                        "r": "En 2014 un equipo que estudia los anillos de los árboles publicó un registro de más de mil años de lluvias en Mongolia. Encontró sequías graves en la década de 1180, cuando Temujin empezaba a pelear. Y quince años cálidos y muy húmedos entre 1211 y 1225, los de las grandes campañas.\nMás agua es más pasto; más pasto, más caballos. Los autores proponen que eso le dio energía al imperio, casi como un combustible.\nEs una ayuda posible, pero no alcanza. La asamblea de 1206 fue anterior a los años buenos, y otros pueblos tuvieron buen pasto sin conquistar a nadie.",
+                        "r": "En 2014 un equipo que estudia los anillos de los árboles publicó un registro de más de mil años de humedad y sequía en Mongolia. Encontró sequías graves en la década de 1180, cuando Temujin empezaba a pelear. Y quince años seguidos de humedad, sin calor extremo, entre 1211 y 1225, los de las grandes campañas.\nMás agua es más pasto; más pasto, más caballos. Los autores proponen que eso le dio energía al imperio, casi como un combustible.\nEs una ayuda posible, pero no alcanza. La asamblea de 1206 fue anterior a los años buenos, y otros pueblos tuvieron buen pasto sin conquistar a nadie.",
                     },
                     {
                         "h": "Aprender a cobrar",
@@ -85,7 +85,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: gente lejos de su casa",
-                        "r": "Rubruck llegó a la corte a fines de 1253. Ahí conoció a **Paquette**, de Metz, capturada en Hungría y casada con un joven de la Rus que sabía hacer casas. Y a **Guillaume Boucher**, el orfebre de París que trabajaba para Möngke con cincuenta ayudantes. En la capital, Karakórum, había un barrio de musulmanes, otro de artesanos chinos, dos mezquitas, una iglesia y doce templos.\nAlgunos iban por su cuenta. **Rabban Sauma**, monje cristiano nacido en lo que hoy es Pekín, viajó a Irán. En 1287 el kan de allá lo mandó a Europa a buscar aliados contra los mamelucos. Vio al rey de Francia en París y le dio la comunión al de Inglaterra.\nMuchos otros no eligieron. A los artesanos de Merv, Samarcanda y Nishapur los repartieron como botín.",
+                        "r": "Rubruck llegó a la corte a fines de 1253. Ahí conoció a **Paquette**, de Metz, capturada en Hungría y casada con un joven de la Rus que sabía hacer casas. Y a **Guillaume Boucher**, el orfebre de París que trabajaba para Möngke con cincuenta ayudantes. En la capital, Karakórum, había un barrio de musulmanes, otro de artesanos chinos, dos mezquitas, una iglesia y doce templos.\nAlgunos iban por su cuenta. **Rabban Sauma**, monje cristiano nacido en lo que hoy es Pekín, viajó a Irán. En 1287 el kan de allá lo mandó a Europa a buscar aliados contra los mamelucos. Vio al rey de Francia en París y le dio la comunión al de Inglaterra, que estaba en sus tierras de Gascuña, en el sur de Francia.\nMuchos otros no eligieron. A los artesanos de Merv, Samarcanda y Nishapur los repartieron como botín.",
                     },
                     {
                         "h": "Cambió: los conquistadores se convirtieron",
@@ -94,7 +94,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: el que siembra, paga",
-                        "r": "Para un campesino del norte de China o de Irán, el imperio era un recaudador más. En China, al principio, un funcionario proponía cobrar poco y otro ofrecía el doble para quedarse con el negocio. Ganó el segundo, y Chucai lloró delante del kan.\nEl gobierno Yuan clasificó a la gente: mongoles arriba, después los de Asia Central y Occidental, los chinos del norte y los del sur. Contaba para los cargos y los juicios.\nEn el siglo XIV hubo inundaciones, hambre, epidemias y rebeliones. En **1368** los ejércitos de un campesino que había sido monje entraron en Pekín y empezó la dinastía Ming. La corte mongola se volvió a la estepa. Siguió ahí: los mongoles no desaparecieron.",
+                        "r": "Para un campesino del norte de China o de Irán, el imperio era un recaudador más. En el norte de China, el consejero Yelü Chucai había puesto impuestos fijos. Hacia 1239 un mercader, Abd al-Rahman, ofreció juntar el doble para quedarse con el negocio. Ganó el mercader, y Chucai lloró delante del kan.\nEl gobierno Yuan clasificó a la gente: mongoles arriba, después los de Asia Central y Occidental, los chinos del norte y los del sur. Contaba para los cargos y los juicios.\nEn el siglo XIV hubo inundaciones, hambre, epidemias y rebeliones. En **1368** los ejércitos de un campesino que había sido monje entraron en Pekín y empezó la dinastía Ming. La corte mongola se volvió a la estepa. Siguió ahí: los mongoles no desaparecieron.",
                     },
                 ],
             },
@@ -119,7 +119,7 @@ WEEK = {
                 [["hermanos de otra madre", "el padre había tenido dos mujeres; las dos familias quedaron solas juntas"], ["la cola", "la del caballo: no tienen ni con qué azuzarlo"], ["taichiut", "los parientes que los abandonaron"], ["la madre Alan", "una antepasada legendaria, que enseñó a sus hijos que una flecha sola se rompe y cinco juntas no"]],
             ),
             tramo(
-                "Bekter dijo: “¿Por qué me tratan como a un pelo en el ojo, como a una espina en la boca? Si tengo que morir, moriré. Pero no abandonen a mi Belgütei”. Se sentó con las piernas cruzadas a esperar las flechas. Temujin y su hermano, uno de atrás y otro de adelante, lo mataron a flechazos.\nCuando volvieron, su madre les vio la cara y entendió. Dijo: “Cuando naciste, traías en la mano un coágulo de sangre negra. Ustedes son como el perro que se come la placenta; como la fiera que se lanza contra el barranco; como el león que no aguanta su furia; como la serpiente que traga viva a su presa”.",
+                "Bekter dijo: “No aguantamos lo que nos hicieron los taichiut, ¿y cómo vamos a poder vengarnos? ¿Por qué me tratan como a un pelo en el ojo, como a una espina en la boca? Si tengo que morir, moriré. Pero no abandonen a mi Belgütei”. Se sentó con las piernas cruzadas a esperar las flechas. Temujin y su hermano, uno de atrás y otro de adelante, lo mataron a flechazos.\nCuando volvieron, su madre les vio la cara y entendió. Dijo: “Cuando naciste, traías en la mano un coágulo de sangre negra. Ustedes son como el perro que se come la placenta; como la fiera que se lanza contra el barranco; como el león que no aguanta su furia; como la serpiente que traga viva a su presa […]”.",
                 [["Belgütei", "el hermano menor de Bekter; Temujin lo perdonó y lo tuvo a su lado toda la vida"], ["Temujin y su hermano", "el otro es Qasar, famoso arquero"], ["sangre negra", "en la tradición, señal de un futuro conquistador; la madre lo usa como reproche"]],
             ),
             tramo(
@@ -149,7 +149,7 @@ WEEK = {
                 "Jack Weatherford", "*Genghis Khan y el inicio del mundo moderno* (2004)",
                 "El imperio mongol puso en contacto a mundos que se ignoraban y ayudó a formar el mundo moderno. La imagen del salvaje sanguinario dice más de los prejuicios de Occidente que de los mongoles.",
                 "Antropólogo, recorrió Mongolia con la *Historia secreta* en la mano y la tomó en serio como fuente. Destaca las rutas seguras, la protección a los mercaderes, la libertad para cada culto y los ascensos por mérito. También señala que los propios mongoles usaban el terror como propaganda: les convenía que se exageraran sus matanzas.",
-                "Varios especialistas le reconocen que escribe muy bien y le marcan errores. Timothy May, que estudia a los mongoles, discutió en 2005 que se les pueda atribuir tanto de lo que vino después, hasta el Renacimiento. Y el brillo de los caminos puede tapar quién pagó por ellos.",
+                "Varios especialistas le reconocen que escribe muy bien y le marcan errores. Timothy May, que estudia a los mongoles, reseñó el libro en 2005: está de acuerdo en que influyeron en el mundo moderno, pero dice que Weatherford exagera y que no se puede sostener que sin ellos no habría habido Renacimiento. Y el brillo de los caminos puede tapar quién pagó por ellos.",
                 postura="Abrieron la puerta del mundo moderno",
             ),
             voz(
@@ -172,11 +172,11 @@ WEEK = {
     ),
     "decision": decision(
         cuando="hacia 1230", lugar="la corte de Ögödei, en Mongolia",
-        situacion="Sos Ögödei, gran kan desde hace menos de un año. Tu padre dejó medio norte de China conquistado, y nadie sabe bien qué hacer con él. Los funcionarios del lugar se hacen ricos y tus depósitos están vacíos. Mientras tanto, preparás otra campaña contra los Jin, que resisten en el sur.\nUn hombre de tu confianza, Bieke, habla primero. Dice que los chinos no le sirven de nada al Estado. Habría que vaciar esa tierra y dejar que crezca el pasto para los caballos.\nPide la palabra Yelü Chucai. Es kitán, alto, de barba larga, y antes servía a tus enemigos. Trae cuentas en vez de flechas. En esa tierra viven millones de personas, y todas dependen de lo que contestes.",
+        situacion="Sos Ögödei, gran kan desde hace menos de un año. Tu padre dejó medio norte de China conquistado, y nadie sabe bien qué hacer con él. Los funcionarios del lugar se hacen ricos y tus depósitos están vacíos. Mientras tanto, preparás otra campaña contra los Jin, que resisten en el sur.\nUn hombre de tu confianza, Biedie, habla primero. Dice que los chinos no le sirven de nada al Estado. Habría que vaciar esa tierra y dejar que crezca el pasto para los caballos.\nPide la palabra Yelü Chucai. Es kitán, alto, de barba larga, y antes servía a tus enemigos. Trae cuentas en vez de flechas. En esa tierra viven millones de personas, y todas dependen de lo que contestes.",
         sabian="Que un ejército come todos los días. Que los mongoles eran pocos y casi ninguno sabía llevar un registro. Que en la estepa la riqueza se medía en animales, y que los parientes y generales esperaban su parte de lo conquistado.",
         no_sabian="Si los campesinos iban a pagar o a escaparse. Si un consejero que venía del otro bando decía la verdad. Cuánto podía dar esa tierra en un año. Que la guerra contra los Jin iba a terminar en 1234, y que después venían los Song, mucho más ricos.",
         opciones=[
-            opcion("Vaciar la tierra de gente y convertirla en campo de pastoreo.", "Bieke y otros hombres de la corte",
+            opcion("Vaciar la tierra de gente y convertirla en campo de pastoreo.", "Biedie y otros hombres de la corte",
                    "Es lo que el pueblo mongol sabe hacer. Los caballos ganan las guerras, y una población enorme y vencida puede rebelarse cuando el ejército se vaya.",
                    "Es condenar a millones de personas. Y el pasto no da seda, hierro ni grano para la campaña que viene."),
             opcion("Dejar a la gente en su lugar y cobrarle impuestos fijos, con funcionarios instruidos.", "el consejero Yelü Chucai",
@@ -244,7 +244,7 @@ WEEK = {
         hito(1254, "1254", "El fraile Rubruck está en Karakórum."),
         hito(1260, "1260", "Derrota en Ain Yalut y guerra entre hermanos: el imperio se divide.", clave=True),
         hito(1279, "1279", "Kublai termina de conquistar la China de los Song."),
-        hito(1287, "1287", "Rabban Sauma, nacido en Pekín, visita a los reyes de Francia y de Inglaterra."),
+        hito(1287, "1287", "Rabban Sauma, nacido en Pekín, visita en Francia a los reyes de Francia y de Inglaterra."),
         hito(1324, "1324", "Mansa Musa pasa por la ciudad camino a La Meca, con una fortuna en oro.", mientras="en El Cairo"),
         hito(1325, "hacia 1325", "Según la tradición, los mexicas fundan Tenochtitlan.", mientras="en el valle de México"),
         hito(1368, "1368", "Cae la dinastía Yuan y empieza la Ming.", clave=True),
@@ -283,14 +283,16 @@ WEEK = {
         ["Reseña de *Women and the Making of the Mongol Empire*, *Asian Review of Books* (2018)", "https://asianreviewofbooks.com/women-and-the-making-of-the-mongol-empire-by-anne-f-broadbridge/"],
         ["Asia for Educators, Universidad de Columbia: los mongoles y los artesanos", "https://afe.easia.columbia.edu/mongols/history/history6.htm"],
         ["Wikipedia, «Destruction under the Mongol Empire»: las cifras y sus críticas", "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire"],
-        ["Wikipedia en chino, «金朝»: la población registrada en 1207", "https://zh.wikipedia.org/wiki/金朝"],
+        ["*Jin shi* (historia oficial de los Jin), libro 46: la población registrada en 1187 y 1207, en chino", "https://zh.wikisource.org/wiki/金史_(維基文庫點校本)/卷46"],
+        ["Timothy May, reseña del libro de Weatherford, *World History Connected* 2.2 (2005)", "https://journals.gmu.edu/whc/article/view/5403"],
         ["Wikipedia, «Mongol Empire», «Genghis Khan» y «Battle of Ain Jalut», como orientación", "https://en.wikipedia.org/wiki/Mongol_Empire"],
     ],
     "dudas": [
-        "La cifra de 53 millones de personas en el norte de China en 1207 la tomamos de una obra de consulta; no vimos el registro original de los Jin.",
+        "Los 700.000 muertos de Merv que se le atribuyen a Ibn al-Athir los tomamos de una obra de consulta; no vimos el pasaje.",
+        "Para el norte de China en 1207, la historia oficial de los Jin da 45.816.079 personas. Pero también dice que eran 8.827.065 más que en 1187, y esa suma da 53.532.151. No sabemos cuál de los dos números está mal copiado.",
         "Del trabajo de Petrushevski leímos el resumen de la editorial y lo que cuenta la *Encyclopaedia Iranica*, no el capítulo completo.",
-        "La reseña de Timothy May sobre el libro de Weatherford la conocemos por resúmenes de otros. De Weatherford tampoco pudimos ver el libro entero.",
+        "De Weatherford no pudimos ver el libro entero: sus ideas las tomamos de reseñas, sobre todo de la de Timothy May.",
         "La *Historia secreta* termina con «el año de la rata», que puede ser 1228, 1240 o 1252. Las palabras de Ögödei sobre sus faltas tienen que ser de un agregado posterior a 1228.",
-        "Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos y el pescado no es dorado, sino brillante.",
+        "Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos (también en el resumen siguen un poco más: los cortamos donde dice […]) y el pescado no es dorado, sino brillante.",
     ],
 }

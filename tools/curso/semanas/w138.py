@@ -23,11 +23,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Contar para que no se olvide",
-                        "r": "Heródoto, un griego de Halicarnaso, en la costa de la actual Turquía, abre su libro diciendo para qué lo escribe: para que el tiempo no borre lo que hicieron griegos y bárbaros, y para que se recuerde por qué se pelearon. A lo suyo lo llama «investigación», que es lo que quería decir *historia* en griego.\nEn China, Sima Qian escribía la historia de todo lo conocido cuando defendió a un general caído en desgracia. El emperador Wu lo hizo castrar. Un hombre de honor, se pensaba, debía matarse antes. Él siguió vivo. En una carta que se le atribuye explica sus razones a un amigo.\nDos siglos más tarde, otra historia china, el *Libro de los Han*, pasó de mano en mano dentro de una familia: la empezó Ban Biao, la siguió su hijo Ban Gu y la terminó su hija **Ban Zhao**, hacia el año 111.",
+                        "r": "Heródoto, un griego de Halicarnaso, en la costa de la actual Turquía, abre su libro diciendo para qué lo escribe: para que el tiempo no borre lo que hicieron griegos y bárbaros, y para que se recuerde por qué se pelearon. A lo suyo lo llama «investigación», que es lo que quería decir *historia* en griego.\nEn China, Sima Qian escribía la historia de todo lo conocido cuando defendió a un general que se había rendido al enemigo. El emperador Wu lo hizo castrar. Un hombre de honor, se pensaba, debía matarse antes. Él siguió vivo. En una carta que se le atribuye explica sus razones a un amigo.\nDos siglos más tarde, otra historia china, el *Libro de los Han*, pasó de mano en mano dentro de una familia: la empezó Ban Biao, la siguió su hijo Ban Gu y la terminó su hija **Ban Zhao**, hacia el año 111.",
                         "tip": "Ban Zhao suele aparecer como «la hermana que completó la obra». Cuando leas una historia de la historia, fijate quién figura como autor y quién como ayudante.",
                     },
                     {
-                        "h": "El juez que desconfiaba de los números",
+                        "h": "El funcionario que desconfiaba de los números",
                         "r": "Ibn Jaldún nació en Túnez en 1332. Fue funcionario de varios reyes del norte de África, hasta que se cansó. Hacia 1375 se encerró con su familia en un castillo de la actual Argelia, Qal‘at Ibn Salama. Se quedó cuatro años, lejos, cuenta, de las preocupaciones de la corte.\nAhí escribió la *Muqaddima*, la «introducción» a una historia universal, en 1377. Quería entender por qué los reinos nacen y se gastan. Para eso necesitaba datos buenos, y los libros que tenía a mano repetían disparates.\nSu remedio fue preguntarle a cada relato si era **posible**: si un país de ese tamaño podía alimentar semejante ejército, si en ese terreno entraba. Lo vas a leer en la fuente de esta semana.",
                     },
                     {
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Del rey al molinero",
-                        "r": "El 15 de enero de 1929 salió en Francia una revista, los ***Annales***. Sus directores, Marc Bloch y Lucien Febvre, se quejaban de las paredes que separaban a los historiadores de quienes estudiaban la economía y la sociedad de su tiempo. Querían tirarlas abajo con ejemplos, sin largos discursos sobre el método. A Bloch lo fusilaron los nazis en junio de 1944.\nEn Inglaterra, varios historiadores comunistas ayudaron a fundar en 1952 otra revista, *Past & Present*. Uno de ellos, E. P. Thompson, publicó en 1963 un libro sobre cómo se formó la clase obrera inglesa. Quería rescatar a tejedores y artesanos de «la enorme condescendencia de la posteridad».\nEn 1976 el italiano Carlo Ginzburg achicó el foco hasta una sola persona: Menocchio, el molinero de la semana 131. A mirar así, de tan cerca, se le dice **microhistoria**.",
+                        "r": "El 15 de enero de 1929 salió en Francia una revista, los ***Annales***. Sus directores, Marc Bloch y Lucien Febvre, se quejaban de las paredes que separaban a los historiadores de quienes estudiaban la economía y la sociedad de su tiempo. Querían tirarlas abajo con ejemplos, sin largos discursos sobre el método. A Bloch lo fusilaron los nazis en junio de 1944.\nEn Inglaterra, varios historiadores comunistas ayudaron a fundar en 1952 otra revista, *Past & Present*. Del mismo grupo de historiadores del Partido Comunista venía E. P. Thompson, que publicó en 1963 un libro sobre cómo se formó la clase obrera inglesa. Quería rescatar a tejedores y artesanos de «la enorme condescendencia de la posteridad».\nEn 1976 el italiano Carlo Ginzburg achicó el foco hasta una sola persona: Menocchio, el molinero de la semana 131. A mirar así, de tan cerca, se le dice **microhistoria**.",
                     },
                     {
                         "h": "Las que faltaban y los que no escribían",
@@ -92,12 +92,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió quién entra en el cuadro",
-                        "r": "En el prólogo de 1824, Ranke decía que la historia de los pueblos latinos y germánicos era el corazón de toda la historia moderna. Hoy cuesta encontrar a un historiador profesional que empiece así. Dipesh Chakrabarty, del grupo de Guha, le dio nombre al problema en 2000: a Europa se la toma como el modelo, y a los demás países se los cuenta como si llegaran tarde.\nEste curso es hijo de esos cambios. Que tenga semanas sobre Kilwa, sobre las fugas de las plantaciones o sobre la píldora se debe a gente que preguntó por eso cuando no era lo habitual.\nY tiene sus propios puntos ciegos. Está escrito en español, desde la Argentina y en el siglo XXI, a partir de lo que otros investigaron. Dentro de cincuenta años alguien va a notar qué nos faltó.",
+                        "r": "En el prólogo de 1824, Ranke decía que la historia de los pueblos latinos y germánicos era el corazón de toda la historia moderna. Hoy cuesta encontrar a un historiador profesional que empiece así. Dipesh Chakrabarty, del grupo de Guha, le dedicó un libro al problema en 2000: a Europa se la toma como el modelo, y a los demás países se los cuenta como si llegaran tarde.\nEste curso es hijo de esos cambios. Que tenga semanas sobre Kilwa, sobre las fugas de las plantaciones o sobre la píldora se debe a gente que preguntó por eso cuando no era lo habitual.\nY tiene sus propios puntos ciegos. Está escrito en español, desde la Argentina y en el siglo XXI, a partir de lo que otros investigaron. Dentro de cincuenta años alguien va a notar qué nos faltó.",
                     },
                     {
                         "h": "Siguió igual: la vara de la prueba",
                         "r": "Ibn Jaldún, Ranke y Scott no se habrían puesto de acuerdo en casi nada. Los tres, sin embargo, esperaban que una afirmación se pudiera revisar. Por eso se puede discutir entre escuelas: un revisionista y un liberal leen la misma carta de Rosas.\nY también por eso hay versiones que no son una escuela más. El que niega un genocidio probado no aporta «otra mirada»: esconde o falsifica las pruebas. Vimos cómo se detecta en la semana 135.\nJulio Irazusta es un buen ejemplo de las dos cosas. Su libro sobre Rosas quería defenderlo y se nota. Según el historiador Fernando Devoto, está además apoyado en una masa enorme de documentos, leídos con ojo crítico. Se puede discutir su conclusión y usar su archivo.",
-                        "warn": "«La historia la escriben los que ganan» es cierto a medias. Sima Qian escribió castrado y en desgracia, Ibn Jaldún retirado de la corte, Halperin lejos de su país.",
+                        "warn": "«La historia la escriben los que ganan» es cierto a medias. Sima Qian siguió con su libro después de que lo castraran, Ibn Jaldún retirado de la corte, Halperin lejos de su país.",
                     },
                     {
                         "h": "Siguió igual: el hueco en el estante",
@@ -111,7 +111,7 @@ WEEK = {
         tipo="tratado",
         titulo="Seiscientos mil soldados: por qué se equivocan los historiadores",
         fecha="escrita en 1377",
-        autor="Ibn Jaldún, funcionario, juez e historiador nacido en Túnez",
+        autor="Ibn Jaldún, funcionario e historiador nacido en Túnez; años después fue juez en El Cairo",
         donde="*Muqaddima* («Introducción»), prólogo y comienzo del libro primero.",
         derechos="dp",
         traduccion="propia",
@@ -170,7 +170,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="agosto de 1966", lugar="Facultad de Filosofía y Letras, avenida Independencia 3065, Buenos Aires",
-        situacion="Sos docente en la cátedra de Historia Social de la Universidad de Buenos Aires. El 28 de junio un golpe puso de presidente al general Onganía. El 29 de julio el gobierno terminó con la autonomía, es decir, con el derecho de la universidad a gobernarse sola. Estudiantes, graduados y profesores ocuparon cinco facultades. La policía los sacó esa noche con gases, culatazos y bastones. Hubo muchos heridos y detenidos.\nA las autoridades les dieron 48 horas para convertirse en delegados del ministerio o irse. Ahora la pregunta baja a cada docente. Se discute durante semanas, en casas y en asambleas: ¿presentar la renuncia o quedarse?",
+        situacion="Sos docente en la cátedra de Historia Social de la Universidad de Buenos Aires. El 28 de junio un golpe militar echó al presidente Illia, y en su lugar quedó el general Onganía. El 29 de julio el gobierno terminó con la autonomía, es decir, con el derecho de la universidad a gobernarse sola. Estudiantes, graduados y profesores ocuparon cinco facultades. La policía los sacó esa noche con gases, culatazos y bastones. Hubo muchos heridos y detenidos.\nA las autoridades les dieron 48 horas para convertirse en delegados del ministerio o irse. Ahora la pregunta baja a cada docente. Se discute durante semanas, en casas y en asambleas: ¿presentar la renuncia o quedarse?",
         sabian="Que el gobierno veía en la facultad un foco marxista. Que Romero, el fundador del grupo, había dejado el decanato el año anterior, en medio de peleas internas. Que algunos tenían contactos en el exterior y otros, no.",
         no_sabian="Si una renuncia en masa iba a hacer retroceder al gobierno. Cuánto iba a durar la dictadura. Que para muchos el viaje afuera sería definitivo, y que una década después vendría otra mucho peor.",
         opciones=[
@@ -184,7 +184,7 @@ WEEK = {
                    "Lo que importa es que el trabajo no se corte. Un centro chico, sin Estado, puede guardar los libros, las preguntas y a los alumnos hasta que esto pase.",
                    "Hay poca plata y pocos lugares. Lo que se investiga afuera de la universidad pública llega a muchos menos estudiantes."),
         ],
-        que_paso="Unos 1.300 docentes dejaron la UBA; un trabajo que los contó da 1.378. En Filosofía y Letras, entre renuncias y cesantías, se fue cerca del 60 %. En Historia fue distinto: casi no cambiaron las cátedras principales, y el golpe cayó sobre el grupo de Historia Social. Se alejaron Halperin Donghi, Reyna Pastor, Haydée Gorostegui y Ernesto Laclau. Para buena parte de ellos el exilio fue definitivo.\nPla se quedó a cargo de la cátedra. A fines de 1968 no le renovaron el contrato.\nEl gobierno no retrocedió. Para cubrir los huecos entraron docentes ligados al nacionalismo y al catolicismo, y algunos armaron las «cátedras nacionales», muy politizadas: lo contrario de lo que buscaba la intervención.",
+        que_paso="Unos 1.300 docentes dejaron la UBA; otra cuenta da 1.378. En Filosofía y Letras, entre renuncias y cesantías, se fue cerca del 60 %. En Historia fue distinto: casi no cambiaron las cátedras principales, y el golpe cayó sobre el grupo de Historia Social. Se alejaron Halperin Donghi, Reyna Pastor, Haydée Gorostegui y Ernesto Laclau. Para buena parte de ellos el exilio fue definitivo.\nPla se quedó a cargo de la cátedra. A fines de 1968 no le renovaron el contrato.\nEl gobierno no retrocedió. Para cubrir los huecos entraron docentes ligados al nacionalismo y al catolicismo, y algunos armaron las «cátedras nacionales», muy politizadas: lo contrario de lo que buscaba la intervención.",
     ),
     "vocab": [
         ["Historiografía", "El estudio de cómo se escribió la historia. También, el conjunto de libros de historia sobre un tema.",
@@ -217,7 +217,7 @@ WEEK = {
                   punto("Buenos Aires", -58.38, -34.6, "la polémica de Mitre y López, el revisionismo y la noche de 1966", "fuerte")],
                  rutas=[ruta("De Brighton a Delhi", [[-0.14, 50.82], [35, 46], [77.21, 28.61]], "las reuniones fueron en Inglaterra y el libro salió en la India")]),
     "linea": [
-        hito(-96, "hacia 96 a. C.", "Fecha habitual de la carta en la que Sima Qian explica por qué siguió vivo."),
+        hito(-93, "entre 96 y 91 a. C.", "Fechas que se proponen para la carta en la que Sima Qian explica por qué siguió vivo."),
         hito(111, "hacia 111", "Ban Zhao termina el *Libro de los Han*, que habían empezado su padre y su hermano."),
         hito(1377, "1377", "Ibn Jaldún escribe la *Muqaddima*."),
         hito(1377.5, "1377", "El templo de Heungdeok imprime el *Jikji* con letras de metal.", mientras="en Corea"),
@@ -260,7 +260,10 @@ WEEK = {
         ["Danuta Mozejko y Ricardo Costa, «Disputa por el control de la verdad histórica», *Iberoamericana* VI, 22 (2006): Mitre y López", "https://journals.iai.spk-berlin.de/index.php/iberoamericana/article/viewFile/934/615"],
         ["FLACSO Argentina, sobre la «historia oficial» y el revisionismo: los Irazusta, el Instituto Rosas y la Nueva Escuela", "https://www.flacso.org.ar/wp-content/uploads/2025/06/revision-falsificacion-e-histoira-oficial.pdf"],
         ["Fernando Devoto, reseña de *El revisionismo histórico argentino como visión decadentista…*, *Prismas* 10 (2006)", "https://prismas.unq.edu.ar/OJS/index.php/Prismas/article/download/Devoto_prismas10/1416/2392"],
-        ["Tomás Sansón Corbo, «Mujeres en la configuración del campo historiográfico argentino (1900-1960)», *Reflexiones* 102, 2 (2023)", "https://dialnet.unirioja.es/descarga/articulo/9150743.pdf"],
+        ["Tomás Sansón Corbo, «Mujeres en la configuración del campo historiográfico argentino (1900-1960)», *Reflexiones* 102, 2 (2023)", "https://archivo.revistas.ucr.ac.cr/index.php/reflexiones/article/view/50343"],
+        ["Academia Nacional de la Historia, boletín de julio de 1993: los nombramientos de Beatriz Bosch", "https://repositorio.anh.org.ar/bitstream/anh/554/1/BAI%20julio%201993.pdf"],
+        ["Chinese Text Project: la carta de Sima Qian, fechada en 91 a. C.", "https://data.ctext.org/entity/760586"],
+        ["Unifrance, ficha de *Le Retour de Martin Guerre*", "https://www.unifrance.org/film/86/le-retour-de-martin-guerre"],
         ["Pablo Buchbinder, «¿Qué debe saber un historiador?», *Clío & Asociados* 15 (2011)", "https://www.clio.fahce.unlp.edu.ar/article/download/clion15a10/5153/7406"],
         ["Martha Rodríguez, «Los estudios históricos en la Facultad de Filosofía y Letras (1955-1966)», *Trabajos y Comunicaciones* 50 (2019)", "https://trabajosycomunicaciones.fahce.unlp.edu.ar/article/view/TyCe096/10942"],
         ["Instituto Ravignani (UBA-CONICET), dossier por los 60 años de la Noche de los Bastones Largos (2026): textos de Califa, Buchbinder y Rodríguez", "https://ravignani.institutos.filo.uba.ar/sites/ravignani.institutos.filo.uba.ar/files/Dossier_Noche%20de%20los%20Bastones.pdf"],
@@ -269,6 +272,8 @@ WEEK = {
     ],
     "dudas": [
         "Se discute si la carta de Sima Qian la escribió él o si es una obra posterior puesta en su boca.",
+        "La carta de Sima Qian se fecha en 96 o en 91 a. C., según el autor: en la línea de tiempo la pusimos en el medio.",
+        "El ingreso de Beatriz Bosch a la Academia figura en 1964 en el estudio que seguimos y en 1965 en un boletín de la propia Academia.",
         "Traducimos a Ibn Jaldún desde una versión francesa de 1863. Una traducción directa del árabe puede cambiar matices.",
         "Los libros de Chakrabarty y de Chibber, el ensayo de Halperin y las críticas de Gordon y de Hoff a Scott los contamos por reseñas y apuntes: no pudimos abrir los originales.",
     ],

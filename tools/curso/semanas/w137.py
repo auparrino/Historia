@@ -57,7 +57,7 @@ WEEK = {
                     },
                     {
                         "h": "La prueba del «¿y si…?»",
-                        "r": "¿Cómo sabés si algo fue una causa? Sacalo y mirá qué queda. Sin esquina ciega, ¿Robinson se salvaba? A esa pregunta se la llama **contrafáctico**, porque va en contra de los hechos. La usamos sin darnos cuenta: decir «perdimos por el arquero» es decir «con otro arquero no perdíamos».\nHay contrafácticos buenos y malos. Niall Ferguson puso en 1997 una regla útil: valen solo las alternativas que la gente de la época consideró de verdad, y eso se prueba con documentos. «¿Y si Londres se quedaba afuera en 1914?» pasa la prueba, porque el gobierno británico lo discutió. «¿Y si Napoleón hubiera tenido aviones?», no.\nRichard Evans agrega la otra precaución. Cada año que te alejás del cambio entran mil cosas nuevas que no podés calcular.",
+                        "r": "¿Cómo sabés si algo fue una causa? Sacalo y mirá qué queda. Sin esquina ciega, ¿Robinson se salvaba? A esa pregunta se la llama **contrafáctico**, porque va en contra de los hechos. La usamos sin darnos cuenta: decir «perdimos por el arquero» es decir «con otro arquero no perdíamos».\nHay contrafácticos buenos y malos. Niall Ferguson puso en 1997 una regla útil: valen solo las alternativas que la gente de la época consideró de verdad, y eso se prueba con documentos. «¿Y si Londres se quedaba afuera en 1914?» pasa la prueba, porque el gobierno británico lo discutió. «¿Y si Napoleón hubiera tenido aviones?», no.\nRichard Evans, que desconfía de todo el asunto, marca el otro peligro: cuanto más te alejás del cambio, más casualidades se meten en el medio, y nadie puede calcularlas.",
                         "tip": "También se puede hacer con números. El historiador Jay Winter imaginó Inglaterra sin la Gran Guerra para ver si la guerra explicaba su declive demográfico. Concluyó que el declive habría llegado igual.",
                     },
                 ],
@@ -67,7 +67,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Ya sabemos el final",
-                        "r": "Cuando conocés el resultado, todo lo anterior parece una flecha que apunta hacia ahí. Los psicólogos Baruch Fischhoff y Ruth Beyth lo midieron en 1975. Les dieron a grupos de estudiantes el relato de un episodio histórico poco conocido. A cada grupo le dijeron que había terminado de una manera distinta. Cada uno creyó que «su» final era mucho más probable de lo que creía el grupo al que no le habían contado ninguno.\nA eso se lo llama **sesgo retrospectivo**: creer, después, que se veía venir.\nEl remedio es leer los papeles con la fecha tapada. En la mañana del 1 de agosto de 1914, mucha gente en Londres, París y Berlín todavía no sabía cuántos países iban a pelear. Hablar de «los años previos a la guerra» es mirar con ojos que ellos no tenían.",
+                        "r": "Cuando conocés el resultado, todo lo anterior parece una flecha que apunta hacia ahí. El psicólogo Baruch Fischhoff lo midió en un experimento que publicó en 1975. Les dieron a grupos de estudiantes el relato de un episodio histórico poco conocido. A cada grupo le dijeron que había terminado de una manera distinta. Cada uno creyó que «su» final era mucho más probable de lo que creía el grupo al que no le habían contado ninguno.\nA eso se lo llama **sesgo retrospectivo**: creer, después, que se veía venir.\nEl remedio es leer los papeles con la fecha tapada. En la mañana del 1 de agosto de 1914, mucha gente en Londres, París y Berlín todavía no sabía cuántos países iban a pelear. Hablar de «los años previos a la guerra» es mirar con ojos que ellos no tenían.",
                     },
                     {
                         "h": "Una sola historia no alcanza",
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: queremos un culpable o un destino",
-                        "r": "Seguimos buscando una causa única. Nos tranquiliza que haya un culpable, o que todo estuviera escrito. Las dos salidas ahorran trabajo.\nLos contrafácticos también pueden servir para eso. Evans señala que suelen decir más sobre los deseos de su autor que sobre el pasado: los que añoran un imperio inventan un mundo donde el imperio se salva.\nY hay una confusión que vuelve siempre. Si explicás las condiciones en que alguien mató, parece que lo estás perdonando. Son dos preguntas. Que un ministro tuviera miedo ayuda a entender su orden, y la orden sigue siendo suya. Justamente porque había otras opciones sobre la mesa podemos hablar de responsabilidad.",
+                        "r": "Seguimos buscando una causa única. Nos tranquiliza que haya un culpable, o que todo estuviera escrito. Las dos salidas ahorran trabajo.\nLos contrafácticos también pueden servir para eso. Evans sostiene que terminan en expresión de deseos y que detrás de cada hipótesis hay una postura política. Su ejemplo es el debate inglés sobre 1914: según qué piense cada uno de Europa hoy, le parece bien o mal que su país haya entrado en la guerra.\nY hay una confusión que vuelve siempre. Si explicás las condiciones en que alguien mató, parece que lo estás perdonando. Son dos preguntas. Que un ministro tuviera miedo ayuda a entender su orden, y la orden sigue siendo suya. Justamente porque había otras opciones sobre la mesa podemos hablar de responsabilidad.",
                         "tip": "Cuatro preguntas para llevarte: ¿qué lo hacía posible?, ¿qué lo largó?, ¿qué otra cosa pudo pasar según los que estaban ahí?, ¿dónde pasó algo parecido y salió distinto?",
                     },
                 ],
@@ -184,7 +184,7 @@ WEEK = {
                    "Nadie preparó ese movimiento. Moltke advierte que al este llegaría un montón de hombres armados, desordenados y sin comida, con Francia movilizada a la espalda."),
             opcion("Seguir el plan sin tocar nada.", "el general Moltke",
                    "Cada tren depende del anterior, y cambiar uno desordena todos. Además es difícil creer que dos países movilizados se queden mirando. Primero que termine el despliegue; después se pueden pasar tropas al este.",
-                   "Seguir el plan es entrar en Luxemburgo esa misma noche y empezar la guerra en el oeste. La oferta de Londres, si es cierta, se pierde por cuidar un horario."),
+                   "Seguir el plan es entrar en Luxemburgo en cuestión de horas y empezar la guerra en el oeste. La oferta de Londres, si es cierta, se pierde por cuidar un horario."),
             opcion("Aceptar la oferta, dejar correr los trenes y frenar en la frontera.", "el canciller Bethmann Hollweg, que exigió no tocar Luxemburgo",
                    "El despliegue sigue, pero nadie cruza. Se gana tiempo para saber si Londres habla en serio, y Alemania no queda como la que ataca a un país neutral.",
                    "Un ejército enorme parado en la frontera francesa no tranquiliza a nadie. Y el ejército pierde unas vías que su plan necesitaba."),
@@ -227,9 +227,9 @@ WEEK = {
               punto("Aquisgrán", 6.08, 50.78, "última ciudad alemana antes de Bélgica"),
               punto("Lieja", 5.57, 50.63, "las fortalezas que había que tomar por sorpresa"),
               punto("Bruselas", 4.35, 50.85, "capital de Bélgica, también neutral"),
-              punto("San Quintín", 3.29, 49.85, "hasta acá llegaba la línea en Francia"),
+              punto("San Quintín", 3.29, 49.85, "hasta acá pudieron usar después la línea, ya en Francia"),
               punto("Verdún", 5.38, 49.16, "Moltke la pidió como garantía de la neutralidad francesa")],
-             rutas=[ruta("La línea que quería Moltke", [[6.08, 50.78], [5.57, 50.63], [4.35, 50.85], [3.29, 49.85]], "recorrido aproximado: la quería entera, sin puentes ni túneles volados")]),
+             rutas=[ruta("La línea de Aquisgrán a San Quintín", [[6.08, 50.78], [5.57, 50.63], [4.35, 50.85], [3.29, 49.85]], "recorrido aproximado. Moltke mandó tomar Lieja por sorpresa para que no destruyeran el primer tramo; el resto les sirvió después")]),
     ],
     "linea": [
         hito(-431, "431 a. C.", "Empieza la guerra entre Atenas y Esparta. Tucídides va a distinguir los reclamos de la causa verdadera.", clave=True),
@@ -247,7 +247,7 @@ WEEK = {
     ],
     "seguir": [
         obra("ensayo", "E. H. Carr", "¿Qué es la historia?", 1961, "Conferencias claras y con humor inglés. El capítulo sobre las causas es el del pobre Robinson y sus cigarrillos."),
-        obra("ensayo", "Marc Bloch", "Apología para la historia o el oficio de historiador", 1949, "Lo escribió durante la ocupación nazi y quedó sin terminar: lo mataron en 1944. Las últimas páginas son sobre las causas."),
+        obra("ensayo", "Marc Bloch", "Apología para la historia o el oficio de historiador", 1949, "Lo escribió durante la ocupación nazi y quedó sin terminar: los nazis lo mataron en 1944, por dirigir un grupo de la Resistencia francesa. Las últimas páginas son sobre las causas."),
         obra("ensayo", "Richard J. Evans", "Contrafactuales. ¿Y si todo hubiera sido diferente?", 2014, "El caso contra los «¿y si…?», corto y peleador. Leelo junto con el siguiente."),
         obra("historia", "Niall Ferguson (ed.)", "Historia virtual. ¿Qué hubiera pasado si…?", 1997, "Varios historiadores prueban finales distintos. La introducción, con las reglas del juego, es lo que más se discute."),
         obra("novela", "Lev Tolstói", "Guerra y paz", 1869, "Si el tamaño asusta, empezá por el tomo III: abre con la pregunta de por qué hubo guerra y sigue con la gente adentro.", dp=True),
@@ -274,7 +274,9 @@ WEEK = {
         ["«The virtual past master», *Times Higher Education*: la regla de Ferguson y su capítulo sobre 1914", "https://www.timeshighereducation.com/node/96768"],
         ["Richard J. Evans, «'What if' is a waste of time», *The Guardian*, 13 de marzo de 2014", "https://www.theguardian.com/books/2014/mar/13/counterfactual-history-what-if-waste-of-time"],
         ["«Counterfactual history: why what didn't happen matters», *Times Higher Education*: el ejemplo de Jay Winter", "https://www.timeshighereducation.com/news/counterfactual-history-why-what-didnt-happen-matters"],
-        ["«Hindsight bias», *LessWrong*: resumen del experimento de Fischhoff y Beyth (1975)", "https://www.lesswrong.com/posts/fkM9XsNvXdYH6PPAx/hindsight-bias"],
+        ["Baruch Fischhoff, «Hindsight ≠ foresight: the effect of outcome knowledge on judgment under uncertainty» (1975), reimpreso en *Quality and Safety in Health Care* 12 (2003): solo extractos", "https://qualitysafety.bmj.com/content/12/4/304.full.pdf"],
+        ["«Hindsight bias», *LessWrong*: resumen del mismo experimento, que ahí figura a nombre de Fischhoff y Beyth", "https://www.lesswrong.com/posts/fkM9XsNvXdYH6PPAx/hindsight-bias"],
+        ["Thomas Laqueur, «Some Damn Foolish Thing», *London Review of Books* 35, n.º 23 (2013): reseña del libro de Clark, vista en extracto", "https://lrb.co.uk/v35/n23/thomas-laqueur/some-damn-foolish-thing"],
         ["The Open University, «The debate on the origins of the First World War»: Fischer y Clark", "https://www.open.edu/openlearn/history-the-arts/history/world-history/the-debate-on-the-origins-the-first-world-war"],
     ],
     "dudas": [
@@ -282,7 +284,7 @@ WEEK = {
         "Se discute si el malentendido de Londres fue culpa de Lichnowsky, que entendió mal, o de Grey, que fue poco claro. No pudimos leer enteros los artículos que lo estudian.",
         "Después de la guerra, un jefe alemán de ferrocarriles, el general von Staab, habría escrito que sí se podía girar el ejército hacia el este. Solo lo vimos citado de segunda mano, así que quedó fuera del texto.",
         "No pudimos abrir el libro de Carr, el de Ferguson ni el de Evans. Los contamos por citas con página, por entrevistas y por un artículo del propio Evans.",
-        "El experimento de Fischhoff y Beyth lo leímos en un resumen, no en el artículo original de 1975.",
+        "El experimento de Fischhoff lo leímos en un resumen y en extractos del artículo de 1975, no entero.",
         "El texto de Marc Bloch lo leímos en una traducción digital; otras ediciones en castellano lo dicen con otras palabras.",
     ],
 }

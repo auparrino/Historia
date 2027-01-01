@@ -42,11 +42,11 @@ WEEK = {
                     },
                     {
                         "h": "La viruela: borrada del mapa",
-                        "r": "En 1967 la Organización Mundial de la Salud (OMS) lanzó una campaña intensa para terminar con la viruela en todos los países. Ayudó una herramienta sencilla: la **aguja bifurcada**, con dos puntitas. Se moja en la vacuna y entre las puntas queda una gota, la dosis justa. Gastaba un cuarto de la vacuna que se usaba antes, se hervía y se volvía a usar, y se aprendía en un par de horas.\nTambién cambió el plan. En países enormes no alcanzaba con vacunar a la mayoría, así que se buscaba cada caso, se lo aislaba y se vacunaba a todos alrededor.\nEn 1975, en Bangladesh, 12.000 trabajadores recorrieron casa por casa con la foto de un enfermo. En octubre apareció Rahima Banu, una nena de dos o tres años. Se curó. Alrededor de su casa vacunaron a más de 18.000 personas. El último caso natural del mundo, de una forma menos grave, fue el de Ali Maow Maalin, un joven somalí, en octubre de 1977. También sobrevivió.",
+                        "r": "En 1967 la Organización Mundial de la Salud (OMS) lanzó una campaña intensa para terminar con la viruela en todos los países. Ayudó una herramienta sencilla: la **aguja bifurcada**, con dos puntitas. Se moja en la vacuna y entre las puntas queda una gota, la dosis justa. Gastaba un cuarto de la vacuna que se usaba antes, se hervía y se volvía a usar, y se aprendía en un par de horas.\nTambién cambió el plan. En países enormes no alcanzaba con vacunar a la mayoría, así que se buscaba cada caso, se lo aislaba y se vacunaba a todos alrededor.\nEn 1975, en Bangladesh, 12.000 trabajadores recorrieron casa por casa con la foto de un enfermo. Cuando ya festejaban el final, llegó el aviso de un caso más: Rahima Banu, una nena de dos o tres años. Se curó. Alrededor de su casa vacunaron a más de 18.000 personas. El último caso natural del mundo, de una forma menos grave, fue el de Ali Maow Maalin, un joven somalí, en octubre de 1977. También sobrevivió.",
                     },
                     {
                         "h": "El sida: seis décadas sin que nadie lo viera",
-                        "r": "En 1981, cinco jóvenes de Los Ángeles tuvieron una neumonía rarísima en gente sana. Fue la primera señal escrita de una epidemia que llevaba mucho tiempo andando. El **VIH**, el virus que la causa, destruye las defensas del cuerpo. Cuando ya quedan muy pocas, se habla de **sida**.\nEl virus venía de chimpancés del sudeste de Camerún o muy cerca. Lo más probable es que pasara a alguien que cazaba y carneaba esos animales. En 2014, un equipo internacional comparó el material genético de muchos virus, calculó cuánto habían cambiado y ubicó el comienzo de la expansión en **Kinshasa**, hoy en la República Democrática del Congo, en los años veinte.\nHasta fines de 2025 habían muerto por esa causa unos 44 millones de personas. Otros 41 millones vivían con el virus, casi dos de cada tres en África.",
+                        "r": "En 1981, cinco jóvenes de Los Ángeles tuvieron una neumonía rarísima en gente sana. Un boletín médico lo contó: fue el primer aviso en una publicación científica de una epidemia que llevaba mucho tiempo andando. El **VIH**, el virus que la causa, destruye las defensas del cuerpo. Cuando ya quedan muy pocas, se habla de **sida**.\nEl virus venía de chimpancés del sudeste de Camerún o muy cerca. Lo más probable es que pasara a alguien que cazaba y carneaba esos animales. En 2014, un equipo internacional comparó el material genético de muchos virus, calculó cuánto habían cambiado y ubicó el comienzo de la expansión en **Kinshasa**, hoy en la República Democrática del Congo, en los años veinte.\nHasta fines de 2025 habían muerto por esa causa unos 44 millones de personas. Otros 41 millones vivían con el virus, casi dos de cada tres en África.",
                         "tip": "Una epidemia empieza mucho antes que su primer registro. Lo que aparece en 1981 es la fecha en que alguien pudo verla, en un país con hospitales y laboratorios para hacerlo.",
                     },
                     {
@@ -68,7 +68,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Caminos, barcos, aviones",
-                        "r": "Un virus que salta a una persona en un lugar aislado puede apagarse solo. Para volverse epidemia necesita gente cerca y gente en movimiento. La guerra de 1914 le dio a la gripe campamentos con decenas de miles de reclutas y barcos que los llevaban a Europa.\nEn el caso del VIH, el equipo de 2014 señala los ríos, por donde bajaban el caucho y el marfil de la colonia, y una Kinshasa que crecía bajo el gobierno belga. Hacia 1960 el virus empezó a avanzar más rápido que la población. Los autores proponen dos motivos posibles: inyecciones sin esterilizar en clínicas y cambios en el trabajo sexual en la ciudad.\nJim Moore, otro investigador, les reprocha que digan poco sobre el papel del sistema colonial. Cazadores hubo siempre, escribe en resumen; lo nuevo estaba en otra parte.",
+                        "r": "Un virus que salta a una persona en un lugar aislado puede apagarse solo. Para volverse epidemia necesita gente cerca y gente en movimiento. La guerra de 1914 le dio a la gripe campamentos con decenas de miles de reclutas y barcos que los llevaban a Europa.\nEn el caso del VIH, el equipo de 2014 señala dos caminos. Por los ríos, donde había un comercio de caucho y marfil, el virus habría llegado desde Camerún a Kinshasa, que crecía bajo el gobierno belga. De ahí salió sobre todo en tren: en 1948 los ferrocarriles de la colonia llevaron más de un millón de pasajeros. Hacia 1960 el virus empezó a avanzar más rápido que la población. Los autores proponen dos motivos posibles: inyecciones sin esterilizar en clínicas y cambios en el trabajo sexual en la ciudad.\nJim Moore, otro investigador, les reprocha que digan poco sobre el papel del sistema colonial. Cazadores hubo siempre, escribe en resumen; lo nuevo estaba en otra parte.",
                     },
                     {
                         "h": "¿Mala conducta o mala vida?",
@@ -77,7 +77,7 @@ WEEK = {
                     {
                         "h": "El precio de seguir vivo",
                         "r": "Con tres drogas combinadas, el VIH dejó de ser una condena para quien podía pagarlas. En los países ricos, el tratamiento costaba entre 10.000 y 15.000 dólares por año. Las **patentes** le dan a una empresa el derecho exclusivo de vender su invento durante un tiempo. Las farmacéuticas decían que sin eso nadie pagaría la investigación.\nEn febrero de 2001 la empresa india Cipla ofreció a Médicos Sin Fronteras las mismas tres drogas por 350 dólares al año. En Sudáfrica, 39 compañías llevaban tres años de juicio contra una ley que permitía importar remedios más baratos. La Campaña de Acción pro Tratamiento, encabezada por Zackie Achmat, juntó apoyo en todo el mundo. El 19 de abril las empresas retiraron la demanda.",
-                        "warn": "El precio no fue el único obstáculo. El presidente Thabo Mbeki decía que los remedios eran tóxicos y su gobierno frenó el reparto. Un estudio de Harvard calculó que esa demora costó más de 330.000 vidas entre 2000 y 2005. En julio de 2002 la Corte Constitucional le ordenó dar la droga que evita el contagio de madre a hijo.",
+                        "warn": "El precio no fue el único obstáculo. El presidente Thabo Mbeki decía que los remedios eran tóxicos y su gobierno frenó el reparto. Un estudio de Harvard calculó que esa demora costó más de 330.000 vidas entre 2000 y 2005. En julio de 2002 la Corte Constitucional le ordenó dar en los hospitales públicos la nevirapina, una droga que baja el riesgo de que la madre le pase el virus al bebé.",
                     },
                 ],
             },
@@ -90,11 +90,11 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: unos primero y otros después",
-                        "r": "Las vacunas contra el covid llegaron rápido, pero no a todos. A fines de 2021, casi el 60 % de los habitantes de los Estados Unidos tenía el esquema completo. En el conjunto de los países más pobres, apenas el 5 % había recibido una dosis.\nIndia y Sudáfrica habían pedido en 2020 que se suspendieran las patentes y otros derechos sobre vacunas, remedios y tests. Varios países se opusieron. En junio de 2022 la Organización Mundial del Comercio aprobó algo bastante más chico: un permiso parcial y solo para las vacunas. Cinco meses después, en los países pobres se había vacunado el 23 %; en los de ingresos altos y medio altos, el 82 %.\nEl personal de salud tampoco escapó: en septiembre de 2021, en la región africana, menos de uno de cada diez estaba vacunado del todo.",
+                        "r": "Las vacunas contra el covid llegaron rápido, pero no a todos. A fines de 2021, casi el 60 % de los habitantes de los Estados Unidos tenía el esquema completo. En el conjunto de los países más pobres, apenas el 5 % había recibido una dosis.\nIndia y Sudáfrica habían pedido en 2020 que se suspendieran las patentes y otros derechos sobre vacunas, remedios y tests. Varios países se opusieron. En junio de 2022 la Organización Mundial del Comercio aprobó algo bastante más chico: un permiso parcial y solo para las vacunas. Cinco meses después, en los países más pobres solo el 23 % de la gente había recibido alguna dosis; en los de ingresos altos y medio altos, el 82 %.\nEl personal de salud tampoco escapó: en septiembre de 2021, en la región africana, menos de uno de cada diez estaba vacunado del todo.",
                     },
                     {
                         "h": "Siguió igual: creer o no creer",
-                        "r": "En octubre de 1918 un diario de Filadelfia se burló de los cierres y pidió hablar de cosas alegres. Las autoridades habían dicho demasiadas veces que lo peor ya había pasado. Cada anuncio falso gastaba un poco de la confianza que iban a necesitar después.\nA veces la desconfianza tiene una causa concreta. En 2011 se supo que la CIA, el servicio secreto de los Estados Unidos, había usado una campaña de vacunación contra la hepatitis en Pakistán para buscar a Osama bin Laden. Los talibanes aprovecharon la noticia para atacar las vacunas. Según un estudio de los economistas Monica Martinez-Bravo y Andreas Stegmann, la vacunación infantil cayó entre un 23 y un 39 % en los distritos donde más apoyo tenían los grupos islamistas.\nDe ahí sale una lección práctica: la confianza también es parte del equipo sanitario, y cuesta mucho reponerla.",
+                        "r": "En octubre de 1918 un diario de Filadelfia se burló de los cierres y pidió hablar de cosas alegres. Las autoridades habían dicho demasiadas veces que lo peor ya había pasado. Cada anuncio falso gastaba un poco de la confianza que iban a necesitar después.\nA veces la desconfianza tiene una causa concreta. En 2011 se supo que la CIA, el servicio secreto de los Estados Unidos, había usado una campaña de vacunación contra la hepatitis en Pakistán para buscar a Osama bin Laden. Los talibanes aprovecharon la noticia para atacar las vacunas. Según un estudio de los economistas Monica Martinez-Bravo y Andreas Stegmann, la vacunación infantil cayó entre un 23 y un 39 % en los distritos donde más apoyo tenían los grupos islamistas.\nLos que pagaron esa operación fueron chicos que se quedaron sin vacunas contra la polio o el sarampión.",
                     },
                 ],
             },
@@ -142,7 +142,7 @@ WEEK = {
             ),
             voz(
                 "Alina Chan y Matt Ridley", "*Viral: The Search for the Origin of Covid-19* (2021)",
-                "Un accidente de laboratorio es una explicación seria, y los indicios reunidos hasta 2021 los inclinaron hacia ella. Cuentan que empezaron el libro sin una opinión firme.",
+                "Un accidente de laboratorio es una explicación seria, que se descartó demasiado pronto. No dicen que esté probado: para ellos, con lo que se sabía en 2021, ninguna de las dos explicaciones se podía descartar.",
                 "En Wuhan trabajaba uno de los grandes equipos dedicados a coronavirus de murciélagos, que salía a cuevas a buscar muestras. El virus tiene una pieza, el sitio de corte por furina, que lo ayuda a entrar en las células y es poco común en sus parientes cercanos. Un pedido de dinero que fue rechazado proponía agregar piezas así a virus parecidos. Y China no mostró los registros.",
                 "Son indicios indirectos. No se conoce ninguna prueba de que el instituto tuviera este virus. Piezas parecidas aparecen también en coronavirus de la naturaleza. Que alguien oculte datos da motivos para sospechar, pero no dice qué hay en esos datos.",
                 postura="El laboratorio, una pista seria",
@@ -156,7 +156,7 @@ WEEK = {
             ),
         ],
         acuerdo="Los primeros casos conocidos aparecieron en Wuhan en diciembre de 2019. El virus desciende de otros que viven en murciélagos. El mercado de Huanan fue, al menos, un lugar donde el contagio se multiplicó. Faltan datos que China no entregó a la OMS. Nada de esto justifica el maltrato a personas chinas o asiáticas.",
-        abierto="Cuál fue la primera infección, cuándo y dónde. De qué animal vino, si vino de uno. Qué había en los laboratorios de Wuhan en 2019. En 2021, los servicios de inteligencia de los Estados Unidos estaban divididos: la mayoría de los que se pronunciaron se inclinaba por el origen natural, con poca confianza, y uno por el laboratorio.",
+        abierto="Cuál fue la primera infección, cuándo y dónde. De qué animal vino, si vino de uno. Qué había en los laboratorios de Wuhan en 2019. En 2021, los servicios de inteligencia de los Estados Unidos estaban divididos: la mayoría de los que se pronunciaron se inclinaba por el origen natural, con poca confianza, y uno por el laboratorio. Después el laboratorio sumó apoyos: en enero de 2025 la CIA lo consideró más probable, también con poca confianza y sin pruebas nuevas, y aclaró que las dos explicaciones seguían siendo posibles.",
     ),
     "decision": decision(
         cuando="fines de septiembre de 1918", lugar="Filadelfia, Estados Unidos",
@@ -225,16 +225,15 @@ WEEK = {
         hito(2025.49, "27 de junio de 2025", "El grupo de la OMS publica su informe: el origen del covid sigue sin probarse."),
     ],
     "seguir": [
-        obra("historia", "Laura Spinney", "El jinete pálido. 1918: la epidemia que cambió el mundo", 2017, "Sigue la gripe por todo el planeta, de Zamora a Río y de las minas de Sudáfrica a Alaska, con historias de personas. Está en castellano, en Crítica."),
+        obra("historia", "Laura Spinney", "El jinete pálido. 1918: la epidemia que cambió el mundo", 2017, "Sigue la gripe por todo el planeta, de Zamora a Río y de las minas de Sudáfrica a Alaska, con historias de personas. Está en castellano, en la editorial Crítica."),
         obra("historia", "John M. Barry", "La gran gripe", 2004, "El relato más conocido de lo que pasó en los Estados Unidos, con médicos, laboratorios y el desfile de Filadelfia. Es largo; hay traducción de 2020."),
-        obra("novela", "Katherine Anne Porter", "Pale Horse, Pale Rider", 1939, "Una novela corta sobre una periodista que se enferma en la gripe de 1918. El libro trae otras dos. Lo vimos en inglés; no confirmamos qué traducción se consigue."),
+        obra("novela", "Katherine Anne Porter", "Pale Horse, Pale Rider", 1939, "Una novela corta sobre una periodista que se enferma en la gripe de 1918. En castellano se llama «Pálido caballo, pálido jinete» y está en los «Cuentos completos» de Porter que publicó Lumen."),
         obra("crónica", "Pedro Lemebel", "Loco afán. Crónicas de sidario", 1996, "El sida en Chile contado desde las travestis pobres de Santiago, con humor, rabia y una prosa inconfundible."),
         obra("película", "Robin Campillo", "120 pulsaciones por minuto", 2017, "Las asambleas, las protestas y los amores de ACT UP París, a comienzos de los noventa. Los guionistas militaron ahí. Actúa el argentino Nahuel Pérez Biscayart."),
         obra("documental", "David France", "How to Survive a Plague", 2012, "Arma con filmaciones de la época la historia de ACT UP en los Estados Unidos. Ves a la gente de esta semana discutir y marchar. Está en inglés."),
     ],
-    "lamina": "Una vacunadora moja la aguja de dos puntas contra el brazo de una persona en Asia del Sur. Entre las puntas queda la dosis justa. Con herramientas así de simples, y miles de visitas casa por casa, se terminó la viruela.",
+    "lamina": "Una vacunadora apoya la aguja de dos puntas en el brazo de una persona en Asia del Sur. Entre las puntas queda la dosis justa. Con herramientas así de simples, y miles de visitas casa por casa, se terminó la viruela.",
     "fuentes": [
-        ["«Pneumocystis Pneumonia — Los Angeles», *MMWR* 30, 21 (5 de junio de 1981)", "https://cssh.northeastern.edu/pandemic-teaching-initiative/wp-content/uploads/sites/43/2020/09/1981.06.05.Morbidity_Mortality.pdf"],
         ["Universidad de Michigan, *Influenza Encyclopedia*: Filadelfia", "https://www.influenzaarchive.org/cities/city-philadelphia.html"],
         ["Universidad de Michigan, *Influenza Encyclopedia*: San Luis", "https://www.influenzaarchive.org/cities/city-stlouis.html"],
         ["Kenneth C. Davis, sobre el desfile de Filadelfia, *Smithsonian Magazine* (2018)", "https://www.smithsonianmag.com/history/philadelphia-threw-wwi-parade-gave-thousands-onlookers-flu-180970372/"],
@@ -245,10 +244,9 @@ WEEK = {
         ["Lüthy, Ritacco y Kantor, «A cien años de la gripe “española”», *Medicina (Buenos Aires)* 78 (2018)", "https://www.medicinabuenosaires.com/PMID/29659361.pdf"],
         ["Biblioteca Nacional de Medicina de los Estados Unidos: la aguja bifurcada", "https://www.nlm.nih.gov/exhibition/smallpox/sp_eradicate.html"],
         ["Universidad de Indiana, «Bangladesh: Where Pestilence Died»: la campaña de 1975, Rahima Banu y Ali Maow Maalin", "https://collections.libraries.indiana.edu/iulibraries/s/smallpox-vaccine-exhibit/page/bangladesh"],
-        ["Universidad de Michigan, la campaña contra la viruela en la India", "https://apps.lib.umich.edu/online-exhibits/exhibits/show/smallpox-eradication-india/indian-engages-pandemic/challenges-mass-vaccination"],
         ["NPR y GPB (2022): Rahima Banu y los vacunadores de Bhola", "https://www.gpb.org/news/2022/05/20/how-rahima-came-hold-special-place-in-smallpox-history-and-help-ensure-its-end"],
         ["OMS, la viruela: campaña, certificación y anuncio", "https://www.who.int/health-topics/smallpox"],
-        ["Nuno Faria y otros, «The early spread and epidemic ignition of HIV-1 in human populations», *Science* (2014), resumen", "https://tree.bio.ed.ac.uk/publications/455"],
+        ["Nuno Faria y otros, «The early spread and epidemic ignition of HIV-1 in human populations», *Science* (2014)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4254776/"],
         ["Jim Moore (Universidad de California en San Diego): crítica al estudio de 2014, con citas", "https://pages.ucsd.edu/~jjmoore/publications/originaids.html"],
         ["OMS, VIH y sida: cifras de 2025", "https://www.who.int/news-room/fact-sheets/detail/hiv-aids"],
         ["WETA, *Boundary Stones*: la protesta de ACT UP ante la FDA", "https://blogs.weta.org/2025/07/29/1988-act-demonstrators-occupied-fda-headquarters-demand-action-aids"],
@@ -261,14 +259,16 @@ WEEK = {
         ["OMS (5 de mayo de 2022): 14,9 millones de muertes en exceso", "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021"],
         ["OMS (20 de octubre de 2021): muertes de trabajadores de la salud", "https://www.who.int/news/item/20-10-2021-health-and-care-worker-deaths-during-covid-19"],
         ["SAGO, informe sobre los orígenes del SARS-CoV-2 (junio de 2025), y comunicado de la OMS", "https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19"],
+        ["CBS News (enero de 2025): la evaluación de la CIA sobre el origen del covid", "https://www.cbsnews.com/news/cia-covid-likely-originated-lab-low-confidence-assessment"],
+        ["Reseña de *Viral*, de Chan y Ridley, en *Astral Codex Ten*", "https://www.astralcodexten.com/p/your-book-review-viral"],
         ["Michael Worobey y otros, *Science* (2022)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9348750/"],
         ["Universidad de Boston (noviembre de 2021) y Petrie-Flom Center, Harvard (noviembre de 2022): vacunas y patentes", "https://petrieflom.law.harvard.edu/2022/11/08/what-happened-to-the-covid-19-vaccine-patent-waiver/"],
         ["*Medical Xpress* (2021), sobre el estudio de Martinez-Bravo y Stegmann en Pakistán", "https://medicalxpress.com/news/2021-05-cia-inoculation-vaccine-decline-pakistan.pdf"],
     ],
     "dudas": [
         "Las fuentes no coinciden en la edad de Rahima Banu: unas dicen dos años y otras, tres.",
-        "No pudimos abrir el libro de Chan y Ridley: contamos sus argumentos por reseñas.",
-        "No abrimos la sentencia sudafricana de 2002 ni el estudio completo sobre Pakistán: los contamos por resúmenes.",
+        "No pudimos abrir el libro de Chan y Ridley: contamos su postura y sus argumentos por reseñas.",
+        "No leímos entera la sentencia sudafricana de 2002 ni el estudio sobre Pakistán: los contamos por resúmenes.",
         "La lista de advertencias a Krusen antes del desfile viene de libros y artículos posteriores; no vimos un documento de 1918.",
     ],
 }

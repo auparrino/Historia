@@ -6,7 +6,7 @@ WEEK = {
     "week": 139,
     "title": "Tu investigación: de la pregunta al texto",
     "tema": "Una pregunta chica, un aviso de 1865, los archivos, las fichas, la IA y una guía de ocho semanas",
-    "focus": "Un diario galés de 1865 anuncia un barco: sale de Liverpool el 25 de abril, doce libras el pasaje, tierra y ovejas al llegar. Ese barco nunca salió. Con un aviso de pocas líneas, una lupa y un poco de paciencia se puede hacer historia en serio. Esta semana te toca a vos.",
+    "focus": "Un diario galés de 1865 anuncia un barco: sale de Liverpool el 25 de abril, doce libras el pasaje, tierra y ovejas al llegar. Ese viaje nunca se hizo: los colonos cruzaron en otro barco. Con un aviso de pocas líneas, una lupa y un poco de paciencia se puede hacer historia en serio. Esta semana te toca a vos.",
     "keys": [
         "Una buena pregunta es **chica**: tiene un lugar, una fecha y alguien con nombre, y se puede contestar con papeles que existen.",
         "Un aviso prueba lo que alguien **prometió**. Lo que pasó después hay que buscarlo en otro documento.",
@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "El barco que no salió",
-                        "r": "Nora encuentra una hoja impresa en galés, digitalizada por la Biblioteca Nacional de Gales. Al pie hay un aviso con el dibujo de un velero: el *Halton Castle* sale de Liverpool el 25 de abril de 1865. Parece que la familia tenía razón.\nPero un aviso cuenta un plan. Nora busca qué pasó el 25 de abril y da con un cuadernillo de la misma biblioteca: a último momento avisaron que el *Halton Castle* no había vuelto de su viaje anterior. Los organizadores alquilaron otro barco, el *Mimosa*. Muchos anotados se bajaron del proyecto, y varias familias que se quedaron esperando tuvieron que pedir plata prestada para comer y dormir en Liverpool.\nEl *Mimosa* zarpó el 28 de mayo y sus pasajeros desembarcaron el 28 de julio, en lo que hoy es Puerto Madryn.",
+                        "r": "Nora encuentra una hoja impresa en galés, digitalizada por la Biblioteca Nacional de Gales. Al pie hay un aviso con el dibujo de un velero: el *Halton Castle* sale de Liverpool el 25 de abril de 1865. Parece que la familia tenía razón.\nPero un aviso cuenta un plan. Nora busca qué pasó el 25 de abril y da con un cuadernillo de la misma biblioteca: a último momento avisaron que el *Halton Castle* no había vuelto de su viaje anterior. Los organizadores alquilaron otro barco, el *Mimosa*. Muchos anotados se bajaron del proyecto, y varias familias que se quedaron esperando comieron y durmieron en Liverpool con plata que les prestaron Michael D. Jones, uno de los impulsores, y su esposa Anne.\nEl *Mimosa* zarpó el 28 de mayo y sus pasajeros desembarcaron el 28 de julio, en lo que hoy es Puerto Madryn.",
                         "tip": "La familia de Nora no mentía. Alguien pudo haber guardado el nombre del barco anunciado. Un recuerdo equivocado también es un dato: la semana 133 trata de eso.",
                     },
                     {
@@ -90,7 +90,7 @@ WEEK = {
                     },
                     {
                         "h": "Los muertos y los vivos",
-                        "r": "La gente de tus papeles no dio permiso. Una sucesión muestra deudas; un expediente puede tener una enfermedad o un hijo no reconocido. Preguntate si ese dato hace falta para contestar tu pregunta. Si hay nietos vivos, hablá con ellos antes de publicar, y si alguien te pidió reserva, se cumple.\nTambién cuenta a quién dejás afuera. El aviso ofrece tierra como si no fuera de nadie. Unos nueve meses después del desembarco, el cacique Antonio les escribió a los colonos. Sabía que habían arreglado con el Gobierno, y les decía que también debían negociar con «nosotros, que somos los dueños de estas tierras».\nSi Nora contara el viaje sin esa carta, todos sus datos serían correctos y la historia estaría incompleta.",
+                        "r": "La gente de tus papeles no dio permiso. Una sucesión muestra deudas; un expediente puede tener una enfermedad o un hijo no reconocido. Preguntate si ese dato hace falta para contestar tu pregunta. Si hay nietos vivos, hablá con ellos antes de publicar, y si alguien te pidió reserva, se cumple.\nTambién cuenta a quién dejás afuera. El aviso ofrece tierra sin decir que ahí vivía gente. Pocos meses después del desembarco, el cacique Antonio, jefe de un grupo pampa, dictó una carta para los colonos. Sabía que habían arreglado con el Gobierno, y les decía que también debían negociar con «nosotros, que somos los dueños de estas tierras».\nSi Nora contara el viaje sin esa carta, todos sus datos serían correctos y la historia estaría incompleta.",
                         "ex": [["«[…] you ought also to negotiate with us who are the owners of these lands»", "el cacique Antonio a los colonos galeses, en la versión inglesa que cita la investigadora Lucy Taylor"]],
                     },
                 ],
@@ -100,7 +100,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El archivo entró en el teléfono",
-                        "r": "Hace una generación, para ver ese aviso había que viajar a Gales. Hoy se abre desde la cama. Eso cambió quién puede investigar: un jubilado de Trelew y una profesora de Cardiff miran la misma imagen.\nTambién trajo trampas nuevas. Los buscadores encuentran palabras porque una máquina las leyó, con un sistema que se llama **OCR**. Con tinta corrida o letra rara, lee mal, y el nombre que buscás puede estar ahí sin que aparezca. Conviene recorrer la página con los ojos.\nY está lo que no se digitalizó. Si solo usamos lo que está en línea, vamos a escribir la historia de los lugares que tuvieron plata para escanear. La caja del club de tu barrio puede valer más que mil páginas que ya vio todo el mundo.",
+                        "r": "Hace una generación, para ver ese aviso había que viajar a Gales. Hoy se abre desde la cama. Eso cambió quién puede investigar: un jubilado de Trelew y una profesora de Cardiff pueden mirar la misma imagen.\nTambién trajo trampas nuevas. Los buscadores encuentran palabras porque una máquina las leyó, con un sistema que se llama **OCR**. Con tinta corrida o letra rara, lee mal, y el nombre que buscás puede estar ahí sin que aparezca. Conviene recorrer la página con los ojos.\nY está lo que no se digitalizó. Si solo usamos lo que está en línea, vamos a escribir la historia de los lugares que tuvieron plata para escanear. La caja del club de tu barrio puede valer más que mil páginas que ya vio todo el mundo.",
                     },
                     {
                         "h": "Qué hacer con la IA",
@@ -137,7 +137,7 @@ WEEK = {
                 [["100 acres", "unas 40 hectáreas"], ["El Consejo", "la comisión que dirigía el proyecto"], ["para cada tres emigrantes", "no es para cada uno: conviene leerlo dos veces"]],
             ),
         ],
-        no_dice="No dice que en esa tierra vivían otros pueblos. Tampoco avisa que el barco todavía no estaba en Liverpool, ni qué pasaba con la seña si el viaje se atrasaba. Y habla de «preparativos posibles», una forma prudente de no prometer casas.",
+        no_dice="El aviso no dice que en esa tierra vivían otros pueblos. El informe impreso arriba, en la misma hoja, sí: cuenta que Lewis Jones habló de unos 600 o 700 patagones, hospitalarios y fáciles de tratar. Los describe como vecinos que no dan miedo, y no como dueños. El aviso tampoco cuenta que el barco todavía no estaba en Liverpool, ni qué pasaba con la seña si el viaje se atrasaba. Y habla de «preparativos posibles», una forma prudente de no prometer casas.",
         compara="Con lo que pasó: los recibos y los boletos del *Mimosa*, que guarda la misma biblioteca, y la nota de su capitán del 24 de mayo de 1865. Y con la carta del cacique Antonio, que explica de quién era la tierra según quienes vivían ahí. Entre el aviso y esos papeles está la investigación.",
     ),
     "debate": debate(
@@ -230,13 +230,13 @@ WEEK = {
              rutas=[ruta("Misuri arriba", [[-90.2, 38.63], [-94.6, 39.1], [-95.9, 41.3], [-97.4, 42.9], [-100.3, 44.4], [-100.8, 46.8], [-101.4, 47.3]], "unos 2.900 kilómetros por el río, a contracorriente")]),
     ],
     "linea": [
-        hito(1793, "febrero de 1793", "John Evans sale de Filadelfia hacia el oeste, en busca de los «indios galeses»."),
+        hito(1793, "febrero de 1793", "John Evans sale hacia el oeste, por Filadelfia, en busca de los «indios galeses»."),
         hito(1797.54, "15 de julio de 1797", "Evans vuelve a San Luis y escribe que ese pueblo no existe.", clave=True),
         hito(1804, "1.º de enero de 1804", "Haití se declara independiente de Francia.", mientras="en el Caribe"),
         hito(1804.06, "22 de enero de 1804", "Jefferson le escribe a Meriwether Lewis sobre el mapa de Evans."),
         hito(1841, "1841", "George Catlin publica que los mandanes podrían descender de Madoc."),
         hito(1865.17, "4 de marzo de 1865", "Fecha del diario galés que reproduce la hoja con el aviso del *Halton Castle*.", clave=True),
-        hito(1865.28, "abril de 1865", "Se rinde el general Lee y termina la guerra civil.", mientras="en los Estados Unidos"),
+        hito(1865.28, "abril de 1865", "Se rinde el general Lee, el jefe militar más importante del Sur, y la guerra civil entra en su final.", mientras="en los Estados Unidos"),
         hito(1865.33, "1.º de mayo de 1865", "La Argentina, el Brasil y el Uruguay firman la Triple Alianza contra el Paraguay.", mientras="en el Río de la Plata"),
         hito(1865.4, "28 de mayo de 1865", "Zarpa el *Mimosa*, un mes después de lo anunciado."),
         hito(1865.57, "28 de julio de 1865", "Los colonos galeses desembarcan en el golfo Nuevo."),
@@ -249,7 +249,7 @@ WEEK = {
         obra("ensayo", "Wayne C. Booth, Gregory Colomb y Joseph Williams", "Cómo convertirse en un hábil investigador", 1995, "Enseña a pasar de un tema a una pregunta y de una pregunta a un argumento. Está en castellano."),
         obra("historia", "Susan Wilkinson", "Mimosa: The Life and Times of the Ship that Sailed to Patagonia", 2007, "La vida entera de un solo barco: una pregunta chica llevada hasta el fondo. Lo conocemos por su ficha; no vimos traducción."),
         obra("historia", "Lucy Taylor", "Global Politics of Welsh Patagonia", 2025, "Discute la historia romántica de la colonia y suma las voces tehuelches y mapuches. Está en inglés."),
-        obra("documental", "Dylan Goch", "American Interior", 2014, "Un músico galés sigue los pasos de John Evans dando conciertos por el Misuri. Raro y divertido. Está en inglés."),
+        obra("documental", "Dylan Goch y Gruff Rhys", "American Interior", 2014, "Rhys, músico galés, sigue los pasos de John Evans dando conciertos por el Misuri. Raro y divertido. Está en inglés."),
         obra("sitio", "Biblioteca Nacional de Gales y otras instituciones", "People's Collection Wales", 2010, "Acá están el aviso, los boletos y los recibos del *Mimosa*. El año es el de la carga del aviso. Está en inglés y en galés."),
     ],
     "lamina": "Una lupa sobre un aviso de un diario viejo. Debajo del vidrio aparece un velero, como el que ilustraba en 1865 el aviso del *Halton Castle*. Alrededor quedan las columnas que nadie lee: ahí suele empezar una investigación.",
@@ -260,6 +260,7 @@ WEEK = {
         ["«Mimosa», sitio British Settlers in Argentina: la lista de pasajeros y su advertencia sobre las edades", "https://argbrit.org/Patagonia/mimosa.htm"],
         ["«Mimosa (ship)», Wikipedia en inglés: tonelaje, precio del pasaje y pasajeros, a partir del libro de Susan Wilkinson", "https://en.wikipedia.org/wiki/Mimosa_(ship)"],
         ["Lucy Taylor, «Global perspectives on Welsh Patagonia», *Journal of Global History* 13, 3 (2018): las tierras, la carta del cacique Antonio", "https://www.cambridge.org/core/product/3426948CD3813089AEF2450E474F92AD/core-reader"],
+        ["Artículo de la revista *TEFROS* (2015) que reproduce la carta del cacique Antonio con fecha del 8 de diciembre de 1865. Vimos solo el fragmento que muestra el buscador", "https://dialnet.unirioja.es/descarga/articulo/5251758.pdf"],
         ["*Nation.Cymru*, 27 de marzo de 2025: presentación del libro de Lucy Taylor", "https://nation.cymru/news/new-book-challenges-the-romantic-narrative-of-welsh-settlers-in-patagonia"],
         ["David Williams, «Evans, John (1770-1799)», *Dictionary of Welsh Biography*", "https://biography.wales/article/s-EVAN-JOH-1770"],
         ["John Evans, carta a Samuel Jones, 15 de julio de 1797, citada en Discover Lewis & Clark", "https://lewis-clark.org/?p=2297"],
@@ -271,6 +272,7 @@ WEEK = {
         ["Ema Cibotti, «La Historia bajo la lupa», *Clío & Asociados* 9/10", "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ClioyAsociados/article/download/1615/2529/4205"],
         ["Alejandro Morea, «Historia pública. Algunas reflexiones sueltas sobre su presencia en Argentina, 2005-2023» (2024)", "https://nulan.mdp.edu.ar/id/eprint/4198/1/morea-2024.pdf"],
         ["Ponencia sobre la creación del Instituto Dorrego, XIV Jornadas Interescuelas (Mendoza, 2013)", "https://cdsa.aacademica.org/000-010/641.pdf"],
+        ["*American Interior* (2014), ficha del festival SXSW", "https://schedule.sxsw.com/2014/events/event_FS14916"],
         ["American Historical Association, *Guiding Principles for Artificial Intelligence in History Education* (2025)", "https://www.historians.org/wp-content/uploads/2025/08/AHA-Artificial-Intelligence-in-History-Education.pdf"],
         ["Archivo General de la Nación, preguntas frecuentes: turnos, sedes y pedidos a distancia", "https://www.argentina.gob.ar/node/172850"],
         ["FamilySearch, colección «Argentina, National Census, 1895»", "https://www.familysearch.org/en/search/collection/1410078"],
@@ -279,6 +281,7 @@ WEEK = {
         "No encontramos si los colonos recibieron los animales y las herramientas que prometía el aviso, ni cuánta tierra le tocó a cada uno.",
         "La hoja con el aviso parece una reimpresión suelta. No pudimos abrir el diario original para ver si el aviso también salió ahí.",
         "Las fuentes no coinciden en cuántas personas viajaron en el *Mimosa* (de unas 150 a unas 165) ni en cuántos chicos murieron (cuatro o cinco).",
+        "No es segura la fecha de la carta del cacique Antonio. Lucy Taylor la ubica unos nueve meses después del desembarco; otra versión publicada lleva la fecha del 8 de diciembre de 1865, a poco más de cuatro. Tampoco pudimos confirmar cuándo la recibieron los colonos, ni si les llegó.",
         "El tonelaje del *Mimosa* lo vimos solo en Wikipedia, que remite a un libro que no abrimos.",
         "La carta de John Evans la leímos en una página que la cita con cortes, y no en el original.",
     ],

@@ -24,7 +24,7 @@ WEEK = {
                     {
                         "h": "Una lápida en las montañas",
                         "r": "En el valle del Chu, en el norte de Kirguistán, vivían en el siglo XIV comunidades de origen mezclado, con muchos comerciantes y muchos cristianos. Sus cementerios se excavaron en la década de 1880, y a los arqueólogos les llamó la atención algo raro: demasiadas tumbas de 1338 y 1339. Algunas lápidas, escritas en siríaco, daban la causa de la muerte: «pestilencia».\nEn 2022, un equipo de genetistas e historiadores publicó el ADN de siete de esos muertos. En tres encontró la bacteria de la peste, ***Yersinia pestis***. Por sus mutaciones, está justo antes de que el árbol de familia de la bacteria se abriera en cuatro ramas, y de una de ellas salió la Peste Negra.\nLa bacteria vive entre roedores salvajes, como las marmotas de esas montañas. De ahí pasa, cada tanto, a las pulgas y a la gente.",
-                        "warn": "Vas a leer que la peste «empezó en China». Hubo epidemias graves allí en el siglo XIV, pero las fuentes chinas no alcanzan para saber si fueron peste. Parte de la idea viene de un texto del sirio Ibn al-Wardi, que hace viajar a la peste de país en país como un personaje. Un estudio reciente sostiene que era literatura y que se leyó como un parte médico.",
+                        "warn": "Vas a leer que la peste «empezó en China». Hubo epidemias graves allí en el siglo XIV, pero las fuentes chinas no alcanzan para saber si fueron peste. Parte de la idea viene de un texto del sirio Ibn al-Wardi, que hace viajar a la peste de país en país como un personaje. Un estudio de 2025, de Muhammed Omar y Nahyan Fancy, sostiene que era literatura y que se leyó como un parte médico.",
                     },
                     {
                         "h": "El trigo del mar Negro",
@@ -72,7 +72,7 @@ WEEK = {
                     },
                     {
                         "h": "Por qué a los judíos, y por qué ahí",
-                        "r": "En las ciudades del Rin había odio religioso de mucho antes: vimos las matanzas de 1096 en la semana 34. Había también deudas. Como a los judíos les cerraban muchos oficios, varias familias prestaban dinero, y entre sus deudores había artesanos, nobles y hasta el obispo de Estrasburgo. Matar al prestamista borraba la deuda.\nY había peleas por el poder. Los consejos que protegían a los judíos eran los mismos que los gremios y los nobles querían voltear. Por eso en unas ciudades se los quemó y en otras no: dependió de quién gobernaba y de qué ganaba con cada cosa.\nClosener, que era de la ciudad y no los quería, escribió sobre la plata que les sacaron una frase tremenda: «Ese fue también el veneno que mató a los judíos».",
+                        "r": "En las ciudades del Rin había odio religioso de mucho antes: vimos las matanzas de 1096 en la semana 34. Había también deudas. Como a los judíos les cerraban muchos oficios, varias familias prestaban dinero, y entre sus deudores había artesanos y nobles. Matar al prestamista borraba la deuda.\nY había peleas por el poder. Los consejos que protegían a los judíos eran los mismos que los gremios y los nobles querían voltear. Por eso en unas ciudades se los quemó y en otras no: dependió de quién gobernaba y de qué ganaba con cada cosa.\nClosener, que era de la ciudad y no los quería, escribió sobre la plata que les sacaron una frase tremenda: «Ese fue también el veneno que mató a los judíos».",
                         "tip": "En las tierras del islam los judíos y los cristianos también tenían menos derechos. Pero la peste no trajo allí matanzas contra ellos. Según el historiador Michael Dols, faltaba la idea de que una minoría podía ser culpable del castigo de Dios.",
                     },
                     {
@@ -86,7 +86,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Inglaterra: ganar la pulseada, de a poco",
-                        "r": "Los salarios en monedas subieron rápido. Los precios también. El historiador John Munro calculó que un albañil inglés podía comprar menos en la década de 1360 que antes de la peste. Recién a fines de la de 1370, casi treinta años después, su sueldo alcanzó para más. Después siguió mejorando durante un siglo.\nLa **servidumbre**, que ataba al campesino a la tierra de un señor, se fue vaciando. Los siervos se iban a otra aldea donde los tomaban sin preguntar, y el señor prefería alquilar la tierra antes que tenerla vacía. En 1381 una rebelión enorme llegó a Londres y le pidió al rey el fin de la servidumbre. La aplastaron. Ninguna ley abolió la servidumbre: se fue muriendo sola.",
+                        "r": "Los salarios en monedas subieron rápido. Los precios también. El historiador John Munro calculó que un albañil inglés podía comprar menos en la década de 1360 que en la de 1330, antes de la peste. Recién a fines de la de 1370, casi treinta años después, su sueldo alcanzó para más. Después siguió mejorando durante un siglo.\nLa **servidumbre**, que ataba al campesino a la tierra de un señor, se fue vaciando. Los siervos se iban a otra aldea donde los tomaban sin preguntar, y el señor prefería alquilar la tierra antes que tenerla vacía. En 1381 una rebelión enorme llegó a Londres y le pidió al rey el fin de la servidumbre. La aplastaron. Ninguna ley abolió la servidumbre: se fue muriendo sola.",
                         "warn": "«La peste trajo una época de oro para los trabajadores» es verdad a medias. Tardó una generación, y las sirvientas contratadas por año casi no la vieron: ganaban menos que las que trabajaban por día, y la ley las empujaba a los contratos largos.",
                     },
                     {
@@ -125,7 +125,7 @@ WEEK = {
         tramos=[
             tramo(
                 "Y no era como había sido en Oriente, donde a quien le salía sangre de la nariz le era señal clara de muerte inevitable. Al comienzo de la enfermedad, a varones y mujeres por igual les nacían en la ingle o bajo las axilas unas hinchazones, de las que algunas crecían como una manzana común y otras como un huevo, unas más y otras menos, a las que la gente del pueblo llamaba *gavoccioli*.",
-                [["como en Oriente", "Boccaccio cree que la peste había empezado «alquanti anni davanti» (unos años antes) en las partes orientales"], ["gavoccioli", "bubones: ganglios inflamados"]],
+                [["en Oriente", "Boccaccio cree que la peste había empezado «alquanti anni davanti» (unos años antes) en las partes orientales"], ["gavoccioli", "bubones: ganglios inflamados"]],
             ),
             tramo(
                 "Esta tribulación había entrado con tal espanto en el pecho de los hombres y de las mujeres, que un hermano abandonaba al otro, y el tío al sobrino, y la hermana al hermano, y muchas veces la mujer a su marido. Y, lo que es más grave y casi no se puede creer, los padres y las madres evitaban visitar y atender a los hijos, como si no fueran suyos.",
@@ -165,7 +165,7 @@ WEEK = {
                 "Bruce Campbell", "*The Great Transition* (2016)",
                 "Ni la gente ni los señores mandaban solos. Entre fines del siglo XIII y el XV coincidieron un cambio de clima, guerras, comercio en baja y una enfermedad nueva. Esa combinación dio vuelta el mundo de la Edad Media, y la peste fue el golpe que impidió volver atrás.",
                 "Junta anillos de árboles, hielo, sedimentos y ADN antiguo con precios, cosechas y salarios, sobre todo ingleses. Muestra que la crisis venía de antes, y que después de cada recuperación volvía la peste. Para Inglaterra, dice, tanta muerte terminó aliviando la pobreza y abriendo lugar para reformas.",
-                "Monica Green, que trabaja con la genética de la peste, le responde que no probó que el clima disparara la epidemia: que dos cosas pasen a la vez no muestra que una cause la otra. Y mirar tanto a Inglaterra deja sin explicar por qué a otros les fue tan distinto.",
+                "Monica Green, que trabaja con la genética de la peste, valora ese cruce de datos, pero avisa del riesgo: que dos cosas pasen más o menos a la vez no muestra que una cause la otra. Y mirar tanto a Inglaterra deja sin explicar por qué a otros les fue tan distinto.",
                 postura="Clima, guerra y microbios a la vez",
             ),
         ],
@@ -175,7 +175,7 @@ WEEK = {
     "decision": decision(
         cuando="comienzos de febrero de 1349", lugar="Estrasburgo",
         situacion="Sos uno de los consejeros que gobiernan la ciudad. La peste todavía no llegó, pero todos hablan de los pozos. Hay cartas de otras ciudades con confesiones sacadas bajo tortura. En Basilea y en Friburgo ya quemaron a los judíos. El obispo y los señores de Alsacia se juntaron en Benfeld y quieren lo mismo acá.\nLos judíos de Estrasburgo pagaron por su protección, y la ciudad les dio una carta con su sello. Hace semanas que su calle está cerrada, con guardias armados. El ***ammeister***, el jefe del gobierno, es Peter Swarber, y se niega a entregarlos. En las tabernas se dice que los judíos lo compraron. Los gremios tienen armas y banderas. Mañana pueden estar en la puerta de la catedral.",
-        sabian="Que la ciudad había firmado y cobrado. Que los presos de acá, torturados, nunca confesaron lo del veneno. Que mucha gente importante les debía plata a los judíos. Que el papa había condenado la acusación.",
+        sabian="Que la ciudad había firmado y cobrado. Que los presos de acá, torturados, nunca confesaron lo del veneno. Que mucha gente importante les debía plata a los judíos.",
         no_sabian="Qué era la peste ni cómo se contagiaba. Si iba a llegar. Si los guardias obedecerían. Si ceder en esto calmaba a la calle o les mostraba a los enemigos del gobierno que se lo podía voltear.",
         opciones=[
             opcion("Cumplir la carta: sin una sentencia justa, no se toca a nadie.", "Peter Swarber y los otros dos maestros de la ciudad",
@@ -206,7 +206,7 @@ WEEK = {
         ["Chivo expiatorio", "La persona o el grupo al que se carga con la culpa de una desgracia que no causó.",
          "Los judíos, acusados de envenenar pozos en 1348 y 1349.", "Un sospechoso: al sospechoso se lo investiga; al chivo expiatorio ya lo condenaron."],
         ["Salario real", "Lo que se puede comprar con un sueldo, una vez que se tienen en cuenta los precios.",
-         "En 1355 un albañil inglés cobraba más monedas que su padre y compraba menos pan.", "El salario nominal, que es la cantidad de monedas."],
+         "Hacia 1353 un albañil inglés cobraba más monedas que diez años antes, pero todo había subido tanto que compraba menos.", "El salario nominal, que es la cantidad de monedas."],
         ["Estatuto de los Trabajadores", "Ley inglesa de 1351 que fijaba los sueldos en lo que se pagaba antes de la peste y castigaba al que pidiera más.",
          "En una lista de multados de Wiltshire, en el sur, aparecen muchas mujeres.", "Una ley que proteja al que trabaja: esta protegía al que pagaba."],
         ["Segunda servidumbre", "El avance de la servidumbre en Europa central y oriental, entre los siglos XV y XVIII.",
@@ -270,7 +270,7 @@ WEEK = {
         ["Ibn Battuta, la peste en Damasco, traducción de H. A. R. Gibb (1929)", "https://sourcebooks.web.fordham.edu/source/1354ibnbattuta-plague.asp"],
         ["Claudia Maria Tresso, «Ibn Baṭṭūṭa's ‘Prayer of Damascus’», parte 2, *Kervan* 25/2 (2021): los muertos de Damasco y de El Cairo", "https://ojs.unito.it/index.php/kervan/article/download/5963/5423"],
         ["Michael Dols, «The Comparative Communal Responses to the Black Death in Muslim and Christian Societies»: el martirio, el contagio, las minorías e Ibn Jaldún", "https://web.stanford.edu/class/history13/Readings/MichaelDol.htm"],
-        ["Abdul Moeed, sobre el estudio de Muhammed Omar acerca de Ibn al-Wardi, *Greek Reporter* (noviembre de 2026)", "https://greekreporter.com/2026/11/09/misread-medieval-text-black-death/"],
+        ["Muhammed Omar y Nahyan Fancy, «Mamluk Maqāmas on the Black Death», *Journal of Arabic and Islamic Studies* 25/4 (2025), resumen: cómo leer a Ibn al-Wardi", "https://doi.org/10.5617/jais.12790"],
         ["Stuart Borsch, «Plague Depopulation and Irrigation Decay in Medieval Egypt», *The Medieval Globe* 1", "https://voices.uchicago.edu/lexiconproject/files/2021/10/borsch_depopulation.pdf"],
         ["Stuart Borsch, «Subsisting or Succumbing? Falling Wages in the Era of Plague», Annemarie Schimmel Kolleg, documento 13 (Bonn)", "https://www.ioa.uni-bonn.de/isl/de/forschung/publikationen/pdf-dateien-ask/ask-wp-13.pdf"],
         ["Robert Brenner, «Agrarian Class Structure and Economic Development in Pre-Industrial Europe» (1976)", "https://libcom.org/article/agrarian-class-structure-and-economic-development-pre-industrial-europe-robert-brenner"],
@@ -280,6 +280,7 @@ WEEK = {
         ["Reseña de *The Decline of Serfdom in Late Medieval England*, de Mark Bailey, *The Medieval Review*", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/18732"],
         ["John Munro, sobre los salarios reales ingleses después de la Peste Negra, MPRA 15748", "https://mpra.ub.uni-muenchen.de/15748/"],
         ["Jane Humphries y Jacob Weisdorf, «The Wages of Women in England, 1260-1850», *Journal of Economic History* 75 (2015)", "https://doi.org/10.1017/S0022050715000662"],
+        ["Erik Loomis, sobre los juicios de 1352 a trabajadores de Wiltshire, *Lawyers, Guns & Money* (2019)", "https://www.lawyersgunsmoneyblog.com/2019/06/this-day-in-labor-history-june-11-1352"],
         ["Ordenanza de los Trabajadores (1349), traducción inglesa", "https://avalon.law.yale.edu/medieval/statlab.asp"],
         ["Piotr Guzowski, «Did the Black Death reach the Kingdom of Poland in the middle of the 14th century?»", "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/11913/1/P_Guzowski_Black_Death_Kingdom_of_Poland.pdf"],
         ["Anna Colet y otros, sobre los judíos de Tàrrega, *The Medieval Globe* 1", "https://muse.jhu.edu/article/758489"],
@@ -290,9 +291,10 @@ WEEK = {
     ],
     "dudas": [
         "Los «unos dos mil» judíos asesinados en Estrasburgo son el cálculo de un cronista de la ciudad. Otras obras hablan de varios cientos, y no encontramos una lista ni un registro que permita decidir.",
+        "Algunas obras dicen que también el obispo de Estrasburgo les debía plata a los judíos. No encontramos el documento, y por eso no lo contamos como un hecho.",
         "La reunión de Benfeld figura en enero de 1349 en unas obras y el 8 de febrero en otras.",
         "El argumento del papa a favor de los judíos lo leímos en una cita moderna y no en el texto latino de la bula.",
         "No pudimos leer enteros los libros de Campbell y de Bailey ni los artículos de Postan, Hatcher y Wunder: los contamos por sus resúmenes, por reseñas y por lo que dice Brenner.",
-        "El estudio que lee a Ibn al-Wardi como literatura lo conocemos por una nota de prensa.",
+        "El estudio que lee a Ibn al-Wardi como literatura lo conocemos por su resumen y por notas de prensa.",
     ],
 }

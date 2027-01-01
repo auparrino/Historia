@@ -11,7 +11,7 @@ WEEK = {
         "El **11 de septiembre de 2001**, 19 hombres de Al Qaeda mataron a casi tres mil personas en los Estados Unidos. La respuesta empezó en Afganistán y duró veinte años.",
         "En **2003** los Estados Unidos invadieron **Irak** por unas armas de destrucción masiva que no estaban. El Consejo de Seguridad no había aprobado el ataque.",
         "**Cuántos murieron en Irak** se discute: cambia si se cuentan muertes violentas o también las que trajo el derrumbe del país. Las estimaciones van de unos 150.000, solo hasta 2006, a cerca de medio millón hasta 2011.",
-        "Entre **2010 y 2011** las protestas voltearon a los gobernantes de Túnez, Egipto, Libia y Yemen. Los resultados fueron muy diferentes en cada país.",
+        "Las protestas que empezaron a fines de **2010** terminaron con los gobiernos de Túnez, Egipto, Libia y Yemen. En Libia hubo una guerra y bombardeos de la OTAN. Lo que vino después fue muy distinto en cada país.",
         "En **Siria** el gobierno disparó contra las protestas y siguió una guerra. La ONU calcula 306.887 civiles muertos solo en los primeros diez años. Assad cayó en diciembre de 2024.",
         "El **Estado Islámico** cometió un genocidio contra los **yazidíes** desde agosto de 2014. Lo estableció una comisión investigadora de la ONU.",
     ],
@@ -45,12 +45,12 @@ WEEK = {
                     },
                     {
                         "h": "El carro de Mohamed Bouazizi",
-                        "r": "En Sidi Bouzid, en el centro de Túnez, un muchacho de 26 años vendía fruta y verdura en un carro. Los amigos le decían Tarek. La mañana del 17 de diciembre de 2010, la policía municipal le sacó la mercadería y la balanza. Fue a quejarse a la gobernación, no lo atendieron y, en la puerta, se prendió fuego. Murió el 4 de enero.\nLas protestas pasaron de una ciudad a otra, con los sindicatos adentro. El 14 de enero de 2011 el presidente Zine el Abidine Ben Ali, en el poder desde 1987, se fue a Arabia Saudita. Una agencia de noticias informó después 338 muertos.",
+                        "r": "En Sidi Bouzid, en el centro de Túnez, un muchacho de 26 años vendía fruta y verdura en un carro. La mañana del 17 de diciembre de 2010, la policía municipal le sacó la mercadería y la balanza. Fue a quejarse a la gobernación, no lo atendieron y, en la puerta, se prendió fuego. Murió el 4 de enero.\nLas protestas pasaron de una ciudad a otra, con los sindicatos adentro. El 14 de enero de 2011 el presidente Zine el Abidine Ben Ali, en el poder desde 1987, se fue a Arabia Saudita. Una agencia de noticias informó después 338 muertos.",
                         "warn": "Se contó por todo el mundo que Bouazizi era un graduado sin trabajo y que una inspectora, Fadia Hamdi, le pegó una cachetada. No había terminado el secundario. A Hamdi la absolvieron en abril de 2011, tras meses presa, y un sindicalista admitió que habían inventado las dos cosas para sacar gente a la calle. La familia sostuvo que la cachetada existió.",
                     },
                     {
                         "h": "Tahrir, y los que vinieron después",
-                        "r": "En El Cairo, Asmaa Mahfouz, de 26 años, se filmó y subió un video: pedía que fueran con ella a la plaza **Tahrir** el 25 de enero, el día de la policía. Fueron multitudes. El 11 de febrero renunció Hosni Mubarak. Al menos 846 personas habían muerto.\nEn **Libia** la protesta se volvió guerra. La OTAN, la alianza militar encabezada por los Estados Unidos, bombardeó en apoyo de los rebeldes, y a Muamar Gadafi lo capturaron y mataron el 20 de octubre. El país sigue dividido entre dos gobiernos rivales.\nEn **Yemen** también cayó el presidente. En septiembre de 2014 los hutíes, un movimiento armado del norte, tomaron la capital. La ONU calculó que la guerra habría causado unas 377.000 muertes hasta fines de 2021, cerca del 60 % por hambre, enfermedades y falta de agua segura.",
+                        "r": "En El Cairo, una activista joven, Asmaa Mahfouz, se filmó y subió un video: pedía que fueran con ella a la plaza **Tahrir** el 25 de enero, el día de la policía. Fueron multitudes. El 11 de febrero renunció Hosni Mubarak. Al menos 846 personas habían muerto.\nEn **Libia** la protesta se volvió guerra. La OTAN, la alianza militar encabezada por los Estados Unidos, bombardeó a las fuerzas del gobierno. El Consejo de Seguridad había autorizado el uso de la fuerza para proteger a los civiles, y en los hechos eso ayudó a los rebeldes. A Muamar Gadafi lo capturaron y mataron el 20 de octubre. El país sigue dividido entre dos gobiernos rivales.\nEn **Yemen** el presidente Alí Abdalá Saleh aceptó irse a fines de 2011 y dejó el cargo a comienzos de 2012. En septiembre de 2014 los hutíes, un movimiento armado del norte, tomaron la capital. La ONU calculó que la guerra habría causado unas 377.000 muertes hasta fines de 2021, cerca del 60 % por hambre, enfermedades y falta de agua segura.",
                     },
                     {
                         "h": "Siria: una pared en Daraa",
@@ -89,7 +89,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Túnez y Egipto: la vuelta atrás",
-                        "r": "Túnez fue durante años la excepción. En 2015 cuatro organizaciones, entre ellas la central sindical, recibieron el Nobel de la Paz por sostener el diálogo entre partidos enfrentados. El 25 de julio de 2021 el presidente Kais Saied echó al gobierno y suspendió el parlamento. En 2025 la justicia condenó a decenas de opositores a penas de hasta 45 años tras las apelaciones.\nEn Egipto, Mohamed Morsi, de los Hermanos Musulmanes, ganó las elecciones de 2012. El 3 de julio de 2013, en medio de protestas masivas contra él, lo derrocó el general Abdel Fattah el-Sisi. El 14 de agosto las fuerzas de seguridad mataron a cientos de sus partidarios en un solo acampe, en la plaza Rabaa. Sisi seguía gobernando a fines de 2025.",
+                        "r": "Túnez fue durante años la excepción. En 2015 cuatro organizaciones, entre ellas la central sindical, recibieron el Nobel de la Paz por sostener el diálogo entre partidos enfrentados. El 25 de julio de 2021 el presidente Kais Saied echó al gobierno y suspendió el parlamento. En 2025 la justicia condenó a decenas de opositores a penas de hasta 45 años tras las apelaciones.\nEn Egipto, Mohamed Morsi, de los Hermanos Musulmanes, ganó las elecciones de 2012. El 3 de julio de 2013, en medio de protestas masivas contra él, lo derrocó el general Abdel Fattah el-Sisi. El 14 de agosto las fuerzas de seguridad desalojaron a tiros un acampe de sus partidarios en la plaza Rabaa. Human Rights Watch contó al menos 817 muertos. Sisi seguía gobernando a fines de 2025.",
                     },
                     {
                         "h": "Afganistán: veinte años y el mismo gobierno",
@@ -97,7 +97,7 @@ WEEK = {
                     },
                     {
                         "h": "Siria: cayó Assad, falta la paz",
-                        "r": "El 8 de diciembre de 2024 una ofensiva de grupos armados, dirigida por los islamistas de Hayat Tahrir al-Sham, terminó con más de cincuenta años de gobierno del partido Baaz. Su jefe, Ahmed al-Sharaa, quedó como presidente de transición.\nEn marzo y en julio de 2025, fuerzas del gobierno y grupos aliados masacraron a civiles alauitas y drusos, dos minorías religiosas. En enero de 2026 las fuerzas kurdas acordaron integrarse al Estado, y meses después su jefe, Mazloum Abdi, dio esa unión por terminada.\nLa agencia de la ONU para los refugiados contaba en diciembre de 2026 casi cuatro millones de sirios de vuelta en sus casas en dos años, desde otros países y desde otras partes de Siria.",
+                        "r": "El 8 de diciembre de 2024 una ofensiva de grupos armados, dirigida por los islamistas de Hayat Tahrir al-Sham, terminó con más de cincuenta años de gobierno del partido Baaz. Su jefe, Ahmed al-Sharaa, quedó como presidente de transición.\nEn marzo y en julio de 2025, fuerzas del gobierno y grupos aliados masacraron a civiles alauitas y drusos, dos minorías religiosas. En enero de 2026, después de combates con el gobierno, las fuerzas kurdas acordaron integrarse al Estado. Meses después su jefe, Mazloum Abdi, dio esa unión por terminada, según la prensa libanesa. No pudimos comprobar cuánto se cumplió.\nLa agencia de la ONU para los refugiados contaba en diciembre de 2026 casi cuatro millones de sirios de vuelta en sus casas en dos años, desde otros países y desde otras partes de Siria.",
                     },
                     {
                         "h": "El mar: los que se fueron",
@@ -138,7 +138,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿Por qué los Estados Unidos invadieron Irak?",
-        contexto="Las armas no estaban, así que la pregunta quedó abierta: ¿las creían reales, o eran una excusa? Hay explicaciones para todos los gustos: la seguridad, el petróleo, Israel, llevar la democracia, demostrar fuerza. Buena parte de los documentos sigue sin publicarse. Por eso los autores dependen mucho de entrevistas y memorias de los que tomaron la decisión, y discuten cuánto se les puede creer.",
+        contexto="Las armas no estaban, así que la pregunta quedó abierta: ¿las creían reales, o eran una excusa? Hay explicaciones para todos los gustos: la seguridad, el petróleo, Israel, llevar la democracia, demostrar fuerza. Buena parte de los documentos sigue sin publicarse. Por eso los autores dependen mucho de entrevistas y memorias de los que tomaron la decisión, y discuten cuánto se les puede creer. Una advertencia: las tres voces que siguen son de estadounidenses. En esta discusión se escucha mucho menos a los iraquíes, que pusieron la mayor parte de los muertos.",
         voces=[
             voz(
                 "Melvyn Leffler", "*Confronting Saddam Hussein* (2023)",
@@ -162,12 +162,12 @@ WEEK = {
                 postura="Pesó la alianza con Israel",
             ),
         ],
-        acuerdo="Irak no tenía las armas que se le atribuían ni participó en el 11 de septiembre. Sin los atentados, la invasión era muy poco probable. Bush tomó la decisión. El Consejo de Seguridad no la autorizó, y nadie había preparado en serio lo que venía después de la caída de Saddam.",
+        acuerdo="Irak no tenía las armas que se le atribuían ni participó en el 11 de septiembre. Sin los atentados, la invasión era muy poco probable. Bush tomó la decisión. El Consejo de Seguridad no la autorizó, y lo que venía después de la caída de Saddam se planeó poco y mal.",
         abierto="Cuánto pesó el petróleo: pocos lo ven como la causa única, y muchos lo suman a otras, porque asegurar la región era también asegurar su energía. Tampoco está cerrado cuánto hubo de error sincero y cuánto de exageración a propósito. La comisión de 2005 aclaró que no le habían encargado juzgar cómo usaron la información los políticos.",
     ),
     "decision": decision(
         cuando="12 de marzo de 2003", lugar="Santiago de Chile",
-        situacion="Sos asesor del presidente Ricardo Lagos. Chile ocupa por dos años un asiento en el Consejo de Seguridad, y su voto vale uno, igual que el de México. Los Estados Unidos, Gran Bretaña y España proponen una resolución que abre la puerta a la guerra. Necesitan nueve votos de quince y que nadie la vete.\nSeis países no dijeron qué van a hacer: Chile, México, Angola, Camerún, Guinea y Pakistán. Bush llama por teléfono y dice que ya tiene ocho. El tratado de libre comercio con los Estados Unidos, que llevó más de diez años de negociación, todavía no está firmado. En la calle, acá y en México, la mayoría no quiere la guerra. Lagos te pregunta qué harías.",
+        situacion="Sos asesor del presidente Ricardo Lagos. Chile ocupa por dos años un asiento en el Consejo de Seguridad, y su voto vale uno, igual que el de México. Los Estados Unidos, Gran Bretaña y España proponen una resolución que abre la puerta a la guerra. Necesitan nueve votos de quince y que nadie la vete.\nSeis países no dijeron qué van a hacer: Chile, México, Angola, Camerún, Guinea y Pakistán. Bush llama por teléfono y dice que ya tiene ocho. El tratado de libre comercio con los Estados Unidos, que Chile esperaba desde los años noventa, ya está negociado y todavía no se firmó. En la calle, acá y en México, la mayoría no quiere la guerra. Lagos te pregunta qué harías.",
         sabian="Que Francia había anunciado su veto. Que los inspectores seguían trabajando y pedían tiempo. Que las tropas ya estaban en el Golfo. Que Chile venía de una dictadura y se presentaba al mundo como un país que respeta las reglas.",
         no_sabian="Que las armas no existían. Que la guerra iba a empezar igual, sin votación, ocho días después. Si Washington iba a castigar a los que dijeran que no, y cuánto.",
         opciones=[
@@ -181,7 +181,7 @@ WEEK = {
                    "Unas tres semanas más y una lista de pruebas concretas. Si Irak cumple, no hay guerra; si no cumple, el Consejo decide unido. Hasta los británicos parecen interesados.",
                    "Con las tropas ya desplegadas, Washington no quiere esperar. Y si Irak no cumple, habrás ayudado a fijar la fecha de la guerra."),
         ],
-        que_paso="Lagos le dijo a Bush que no lo acompañaba. El 14 de marzo los seis se reunieron en Nueva York para tratar la propuesta chilena. Según el diplomático Heraldo Muñoz, asesor de Lagos en esos días, el embajador estadounidense avisó que la tomarían como un gesto poco amistoso, y la reunión se deshizo. Lagos la hizo pública igual, y los Estados Unidos la rechazaron.\nLa resolución nunca se votó. El 19 de marzo, horas antes del ataque, el embajador chileno, Juan Gabriel Valdés, dijo que solo se podía leer «con pesadumbre lo que podría haber sido cuando lo que podría haber sido era la paz». El mexicano, Adolfo Aguilar Zinser, lamentó que no hubiera acuerdo.\nEl tratado con Chile se firmó el 6 de junio de 2003. Aguilar Zinser dejó su cargo a fines de ese año, después de criticar en público la manera en que los Estados Unidos trataban a México.",
+        que_paso="Lagos le dijo a Bush que no lo acompañaba. El 14 de marzo los seis se reunieron en Nueva York para tratar la propuesta chilena. Según el diplomático Heraldo Muñoz, asesor de Lagos en esos días, el embajador estadounidense avisó que la tomarían como un acto hostil, y la reunión se deshizo. Lagos la hizo pública igual, y los Estados Unidos la rechazaron.\nLa resolución nunca se votó. El 19 de marzo, horas antes del ataque, el embajador chileno, Juan Gabriel Valdés, dijo que solo se podía leer «con pesadumbre lo que podría haber sido cuando lo que podría haber sido era la paz». El mexicano, Adolfo Aguilar Zinser, lamentó que no hubiera acuerdo.\nEl tratado con Chile se firmó el 6 de junio de 2003. Aguilar Zinser dejó su cargo a fines de ese año, después de criticar en público la manera en que los Estados Unidos trataban a México.",
     ),
     "vocab": [
         ["Armas de destrucción masiva", "Las nucleares, las químicas y las biológicas: las que pueden matar a muchísima gente de una sola vez, sin distinguir soldados de civiles.",
@@ -252,8 +252,6 @@ WEEK = {
         ["Noticias ONU, septiembre de 2004: Kofi Annan y la legalidad de la guerra", "https://news.un.org/en/story/2004/09/115352"],
         ["Consejo de Seguridad, acta de la sesión 4721, 19 de marzo de 2003: México y Chile", "https://digitallibrary.un.org/record/490369/files/S_PV.4721-ES.pdf"],
         ["openDemocracy, entrevista con Heraldo Muñoz sobre Chile y la guerra de Irak (2006)", "https://www.opendemocracy.net/en/chile-3292jsp/"],
-        ["*Dawn*, marzo de 2008, sobre el libro de Muñoz: la reunión del 14 de marzo", "https://www.dawn.com/news/294943"],
-        ["Inter Press Service, 13 de marzo de 2003: Chile y México ante la votación", "https://www.ipsnews.net/?p=4151"],
         ["Universidad de California en Berkeley, homenaje a Adolfo Aguilar Zinser (2005)", "https://clas.berkeley.edu/sites/default/files/publications/clasfall2005-adolfoaguilarzinser.pdf"],
         ["Amy Hagopian y otros, «Mortality in Iraq…», *PLOS Medicine* (2013)", "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001533"],
         ["CBS, sobre Abu Ghraib y el informe Taguba (2004)", "https://www.cbsnews.com/news/abuse-at-abu-ghraib/"],
@@ -261,7 +259,6 @@ WEEK = {
         ["Joseph Stieb, reseña de Leffler en *War on the Rocks* (2023)", "https://warontherocks.com/2023/01/confronting-the-iraq-war-melvyn-leffler-george-bush-and-the-problem-of-trusting-your-sources/"],
         ["Fred Kaplan, «Why Did We Invade Iraq?», sobre el libro de Draper (2021)", "https://bunkhistory.org/resources/why-did-we-invade-iraq-by-fred-kaplan-the-new-york-review-of-books"],
         ["Michael Massing, «The Storm over the Israel Lobby», *The New York Review of Books* (2006)", "https://www.nybooks.com/articles/2006/06/08/the-storm-over-the-israel-lobby/"],
-        ["Reuters, abril de 2011: la absolución de Fadia Hamdi", "https://stabroeknews.com/2011/04/20/news/guyana/slap-that-was-heard-across-arab-world-%e2%80%98didn%e2%80%99t-happen%e2%80%99"],
         ["*The Irish Times*, 2011: el mito de Bouazizi visto desde Sidi Bouzid", "https://www.irishtimes.com/news/death-of-arab-spring-martyr-which-led-to-uprisings-may-not-be-all-it-seems-1.16097"],
         ["Universidad de Illinois, sobre el libro de Asef Bayat (2017)", "https://news.illinois.edu/making-sense-of-the-arab-spring/"],
         ["Universidad de Harvard, sobre el trabajo de Brownlee, Masoud y Reynolds", "https://ash.harvard.edu/resources/the-arab-spring/"],
@@ -270,15 +267,18 @@ WEEK = {
         ["Comisión de la ONU sobre Siria, comunicado sobre el genocidio yazidí (2016)", "https://www.ecoi.net/en/document/1345919.html"],
         ["Valeria Cetorelli y otros, sobre los yazidíes muertos y secuestrados, *PLOS Medicine* (2017)", "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002297"],
         ["Wilson Center, cronología del Estado Islámico", "https://www.wilsoncenter.org/article/timeline-the-rise-spread-and-fall-the-islamic-state"],
-        ["Premio Nobel de la Paz 2018, Nadia Murad", "https://www.nobelprize.org/prizes/peace/2018/murad/facts/"],
         ["Human Rights Watch, informe mundial 2026: Siria (y los capítulos de Túnez, Egipto, Libia, Afganistán e Irak)", "https://www.hrw.org/world-report/2026/country-chapters/syria"],
         ["Human Rights Watch, sobre la matanza de Rabaa (2014)", "https://www.hrw.org/report/2014/08/12/all-according-plan/raba-massacre-and-mass-killings-protesters-egypt"],
+        ["Al Jazeera, enero de 2011: la vida de Mohamed Bouazizi", "https://www.aljazeera.com/features/2011/1/20/the-tragic-life-of-a-street-vendor"],
         ["*L'Orient Today*, 2026: la integración de las fuerzas kurdas al Estado sirio", "https://today.lorientlejour.com/article/1545195/syrian-kurdish-leader-says-integration-with-damascus-complete.html"],
+        ["Organización Mundial de la Salud, enero de 2008: las 151.000 muertes violentas en Irak", "https://www.who.int/news/item/09-01-2008-new-study-estimates-151-000-violent-iraqi-deaths-since-2003-invasion"],
+        ["Organización Internacional para las Migraciones, enero de 2016: llegadas y muertes en el Mediterráneo en 2015", "https://www.iom.int/news/iom-counts-3771-migrant-fatalities-mediterranean-2015"],
+        ["Al Jazeera, enero de 2026: el acuerdo entre el gobierno sirio y las fuerzas kurdas", "https://www.aljazeera.com/news/2026/1/18/syria-announces-ceasefire-agreement-with-kurd-led-sdf-after-heavy-fighting"],
     ],
     "dudas": [
-        "Las cifras de la OIM sobre el Mediterráneo en 2015, la de retornos a Siria de la ONU (diciembre de 2026) y las 151.000 muertes de la encuesta IFHS las vimos en resúmenes de búsqueda: las páginas originales no se dejaron abrir.",
+        "Las cifras de la OIM sobre el Mediterráneo en 2015, la de retornos a Siria de la ONU (diciembre de 2026) y las 151.000 muertes de la encuesta IFHS coinciden con los comunicados de esos organismos, que vimos en resúmenes de búsqueda y no enteros.",
         "Los libros de Leffler, Draper, Bayat, Brownlee, y Mearsheimer y Walt los contamos por reseñas, entrevistas y presentaciones, no por el libro mismo.",
-        "Varias fechas de Túnez, Egipto, Libia y los primeros días de Siria salen de Wikipedia y falta confirmarlas con una obra académica. Lo mismo la firma del tratado entre Chile y los Estados Unidos.",
+        "Varias fechas de Túnez, Egipto, Libia y los primeros días de Siria salen de Wikipedia y falta confirmarlas con una obra académica. Lo mismo los 338 muertos de Túnez y los 846 de Egipto.",
         "La presión sobre los seis países indecisos está contada sobre todo por Heraldo Muñoz, que trabajaba para el gobierno chileno. No vimos la versión estadounidense.",
     ],
 }
