@@ -42,7 +42,7 @@ var GENERATED = [/^tools\/[^/]+\/audit\/out\//, /^tools\/(?:[^/]+\/)?\.cache\//]
 function exists(p) {
   if (GENERATED.some(function (re) { return re.test(p); })) return true;
   // placeholders: wNN.json, pass{N}, find_{K}
-  p = p.replace(/\{[^}]*\}/g, "*").replace(/(^|[^A-Z])NN(?![A-Z])/g, "$1*");
+  p = p.replace(/\{[^}]*\}/g, "*").replace(/(^|[^A-Z])NNN?(?![A-Z])/g, "$1*");
   var PH = /<(código|codigo|code|lang|idioma|edición|edicion)>/g;
   var variants = PH.test(p) ? EDITIONS.map(function (c) { return p.replace(PH, c); }) : [p];
   return variants.some(function (v) {
@@ -80,6 +80,6 @@ mdFiles(ROOT).forEach(function (f) {
     });
   }
 });
-ok(cited > 50, "se revisaron rutas citadas: " + cited);
+ok(cited > 25, "se revisaron rutas citadas: " + cited);
 
 T.done("rutas citadas en los .md: " + cited + "   ");

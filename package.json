@@ -1,8 +1,8 @@
 {
   "name": "clio",
-  "version": "1.0.1",
+  "version": "0.1.0",
   "private": true,
-  "description": "Clío: la filosofía y la teología de todo el mundo para leer, en 234 semanas, con recorridos, hilos, línea de tiempo y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
+  "description": "Clío: la historia de todo el mundo para leer, semana por semana, con fuentes, debates, mapas, hilos, línea de tiempo y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
   "engines": {
     "node": "22.x"
   },
@@ -11,8 +11,9 @@
     "build": "python3 tools/curso/build_course.py",
     "smoke": "NODE_PATH=$(npm root -g) node tools/lib/smoke.js",
     "lint": "npx --yes eslint@10 docs tools/lib",
-    "publicar": "sh tools/publicar_clio.sh ../clio",
-    "start": "cd docs && python3 -m http.server 8000"
+    "start": "cd docs && python3 -m http.server 8000",
+    "check": "python3 tools/curso/check_curso.py --parcial",
+    "tema": "python3 tools/tema/hacer_tema.py"
   },
   "license": "UNLICENSED"
 }
