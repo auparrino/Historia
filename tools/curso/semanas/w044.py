@@ -24,7 +24,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Constantinopla, 29 de mayo de 1453",
-                        "r": "Los otomanos habían empezado hacia 1300 como un grupo de guerreros turcos en el noroeste de la actual Turquía. Siglo y medio después rodeaban Constantinopla, lo último que quedaba del Imperio romano de Oriente (semana 23).\nMehmed II tenía 21 años. Puso cañones enormes frente a las murallas e hizo pasar barcos por tierra, sobre troncos engrasados, para esquivar la cadena que cerraba el puerto. El 21 de mayo ofreció dejar salir a todos si le entregaban la ciudad. El emperador Constantino XI dijo que no. Murió en el asalto final, el día 29.\nHubo saqueo, unos miles de muertos y una cantidad enorme de gente vendida como esclava. Suele decirse que fueron unas 30.000 personas, la mayor parte de las que quedaban. Es una estimación.",
+                        "r": "Los otomanos habían empezado hacia 1300 como un grupo de guerreros turcos en el noroeste de la actual Turquía. Siglo y medio después rodeaban Constantinopla, casi lo último que quedaba del Imperio romano de Oriente (semana 23).\nMehmed II tenía 21 años. Puso cañones enormes frente a las murallas e hizo pasar barcos por tierra, sobre troncos engrasados, para esquivar la cadena que cerraba el puerto. Antes del asalto final ofreció dejar salir a todos si le entregaban la ciudad. El emperador Constantino XI dijo que no. Murió peleando el día 29, cuando cayó la ciudad.\nHubo saqueo, unos miles de muertos y una cantidad enorme de gente vendida como esclava. Suele decirse que fueron unas 30.000 personas, la mayor parte de las que quedaban. Es una estimación.",
                         "tip": "La ciudad siguió llamándose *Kostantiniyye* en los papeles otomanos. «Istanbul», que se usaba en la calle, viene del griego y quiere decir, más o menos, «a la ciudad».",
                     },
                     {
@@ -63,13 +63,13 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "¿Fue la pólvora?",
-                        "r": "En los años setenta, los historiadores Marshall Hodgson y William McNeill los llamaron **«imperios de la pólvora»**. La idea era clara: un cañón sale carísimo, así que solo un Estado grande puede tener muchos, y con ellos tira abajo los castillos de los demás.\nSirve en algunos casos. En Chaldirán, en 1514, los cañones y mosquetes otomanos deshicieron a la caballería de Ismaíl, que casi no tenía armas de fuego.\nPero los otomanos ya habían crecido mucho antes de tener buena artillería. Los safávidas conquistaron Irán a caballo. Y en Panipat, Babur cuenta tres cosas a la vez: los cañones en el centro, las flechas desde atrás y un rival que no pagaba a sus soldados.",
+                        "r": "El historiador Marshall Hodgson los llamó **«imperios de la pólvora»** en un libro que salió en 1974, cuando él ya había muerto. Su colega William McNeill tomó la idea y la desarrolló. Dice así: un cañón sale carísimo, así que solo un Estado grande puede tener muchos, y con ellos tira abajo los castillos de los demás.\nSirve en algunos casos. En Chaldirán, en 1514, los cañones y mosquetes otomanos deshicieron a la caballería de Ismaíl, que casi no tenía armas de fuego.\nPero los otomanos ya habían crecido mucho antes de tener buena artillería. Los safávidas conquistaron Irán a caballo. Y en Panipat, Babur cuenta tres cosas a la vez: los cañones en el centro, las flechas desde atrás y un rival que no pagaba a sus soldados.",
                         "tip": "Después de Chaldirán, Ismaíl, que se creía invencible, no volvió a dirigir una campaña. Una derrota también le pega a una fe.",
                     },
                     {
                         "h": "Gente que le debía todo al soberano",
                         "r": "El peligro de un rey era la nobleza: familias con tierras, soldados y apellido. Los tres imperios buscaron la manera de no depender de ella.\nLos otomanos usaron a los chicos del *devshirme*. Abbas formó un cuerpo de *gulams*, «esclavos del sha», con cautivos georgianos, armenios y circasianos, para frenar a los kizilbash. Akbar ordenó a sus oficiales por rangos, los **mansabs**, con un sueldo y un número de jinetes que debían mantener.\nMuchos no cobraban en moneda: recibían los impuestos de unas aldeas por un tiempo. Ni el cargo ni las aldeas pasaban de manera automática al hijo. Abajo de todo eso estaba el campesino que pagaba. Cambiaba el señor; la cuota, rara vez.",
-                        "ex": [["«Entre nosotros no queda lugar para el mérito: el nacimiento es la medida de todo.»", "Ogier Ghiselin de Busbecq, embajador austríaco, comparando su país con la corte otomana, *Carta I* (1555); traducido de la versión inglesa de Forster y Daniell (1881)"]],
+                        "ex": [["«Entre nosotros no queda lugar para el mérito: el nacimiento es la medida de todo.»", "Ogier Ghiselin de Busbecq, diplomático flamenco, embajador de los Habsburgo de Viena, comparando su mundo con la corte otomana, *Carta I* (1555); traducido de la versión inglesa de Forster y Daniell (1881)"]],
                     },
                     {
                         "h": "Una fe de Estado y muchas excepciones",
@@ -87,11 +87,11 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: un plato con tulipanes",
-                        "r": "Mirá el dibujo de esta semana. Es un plato de **Iznik**, una ciudad cerca de Estambul. Los alfareros querían algo tan blanco y brillante como la porcelana china que coleccionaba el palacio. No conocían la receta, y lo resolvieron con una pasta de cuarzo cubierta de vidrio.\nEl borde de olas imita a China. Las flores son de ahí: tulipanes, claveles, rosas y jacintos. El rojo, un poco en relieve, apareció hacia 1557 y se volvió la marca de la casa.\nEn el camino a Estambul, a mitad del invierno, a Busbecq le regalaron ramos de tulipanes. Casi no tenían olor, escribió, y le asombraron los colores.",
+                        "r": "Mirá el dibujo de esta semana. Es un plato de **Iznik**, una ciudad cerca de Estambul. Los alfareros querían algo tan blanco y brillante como la porcelana china que coleccionaba el palacio. No conocían la receta, y lo resolvieron con una pasta de cuarzo cubierta de vidrio.\nEl borde de olas imita a China. Las flores son de ahí: tulipanes, claveles, rosas y jacintos. El rojo, un poco en relieve, apareció hacia 1557 y se volvió la marca de la casa.\nEn el camino a Estambul, a mitad del invierno, a Busbecq le regalaron ramos de tulipanes. Le asombró verlos florecer con ese frío. Casi no tienen olor, escribió: lo que vale son los colores.",
                     },
                     {
                         "h": "Cambió: el impuesto que volvió",
-                        "r": "En 1679 **Aurangzeb**, bisnieto de Akbar, volvió a cobrarles a los hindúes la *yizia*, el impuesto a los no musulmanes. También hizo destruir templos. Las crónicas hablan de cientos; el historiador Richard Eaton encontró prueba firme de unos quince.\nAl mismo tiempo, en sus últimas décadas hubo más nobles hindúes que nunca: casi un tercio. Muchos eran jefes marathas del centro de la India, que se habían ganado el puesto peleando contra él.\nEste reinado se discute con pasión en la India de hoy. Conviene mirar las dos columnas de datos juntas.",
+                        "r": "En 1679 **Aurangzeb**, bisnieto de Akbar, volvió a cobrarles a los hindúes la *yizia*, el impuesto a los no musulmanes. También hizo destruir templos. Las crónicas hablan de cientos; el historiador Richard Eaton contó unos quince casos con prueba firme en todo el reinado.\nAl mismo tiempo, en sus últimas décadas hubo más nobles hindúes que nunca: casi un tercio. Muchos eran jefes marathas del centro de la India, que se habían ganado el puesto peleando contra él.\nEste reinado se discute con pasión en la India de hoy. Conviene mirar las dos columnas de datos juntas.",
                     },
                     {
                         "h": "Siguió igual: convivir no era ser iguales",
@@ -110,7 +110,7 @@ WEEK = {
         derechos="dp",
         traduccion="propia",
         vista=[["*The Bābur-nāma in English*, trad. de Annette S. Beveridge (Londres, 1921), de donde traducimos", "https://www.gutenberg.org/ebooks/44608"]],
-        contexto="Babur anotó su vida desde los doce años: batallas perdidas, borracheras, árboles, poemas. Tras vencer en Panipat escribió un capítulo sobre la India, con sus animales, frutas, ríos y costumbres. Los dos primeros tramos son de ahí. El tercero es de una carta a Jwaja Kalan, un amigo que detestaba la India y se había vuelto a Afganistán. El propio Babur la copió en el libro.",
+        contexto="Babur cuenta su vida desde los doce años, cuando heredó el trono: batallas perdidas, borracheras, árboles, poemas. Tras vencer en Panipat escribió un capítulo sobre la India, con sus animales, frutas, ríos y costumbres. Los dos primeros tramos son de ahí. El tercero es de una carta a Jwaja Kalan, un amigo que detestaba la India y se había vuelto a Afganistán. El propio Babur la copió en el libro.",
         quien="Un conquistador que era también un gran escritor. Había perdido Samarcanda, la ciudad de sus antepasados, y gobernaba un país que no había elegido. Escribía en turco, la lengua de su casa, y no en persa, que era la de la gente culta. Habla de sí mismo con una franqueza rara en un rey, pero es él quien elige qué confesar.",
         para_quien="Para sus hijos y sus compañeros, que tenían que saber qué tierra heredaban. Muchos de los suyos querían volverse a Kabul con el botín. El balance de defectos y ventajas contesta una pregunta que se hacían todos en el campamento: ¿por qué nos quedamos?",
         tramos=[
@@ -127,7 +127,7 @@ WEEK = {
                 [["aquellas tierras", "Kabul y las montañas del actual Afganistán"], ["jurado no pecar más", "en 1527, antes de una batalla, había prometido dejar el vino"], ["sabores permitidos", "los que la ley religiosa no prohíbe, a diferencia del vino"]],
             ),
         ],
-        no_dice="No cuenta qué pensaban de él los que vivían ahí. Dice que no hay talento y, unas líneas después, que 680 hombres de Agra trabajan cada día en sus edificios: nunca les pregunta nada. Tampoco se acuerda en este balance de los miles de muertos de Panipat ni de los pueblos saqueados. Y un país sin baños ni colegios es una exageración de extranjero que extraña.",
+        no_dice="No cuenta qué pensaban de él los que vivían ahí. Dice que no hay talento y, unas líneas después, que 680 canteros de Agra trabajan cada día en sus edificios: nunca les pregunta nada. Tampoco se acuerda en este balance de los miles de muertos de Panipat ni de los pueblos saqueados. Y un país sin baños ni colegios es una exageración de extranjero que extraña.",
         compara="Con las memorias de su bisnieto Jahangir, nacido en la India, que describe sus flores, sus pájaros y sus mangos como cosas propias. En tres generaciones la tierra ajena se volvió la casa. También con las crónicas y poemas en lenguas de la India, que cuentan la llegada de estos turcos desde el otro lado.",
     ),
     "debate": debate(
@@ -201,7 +201,7 @@ WEEK = {
          "Un *mansab* de 5.000 era de los más altos, y podía tenerlo un príncipe hindú.", "Un título de nobleza hereditario: el *mansab* lo daba y lo quitaba el emperador."],
         ["Sulh-i kul", "«Paz con todos» en persa: el principio de Akbar y de Abu'l Fazl de tratar bien a los súbditos de cualquier religión.",
          "Abu'l Fazl puso el *sulh-i kul* entre las causas por las que se rebelaron algunos en 1580.", "La libertad de cultos moderna: esta era una decisión del emperador, no un derecho de cada uno."],
-        ["Imperios de la pólvora", "El nombre que Marshall Hodgson y William McNeill les dieron a los otomanos, safávidas y mogoles, por el peso de la artillería en su poder.",
+        ["Imperios de la pólvora", "El nombre que Marshall Hodgson les dio, y William McNeill difundió, a los otomanos, safávidas y mogoles, por el peso de la artillería en su poder.",
          "Chaldirán, donde los cañones decidieron la batalla, es el ejemplo preferido de esta idea.", "Una explicación completa: hoy se usa más como etiqueta de una época que como causa."],
         ["Haseki", "El título de la favorita del sultán otomano, creado para Hürrem, que pasó a tener un sueldo altísimo y fundaciones propias.",
          "La cocina para pobres de Jerusalén es una obra de la *haseki* Hürrem, de 1552.", "La madre del sultán, que tenía otro título y solía mandar más."],
@@ -269,6 +269,9 @@ WEEK = {
         ["Suraiya Faroqhi, *The Ottoman Empire and the World Around It* (2004), págs. 42-44", "https://archive.org/details/ottoman-empire-and-the-world-around-it_202503"],
         ["Baki Tezcan, *The Second Ottoman Empire* (2010), introducción", "https://assets.cambridge.org/97805215/19496/excerpt/9780521519496_excerpt.pdf"],
         ["Bernard Lewis, «Some Reflections on the Decline of the Ottoman Empire» (1958), resumen", "https://socialsciencelibrary.org/?p=16038"],
+        ["Richard M. Eaton, «Temple Desecration and Indo-Muslim States», *Frontline* (2000-2001), con la lista de los casos probados", "http://www.columbia.edu/itc/mealac/pritchett/00islamlinks/txt_eaton_temples1.pdf"],
+        ["Audrey Truschke, sobre Aurangzeb y los templos, *Scroll* (2017)", "https://scroll.in/article/829943/what-aurangzeb-did-to-preserve-hindu-temples-and-protect-non-muslim-religious-leaders"],
+        ["*The Christian Science Monitor*, sobre la cocina de Hürrem en Jerusalén, todavía en marcha (2023)", "https://www.csmonitor.com/World/Middle-East/2023/0726/Centuries-old-Jerusalem-soup-kitchen-serves-up-food-with-dignity"],
         ["Wikipedia, «Ottoman decline thesis», «Gunpowder empires», «Fall of Constantinople», «Hurrem Sultan», «Aurangzeb», «Mansabdar», «Iznik pottery» y «Taj Mahal», como orientación", "https://en.wikipedia.org/wiki/Ottoman_decline_thesis"],
     ],
     "dudas": [
@@ -278,6 +281,6 @@ WEEK = {
         "Los 400.000 deportados de 1604 son la cifra de la *Encyclopaedia Iranica*; las fuentes de la época no permiten contarlos.",
         "Del artículo de Bernard Lewis solo pudimos leer el resumen; sus razones están contadas a partir de ahí y de quienes lo discuten.",
         "La edad de Ismaíl al tomar Tabriz, el origen exacto de Hürrem y la fecha de su boda se conocen de manera aproximada.",
-        "Los porcentajes de nobles hindúes y el recuento de templos destruidos bajo Aurangzeb (Athar Ali y Richard Eaton) los tomamos de resúmenes de sus trabajos.",
+        "Cuántos templos se destruyeron bajo Aurangzeb se discute: Richard Eaton cuenta unos quince casos probados, la historiadora Audrey Truschke habla de unas pocas docenas como máximo y las crónicas dan cientos. La proporción de nobles hindúes viene de un recuento de Athar Ali que leímos citado por otros.",
     ],
 }

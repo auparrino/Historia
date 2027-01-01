@@ -23,14 +23,14 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Los que cardaban la lana",
-                        "r": "Florencia vivía de vender paños. Para hacerlos hacía falta gente que lavara, peinara, hilara y tiñera la lana. Trabajaban por poca plata y casi ninguno podía entrar en un gremio, la asociación de oficio que fijaba las reglas y daba acceso al gobierno. A los cardadores y a otros peones les decían ***ciompi***.\nEn julio de 1378 tomaron el palacio. Pusieron al frente a uno de los suyos, el cardador Michele di Lando, y se crearon tres gremios nuevos. Los hombres agremiados pasaron de unos 5.000 a casi 13.000.\nDuró poco. A fines de agosto, los otros gremios los derrotaron en la plaza y Michele di Lando se puso del lado de los vencedores. El 1 de septiembre el gremio de los más pobres ya estaba disuelto.",
+                        "r": "Florencia vivía de vender paños. Para hacerlos hacía falta gente que lavara, peinara, hilara y tiñera la lana. Trabajaban por poca plata y casi ninguno podía entrar en un gremio, la asociación de oficio que fijaba las reglas y daba acceso al gobierno. A los cardadores y a otros peones les decían ***ciompi***.\nEn julio de 1378 tomaron el palacio. Pusieron al frente a uno de los suyos, el cardador Michele di Lando, y se crearon tres gremios nuevos. Los hombres agremiados pasaron de entre 4.000 y 5.000 a casi 13.000.\nDuró poco. A fines de agosto, los otros gremios los derrotaron en la plaza y Michele di Lando se puso del lado de los vencedores. El 1 de septiembre el gremio de los más pobres ya estaba disuelto.",
                         "ex": [
                             ["«Desnúdennos a todos: nos van a ver parecidos. Vístannos a nosotros con la ropa de ellos y a ellos con la nuestra: sin duda nosotros vamos a parecer nobles y ellos no».", "Nicolás Maquiavelo, *Historia de Florencia*, libro III (década de 1520). Traducción propia. Es un discurso que él le hace decir a un rebelde, siglo y medio después"],
                         ],
                     },
                     {
                         "h": "1427: la ciudad se cuenta a sí misma",
-                        "r": "Las guerras con Milán salían carísimas. En 1427 el gobierno ordenó un **catastro**: cada jefe de familia tenía que declarar sus casas, sus negocios, sus deudas y cuántas «bocas» alimentaba. Los papeles se conservan casi enteros y hoy se pueden consultar en una base de datos.\nEn la ciudad había 9.780 hogares y unas 38.000 personas. De cada siete hogares, uno no tenía ninguna riqueza que declarar. En la otra punta, 137 familias, el 1,4 %, juntaban casi el 30 % de todo.\nDe esas casas ricas salía buena parte de los encargos. El banquero Palla Strozzi le pagó a Gentile da Fabriano 300 florines de oro por una *Adoración de los Reyes* terminada en 1423. En la procesión de los Reyes, los especialistas creen reconocer al propio Strozzi.",
+                        "r": "Las guerras con Milán salían carísimas. En 1427 el gobierno ordenó un **catastro**: cada jefe de familia tenía que declarar sus casas, sus negocios, sus deudas y cuántas «bocas» alimentaba. Los papeles se conservan casi enteros y hoy se pueden consultar en una base de datos.\nEn la ciudad había 9.780 hogares y unas 38.000 personas. De cada siete hogares, uno no tenía ninguna riqueza que declarar. En la otra punta, 137 familias, el 1,4 %, juntaban casi el 30 % de todo.\nDe esas casas ricas salía buena parte de los encargos. El banquero Palla Strozzi le pagó a Gentile da Fabriano 300 florines de oro por una *Adoración de los Reyes* terminada en 1423. En la procesión de los Reyes, la galería de los Uffizi, que guarda el cuadro, reconoce al propio Strozzi, con turbante y un halcón, y a su hijo Lorenzo. Otros lo discuten.",
                         "table": {
                             "head": ["Florencia, 1427", "Hogares"],
                             "rows": [
@@ -78,7 +78,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Por qué la imprenta prendió tan rápido?",
-                        "r": "Porque ya había quien comprara. Las universidades, los comerciantes y las ciudades venían pidiendo más libros desde mucho antes, y los talleres de copistas no daban abasto. También había papel, un invento chino que llegó a Europa por el mundo islámico y que costaba mucho menos que el pergamino, hecho de piel de animal.\nEl alfabeto ayudó: con menos de trescientos signos, contando mayúsculas y abreviaturas, Gutenberg armó una Biblia entera en latín. El chino pide miles, y por eso en China tallar la plancha entera seguía siendo un buen negocio.\nY estaba la Iglesia, un cliente enorme. Entre lo primero que salió de las prensas de Maguncia hay miles de **indulgencias**, los papeles que prometían un perdón a cambio de una limosna. Unos sesenta años después, los impresos en contra de esas indulgencias iban a partir a la Iglesia en dos (semana 53).",
+                        "r": "Porque ya había quien comprara. Las universidades, los comerciantes y las ciudades venían pidiendo más libros desde mucho antes, y los talleres de copistas no daban abasto. También había papel, un invento chino que llegó a Europa por el mundo islámico y que costaba mucho menos que el pergamino, hecho de piel de animal.\nEl alfabeto ayudó: con casi trescientos signos, contando mayúsculas y abreviaturas, Gutenberg armó una Biblia entera en latín. El chino pide miles, y por eso en China tallar la plancha entera seguía siendo un buen negocio.\nY estaba la Iglesia, un cliente enorme. Entre lo primero que salió de las prensas de Maguncia hay miles de **indulgencias**, los papeles que prometían un perdón a cambio de una limosna. Unos sesenta años después, los impresos en contra de esas indulgencias iban a partir a la Iglesia en dos (semana 53).",
                     },
                 ],
             },
@@ -91,11 +91,11 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: la dote, el convento, la casa",
-                        "r": "En 1425 Florencia abrió un fondo público de dotes, el ***Monte delle doti***. El padre depositaba una suma cuando la hija era chica y la cobraba, con intereses, cuando se casaba. Las muchachas solían casarse antes de los veinte. Cuando la dote no alcanzaba, el convento era una salida frecuente.\nAlgunas aprovecharon las rendijas. Laura Cereta, de Brescia, juntó en 1488 un volumen con 82 cartas suyas. En Florencia, la monja Plautilla Nelli (1524-1588) pintó una *Última Cena* de siete metros. Y en 1616 Artemisia Gentileschi entró en la academia de pintores de la ciudad; suele decirse que fue la primera mujer.\nFijate en las fechas: los nombres aparecen de a uno y, muchos, cuando el Renacimiento ya terminaba.",
+                        "r": "En 1425 Florencia abrió un fondo público de dotes, el ***Monte delle doti***. El padre depositaba una suma cuando la hija era chica y el fondo la pagaba, con intereses, cuando ella se casaba. Las muchachas solían casarse jóvenes, muchas antes de los veinte. Cuando la dote no alcanzaba, el convento era una salida frecuente.\nAlgunas aprovecharon las rendijas. Laura Cereta, de Brescia, juntó en 1488 un volumen con 82 cartas suyas. En Florencia, la monja Plautilla Nelli (1524-1588) pintó una *Última Cena* de siete metros. Y en 1616 Artemisia Gentileschi entró en la academia de pintores de la ciudad; suele decirse que fue la primera mujer.\nFijate en las fechas: los nombres aparecen de a uno y, muchos, cuando el Renacimiento ya terminaba.",
                     },
                     {
                         "h": "Siguió igual: gente que se compra",
-                        "r": "En las casas ricas de Toscana había personas esclavizadas, sobre todo mujeres. Las traían del Mar Negro: los registros de venta anotan tártaras, circasianas, rusas, búlgaras.\nEn 1460, en Siena, un muchacho llamado Giorgio contó su historia ante la justicia. A los seis años jugaba en la costa, cerca de Caffa, en Crimea. De un barco genovés bajaron unos hombres, lo agarraron a él y a otro chico de diez, y se los llevaron a la isla de Quíos. Ahí lo asignaron a un florentino, Lorenzo da Ricasoli. A los dieciséis pidió la libertad. No sabemos si se la dieron.\nGiorgio era un nene en los mismos años en que Gutenberg armaba su taller.",
+                        "r": "En las casas ricas de Toscana había personas esclavizadas, sobre todo mujeres. Las traían del Mar Negro: los registros de venta anotan tártaras, circasianas, rusas, búlgaras.\nEn 1460, en Siena, un muchacho llamado Giorgio contó su historia ante la justicia. A los seis años jugaba en la costa, cerca de Caffa, en Crimea. De un barco genovés bajaron unos hombres, lo agarraron a él y a otro chico de diez, y se los llevaron a la isla de Quíos. Ahí lo asignaron a un florentino, Lorenzo da Ricasoli. Sirvió en casas de Quíos y de Ancona, en la costa italiana. A los dieciséis pidió la libertad. No sabemos si se la dieron.\nGiorgio era un nene en los mismos años en que Gutenberg armaba su taller.",
                         "more": ["En la semana 46 vas a ver cómo ese comercio, que llegaba a las casas de Italia, se corre hacia el Atlántico y cambia de escala."],
                     },
                 ],
@@ -112,7 +112,7 @@ WEEK = {
         traduccion="propia",
         vista=[["el texto italiano en Wikisource, completo. La traducción es nuestra", "https://it.wikisource.org/wiki/Lettere_(Machiavelli)/Lettera_XI_a_Francesco_Vettori"]],
         contexto="Durante casi quince años Maquiavelo había sido secretario de la república de Florencia. En 1512 volvieron los Médici y lo echaron. En febrero de 1513 apareció su nombre en la lista de unos conspiradores: lo metieron preso y lo torturaron. Salió en marzo, cuando un Médici fue elegido papa y hubo perdón. Desde entonces vivía en una casa de campo cerca de San Casciano, con poca plata. En esta carta le cuenta a un amigo con buen puesto cómo pasa los días y, al pasar, que escribió un librito. Es *El príncipe*.",
-        quien="Un hombre de 43 años que sabe mucho de política y se quedó sin trabajo. Escribe con gracia y se ríe de sí mismo. También elige qué escena mostrar: el jugador embarrado de la tarde hace brillar al lector de la noche.",
+        quien="Un hombre de 44 años que sabe mucho de política y se quedó sin trabajo. Escribe con gracia y se ríe de sí mismo. También elige qué escena mostrar: el jugador embarrado de la tarde hace brillar al lector de la noche.",
         para_quien="Para Vettori, que vive en Roma cerca del papa Médici y podría recomendarlo. Es una carta de amigos y es un pedido de empleo. Maquiavelo sabe que esas cartas a veces se muestran.",
         tramos=[
             tramo(
@@ -194,7 +194,7 @@ WEEK = {
         ["Perspectiva", "El método para dibujar la profundidad en una superficie plana, con líneas que se juntan en un punto.",
          "Un piso de baldosas que se achica hacia el fondo y hace parecer honda una pared.", "El punto de vista de alguien sobre un tema, que también llamamos perspectiva y viene de la misma imagen."],
         ["Dote", "Los bienes que la familia de la novia entregaba al casarla. El marido los administraba.",
-         "Un padre florentino depositaba en el *Monte delle doti* cuando la hija tenía unos cinco años.", "El precio de la novia, que en otras sociedades paga la familia del novio a la de ella."],
+         "Un padre florentino depositaba en el *Monte delle doti* cuando la hija todavía era una nena.", "El precio de la novia, que en otras sociedades paga la familia del novio a la de ella."],
         ["Incunable", "Un libro impreso en Europa antes de 1501. La palabra viene del latín *incunabula*, «pañales» o «cuna».",
          "La Biblia de Gutenberg, de la que se hicieron unos 180 ejemplares.", "Un manuscrito, que se copiaba a mano. Los primeros incunables lo imitaban tanto que cuesta distinguirlos."],
         ["Letras seudoárabes", "Adornos que imitan la escritura árabe sin formar, por lo general, un texto que se pueda leer.",
@@ -211,7 +211,7 @@ WEEK = {
          punto("Quíos", 26.14, 38.37, "la isla donde lo entregaron a un florentino"),
          punto("El Cairo", 31.24, 30.04, "de Egipto y Siria llegaban los metales que copiaban los pintores")],
         rutas=[ruta("La imprenta baja a Italia", [[8.27, 50.0], [10.5, 47.3], [12.34, 45.44], [12.5, 41.9]], "con los oficiales alemanes, en la década de 1460"),
-               ruta("El camino de Giorgio", [[35.38, 45.03], [31, 43], [28.98, 41.01], [26.3, 39.9], [26.14, 38.37], [22.5, 35.9], [15.8, 37.6], [10.3, 43.5], [11.25, 43.77]], "hacia 1450; después de Quíos, el trazado es aproximado")],
+               ruta("El camino de Giorgio", [[35.38, 45.03], [31, 43], [28.98, 41.01], [26.3, 39.9], [26.14, 38.37], [22.5, 35.9], [19.2, 39.5], [13.5, 43.62], [11.33, 43.32]], "de Caffa a Quíos, Ancona y Siena, entre 1450 y 1460; el trazado es aproximado")],
         nota="Los caminos son aproximados."),
     "linea": [
         hito(1377, "1377", "El templo de Heungdeok imprime el *Jikji* con letras de metal.", mientras="en Corea"),
@@ -243,10 +243,8 @@ WEEK = {
         ["Francesco Guicciardini, *Storia d'Italia*, libro II, capítulo 2: los discursos de Soderini y de Vespucci", "https://it.wikisource.org/wiki/Storia_d%27Italia/Libro_II/Capitolo_II"],
         ["Pasquale Villari, *La storia di Girolamo Savonarola*, tomo I: el Consejo Mayor, los *bigi* y la quema de las vanidades", "https://www.gutenberg.org/ebooks/78880"],
         ["Pasquale Villari, *La storia di Girolamo Savonarola*, tomo II: el intento de Piero, los cinco ejecutados, la excomunión", "https://www.gutenberg.org/ebooks/78881"],
-        ["«Savonarola, Girolamo», entrada de una enciclopedia sobre Maquiavelo (HAL)", "https://halshs.archives-ouvertes.fr/halshs-01111321v1/file/Savonarola,%20Girolamo.pdf"],
         ["*Encyclopædia Britannica* (1911), «Machiavelli, Niccolò»: el despido, la cárcel y la tortura", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Machiavelli,_Niccol%C3%B2"],
         ["Kitchel, «The Ciompi Revolt of 1378», *Hanover Historical Review* (2018)", "https://history.hanover.edu/hhr/18/HHR2018-kitchel.pdf"],
-        ["Patrick Lantschner, sobre los ciompi y sus historiadores (University College London)", "https://discovery.ucl.ac.uk/id/eprint/10091654/3/Lantschner_Edad%20Media%20Open%20Access.pdf"],
         ["Universidad de Brown, *Online Catasto of 1427*: la distribución de la riqueza", "https://cds.library.brown.edu/projects/catasto/newsearch/map.html"],
         ["Reseña de *Tuscans and Their Families*, de Herlihy y Klapisch-Zuber, *The New York Review of Books* (1986): los 38.000 habitantes", "https://www.nybooks.com/articles/1986/10/09/the-other-florence/"],
         ["Jacob Burckhardt, *The Civilisation of the Renaissance in Italy*, traducción inglesa: el velo y la posición de las mujeres", "https://www.gutenberg.org/ebooks/2074"],
@@ -262,8 +260,11 @@ WEEK = {
         ["Capítulo sobre la captura de esclavos en el Mar Negro (Springer, 2023): el testimonio de Giorgio", "https://link.springer.com/chapter/10.1007/978-3-031-13260-5_9"],
         ["«Domestic Slavery in Renaissance Italy», resumen del artículo de Sally McKee (2008)", "https://www.medievalists.net/2014/10/domestic-slavery-renaissance-italy/"],
         ["Museo Getty, «Artemisia Gentileschi: the Woman, the Artist»", "https://www.getty.edu/news/artemisia-gentileschi-the-woman-the-artist/"],
-        ["Wikipedia, «Pseudo-Kufic»: el halo de Gentile da Fabriano, con las referencias a Rosamond Mack", "https://en.wikipedia.org/wiki/Pseudo-Kufic"],
-        ["Wikipedia, «Adoration of the Magi (Gentile da Fabriano)»: el precio y los retratos", "https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Gentile_da_Fabriano)"],
+        ["Galería de los Uffizi, *Adoración de los Reyes* de Gentile da Fabriano: el encargo y los retratos", "https://www.uffizi.it/en/artworks/adoration-of-the-magi"],
+        ["*Dizionario Biografico degli Italiani*, «Machiavelli, Niccolò»: la fecha de nacimiento y Marietta Corsini", "https://www.treccani.it/enciclopedia/niccolo-machiavelli_(Dizionario-Biografico)/"],
+        ["*Enciclopedia Italiana*, «Medioevo»: Bussi y la *media tempestas*, en 1469", "https://www.treccani.it/enciclopedia/medioevo_(Enciclopedia-Italiana)/"],
+        ["Universidad de Columbia, *Type to Print*: los casi trescientos signos de la Biblia de Gutenberg", "https://exhibitions.library.columbia.edu/exhibits/show/type_to_print/gutenberg/biblia_latina"],
+        ["Wikipedia, «Adoration of the Magi (Gentile da Fabriano)»: el precio, los retratos y las letras de los halos", "https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Gentile_da_Fabriano)"],
         ["Wikipedia, «Monte delle doti»", "https://en.wikipedia.org/wiki/Monte_delle_doti"],
         ["Wikipedia, «Plautilla Nelli»", "https://en.wikipedia.org/wiki/Plautilla_Nelli"],
         ["Wikipedia, «Laura Cereta»", "https://en.wikipedia.org/wiki/Laura_Cereta"],
@@ -274,7 +275,8 @@ WEEK = {
         "A Artemisia Gentileschi se la suele presentar como la primera mujer de la academia florentina; encontramos una mención de que hubo otra antes, sin su nombre.",
         "De los partidarios de los Médici en 1494 sabemos que querían su vuelta. Las razones que les damos en la decisión son nuestras: ellos no las decían en público.",
         "De Peter Burke leímos un fragmento en una antología y no el libro entero. De Jerry Brotton, solo reseñas.",
-        "La edad a la que se casaban las florentinas la tomamos de una obra de consulta general, no del estudio original del catastro.",
+        "La edad a la que se casaban las florentinas la tomamos de una obra de consulta general, no del estudio original del catastro. Los que trabajaron con esos papeles avisan, además, que muchas familias no sabían bien las edades o las cambiaban.",
+        "El precio del cuadro de Gentile, las letras de sus halos, las 82 cartas de Laura Cereta y el tamaño de la *Última Cena* de Plautilla Nelli los tomamos de Wikipedia, que cita libros especializados que no pudimos abrir.",
         "Los marfiles sapi los contamos por resúmenes del Museo Metropolitano y de otros museos: no pudimos abrir la página completa.",
     ],
 }

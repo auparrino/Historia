@@ -6,7 +6,7 @@ WEEK = {
     "week": 63,
     "title": "La máquina: por qué empezó en Inglaterra",
     "tema": "Carbón, algodón y vapor; los tejedores de Lancashire y de Bengala, los chicos en la fábrica, los luditas y el humo",
-    "focus": "Leeds, hacia 1815. Son las dos de la mañana, llueve y una nena espera que abran la fábrica. En su casa no hay reloj: la madre se despertó con los pasos de los mineros y salió a la calle a preguntarles la hora. El hilo que hace esa fábrica sale más barato que cualquier hilo hecho a mano. ¿Por qué ahí, y quién lo pagó?",
+    "focus": "Leeds, hacia 1815. Son las dos de la mañana, llueve y una nena espera que abran la fábrica. En su casa no hay reloj: la madre se despertó con los pasos de los mineros y salió a la calle a preguntarles la hora. El hilo que hace esa fábrica sale más barato que el hecho a mano. ¿Por qué ahí, y quién lo pagó?",
     "keys": [
         "Entre **1700 y 1850** Gran Bretaña pasó a sacar unas veinte veces más **carbón**. Una economía entera empezó a vivir de energía enterrada.",
         "La primera industria de fábrica fue el **algodón**, y nació imitando las telas de la **India**, que Inglaterra había prohibido en 1700 y 1721.",
@@ -57,7 +57,7 @@ WEEK = {
                     {
                         "h": "El general Ludd",
                         "r": "En marzo de 1811, en Arnold, cerca de Nottingham, un grupo entró de noche a romper telares de medias. Los ataques siguieron dos años y llegaron a Yorkshire y a Lancashire. Firmaban las cartas como *Ned Ludd*, un jefe inventado. Eran artesanos con oficio, en plena guerra contra Napoleón, con el pan caro y el comercio parado.\nEn Yorkshire, en abril de 1812, atacaron la fábrica de Rawfolds y los que la defendían mataron a dos de ellos. Días después, unos luditas mataron a William Horsfall, otro fabricante. El gobierno movilizó unos 12.000 soldados. En enero de 1813, en York, ahorcaron a diecisiete hombres.",
-                        "warn": "Hoy «ludita» quiere decir «enemigo de la tecnología». En Nottingham elegían el blanco: rompían los telares de quienes pagaban menos o hacían medias baratas mal cosidas. El historiador Eric Hobsbawm lo llamó una negociación colectiva hecha con disturbios. Los sindicatos estaban prohibidos.",
+                        "warn": "Hoy «ludita» quiere decir «enemigo de la tecnología». En Nottingham elegían el blanco: rompían los telares de quienes pagaban menos o hacían medias baratas mal cosidas. El historiador Eric Hobsbawm escribió en 1952 que romper máquinas era una forma de negociación colectiva hecha con disturbios: presionaban así porque casi no tenían otra manera. Los sindicatos estaban prohibidos.",
                     },
                 ],
             },
@@ -87,7 +87,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió Dhaka",
-                        "r": "Las muselinas de Dhaka, en la actual Bangladesh, eran tan finas que las usaban en la corte mogol. En 1787 pasaron por su aduana telas por unas 625.000 libras. Después el comercio cayó: la Compañía exportó por unas 107.000 en 1807 y por menos de 34.000 en 1813. En 1817 cerró su oficina. Para 1844 casi todo se tejía con hilo inglés. Un inglés que había vivido ahí escribió que la ciudad había bajado de 200.000 habitantes, calculados en 1800, a 68.000, contados en 1838.\nLa máquina no lo explica todo. Los economistas David Clingingsmith y Jeffrey Williamson muestran que la industria india ya venía mal en el siglo XVIII, con malas cosechas, guerras y grano caro. Antes de las fábricas, la India hacía cerca de un cuarto de las manufacturas del mundo. En 1880, menos de un 3 %.",
+                        "r": "Las muselinas de Dhaka, en la actual Bangladesh, eran tan finas que las usaban en la corte mogol. En 1787 pasaron por su aduana telas por unas 625.000 libras, sumando a todos los comerciantes. En 1793 salieron al extranjero por unas 170.000. La Compañía sola exportó por unas 107.000 en 1807 y por menos de 34.000 en 1813. En 1817 cerró su oficina. Para 1844 la mayor parte se tejía con hilo inglés. Un inglés que había vivido ahí escribió que la ciudad había bajado de 200.000 habitantes, calculados en 1800, a 68.000, contados en 1838.\nLa máquina no lo explica todo. Los economistas David Clingingsmith y Jeffrey Williamson muestran que la industria india ya venía mal en el siglo XVIII, con malas cosechas, guerras y grano caro. Antes de las fábricas, la India hacía cerca de un cuarto de las manufacturas del mundo. En 1880, menos de un 3 %.",
                         "tip": "El mismo autor cuenta que en esos años los jornales del campo subieron. Firma solo como antiguo residente de Dhaka y elogia las medidas del gobierno inglés. Puede ser cierto, pero ahí hacen falta otras fuentes.",
                     },
                     {
@@ -103,7 +103,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió el trabajo a mano, y empezó el humo",
-                        "r": "El tejido tardó en entrar a la fábrica. Con tanto hilo barato, durante un tiempo hubo **más** tejedores a mano. Hasta cerca de 1830 el telar manual pesaba más que el mecánico, y después los que vivían de él se hundieron. También siguió la paga desigual: a las mujeres se les pagaba menos por regla.\nEn 1833 una ley prohibió emplear a menores de nueve años en las fábricas textiles, salvo las de seda, y puso inspectores. Eran cuatro para miles de fábricas.\nY quedó el humo. En 1850 Gran Bretaña largaba trece veces más dióxido de carbono que en 1750, y era más de la mitad de todo el que venía del carbón en el mundo. Nadie lo contaba entonces. La cuenta sigue en la semana 129.",
+                        "r": "El tejido tardó en entrar a la fábrica. Con tanto hilo barato, durante un tiempo hubo **más** tejedores a mano. Según las cuentas de Robert Allen, llegaron a ser unos 240.000 en 1820. Hacia 1832 el telar mecánico ya hacía más de la mitad de la tela, y los tejedores a mano, que cobraban cada vez menos, se hundieron: en 1850 quedaban unos 43.000. También siguió la paga desigual: a las mujeres se les pagaba menos por regla.\nEn 1833 una ley prohibió emplear a menores de nueve años en las fábricas textiles, salvo las de seda, y puso inspectores. Eran cuatro para miles de fábricas.\nY quedó el humo. En 1850 Gran Bretaña largaba trece veces más dióxido de carbono que en 1750, y era más de la mitad de todo el que venía del carbón en el mundo. Nadie lo contaba entonces. La cuenta sigue en la semana 129.",
                     },
                 ],
             },
@@ -132,7 +132,7 @@ WEEK = {
                  ["correa", "la tira de cuero con que pegaba el capataz"]],
             ),
             tramo(
-                "—¿Tenían reloj? —No, no teníamos.\n—Si no hubiera llegado a tiempo a la fábrica, ¿qué habría pasado? —Nos habrían descontado el cuarto.\n—¿Qué quiere decir con eso? —Si llegábamos un cuarto de hora tarde, nos sacaban media hora. Ganábamos un penique por hora, y nos sacaban medio penique. […]\n—¿También le pegaban por llegar tarde? —No, a mí nunca me pegaron; vi que les pegaban a los varones por llegar tarde.\n—¿Solía llegar a horario? —Sí. Mi madre se levantaba a las cuatro de la mañana, y a las dos de la mañana. Los mineros iban al trabajo a eso de las tres o las cuatro, y cuando los oía moverse se levantaba de su cama caliente y salía a preguntarles la hora. A veces yo estuve en Hunslet Car a las dos de la mañana, con la lluvia cayendo a chorros, y había que esperar hasta que abrieran la fábrica.",
+                "—¿Tenían reloj? —No, no teníamos.\n—Si no hubiera llegado a tiempo a la fábrica, ¿qué habría pasado? —Nos habrían descontado el cuarto.\n—¿Qué quiere decir con eso? —Si llegábamos un cuarto de hora tarde, nos sacaban media hora. Ganábamos un penique por hora, y nos sacaban medio penique más. […]\n—¿También le pegaban por llegar tarde? —No, a mí nunca me pegaron; vi que les pegaban a los varones por llegar tarde.\n—¿Solía llegar a horario? —Sí. Mi madre se levantaba a las cuatro de la mañana, y a las dos de la mañana. Los mineros iban al trabajo a eso de las tres o las cuatro, y cuando los oía moverse se levantaba de su cama caliente y salía a preguntarles la hora. A veces yo estuve en Hunslet Car a las dos de la mañana, con la lluvia cayendo a chorros, y había que esperar hasta que abrieran la fábrica.",
                 [["penique", "la moneda chica inglesa: entraban doce en un chelín"],
                  ["Hunslet Car", "un lugar de las afueras de Leeds; ella vivía a unos tres kilómetros de la fábrica"]],
             ),
@@ -178,7 +178,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="27 de febrero de 1812", lugar="Londres, Cámara de los Lores",
-        situacion="Sos uno de los lores. Hoy se trata una ley que ya pasó por los Comunes sin que se contaran los votos: romper un telar de medias se va a castigar con la horca. Hasta ahora se pagaba con el destierro a Australia.\nHace meses que en Nottingham hay hombres que entran de noche, enmascarados, con martillos. Mandaron miles de soldados y no agarraron a casi nadie. Nadie delata. Inglaterra está en guerra con Napoleón y el gobierno teme una rebelión.\nPide la palabra un lord de 24 años que nunca habló acá. Se llama Byron, escribe poemas y tiene sus tierras en el condado de los disturbios.",
+        situacion="Sos uno de los lores. Hoy se trata una ley que ya pasó por los Comunes, donde la apoyaron 94 diputados y la rechazaron 17: romper un telar de medias se va a castigar con la horca. Hasta ahora se pagaba con el destierro a Australia.\nHace meses que en Nottingham hay hombres que entran de noche, enmascarados, con martillos. Mandaron miles de soldados y no agarraron a casi nadie. Nadie delata. Inglaterra está en guerra con Napoleón y el gobierno teme una rebelión.\nPide la palabra un lord de 24 años que nunca habló acá. Se llama Byron, escribe poemas y tiene sus tierras en el condado de los disturbios.",
         sabian="Que los tejedores pasaban hambre y las telas se amontonaban sin comprador. Que los vecinos protegían a los rompedores. Que había patrones que pagaban por debajo de la tarifa: los magistrados de Nottingham ya se lo habían escrito al gobierno.",
         no_sabian="Si detrás había una conspiración o solo bronca. Si la horca iba a asustar a alguien. Que en abril los ataques en Yorkshire iban a terminar con muertos, y que Napoleón iba a perder su ejército en Rusia antes de fin de año.",
         opciones=[
@@ -255,6 +255,7 @@ WEEK = {
         hito(1833.7, "agosto de 1833", "Una ley limita el trabajo de los chicos en las fábricas textiles y crea inspectores."),
         hito(1842.6, "agosto de 1842", "Otra ley saca de las minas a las mujeres y a los menores de diez años.", clave=True),
     ],
+    "lamina": "Una máquina de vapor de balancín, en marcha. A la izquierda, el cilindro de bronce. Arriba, apoyada en la columna verde, la viga que sube y baja. A la derecha, la rueda roja que gira gracias a ella. Adelante, el carbón que la alimenta.",
     "seguir": [
         obra("historia", "Eric Hobsbawm", "La era de la revolución, 1789-1848", 1962, "El mejor panorama corto para unir la fábrica inglesa con la Revolución francesa. Se lee con gusto y toma partido: acordate de Hartwell mientras lo leés."),
         obra("historia", "E. P. Thompson", "La formación de la clase obrera en Inglaterra", 1963, "Un libro enorme sobre tejedores, luditas y artesanos contado desde ellos. Empezá por el capítulo de los tejedores."),
@@ -266,15 +267,15 @@ WEEK = {
     ],
     "fuentes": [
         ["Testimonios ante la comisión Sadler (1832), Hanover College: Elizabeth Bentley y otros", "https://history.hanover.edu/courses/excerpts/111sad.html"],
-        ["Los mismos testimonios en The Victorian Web, con las páginas de las actas", "https://victorianweb.org/history/workers1.html"],
-        ["*The History of the Factory Movement* (1857), tomo I: el testimonio completo de Bentley", "https://archive.org/details/historyoffactory01kydd"],
         ["Spartacus Educational, «Elizabeth Bentley»: la fecha de la declaración", "https://spartacus-educational.com/IRbentley.htm"],
         ["«Sadler report», Wikipedia en inglés: los 89 testigos, las críticas y la comisión de 1833", "https://en.wikipedia.org/wiki/Sadler_report"],
         ["Friedrich Engels, *The Condition of the Working-Class in England* (1845): su crítica a las dos comisiones", "https://www.gutenberg.org/ebooks/17306"],
         ["Hansard, Cámara de los Lores, 27 de febrero de 1812: el debate entero, con el discurso de Byron y la votación", "https://api.parliament.uk/historic-hansard/lords/1812/feb/27/frame-work-bill"],
-        ["Byron, *Letters and Journals*, tomo II: la carta a Lord Holland y las notas sobre el trámite de la ley", "https://www.gutenberg.org/ebooks/9921"],
         ["The National Archives, «Why did the Luddites protest?»: la carta del 6 de febrero de 1812, el ataque de Linthwaite y el petitorio de 1808", "https://www.nationalarchives.gov.uk/education/resources/why-did-the-luddites-protest/"],
         ["Frank Peel, *The Risings of the Luddites* (1888): Rawfolds, Horsfall y las ejecuciones de York", "https://archive.org/details/risingsluddites00peelgoog"],
+        ["Cámara de los Comunes, 17 de febrero de 1812, Hansard: la votación de 94 a 17", "https://api.parliament.uk/historic-hansard/commons/1812/feb/17/frame-work-bill"],
+        ["Eric Hobsbawm, «The Machine Breakers», *Past & Present* 1 (1952)", "https://libcom.org/article/machine-breakers-eric-hobsbawm"],
+        ["Robert Allen, «The Hand-Loom Weaver and the Power Loom: A Schumpeterian Perspective» (2017), tabla 1: tejedores a mano y telares mecánicos", "https://nyuad.nyu.edu/content/dam/nyuad/academics/divisions/social-science/working-papers/2017/0004.pdf"],
         ["«Luddite», Wikipedia en inglés: Arnold, los 12.000 soldados y lo que dijo Hobsbawm en 1952", "https://en.wikipedia.org/wiki/Luddite"],
         ["«Destruction of Stocking Frames, etc. Act 1812», Wikipedia en inglés: las fechas y el poco uso de la ley", "https://en.wikipedia.org/wiki/Destruction_of_Stocking_Frames,_etc._Act_1812"],
         ["«Gravenor Henson», Wikipedia en inglés", "https://en.wikipedia.org/wiki/Gravenor_Henson"],
@@ -300,6 +301,6 @@ WEEK = {
         "La frase de los huesos de los tejedores, que Marx cita de un informe del gobernador general de la India, la vimos en *El capital*, pero no encontramos el informe original.",
         "Los libros de Allen, Pomeranz, Mokyr y Parthasarathi los contamos por artículos, resúmenes y reseñas; de Hobsbawm (1957), Hartwell (1961) y el libro de Thompson (1963) comprobamos título y fecha, sin abrir el texto.",
         "Los 200.000 habitantes de Dhaka en 1800 son un cálculo de la época, y los 68.000 de 1838, un censo: la caída fue grande, pero la proporción exacta no es segura.",
-        "El poco uso de la ley de 1812 y las cifras de algodón y de telares salen de Wikipedia, que cita estudios que no pudimos abrir.",
+        "El poco uso de la ley de 1812 y las cifras de consumo de algodón salen de Wikipedia, que cita estudios que no pudimos abrir.",
     ],
 }

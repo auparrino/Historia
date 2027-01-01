@@ -6,7 +6,7 @@ WEEK = {
     "week": 52,
     "title": "Vivir en la colonia",
     "tema": "Las dos repúblicas y la mezcla, los cuadros de castas, los pleitos, las huacas, sor Juana, la Lima africana y las misiones guaraníes",
-    "focus": "La ley decía que en un pueblo de indios no podía vivir ningún español, negro, mulato ni mestizo. Un día alguien preguntó qué hacer con los chicos mestizos que vivían ahí con su mamá. El rey contestó que separarlos era «cosa dura». Entre esa ley y esa excepción transcurre buena parte de la vida colonial.",
+    "focus": "La ley decía que en un pueblo de indios no podía vivir ningún español, negro, mulato ni mestizo. La misma ley se detenía ante los chicos mestizos nacidos en el pueblo, hijos de madres indias. Separarlos de sus padres, decía, «parece cosa dura». Entre esa ley y esa excepción transcurre buena parte de la vida colonial.",
     "keys": [
         "La Corona pensó la sociedad en **dos repúblicas**, una de españoles y otra de indios, cada una con sus pueblos y autoridades. La gente se mezcló igual.",
         "Los **cuadros de castas** son casi todos del siglo XVIII y mexicanos. Muestran el orden que alguien quería ver, y no cómo se vivía.",
@@ -24,7 +24,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Dos repúblicas",
-                        "r": "Para los juristas del rey, «república» quería decir comunidad organizada, con sus autoridades. En América tenía que haber dos. La de españoles vivía en ciudades. La de indios, en pueblos propios, con cabildo, alcaldes y caciques.\nMuchos de esos pueblos se hicieron a la fuerza. Desde 1570, el virrey Toledo mandó juntar a los andinos que vivían dispersos en aldeas nuevas, con plaza, iglesia y calles derechas: las **reducciones**. Según el historiador Jeremy Mumford, fueron alrededor de 1,4 millones de personas en unos 840 pueblos. Así era más fácil cobrarles y darles misa. Muchos volvieron a sus tierras apenas pudieron.\nLa ley prohibía que en esos pueblos vivieran españoles, negros, mestizos y mulatos. La Corona la repitió durante décadas. Cuando una orden se repite tanto, suele ser porque no se cumple.",
+                        "r": "Para los juristas del rey, «república» quería decir comunidad organizada, con sus autoridades. En América tenía que haber dos. La de españoles vivía en ciudades. La de indios, en pueblos propios, con cabildo, alcaldes y caciques.\nMuchos de esos pueblos se hicieron a la fuerza. Desde 1570, el virrey Toledo mandó juntar a los andinos que vivían dispersos en aldeas nuevas, con plaza, iglesia y calles derechas: las **reducciones**. La orden alcanzó a más de un millón de personas, según el historiador Jeremy Mumford. Así era más fácil cobrarles y darles misa. Muchos volvieron a sus tierras apenas pudieron.\nLa ley prohibía que en esos pueblos vivieran españoles, negros, mestizos y mulatos. La Corona la repitió durante décadas. Cuando una orden se repite tanto, suele ser porque no se cumple.",
                         "ex": [
                             ["«…hombres inquietos, de mal vivir, ladrones, jugadores, viciosos, y gente perdida».", "Así describe a algunos españoles que andaban por los pueblos de indios la *Recopilación de leyes de Indias* (1680), libro VI, título 3, ley 21"],
                         ],
@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "Dos que no aceptaron el lugar que les tocaba",
-                        "r": "Catalina de Erauso nació en San Sebastián, en el País Vasco. En 1600 se escapó del convento, se cortó el pelo y se vistió de varón. Cruzó a América, fue soldado en la guerra contra los mapuches, jugó y mató en peleas. En 1623, a punto de ser castigada en Huamanga, le contó su historia al obispo. Después pidió al rey un premio por sus servicios. Su vida se lee como una novela, y se discute cuánto escribió ella de la autobiografía que lleva su nombre.\nJuana Inés nació cerca de la ciudad de México, sin padres casados, en 1648 o 1651. De chica no comía queso porque había oído que volvía tonto. En 1669 se hizo monja jerónima, en buena parte para poder leer y escribir. Cuando un obispo la retó por ocuparse poco de lo sagrado, sor Juana contestó con una defensa del estudio de las mujeres.",
+                        "r": "Catalina de Erauso nació en San Sebastián, en el País Vasco. Según su propio relato, en 1600 se escapó del convento, se cortó el pelo y se vistió de varón. Cruzó a América, fue soldado en la guerra contra los mapuches, jugó y mató en peleas. Años después, a punto de ser castigada en Huamanga, le contó su historia al obispo: unos estudios lo ponen en 1617 y otros en 1620. Después pidió al rey un premio por sus servicios. Su vida se lee como una novela, y se discute cuánto escribió ella de la autobiografía que lleva su nombre.\nJuana Inés nació cerca de la ciudad de México, sin padres casados, en 1648 o 1651. De chica no comía queso porque había oído que volvía tonto. En 1669 se hizo monja jerónima, en buena parte para poder leer y escribir. Cuando un obispo la retó por ocuparse poco de lo sagrado, sor Juana contestó con una defensa del estudio de las mujeres.",
                         "ex": [
                             ["«Si Aristóteles hubiera guisado, mucho más hubiera escrito».", "Sor Juana Inés de la Cruz, *Respuesta a sor Filotea de la Cruz*, fechada el 1.º de marzo de 1691"],
                         ],
@@ -85,11 +85,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: santos nuevos, hechos acá",
-                        "r": "Según la tradición, la Virgen se le apareció en 1531 a un indígena llamado Juan Diego, en el cerro del Tepeyac, junto a la ciudad de México. Los papeles cuentan otra cronología. En 1556 un franciscano, Francisco de Bustamante, protestó contra ese culto, y un testigo atribuyó la imagen a un pintor indígena llamado Marcos. El primer relato impreso de la aparición es de 1648, y el que está en náhuatl, la lengua de los mexicas, se publicó en 1649.\nQue haya nacido así no la hace menos importante. La Virgen de Guadalupe fue de los indígenas, de los criollos y después de los insurgentes.\nEn los Andes pasó algo parecido con la pintura. Talleres con muchos artistas indígenas hicieron ángeles con alas de pájaro, ropa de caballero y arcabuz. En Uquía, en la Quebrada de Humahuaca, hay diez.",
+                        "r": "Según la tradición, la Virgen se le apareció en 1531 a un indígena llamado Juan Diego, en el cerro del Tepeyac, junto a la ciudad de México. Los papeles cuentan otra cronología. En 1556 un franciscano, Francisco de Bustamante, protestó contra ese culto, y un testigo atribuyó la imagen a un pintor indígena llamado Marcos. El primer relato impreso de la aparición es de 1648, y el que está en náhuatl, la lengua de los mexicas, se publicó en 1649.\nQue haya nacido así no la hace menos importante. La Virgen de Guadalupe fue de los indígenas, de los criollos y después de los insurgentes.\nEn los Andes pasó algo parecido con la pintura. Talleres con muchos artistas indígenas hicieron ángeles con alas de pájaro, ropa de caballero y arcabuz. En la iglesia de Uquía, en la Quebrada de Humahuaca, se conservan nueve.",
                     },
                     {
                         "h": "Cambió: escribir en la lengua propia",
-                        "r": "El alfabeto llegó para enseñar el catecismo y sirvió para otras cosas. Hubo testamentos en náhuatl, relatos de dioses en quechua y actas de cabildo en guaraní.\nGuamán Poma lo vio claro. En su libro pide que en todos los pueblos, grandes y chicos, haya escuela, y que aprendan a leer y escribir «los niños y niñas todos». Del que es huérfano dice que no pague: que los domingos traiga un atado de leña.\nTambién cuenta por qué no pasaba. A algunos curas y caciques no les convenía tener gente que pudiera redactar una queja. Y él mismo escribió más de mil páginas para un rey que, hasta donde se sabe, nunca las leyó.",
+                        "r": "El alfabeto llegó para enseñar el catecismo y sirvió para otras cosas. Hubo testamentos en náhuatl, relatos de dioses en quechua y actas de cabildo en guaraní.\nGuamán Poma lo vio claro. En su libro pide que en todos los pueblos, grandes y chicos, haya escuela, y que aprendan a leer y escribir «los dichos niños y niñas todos». Del que es huérfano dice que no pague: que los domingos y fiestas traiga un haz de leña y ayude al maestro en su sembrado.\nTambién cuenta por qué no pasaba. A algunos curas y caciques no les convenía tener gente que pudiera redactar una queja. Y él mismo escribió más de mil páginas para un rey que, hasta donde se sabe, nunca las leyó.",
                     },
                     {
                         "h": "Siguió igual: el tributo, el látigo y quién decidía",
@@ -122,7 +122,7 @@ WEEK = {
                 [["comendador", "el superior de una casa de la orden de la Merced"], ["cumbi", "tejido fino"], ["ahuasca", "tejido corriente"], ["huascas", "sogas"], ["prelado", "el superior de la Iglesia"]],
             ),
             tramo(
-                "Un alcalde indígena, don Domingo, se anima a juzgar y desterrar a un protegido del fraile. Entonces el escribano español le aconseja al corregidor que no se meta: «Mira, señor corregidor, hace lo que os manda el padre […], que nosotros […] no venimos a favorecer a indios. Aunque le ahorquemos media docena de indios y le desollemos, mañana o ese otro día nos iremos. Llevemos muy buenos reales». El corregidor primero lo echa y después cede. Al que castigan es a don Domingo. En la misma parte, Guamán Poma acusa al fraile de haber matado a palos a una mujer.",
+                "Un alcalde indígena, don Domingo, se anima a juzgar y desterrar a un protegido del fraile. Entonces el escribano español le aconseja al corregidor que no se meta: «Mira, señor corregidor, hace lo que os manda el padre […], que nosotros […] no venimos a favorecer a indios. Aunque le ahorquemos media docena de indios y le desollemos, mañana o ese otro día nos iremos. Llevemos muy buenos reales». El corregidor primero lo echa y después cede. Al que castigan es a don Domingo. El protegido había sido condenado, entre otras cosas, por la muerte de una mujer a palos.",
                 [["hace", "hacé"], ["reales", "monedas de plata"], ["alcalde", "juez y autoridad del pueblo, elegido entre los propios indios"]],
             ),
         ],
@@ -137,21 +137,21 @@ WEEK = {
             voz(
                 "Magnus Mörner", "*Race Mixture in the History of Latin America* (1967)",
                 "Sí hubo una sociedad de castas, aunque distinta de la de la India. España trajo la idea medieval de que cada grupo tiene sus derechos y obligaciones, y la aplicó a una población de muchos orígenes. Con el tiempo esa sociedad se fue volviendo más cerrada.",
-                "Las diferencias estaban en la ley. Indios y negros libres pagaban tributo y los españoles no. A negros y mulatos se les prohibió llevar armas. Había oficios, cargos y conventos que pedían probar el origen. Mörner reconoce que se podía subir o bajar; lo que importa, para él, es que el origen era la primera pregunta que hacía la autoridad.",
-                "Una cosa es lo que la ley quería y otra lo que pasaba. Además, las autoridades del Perú casi no usaron la palabra «casta» en los siglos XVI y XVII, como mostró Berta Ares. Cuesta hablar de un sistema que sus propios dueños no nombraban.",
+                "Las diferencias estaban en la ley. Indios y negros libres pagaban tributo y los españoles no. A negros y mulatos se les prohibió llevar armas. Había oficios, cargos y conventos que pedían probar el origen. Mörner reconoce que se podía subir o bajar y que una cosa era el lugar en la ley y otra el prestigio: los indios estaban segundos en la primera escala y últimos en la otra, salvo los caciques. Por eso la compara con los estamentos de Europa, esos grupos con derechos distintos.",
+                "Las autoridades del Perú casi no usaron la palabra «casta» en los siglos XVI y XVII, como mostró Berta Ares. Cuesta hablar de un sistema que sus propios dueños no nombraban.",
                 postura="Un orden legal por origen",
             ),
             voz(
                 "R. Douglas Cope", "*The Limits of Racial Domination* (1994), sobre la ciudad de México entre 1660 y 1720",
                 "La jerarquía existía en la cabeza de la élite y tenía poco peso entre los pobres. Los plebeyos de la ciudad, de todos los colores, vivían juntos, trabajaban juntos y no organizaban su vida según esa escalera. Lo que los sujetaba era otra cosa: depender de un patrón.",
-                "Mira a la gente común en los archivos en lugar de mirar los cuadros. La etiqueta de una misma persona podía cambiar de un documento a otro. Y en el gran motín de 1692, cuando faltó el maíz y una multitud atacó el palacio del virrey, los contemporáneos vieron una plebe mezclada.",
+                "Mira a la gente común en juicios, papeles de escribanos y libros de parroquia, en lugar de mirar los cuadros. Ahí encuentra que muchos cambiaban o rechazaban las ideas de la élite sobre la raza, y que usaban la justicia a su favor. El libro cierra con el gran motín de 1692, cuando faltó el maíz y una multitud de pobres destrozó buena parte del centro. Después, el sistema de patrones siguió en pie.",
                 "Es una sola ciudad, enorme y muy mezclada. En un pueblo de indios, donde la etiqueta decidía si pagabas tributo o ibas a la mita, pesaba mucho más. Y que los pobres no creyeran en la jerarquía no impedía que un juez la usara contra ellos.",
                 postura="Una idea de la élite",
             ),
             voz(
                 "Joanne Rappaport", "*The Disappearing Mestizo* (2014), sobre el Nuevo Reino de Granada, la actual Colombia",
                 "El modelo de castas del México del siglo XVIII no sirve para todo el continente ni para toda la época. Los mestizos no eran un grupo: la gente entraba y salía de esa palabra. Ser indio, mestizo o español dependía de quién preguntaba y para qué.",
-                "Trabaja con casos de archivo de los siglos XVI y XVII, persona por persona. Alguien aparece como mestizo en un pleito y deja de serlo cuando se casa, cambia de ropa o se muda. En las descripciones importaban la lengua, el rango y el lugar de residencia tanto como el aspecto. Advierte que leer eso con nuestra idea de «raza» engaña.",
+                "Trabaja con casos de archivo de los siglos XVI y XVII, persona por persona. Una persona podía figurar unas veces como mestiza y otras como india o española. Otras veces se presentaba por su rango, por la lengua que hablaba o por el lugar donde vivía. Advierte que leer eso con nuestra idea de «raza» engaña.",
                 "Si todo es fluido, se corre el riesgo de borrar la desigualdad. Cambiar de etiqueta era más fácil para unos que para otros, y a una persona esclavizada de poco le servía. Los expedientes, además, muestran los casos dudosos: los que nadie discutía no llegaban al juez.",
                 postura="Identidades que se negociaban",
             ),
@@ -206,7 +206,7 @@ WEEK = {
               punto("Lima", -77.03, -12.05, "la sede del virrey, de la Inquisición y de la gran ciudad africana de los Andes", "fuerte"),
               punto("Huamanga", -74.22, -13.16, "hoy Ayacucho: de acá echaron a Guamán Poma, y acá habló Erauso"),
               punto("Cusco", -71.97, -13.53, "los talleres de pintores, muchos de ellos indígenas"),
-              punto("Uquía", -65.36, -23.3, "diez ángeles con arcabuz en una iglesia de la Quebrada de Humahuaca"),
+              punto("Uquía", -65.36, -23.3, "nueve ángeles con arcabuz en una iglesia de la Quebrada de Humahuaca"),
               punto("San Pablo", -46.63, -23.55, "de donde salían los bandeirantes"),
               punto("Buenos Aires", -58.38, -34.6, "a su gobernador le escribieron los guaraníes en 1753")]),
         mapa("Las misiones y el tratado de 1750", [-60, -36, -50, -25.5],
@@ -238,7 +238,7 @@ WEEK = {
     ],
     "seguir": [
         obra("historia", "Maribel Arrelucea y Jesús Cosamalón", "La presencia afrodescendiente en el Perú. Siglos XVI-XX", 2015, "Claro, lleno de casos con nombre y gratis en el sitio del Ministerio de Cultura del Perú. La mejor puerta a la Lima africana."),
-        obra("historia", "Joanne Rappaport", "The Disappearing Mestizo", 2014, "Una detective de archivo: sigue a personas que cambian de etiqueta de un papel a otro. Lo leímos por su presentación, en inglés."),
+        obra("historia", "Joanne Rappaport", "The Disappearing Mestizo", 2014, "Una detective de archivo: sigue a personas que entran y salen de la palabra «mestizo». Lo conocemos por su presentación, en inglés."),
         obra("crónica", "Felipe Guamán Poma de Ayala", "Nueva corónica y buen gobierno", 1615, "Está entera en el sitio de la Biblioteca Real de Dinamarca. Esta semana conviene entrar por los capítulos del corregidor y de los curas.", dp=True),
         obra("ensayo", "Sor Juana Inés de la Cruz", "Respuesta a sor Filotea de la Cruz", 1691, "Se lee en una tarde. Cuenta su infancia, sus cortes de pelo como castigo por no estudiar y lo que descubrió mirando freír un huevo.", dp=True),
         obra("novela", "Gabriela Cabezón Cámara", "Las niñas del naranjel", 2023, "Una escritora argentina imagina a Catalina de Erauso en la selva, cuidando a dos nenas guaraníes. Es ficción y no biografía, con un castellano que se mezcla con otras lenguas."),
@@ -263,15 +263,22 @@ WEEK = {
         ["Tamar Herzog, en *ReVista* (Harvard), «Guaranis and Jesuits»: la carta de Ñeenguirú y el final de los siete pueblos", "https://revista.drclas.harvard.edu/book/guaranis-and-jesuits"],
         ["JSTOR Daily, sobre los cuadros de castas y la vida diaria", "https://daily.jstor.org/the-paintings-that-tried-and-failed-to-codify-race/"],
         ["Wikipedia, «Casta», como orientación: los cuadros, la serie del virrey Amat y las leyes", "https://en.wikipedia.org/wiki/Casta"],
-        ["Wikipedia, «Indian reductions», que cita las cifras de Jeremy Mumford, *Vertical Empire* (2012)", "https://en.wikipedia.org/wiki/Indian_reductions"],
+        ["Duke University Press, presentación de Jeremy Ravi Mumford, *Vertical Empire* (2012), sobre las reducciones de Toledo", "https://www.dukeupress.edu/vertical-empire"],
+        ["Presentación editorial de R. Douglas Cope, *The Limits of Racial Domination* (1994)", "https://slugbooks.com/9780299140441-the-limits-of-racial-domination-plebeian.html"],
+        ["Rossi de Fiori y Remaggi, sobre los ángeles arcabuceros de Uquía, *Cuadernos Universitarios*, UCASAL (2011)", "https://revistas.ucasal.edu.ar/index.php/CU/article/download/138/116"],
+        ["María B. Castro, sobre Catalina de Erauso, *Clepsydra* (Universidad de La Laguna), que fecha la confesión en 1620", "https://www.ull.es/revistas/index.php/clepsydra/article/download/2339/1449"],
+        ["Catholic Hierarchy, lista de obispos de Ayacucho o Huamanga", "https://www.catholic-hierarchy.org/diocese/dayac.html"],
         ["Wikipedia, «Peruvian Inquisition», «Jesuit missions among the Guaraní» y «Guerra Guaranítica», como orientación", "https://en.wikipedia.org/wiki/Peruvian_Inquisition"],
         ["Wikipedia, «Catalina de Erauso», «Our Lady of Guadalupe», «Martin de Porres», «Martín de Murúa» y «Ángeles arcabuceros», como orientación", "https://en.wikipedia.org/wiki/Catalina_de_Erauso"],
     ],
     "dudas": [
-        "No pudimos abrir los libros de Mörner, Cope y Rappaport: los contamos por el artículo de Laura Giraudo, por la presentación editorial del último y por lo que se sabe de ellos. El motín de 1692 y los cambios de etiqueta que atribuimos a Cope hay que confirmarlos en su libro.",
+        "No pudimos abrir los libros de Mörner, Cope y Rappaport: los contamos por el artículo de Laura Giraudo, por la presentación editorial del último y, el de Cope, también por el resumen de la editorial. Las objeciones que les hacemos son nuestras, salvo la que viene de Berta Ares.",
         "Del juicio del pueblo de San Damián contra Francisco de Ávila, en 1607, vimos la referencia de un artículo de Antonio Acosta, no el expediente ni el artículo.",
         "De las siete cartas guaraníes de julio de 1753 leímos resúmenes, no los textos. Por eso no las citamos entre comillas.",
         "Los muertos de Caiboaté varían: un diario de la campaña da más de 1.200 bajas guaraníes y otros relatos, 1.511 muertos. Hay páginas que dicen que Nicolás Ñeenguirú murió ahí, y no pudimos confirmarlo.",
-        "El total de condenados a muerte por la Inquisición de Lima (unos treinta) y la cifra de las reducciones de Toledo los tomamos de obras de consulta, sin llegar al libro de donde salen.",
+        "El total de condenados a muerte por la Inquisición de Lima (unos treinta) lo tomamos de una obra de consulta, sin llegar al libro de donde sale.",
+        "Cuántos pueblos fundó el virrey Toledo varía según quién cuente: vimos 600 y 840. Por eso no damos un número.",
+        "La confesión de Catalina de Erauso se fecha en 1617, 1620 o 1623. La última no cierra: una lista de obispos da por muerto en 1618 al de Huamanga que la escuchó. Nadie ocupó el cargo hasta 1622.",
+        "Que en julio de 1753 ya había vencido la fecha para mudarse lo contamos sin haber visto el documento que la fijaba.",
     ],
 }

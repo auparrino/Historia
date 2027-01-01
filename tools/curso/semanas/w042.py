@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "Primero los regalos",
-                        "r": "Un ejército llega al borde de un valle y se queda quieto. Antes de la pelea van unos mensajeros con ropa fina para los jefes. El Inca, dicen, no quiere nada: quiere paz y hermandad.\nA ese jefe local se lo llama **curaca**. Si aceptaba, seguía mandando en su pueblo. A cambio cedía tierras para el Estado, gente para trabajarlas y mujeres para tejer. Por cada regalo quedaba una obligación.\nMuchos aceptaron. Otros pelearon. En Guarco, al sur de Lima, gobernaba una mujer, y la guerra duró años. El cronista Bernabé Cobo cuenta que la reina del Cusco le ofreció una ceremonia de paz en el mar: mientras el pueblo navegaba con música, los soldados ocuparon el valle. Después vinieron las ejecuciones.",
+                        "r": "Un ejército llega al borde de un valle y se queda quieto. Antes de la pelea van unos mensajeros con ropa fina para los jefes. El Inca, dicen, no quiere nada: quiere paz y hermandad.\nA ese jefe local se lo llama **curaca**. Si aceptaba, seguía mandando en su pueblo. A cambio cedía tierras para el Estado, gente para trabajarlas y mujeres para tejer. Por cada regalo quedaba una obligación.\nMuchos aceptaron. Otros pelearon. En Guarco, al sur de Lima, la guerra duró tres años, según Cieza de León, un soldado español que escribió hacia 1550. Cuando los de Guarco ya no podían más, el Inca les ofreció amistad; los principales salieron del fuerte a saludarlo y los hizo matar. Otro cronista, Bernabé Cobo, da una versión distinta: allí gobernaba una mujer, y la reina del Cusco la convenció de festejar la paz en el mar. Mientras el pueblo navegaba con música, los soldados ocuparon el valle.",
                     },
                     {
                         "h": "Trabajo en lugar de impuestos",
@@ -54,7 +54,7 @@ WEEK = {
                     },
                     {
                         "h": "Las que se llevaban",
-                        "r": "Un funcionario recorría los pueblos y elegía nenas de ocho a diez años. Eran las **acllas**, «escogidas». Las llevaban a casas cerradas donde aprendían a tejer la ropa más fina y a preparar chicha en cantidades enormes. Sin su trabajo no había regalos ni fiestas, y sin regalos ni fiestas el sistema se trababa.\nAlgunas quedaban al servicio del Sol. A otras el Inca las entregaba como esposas a los jefes que quería premiar. Los cronistas españoles las compararon con monjas, y la comparación confunde: muchas no estaban encerradas de por vida, y ninguna lo había decidido.\nCieza anotó que de una familia con un solo hijo no se llevaban a nadie. Si tenía tres o cuatro, tomaban uno.",
+                        "r": "Un funcionario recorría los pueblos y elegía nenas de ocho a diez años. Eran las **acllas**, «escogidas». Las llevaban a casas cerradas donde aprendían a tejer la ropa más fina y a preparar chicha en cantidades enormes. Sin su trabajo no había regalos ni fiestas, y sin regalos ni fiestas el sistema se trababa.\nAlgunas quedaban al servicio del Sol. A otras el Inca las entregaba como esposas a los jefes que quería premiar. Los cronistas españoles las compararon con monjas, y la comparación confunde: muchas no estaban encerradas de por vida, y ninguna lo había decidido.\nTambién se pedían muchachos. Cieza anotó que al que tenía un solo hijo o una sola hija no se lo sacaban; al que tenía tres o cuatro, le tomaban uno.",
                     },
                     {
                         "h": "Los incas en la Argentina",
@@ -73,7 +73,7 @@ WEEK = {
                     },
                     {
                         "h": "Mover pueblos para que no se alcen",
-                        "r": "A los trasladados se los llamaba ***mitmaqkuna***; los españoles escribían «mitimaes». Algunos iban como colonos, con semillas, ropa y unos años sin obligaciones. Otros, porque su tierra se había rebelado, y en su lugar llegaba gente leal.\nCieza de León, que lo preguntó en el Cusco veinte años después de la conquista, entendió el truco: cada grupo vigilaba al otro. Las estimaciones modernas dicen que movieron hasta un tercio de la población. Es un cálculo grueso, hecho con listas coloniales y con el mapa de las lenguas.\nEl idioma del Estado, el quechua, viajó con ellos.",
+                        "r": "A los trasladados se los llamaba ***mitmaqkuna***; los españoles escribían «mitimaes». Algunos iban como colonos, con semillas, ropa y unos años sin obligaciones. Otros, porque su tierra se había rebelado, y en su lugar llegaba gente leal.\nCieza, que lo preguntó en el Cusco unos veinte años después de la conquista, entendió el truco: cada grupo vigilaba al otro. Las estimaciones modernas dicen que movieron hasta un tercio de la población. Es un cálculo grueso, hecho con listas coloniales y con el mapa de las lenguas.\nEl idioma del Estado, el quechua, viajó con ellos.",
                         "ex": [["«los mitimaes temian á los naturales y los naturales á los mitimaes»", "Pedro Cieza de León, *Segunda parte de la crónica del Perú* (hacia 1550), cap. XXII, edición de 1880"]],
                     },
                     {
@@ -91,7 +91,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: una montaña, tres chicos",
-                        "r": "En 1999 un equipo dirigido por Johan Reinhard y Constanza Ceruti encontró tres cuerpos casi en la cumbre del volcán **Llullaillaco**, en Salta, a más de 6.700 metros: una chica de unos 13 años y dos nenes de 4 o 5. El frío los había conservado. Los mataron enviados del Estado inca en un rito llamado *capacocha*, que unía al Cusco con las montañas sagradas de las provincias.\nEl pelo de la mayor guardaba su último par de años. Un año antes de morir pasó de comer como una campesina a comer carne y maíz. Le daban coca y, en las últimas semanas, mucho alcohol.\nLos investigadores lo dicen sin vueltas: a esa edad no se puede hablar de consentimiento.",
+                        "r": "En 1999 un equipo dirigido por Johan Reinhard y Constanza Ceruti encontró tres cuerpos casi en la cumbre del volcán **Llullaillaco**, en Salta, a más de 6.700 metros: una chica de unos 13 años, y un nene y una nena de 4 o 5. El frío los había conservado. Los mataron enviados del Estado inca en un rito llamado *capacocha*, que unía al Cusco con las montañas sagradas de las provincias.\nEl pelo de la mayor guardaba su último par de años. Un año antes de morir pasó de comer como una campesina a comer carne y maíz. Le daban coca y, en las últimas semanas, mucho alcohol.\nLos investigadores lo dicen sin vueltas: a esa edad no se puede hablar de consentimiento.",
                         "more": ["Los cuerpos están en el Museo de Arqueología de Alta Montaña, en Salta. La comunidad kolla de Tolar Grande pidió su restitución, y el Instituto Nacional de Asuntos Indígenas declaró sitio sagrado al volcán. Otros dirigentes indígenas apoyan que sigan en el museo. En la nota que consultamos, de julio de 2022, el pedido seguía sin respuesta."],
                     },
                     {
@@ -151,7 +151,7 @@ WEEK = {
             ),
             voz(
                 "John Murra", "*Formaciones económicas y políticas del mundo andino* (1975) y sus conferencias de 1969",
-                "Los incas estiraron hasta la escala de un imperio la reciprocidad de la aldea: se debe trabajo, y quien lo recibe debe comida y cuidado. El ingreso del Estado era tiempo de la gente. De la despensa de cada casa no salía nada.",
+                "Los incas estiraron hasta la escala de un imperio la reciprocidad de la aldea: se debe trabajo, y quien lo recibe debe comida y cuidado. El ingreso del Estado era tiempo de la gente. De la despensa de cada casa no salía casi nada: apenas cosas silvestres, como la miel o las plumas.",
                 "Leyó las visitas, unas inspecciones españolas que interrogaron pueblo por pueblo. En la de los chupaychu de 1549, lo que le daban al Inca son tareas; lo que le dan al español son cosas. La misma lógica explica los depósitos, los banquetes y el valor enorme de la ropa. Evita las etiquetas traídas de Europa, y reconoce que el acuerdo se tensaba: pregunta cuánto se puede estirar antes de romperse.",
                 "Cieza sí habla de provincias que entregaban cargas de maíz, mantas y lanzas. Las editoras de sus conferencias llaman a esa devolución una reciprocidad ficticia, que no engañaba a nadie. Y su archipiélago, hecho con casos del sur, no sirve para todos los Andes, según críticos como Carlos Garaycochea.",
                 postura="Reciprocidad estirada hasta el límite",
@@ -159,7 +159,7 @@ WEEK = {
             voz(
                 "María Rostworowski", "*Historia del Tahuantinsuyu* (1988)",
                 "La reciprocidad fue la manera de conquistar, y se volvió una pantalla a medida que el Inca se hizo fuerte. Al comienzo tenía que rogarles a los otros señores. Al final, pedía y había que dar. El imperio era grande y frágil, un nudo de pactos con jefes que podían cambiar de bando.",
-                "Trabajó con documentos de la costa. En Chincha siguió tres llegadas: un general que trae regalos, Túpac Yupanqui que pide más tierras, Huayna Cápac que vuelve a pedir tierras, mujeres y servidores. Los depósitos, dice, eran poder acumulado: los bienes se iban en regalos para señores, jefes militares y santuarios. Lo de socorrer a la población le parece una lectura ingenua.",
+                "Trabajó con documentos de la costa. En Chincha siguió tres llegadas: un general que trae regalos, Túpac Yupanqui que pide más tierras, Huayna Cápac que vuelve a pedir tierras, mujeres y servidores. Los depósitos, dice, eran poder acumulado: los bienes se iban en regalos para señores, jefes militares y santuarios. Creer que estaban para socorrer a la población en los desastres es, para ella, no haber entendido esa economía.",
                 "El relato de Chincha se escribió en 1558, con preguntas de españoles y respuestas de señores que querían recuperar tierras. Cieza cuenta allí mismo que al primer general lo echaron con armas. Y la fragilidad se ve más fácil cuando uno ya sabe que el imperio cayó en 1532.",
                 postura="Pactos que se volvieron órdenes",
             ),
@@ -183,7 +183,7 @@ WEEK = {
                    "Cada día que pasa pueden llegar los aliados, y un pacto discutido con las armas a mano sale más barato que uno firmado con miedo.",
                    "Los treinta mil comen todos los días y tienen campos que atender. Los vecinos también están recibiendo mensajeros con regalos."),
         ],
-        que_paso="Los señores tomaron los regalos, fueron a ver al Inca y dejaron las armas. Así lo contaban en Chincha y en el Cusco. Cieza oyó en otras provincias que había habido una guerra grande, y no lo creyó.\nEl Inca mandó hacer un palacio, caminos y una casa de escogidas, y pidió tierras nuevas. Su hijo Huayna Cápac pidió más. Cuando Guarco, el valle vecino, fue vencido después de años de pelea, una parte de sus campos se les dio a los chinchas.\nEn 1532, en Cajamarca, el señor de Chincha era el único, aparte del Inca, que entraba a la plaza llevado en andas.",
+        que_paso="Los señores tomaron los regalos, fueron a ver al Inca y dejaron las armas. Así lo contaban en Chincha y en el Cusco. Cieza oyó en otras provincias que había habido una guerra grande, y no lo creyó.\nEl Inca mandó hacer un palacio, caminos y una casa de escogidas, y pidió tierras nuevas. Su hijo Huayna Cápac pidió más. Cuando Guarco, el valle vecino, fue vencido después de años de pelea, una parte de sus campos se les dio a los chinchas.\nEn 1532, cuando Atahualpa fue al encuentro de Pizarro en Cajamarca, el señor de Chincha iba en su comitiva. Rostworowski destaca que era el único jefe local al que llevaban en andas, como al Inca.",
     ),
     "vocab": [
         ["Tawantinsuyu", "El nombre quechua del imperio inca: las cuatro partes unidas, con el Cusco en el centro.",
@@ -278,7 +278,7 @@ WEEK = {
         "Las fechas de los reyes incas salen de crónicas tardías. El carbono 14 indica que la expansión empezó antes de 1438, aunque no todos los estudios coinciden en cuánto.",
         "No se sabe en qué año llegó Túpac Yupanqui a Chincha, y Cieza y la relación de 1558 no cuentan igual la primera visita de un general inca.",
         "El artículo de Hyland sobre los quipus de Collata y el de Medrano y Urton los conocemos por notas de prensa y resúmenes, no por el texto completo.",
-        "La trampa de la fiesta en el mar, en Guarco, la cuentan Acosta y Cobo; la leímos en Rostworowski. Puede ser una leyenda.",
+        "La trampa de la fiesta en el mar, en Guarco, la cuentan Acosta y Cobo; la leímos en Rostworowski. Cieza, que es anterior, cuenta otra trampa y no nombra a ninguna jefa. Puede ser una leyenda.",
         "No pudimos confirmar si después de 2022 hubo una decisión sobre el pedido de restitución de los niños del Llullaillaco.",
         "No leímos la relación de Chincha de 1558 directamente: la conocemos por Rostworowski.",
     ],

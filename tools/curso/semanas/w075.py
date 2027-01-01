@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "De amenazados a conquistadores",
-                        "r": "En 1876 Japón le impuso a Corea un tratado como los que odiaba: puertos abiertos y japoneses juzgados solo por japoneses. En 1894 peleó contra China por el dominio de Corea, y ganó. Se llevó Taiwán y una indemnización enorme. En Port Arthur, sus soldados mataron durante días a prisioneros y civiles; las cuentas van de unos 2.600 a 20.000 muertos. En Taiwán hubo resistencia armada a la ocupación.\nEn octubre de 1895 un grupo organizado por el representante japonés en Seúl, Miura Goro, asesinó a la reina de Corea, Myeongseong, en su palacio. En Japón los absolvieron.\nEn 1904 y 1905 le ganó una guerra a Rusia. Murieron más de 80.000 soldados japoneses. Corea quedó como protectorado: conservaba un emperador, pero mandaba Tokio. Miles de coreanos pelearon en los *uibyeong*, los «ejércitos justos». El 22 de agosto de 1910 Japón anexó el país.",
+                        "r": "En 1876 Japón le impuso a Corea un tratado como los que odiaba: puertos abiertos y japoneses juzgados solo por japoneses. En 1894 peleó contra China por el dominio de Corea, y ganó. Se llevó Taiwán y una indemnización enorme. En Port Arthur, sus soldados mataron durante días a prisioneros y civiles; las cuentas van de unos 2.600 a 20.000 muertos. En Taiwán hubo resistencia armada a la ocupación.\nEn octubre de 1895 un grupo organizado por el representante japonés en Seúl, Miura Goro, asesinó a la reina de Corea, Myeongseong, en su palacio. En Japón los absolvieron.\nEn 1904 y 1905 le ganó una guerra a Rusia. Murieron más de 80.000 soldados japoneses. Corea quedó como protectorado: conservaba un emperador, pero mandaba Tokio. Miles de coreanos pelearon en los *uibyeong*, los «ejércitos justos». El 22 de agosto de 1910 se firmó el tratado de anexión. Entró en vigor el 29, y Corea dejó de ser un país independiente.",
                     },
                 ],
             },
@@ -82,7 +82,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Los derechos del pueblo",
-                        "r": "En 1874 un grupo de ex ministros pidió por escrito una asamblea elegida. De ahí creció el **Movimiento por la Libertad y los Derechos del Pueblo**. Hubo sociedades de debate en los pueblos, diarios y hasta borradores de Constitución: uno, de 1881, apareció muchos años después en un depósito de Itsukaichi.\nEn 1878 Kusunose Kita, viuda y jefa de familia en Kochi, pidió votar en su distrito. Pagaba impuestos como un hombre. Dijo que sin derechos iguales no tenía por qué pagarlos. Le dijeron que no, pero en 1880 su barrio dejó votar a las mujeres. En 1884 el gobierno nacional lo prohibió.\nEse mismo año, en **Chichibu**, miles de campesinos endeudados tomaron las armas para pedir una prórroga. El ejército los aplastó y cinco de sus jefes fueron ahorcados.",
+                        "r": "En 1874 un grupo de ex ministros pidió por escrito una asamblea elegida. De ahí creció el **Movimiento por la Libertad y los Derechos del Pueblo**. Hubo sociedades de debate en los pueblos, diarios y hasta borradores de Constitución: uno, de 1881, apareció muchos años después en un depósito de Itsukaichi.\nEn 1878 Kusunose Kita, viuda y jefa de familia en Kochi, pidió votar en su distrito. Pagaba impuestos como un hombre. Dijo que sin derechos iguales no tenía por qué pagarlos. Le dijeron que no, pero en 1880 la asamblea de su barrio aceptó el voto de las mujeres que eran jefas de familia. Duró poco: en 1884 una ley nacional lo quitó.\nEse mismo año, en **Chichibu**, miles de campesinos endeudados tomaron las armas para pedir una prórroga. El ejército los aplastó y cinco de sus jefes fueron ahorcados.",
                     },
                     {
                         "h": "Una Constitución regalada",
@@ -91,7 +91,7 @@ WEEK = {
                     },
                     {
                         "h": "Los ainu, extranjeros en su tierra",
-                        "r": "Al norte vivían los **ainu**, con su lengua, sus ríos de salmón y siglos de comercio con los japoneses, muchas veces en malas condiciones. En 1869 el gobierno creó una oficina para colonizar la isla de Ezo y la rebautizó Hokkaido. Repartió tierra entre colonos llegados del sur y restringió la pesca y la caza de los ainu. También les ordenó dejar costumbres como el tatuaje.\nEn 1899 una ley de «protección» los llamó «antiguos aborígenes». Les daba parcelas para que se hicieran agricultores, muchas de tierra mala, y escuelas donde se enseñaba en japonés. Estuvo vigente hasta 1997. En 2008 el parlamento reconoció a los ainu como pueblo originario.\nAl sur, en 1879, soldados y policías japoneses ocuparon el castillo del rey de Ryukyu. El reino se volvió la prefectura de Okinawa.",
+                        "r": "Al norte vivían los **ainu**, con su lengua, sus ríos de salmón y siglos de comercio con los japoneses, muchas veces en malas condiciones. En 1869 el gobierno creó una oficina para colonizar la isla de Ezo y la rebautizó Hokkaido. Repartió entre colonos llegados del sur la tierra donde ellos vivían. En 1871 prohibió el tatuaje de las mujeres, aunque muchas siguieron haciéndoselo. Después prohibió pescar salmón en los ríos y cazar ciervos, que eran parte central de su comida.\nEn 1899 una ley de «protección» los llamó «antiguos aborígenes». Les daba parcelas para que se hicieran agricultores, muchas de tierra mala, y escuelas donde se enseñaba en japonés. Estuvo vigente hasta 1997. En 2008 el parlamento reconoció a los ainu como pueblo originario.\nAl sur, en 1879, soldados y policías japoneses ocuparon el castillo del rey de Ryukyu. El reino se volvió la prefectura de Okinawa.",
                     },
                     {
                         "h": "Lo que siguió igual",
@@ -149,7 +149,7 @@ WEEK = {
                 "*Peasants, Rebels, and Outcastes* (1982)",
                 "La historia de Meiji suele contarse por sus logros, y a él le interesa el reverso. Los trenes, los barcos y las fábricas se levantaron sobre campesinos, obreras adolescentes, mineros, presos y *burakumin*, la gente discriminada por su origen. Para ellos la modernización llegó tarde, mal o como una carga nueva.",
                 "Junta memorias, entrevistas, informes médicos y diarios de la época. Muestra los contratos firmados por los padres, los hombres enviados a cazar fugitivas en las estaciones, las camas compartidas y las muertes por tuberculosis. En las minas de Miike, en 1896, tres de cada cuatro mineros eran presos.",
-                "Muchas familias campesinas ya pasaban hambre, y el sueldo de una hija podía sostener la casa. Yamamoto Shigemi, que entrevistó a cientos de personas en los años sesenta, encontró también obreras orgullosas de lo que habían ganado. Contar el sufrimiento no alcanza para saber si estaban peor que antes.",
+                "Muchas familias campesinas ya pasaban hambre, y el sueldo de una hija podía sostener la casa. Yamamoto Shigemi, que entrevistó a cientos de personas en los años sesenta, recogió también otros recuerdos: que el trabajo del campo en su casa era más duro, que en la fábrica se comía arroz blanco, que alguna muy hábil ganaba mucho. Contar el sufrimiento no alcanza para saber si estaban peor que antes.",
                 "La cuenta la pagaron los de abajo"),
         ],
         acuerdo="Nadie discute los hechos: el shogunato cayó, los señoríos y los privilegios samuráis desaparecieron en menos de una década, y el grupo dirigente venía de unos pocos dominios. Tampoco se discute que el impuesto a la tierra sostuvo al Estado en los primeros años, ni que la mayoría de las obreras textiles eran jóvenes del campo, con jornadas muy largas y mucha tuberculosis.",
@@ -163,7 +163,7 @@ WEEK = {
         no_sabian="Si Perry iba a disparar de verdad o estaba alardeando. Si abrir un puerto calmaría a los extranjeros o les abriría el apetito. Ni que preguntarles a todos iba a debilitar al gobierno, porque mostraba que ya no se animaba a decidir solo.",
         opciones=[
             opcion("Rechazar el pedido y preparar a todo el país para la guerra.",
-                   "Tokugawa Nariaki, señor de Mito",
+                   "Tokugawa Nariaki, antiguo señor de Mito, retirado a la fuerza en 1844 y llamado de nuevo como consejero",
                    "Ceder ante una amenaza es la peor humillación. Si se anuncia la guerra, la gente despierta y se arma; si se anuncia la paz, se duerme. Y detrás del comercio vienen el cristianismo y nuevas exigencias, como en China.",
                    "Él mismo pedía comprar cañones y vapores a los holandeses, o sea que sabía que no alcanzaba. En secreto le dijo al gobierno que una paz era posible, pero que no se lo contara a nadie."),
             opcion("Aceptar el comercio y abrir puertos.",
@@ -256,6 +256,10 @@ WEEK = {
         ["«Women in Meiji Japan», *Inquiries Journal*: contratos, jornadas y exportación de seda", "https://www.inquiriesjournal.com/articles/1369/women-in-meiji-japan-exploring-the-underclass-of-japanese-industrialization"],
         ["Nippon.com, sobre la industrialización de la era Meiji (en castellano)", "https://www.nippon.com/es/japan-topics/b06904/"],
         ["Wikipedia en japonés, sobre la ley de servicio militar de 1873", "https://ja.wikipedia.org/wiki/徴兵令"],
+        ["Museo de Hokkaido, guía en inglés: las prohibiciones de caza y pesca y la ley de 1899", "https://www.hm.pref.hokkaido.lg.jp/wp-content/uploads/2025/03/ENG-1-4.pdf"],
+        ["*Ainu Guide* de Visit Hokkaido (en japonés): las prohibiciones de 1871, 1878 y 1889", "https://visit-hokkaido.jp/ainu-guide/pdf/ainu_guide_p16.pdf"],
+        ["Ministerio de Tierra y Transporte de Japón, «Tattoos»: la prohibición de 1871 a las mujeres ainu", "https://www.mlit.go.jp/tagengo-db/en/R6-00294.html"],
+        ["Tsuda Ume y su época, Nippon.com", "https://www.nippon.com/en/japan-topics/b07228"],
         ["Wikipedia en japonés, sobre la ley de 1899 para los ainu", "https://ja.wikipedia.org/wiki/旧土人保護法"],
         ["Wikipedia, «Tsuda Umeko», «Iwakura Mission» y «Tomioka Silk Mill»", "https://en.wikipedia.org/wiki/Tsuda_Umeko"],
         ["Wikipedia, «Kusunose Kita», «Chichibu Incident» y «1890 Japanese general election»", "https://en.wikipedia.org/wiki/Kusunose_Kita"],

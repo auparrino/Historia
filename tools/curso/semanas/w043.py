@@ -75,7 +75,7 @@ WEEK = {
                         "ex": [
                             ["«Los viajes de Sanbao al océano Occidental gastaron dinero y grano por cientos de miles, y los soldados y civiles muertos se cuentan de a diez mil. Aunque volvieran con tesoros raros, ¿de qué le sirve al país?»", "Lo que habría dicho el funcionario Liu Daxia hacia la década de 1470, según Yan Congjian, *Shuyu zhouzi lu* (siglo XVI). Sanbao era el apodo de Zheng He. Traducción propia"],
                         ],
-                        "warn": "Vas a leer que Liu Daxia quemó los diarios de la flota. Yan Congjian cuenta que los escondió y que propuso destruirlos. Otros textos hablan de papeles quemados, pero quizás eran los de la guerra de Vietnam.",
+                        "warn": "Vas a leer que Liu Daxia quemó los diarios de la flota. Yan Congjian cuenta que los escondió y que propuso destruirlos. Y él mismo copia otra versión, en la que los papeles escondidos eran los de la guerra de Vietnam.",
                     },
                     {
                         "h": "El peligro venía a caballo",
@@ -88,12 +88,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió quién navegaba",
-                        "r": "En 1435 el trono pasó a un nene de ocho años y los funcionarios aprovecharon. Disolvieron el mando naval, desarmaron barcos o los convirtieron para río, frenaron la compra de seda y porcelana para regalar y mandaron a los embajadores a su casa.\nEn la costa pasó otra cosa. En Fujian y en Zhejiang había pueblos enteros que vivían del mar. Con la excusa de la pesca, salían a comerciar. Muchas veces el socio del contrabandista era el mismo oficial que debía detenerlo. También crecieron los piratas: los *wokou*, que quiere decir «bandidos japoneses», aunque en el siglo XVI la mayoría eran chinos.\nEn **1567** la corte aceptó lo evidente y dio licencias para comerciar desde un puerto de Fujian, Yuegang. Cuatro años después, los españoles se instalaban en Manila y los esperaban con plata (semana 51).",
+                        "r": "En 1435 el trono pasó a un nene de siete años (ocho, como se contaban allá) y los funcionarios aprovecharon. Disolvieron el mando naval, desarmaron barcos o los convirtieron para río, frenaron la compra de seda y porcelana para regalar y mandaron a los embajadores a su casa.\nEn la costa pasó otra cosa. En Fujian y en Zhejiang había pueblos enteros que vivían del mar. Con la excusa de la pesca, salían a comerciar. Muchas veces el socio del contrabandista era el mismo oficial que debía detenerlo. También crecieron los piratas: los *wokou*, que quiere decir «bandidos japoneses», aunque en el siglo XVI la mayoría eran chinos.\nEn **1567** la corte aceptó lo evidente y dio licencias para comerciar desde un puerto de Fujian, Yuegang. Cuatro años después, los españoles se instalaban en Manila y los esperaban con plata (semana 51).",
                         "tip": "La prohibición duró unos dos siglos en los papeles. Que una ley se repita muchas veces suele querer decir que no se cumple.",
                     },
                     {
                         "h": "Cambió la moneda: la plata",
-                        "r": "Los primeros Ming quisieron que todos usaran **papel moneda** y prohibieron el oro y la plata en los pagos. Imprimieron tanto que hacia 1425 un billete valía apenas una cuarentava parte de lo que decía, o menos. La gente volvió a la plata por su cuenta: la pesaba y la cortaba en pedazos.\nEl Estado terminó por aceptarla. En 1436 empezó a cobrar en plata una parte del impuesto del sur, que antes se pagaba en arroz. En el siglo XVI casi todo se fue pasando a plata, y China tenía pocas minas. Llegó del Japón y, desde Manila, de América. Richard von Glahn calcula unas 7.500 toneladas en el siglo que termina en 1645; otros cálculos dan bastante más o bastante menos.\nPara el campesino, el cambio trajo un problema: ahora había que vender la cosecha para conseguir con qué pagar.",
+                        "r": "Los primeros Ming quisieron que todos usaran **papel moneda** y prohibieron el oro y la plata en los pagos. Imprimieron tanto que hacia 1425 los billetes ya casi no servían para comprar. La gente volvió a la plata por su cuenta: la pesaba y la cortaba en pedazos.\nEl Estado terminó por aceptarla. En 1436 empezó a cobrar en plata una parte del impuesto del sur, que antes se pagaba en arroz. En el siglo XVI casi todo se fue pasando a plata, y China tenía pocas minas. Llegó del Japón y, desde Manila, de América. Richard von Glahn calcula unas 7.500 toneladas en el siglo que termina en 1645; otros cálculos dan bastante más o bastante menos.\nPara el campesino, el cambio trajo un problema: ahora había que vender la cosecha para conseguir con qué pagar.",
                     },
                     {
                         "h": "Cambió el norte: la muralla de las fotos",
@@ -144,8 +144,8 @@ WEEK = {
         voces=[
             voz(
                 "David Landes", "*La riqueza y la pobreza de las naciones* (1998)",
-                "Sí. Los viajes fueron un lujo del Estado sin rumbo de largo plazo, y abandonarlos mostró algo de fondo. A los chinos les faltó foco y, sobre todo, curiosidad. La explicación última está en los valores y en la forma de la sociedad.",
-                "Compara dos maneras de salir al mar. Los portugueses avanzaban de a poco por la costa de África, aprendían de cada viaje y buscaban ganancia para pagar el siguiente. La flota china salía entera, con miles de hombres, pagada con impuestos y trabajo obligatorio. Dependía de un solo hombre: cuando cambió el emperador, no quedó nadie con interés en seguirla. Europa, partida en reinos rivales, no podía cerrarse con una sola orden.",
+                "Sí. Los viajes fueron un lujo del Estado sin rumbo de largo plazo, y abandonarlos mostró algo de fondo. A los chinos les faltó foco y, sobre todo, curiosidad: iban a mostrarse y a recibir homenajes, no a aprender. Dejar los viajes fue parte de un cierre mayor, de espaldas al mar, que dejó a China sin defensa cuando llegaron los europeos.",
+                "Compara dos maneras de salir al mar. Los portugueses avanzaban de a poco por la costa de África, aprendían de cada viaje y buscaban ganancia para pagar el siguiente. La flota china salía entera, con miles de hombres, pagada con impuestos y trabajo obligatorio. Costaba más de lo que traía y, como era cosa del Estado, podía terminarse de un día para el otro. En Europa también ponían plata los particulares, que querían ganar. Además, las leyes se endurecieron: hacia 1500, construir un barco de más de dos mástiles podía pagarse con la vida.",
                 "James Blaut le contesta que mira solo el final y da por sentado lo que quiere probar. La ruta a Calicut ya era conocida y China no tenía en Europa nada que buscar. Además, sus mercaderes siguieron yendo al sudeste de Asia.",
                 postura="Se cerró, por sus valores",
             ),
@@ -153,7 +153,7 @@ WEEK = {
                 "Geoff Wade", "*The Zheng He Voyages: A Reassessment* (2004)",
                 "La palabra «apertura» confunde desde el comienzo. Las flotas eran fuerzas militares que buscaban dominar puertos y rutas: lo llama una forma temprana de colonialismo marítimo. Lo que terminó hacia 1433 fue una política de cañoneras, y no un intercambio amistoso entre pueblos.",
                 "Lee los *Anales veraces* de la corte, que tradujo en lo que toca al sudeste de Asia. Ahí aparecen Palembang, Ceilán, el pedido de 60.000 onzas de oro al rey de Java por unos soldados muertos y los jefes «amigos» puestos por los Ming. Lo junta con la invasión del Dai Viet y de los reinos tai de Yunnan, en los mismos años y con el mismo emperador.",
-                "Tan Ta Sen, con fuentes también chinas, sostiene que el fin principal era la diplomacia y el comercio. Y el propio Wade aclara que no se ocuparon territorios: por eso «colonialismo» les parece a varios una palabra demasiado grande.",
+                "Tan Ta Sen, con fuentes también chinas, sostiene que el fin principal era la diplomacia y el comercio. Y el propio Wade aclara que no se ocuparon territorios: lo que buscaban, dice, era controlar puertos y rutas. Queda en discusión si a eso le cabe la palabra «colonialismo».",
                 postura="Lo que se cortó fue un dominio armado",
             ),
             voz(
@@ -174,7 +174,7 @@ WEEK = {
         no_sabian="Que ibas a reinar menos de un año. Que tu hijo iba a mandar la flota otra vez. Que 25 años después los mongoles capturarían a un emperador, y que antes de fin de siglo iban a llegar a Calicut barcos portugueses.",
         opciones=[
             opcion("Parar los barcos y aliviar a la gente.", "Xia Yuanji, el ministro preso",
-                   "Hay que socorrer a los hambrientos y bajar impuestos y trabajos obligatorios. Los barcos del tesoro, las compras de caballos y los encargos de oro y plata en Yunnan y Vietnam son gastos que se pueden cortar ya.",
+                   "Hay que socorrer a los hambrientos y bajar impuestos y trabajos obligatorios. Los barcos del tesoro y los encargos de oro y plata en Yunnan y Vietnam son gastos que se pueden cortar ya.",
                    "Los reyes de ultramar van a dejar de venir. Se pierde en un día lo que costó veinte años, y los que saben navegar tan lejos se dispersan."),
             opcion("Seguir con los viajes, como quería tu padre.", "el emperador Xuande, que los retomó en 1430, y los eunucos de la flota",
                    "El prestigio de la dinastía se apoya en esos embajadores. La flota ya está hecha y la pimienta se vende. Si no vas, otros van a mandar en las rutas.",
@@ -274,6 +274,7 @@ WEEK = {
         ["Tan Ta Sen, «Did Zheng He Set Out to Colonize Southeast Asia?» (2005), presentación", "https://www.cambridge.org/core/books/abs/admiral-zheng-he-and-southeast-asia/did-zheng-he-set-out-to-colonize-southeast-asia/93292B708ADED9D0D955FDE30A6ECB19"],
         ["Sally K. Church, «Zheng He: An Investigation into the Plausibility of 450-ft Treasure Ships», *Monumenta Serica* 53 (2005): las medidas, los archivos y el naufragio", "http://contacthistory.com/wp-content/uploads/2017/12/monumenta_serica.pdf"],
         ["James M. Blaut, *Eight Eurocentric Historians* (2000): la crítica a Landes, con sus frases y páginas", "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836530/Eight-Eurocentric-Historians-_James-M-Blaut.pdf%20(1).pdf"],
+        ["David Landes, *The Wealth and Poverty of Nations* (1998), capítulo 6: los viajes chinos, en las páginas 93 a 98", "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836566/David%20S.%20Landes%20-%20The%20Wealth%20and%20Poverty%20of%20Nations_%20Why%20Some%20Are%20So%20Rich%20and%20Some%20So%20Poor-W.%20W.%20Norton%20%26%20Company%20(1998).pdf"],
         ["David Landes, «Why Europe and the West? Why Not China?», *Journal of Economic Perspectives* 20 (2006), ficha", "https://ideas.repec.org/a/aea/jecper/v20y2006i2p3-22.html"],
         ["Richard von Glahn, «The Changing Significance of Latin American Silver in the Chinese Economy», *Revista de Historia Económica* (2020)", "https://www.cambridge.org/core/product/D3045EA55D654DCDCDCB3874E481A0B4/core-reader"],
         ["*Smithsonian Magazine*, sobre la jirafa de Bengala y el trabajo de Sally Church", "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/"],
@@ -290,9 +291,9 @@ WEEK = {
         ["Language Log (Universidad de Pensilvania), sobre los nombres de la jirafa y la pintura de 1414", "https://languagelog.ldc.upenn.edu/nll/?p=55386"],
     ],
     "dudas": [
-        "No pudimos abrir el libro de Landes: sus ideas sobre los viajes las tomamos de las frases que cita James Blaut, que lo critica, y del resumen de un artículo suyo de 2006.",
+        "Cuánto perdió de valor el papel moneda de los Ming hacia 1425: hay cifras que circulan y no las pudimos confirmar en un estudio.",
         "El largo de los barcos del tesoro no está resuelto. Tampoco se encontró ninguno.",
         "No se sabe con seguridad si Zheng He murió en 1433, en el viaje, o en 1435, en Nanjing.",
-        "Que Liu Daxia escondió los papeles de los viajes lo cuenta un autor de un siglo después; otros textos hablan de documentos sobre la guerra de Vietnam.",
+        "Que Liu Daxia escondió los papeles de los viajes lo cuenta un autor de un siglo después, que también copia otra versión: que eran papeles de la guerra de Vietnam.",
     ],
 }

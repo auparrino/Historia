@@ -17,7 +17,7 @@ WEEK = {
         "El azúcar pasó de lujo de reyes a comida diaria de los **trabajadores ingleses** en poco más de un siglo.",
     ],
     "lesson": {
-        "intro": "En el invierno de 1800, una sirvienta de Londres toma el té con azúcar antes de prender las estufas. Un siglo antes su bisabuela casi no la probaba. Para que esa cucharada llegue a la taza hace falta un campo de caña en el Caribe o en el Brasil, un molino que no para, un barco y cientos de personas que alguien compró. Vamos a seguir el camino al revés: entramos al ingenio, miramos cuánto duraba una vida ahí adentro y leemos la ley que lo ordenaba. Después nos vamos al monte con los que se escaparon. Armaron pueblos, pelearon contra ejércitos y a veces firmaron la paz. El viaje en barco desde África lo vimos en la semana 54. Acá empieza lo que venía cuando el barco llegaba.",
+        "intro": "En el invierno de 1800, una sirvienta de Londres toma el té con azúcar antes de prender las chimeneas de la casa. Un siglo antes su bisabuela casi no la probaba. Para que esa cucharada llegue a la taza hace falta un campo de caña en el Caribe o en el Brasil, un molino que no para, un barco y cientos de personas que alguien compró. Vamos a seguir el camino al revés: entramos al ingenio, miramos cuánto duraba una vida ahí adentro y leemos la ley que lo ordenaba. Después nos vamos al monte con los que se escaparon. Armaron pueblos, pelearon contra ejércitos y a veces firmaron la paz. El viaje en barco desde África lo vimos en la semana 54. Acá empieza lo que venía cuando el barco llegaba.",
         "parts": [
             {
                 "h": "Del molino al monte",
@@ -59,15 +59,15 @@ WEEK = {
                     },
                     {
                         "h": "Jamaica: el cuerno y el tratado",
-                        "r": "En las montañas de Jamaica, un cimarrón sopla por el costado un cuerno de vaca, el ***abeng***. El sonido cruza el valle y avisa, en una clave que los ingleses no entienden, por dónde viene la tropa. *Cimarrón* era el ganado que se volvía salvaje; los españoles le pusieron el mismo nombre a la gente que se escapaba.\nLa guerra duró más de diez años. Los cimarrones del este seguían a Quao y a **Nanny**, una jefa de la que quedan pocos papeles y mucha memoria oral. Los del oeste, a **Cudjoe**.\nEl 1.º de marzo de 1739 los ingleses firmaron con Cudjoe. Le reconocieron la libertad y 1.500 acres, unas 600 hectáreas. A cambio, su gente debía entregar a los próximos fugitivos y ayudar a aplastar rebeliones. Los del este firmaron un acuerdo parecido en 1740.",
+                        "r": "En las montañas de Jamaica, un cimarrón sopla por el costado un cuerno de vaca, el ***abeng***. El sonido cruza el valle y avisa, en una clave que los ingleses no entienden, por dónde viene la tropa. *Cimarrón* era el ganado que se volvía salvaje; los españoles le pusieron el mismo nombre a la gente que se escapaba.\nLa guerra duró más de diez años. Los cimarrones del este seguían a Quao y a **Nanny**, una jefa de la que quedan pocos papeles y mucha memoria oral. Los del oeste, a **Cudjoe**.\nEl 1.º de marzo de 1739 los ingleses firmaron con Cudjoe. Le reconocieron la libertad y 1.500 acres, unas 600 hectáreas. A cambio, su gente debía entregar a los próximos fugitivos y ayudar a aplastar rebeliones. Los del este firmaron un acuerdo parecido poco después, entre 1739 y 1740.",
                         "ex": [
                             ["«…el dicho capitán Cudjoe, el resto de sus capitanes, seguidores y hombres estarán para siempre, de aquí en más, en perfecto estado de libertad…».", "Tratado del 1.º de marzo de 1739, artículo 2. Traducción propia del inglés"],
                         ],
                     },
                     {
                         "h": "Palenque: un pueblo que sigue ahí",
-                        "r": "Cerca de Cartagena de Indias, en la actual Colombia, los pueblos de fugitivos se llamaban *palenques*, por la empalizada. A comienzos del siglo XVII los encabezó **Benkos Biohó**, un africano que había huido del puerto. El gobernador negoció con él, lo dejó entrar armado a la ciudad y años después lo hizo ahorcar, en 1621.\nOtros siguieron. Hacia 1713 o 1714, el obispo Antonio María Cassiani arregló la paz con uno de esos pueblos. La corona les reconocía la libertad y la tierra, con la condición de no recibir a nuevos fugitivos.\nEs **San Basilio de Palenque**, y tiene hoy unos 3.500 habitantes. Hablan palenquero, una lengua hecha de palabras españolas con gramática del África central.",
-                        "warn": "Se lo presenta como «el primer pueblo libre de América». Es un título de orgullo más que un dato cerrado: en México, los fugitivos que seguían a Yanga lograron hacia 1609 un pueblo reconocido, San Lorenzo de los Negros.",
+                        "r": "Cerca de Cartagena de Indias, en la actual Colombia, los pueblos de fugitivos se llamaban *palenques*, por la empalizada. A comienzos del siglo XVII los encabezó **Benkos Biohó**, un africano que había huido del puerto. El gobernador negoció con él, y lo dejó entrar armado a la ciudad. Otro gobernador lo hizo ahorcar después de una pelea con los guardias, hacia 1620.\nOtros siguieron. En enero de 1714, el obispo Antonio María Cassiani fue a caballo hasta el palenque de San Miguel y arregló la paz con su capitán, Nicolás de Santa Rosa. El pueblo quedaba reconocido y los nacidos ahí, libres. Los que todavía tenían dueño debían trabajar para comprar su libertad, y a los nuevos fugitivos había que devolverlos.\nHoy se llama **San Basilio de Palenque** y tiene unos 3.500 habitantes. Hablan palenquero, una lengua hecha de palabras españolas con gramática del África central.",
+                        "warn": "Se lo presenta como «el primer pueblo libre de América». Es un título de orgullo más que un dato cerrado: en México, los fugitivos que seguían a Yanga pelearon contra los españoles en 1609 y lograron después un pueblo reconocido, San Lorenzo de los Negros. La fecha más aceptada es 1618.",
                     },
                 ],
             },
@@ -110,7 +110,7 @@ WEEK = {
                     },
                     {
                         "h": "La «democracia racial» y los que la discutieron",
-                        "r": "En 1933 el brasileño Gilberto Freyre publicó *Casa-grande y senzala*. La *casa-grande* era la del amo, y la *senzala*, el lugar donde dormían los esclavizados. Contra el racismo de su época, dijo que lo africano y lo indígena habían hecho al Brasil tanto como lo portugués. También pintó la mezcla como un roce que suavizaba los conflictos. De ahí salió la idea de una «democracia racial»: un país sin racismo.\nEl sociólogo Florestan Fernandes la revisó en 1964. Mostró que después de la abolición los negros quedaron librados a su suerte, y habló del prejuicio de no tener prejuicios: el racismo que se niega. Abdias do Nascimento, artista, militante y senador negro, fue más duro: la mezcla contada como dulzura tapaba la violación y la pobreza.",
+                        "r": "En 1933 el brasileño Gilberto Freyre publicó *Casa-grande y senzala*. La *casa-grande* era la del amo, y la *senzala*, el lugar donde dormían los esclavizados. Contra el racismo de su época, dijo que lo africano y lo indígena habían hecho al Brasil tanto como lo portugués. También pintó la mezcla como un roce que suavizaba los conflictos. De ahí salió la idea de una «democracia racial»: un país sin racismo.\nEl sociólogo Florestan Fernandes la revisó en 1964. Mostró que después de la abolición los negros quedaron librados a su suerte, y que la «democracia racial» era un mito que le convenía a la mayoría blanca: si el racismo se niega, nadie tiene que corregirlo. Abdias do Nascimento, artista, militante y senador negro, fue más duro: la mezcla contada como dulzura tapaba la violación y la pobreza.",
                     },
                     {
                         "h": "Siguió igual: la plantación",
@@ -219,7 +219,7 @@ WEEK = {
         ["Candomblé", "Religión del Brasil nacida de tradiciones del África occidental y central, con fuerte presencia yoruba. Honra a los *orixás*, espíritus ligados a las fuerzas de la naturaleza.",
          "En el *terreiro*, la casa de culto, los fieles se visten de blanco y se comparte la comida ofrecida a los orixás.", "La santería cubana, su pariente cercana, con otra historia y otras reglas."],
         ["Vudú", "Religión de Haití que une tradiciones del África occidental y central con elementos católicos. En criollo haitiano, *vodou*.",
-         "Muchos haitianos van a misa y también sirven a los *lwa*, los espíritus, sin ver una contradicción.", "La magia negra de las películas, con zombis y muñecos pinchados."],
+         "Muchos haitianos van a misa y también sirven a los *lwa*, los espíritus, sin ver una contradicción.", "La magia negra de las películas, con muñecos pinchados y zombis que comen gente."],
         ["Democracia racial", "La idea de que en el Brasil la mezcla entre blancos, negros e indígenas evitó el racismo.",
          "Durante décadas se la enseñó como motivo de orgullo nacional, mientras los negros cobraban menos y vivían menos años.", "La democracia política. Acá «democracia» quiere decir un trato parejo entre colores de piel, que es lo que está en discusión."],
     ],
@@ -255,7 +255,7 @@ WEEK = {
         hito(1687, "1687", "Isaac Newton publica los *Principia*, su libro sobre el movimiento y la gravedad.", mientras="en Inglaterra"),
         hito(1695.9, "20 de noviembre de 1695", "Matan a Zumbi, un año después de la caída del fuerte principal de Palmares.", clave=True),
         hito(1711, "1711", "Se publica en Lisboa el libro de Antonil sobre el azúcar, y el gobierno lo prohíbe."),
-        hito(1714, "1713 o 1714", "La corona española reconoce la libertad del pueblo que hoy es San Basilio de Palenque."),
+        hito(1714, "enero de 1714", "El obispo de Cartagena arregla la paz con el palenque que hoy es San Basilio, y el pueblo queda reconocido."),
         hito(1739.2, "1.º de marzo de 1739", "Los ingleses firman la paz con Cudjoe y los cimarrones del oeste de Jamaica.", clave=True),
         hito(1757, "1757", "La Compañía inglesa de las Indias Orientales gana la batalla de Plassey y empieza a dominar Bengala.", mientras="en la India"),
         hito(1789, "1789", "Saint-Domingue tiene cerca de medio millón de esclavizados. Dos años después empieza la revolución."),
@@ -264,7 +264,7 @@ WEEK = {
         obra("historia", "Sidney W. Mintz", "Dulzura y poder. El lugar del azúcar en la historia moderna", 1985, "El libro que unió el cañaveral con la taza de té. Lo escribió un antropólogo que había vivido con cortadores de caña en Puerto Rico. Hay traducción al castellano."),
         obra("memorias", "Miguel Barnet y Esteban Montejo", "Biografía de un cimarrón", 1966, "Montejo nació esclavo en Cuba, se escapó y vivió solo en el monte. Se lo contó a Barnet cuando ya había pasado los cien años. Cortito y con una voz inolvidable."),
         obra("historieta", "Marcelo D'Salete", "Angola Janga", 2017, "Más de cuatrocientas páginas en blanco y negro sobre Palmares, con once años de investigación detrás. Salió en castellano en 2019. Mirá cómo cuenta la pelea entre Gana Zumba y Zumbi."),
-        obra("novela", "Alejo Carpentier", "El reino de este mundo", 1949, "Empieza en un ingenio de Saint-Domingue, con Mackandal, el cimarrón manco al que le temían todos los amos. Te deja en la puerta de la semana 67."),
+        obra("novela", "Alejo Carpentier", "El reino de este mundo", 1949, "Arranca en Saint-Domingue, entre los esclavizados de un ingenio, con Mackandal, el cimarrón manco al que le temían todos los amos. Te deja en la puerta de la semana 67."),
         obra("película", "Tomás Gutiérrez Alea", "La última cena", 1976, "Un conde cubano sienta a su mesa a doce esclavizados un Jueves Santo y les habla de Cristo. Al día siguiente los hacen trabajar igual. Está basada en un episodio que cuenta el historiador Moreno Fraginals."),
         obra("película", "Carlos Diegues", "Quilombo", 1984, "Palmares con color, canto y mucha leyenda. Sirve para ver cómo lo imaginaba el Brasil que salía de la dictadura."),
         obra("historia", "Silvia Hunold Lara", "Palmares & Cucaú. O aprendizado da dominação", 2021, "La investigación más completa de hoy sobre el acuerdo de 1678. Está en portugués, y es larga: si te enganchó la decisión de esta semana, el primer capítulo es el tuyo."),
@@ -291,7 +291,8 @@ WEEK = {
         ["Tratado con los cimarrones de Trelawny Town, 1.º de marzo de 1739, texto de la biblioteca Kress de Harvard", "https://cyber.harvard.edu/eon/marroon/treaty.html"],
         ["Servicio de Información de Jamaica, «The Maroons and the Abeng»", "https://jis.gov.jm/information/get-the-facts/the-maroons-and-the-abeng/"],
         ["UNESCO, el espacio cultural de Palenque de San Basilio", "https://ich.unesco.org/en/RL/cultural-space-of-palenque-de-san-basilio-00102"],
-        ["Wikipedia en inglés, «San Basilio de Palenque» y «Benkos Biohó»: las paces con Cartagena", "https://en.wikipedia.org/wiki/San_Basilio_de_Palenque"],
+        ["María Cristina Navarrete, informe final sobre la historia de San Basilio de Palenque, ICANH (2007), con documentos del Archivo de Indias: Biohó, el obispo Cassiani y las condiciones de 1714", "https://www.icanh.gov.co/wp-content/uploads/2024/11/INFO_FINALNavarrete2007.pdf"],
+        ["Florestan Fernandes, entrevista recogida en *Revista USP* 68 (2005-2006): la «democracia racial» como mito", "https://revistas.usp.br/revusp/article/download/13491/15309/16465"],
         ["«Chica da Silva sem X», *Pesquisa FAPESP* 93 (2003): la investigación de Júnia Furtado", "https://revistapesquisa.fapesp.br/chica-da-silva-sem-x/"],
         ["J. H. Elliott, reseña de *Sweetness and Power*, *The New York Review of Books* (1985): el consumo de azúcar en 1700 y 1800", "https://www.nybooks.com/articles/1985/10/24/conspicuous-consumption/"],
         ["*The Conversation*, «How England became the sweetshop of Europe»: el cálculo de John Burnett para 1801", "https://theconversation.com/how-england-became-the-sweetshop-of-europe-137010"],
@@ -301,8 +302,9 @@ WEEK = {
         "El acuerdo de 1678 lo empezó a negociar el gobernador Pedro de Almeida y lo cerró Aires de Sousa de Castro, su reemplazante. Las reseñas no coinciden en quién lo firmó, y no vimos el documento mismo.",
         "Se cuenta que Zumbi fue criado por un cura que lo bautizó Francisco y le enseñó latín. Lo repiten muchos libros, pero no pudimos llegar al documento, así que no lo pusimos.",
         "Cómo murió Gana Zumba no está claro: unas fuentes dicen que lo asesinaron, otras que lo envenenaron y otras acusan a Zumbi.",
-        "La paz de San Basilio de Palenque aparece fechada en 1713 y en 1714. No pudimos ver el documento ni un estudio hecho en los archivos.",
+        "La muerte de Benkos Biohó suele fecharse en 1621. La historiadora María Cristina Navarrete, que trabajó con los papeles del gobernador, la cuenta entre 1618 y 1619. Por eso pusimos «hacia 1620».",
         "Leímos a Mintz, a Schwartz, a Kent y *O quilombismo* de Abdias do Nascimento por reseñas, resúmenes y citas de otros, sin el libro completo delante.",
+        "La fecha del acuerdo con los cimarrones del este de Jamaica cambia según la fuente: junio de 1739, diciembre de 1739 o 1740. También se discute cuándo se reconoció el pueblo de Yanga, en México: 1618 es lo más aceptado.",
         "La población de Barbados y las cifras de la trata a Saint-Domingue vienen de obras generales; otros autores dan números algo distintos.",
     ],
 }

@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "La tarde del 16 de noviembre",
-                        "r": "Francisco Pizarro entró a Cajamarca con 62 jinetes y unos cien hombres de a pie. Escondió a los suyos en los galpones que rodeaban la plaza y mandó invitar al Inca. Su primo Pedro Pizarro contó que muchos, sin darse cuenta, se orinaban de miedo.\nAtahualpa llegó al anochecer. Adelante venían hombres barriendo el suelo; después, otros que cantaban y bailaban. El fraile Vicente de Valverde se le acercó con un intérprete, una cruz y un libro. Atahualpa lo abrió, lo miró y lo tiró. Según Francisco de Xerez, el secretario de Pizarro, también reclamó por los robos del camino.\nEntonces tronaron los cañones y salieron los caballos. Los que llevaban las andas no las soltaron mientras los mataban. Xerez calcula que la matanza duró poco más de media hora y dejó dos mil muertos en la plaza. Del lado español, anota un caballo lastimado y un tajo en la mano de Pizarro.",
+                        "r": "Francisco Pizarro entró a Cajamarca con 62 jinetes y unos cien hombres de a pie. Escondió a los suyos en los galpones que rodeaban la plaza y mandó invitar al Inca. Su primo Pedro Pizarro contó que muchos, sin darse cuenta, se orinaban de miedo.\nAtahualpa llegó al anochecer. Adelante venían hombres barriendo el suelo; después, otros que cantaban y bailaban. El fraile Vicente de Valverde se le acercó con un intérprete, una cruz y un libro. Atahualpa lo abrió, lo miró y lo tiró. Según Francisco de Xerez, el secretario de Pizarro, también reclamó por los robos del camino.\nEntonces tronaron los cañones y salieron los caballos. Los que llevaban las andas no las soltaron mientras los mataban. Xerez calcula que la matanza duró poco más de media hora y dejó dos mil muertos en la plaza. Del lado español, anota un caballo lastimado y una herida pequeña en la mano de Pizarro.",
                         "ex": [
                             ["«Bien sé lo que habéis hecho por ese camino, cómo habéis tratado á los caciques y tomado la ropa de los bohíos».", "Respuesta de Atahualpa a Valverde, según Francisco de Xerez, *Verdadera relación de la conquista del Perú* (1534). *Bohíos*: casas, acá los depósitos"],
                         ],
@@ -48,7 +48,7 @@ WEEK = {
                     },
                     {
                         "h": "Las mujeres que negociaban y las que entregaban",
-                        "r": "Quispe Sisa era hija de Huayna Cápac y de **Contarhuacho**, una señora poderosa de Huaylas, en la sierra norte. Atahualpa se la dio a Pizarro. Ella tenía unos dieciocho años; él pasaba los cincuenta. La bautizaron Inés. Cuando los incas cercaron Lima en 1536, hubo huaylas peleando del lado español, y documentos de la familia dicen que los mandó la madre.\nPizarro tuvo dos hijos con ella, se cansó y la casó con un criado suyo. Los chicos fueron criados lejos de la madre.\nCura Ocllo corrió peor suerte. Manco terminó entregándola a Gonzalo Pizarro; después logró volver con él. En 1539 la capturaron en Vilcabamba. Quisieron violarla en el camino y ella se untó el cuerpo con cosas hediondas para que no se le acercaran. Por orden de Francisco Pizarro, la ataron y la mataron a flechazos.",
+                        "r": "Quispe Sisa era hija de Huayna Cápac y de **Contarhuacho**, una señora poderosa de Huaylas, en la sierra norte. Atahualpa se la dio a Pizarro. Ella era una adolescente, de quince o dieciséis años según el historiador Bernard Lavallé; él pasaba los cincuenta y cinco. La bautizaron Inés. Cuando los incas cercaron Lima en 1536, hubo huaylas peleando del lado español, y documentos de la familia dicen que los mandó la madre.\nPizarro tuvo dos hijos con ella, se cansó y la casó con un criado suyo. Los chicos fueron criados lejos de la madre.\nCura Ocllo corrió peor suerte. Gonzalo Pizarro la exigió para él. Titu Cusi, hijo de Manco, cuenta que su padre quiso engañarlo vistiendo de coya a otra mujer, Inguill. A ninguna de las dos les preguntaron. Gonzalo terminó quedándose también con Cura Ocllo, que más tarde logró volver con Manco. En 1539 la capturaron en Vilcabamba. Quisieron violarla en el camino y ella se untó el cuerpo con cosas hediondas para que no se le acercaran. Por orden de Francisco Pizarro, la ataron y la mataron a flechazos.",
                         "ex": [
                             ["«¿En una mujer vengáis vuestros enojos? ¿Qué más hiciera otra mujer como yo?».", "Últimas palabras de Cura Ocllo según su sobrino Titu Cusi Yupanqui (1570)"],
                         ],
@@ -73,7 +73,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Y la viruela?",
-                        "r": "En muchos libros, el virus derrota al imperio antes que Pizarro. Es posible que Huayna Cápac haya muerto de viruela: lo dicen algunos cronistas. En 2004, tres investigadores revisaron el expediente y encontraron que son pocos, que ninguno estuvo ahí y que varios lo cuentan de oídas. Los españoles de 1532 no describen multitudes con la cara picada, la marca que deja esa enfermedad. Tampoco aparecieron momias con esas señales.\nEllos ubican la primera viruela segura en 1558. Para entonces la población ya habría caído a menos de la mitad por las guerras, el saqueo, el trabajo excesivo y la destrucción de los campos.\nQue hubo una epidemia en la década de 1520 se acepta en general. Cuál fue, se discute. De cuánta gente murió y de qué se ocupa la semana 49.",
+                        "r": "En muchos libros, el virus derrota al imperio antes que Pizarro. Es posible que Huayna Cápac haya muerto de viruela: lo dicen algunos cronistas. En 2004, tres investigadores revisaron el expediente y encontraron que son pocos, que ninguno estuvo ahí y que varios lo cuentan de oídas. Los españoles de 1532 no describen multitudes con la cara picada, la marca que deja esa enfermedad. Tampoco encontraron esas señales en un grupo de momias desenterradas en Puruchuco, cerca de Lima.\nEllos ubican la primera viruela segura en 1558. Para entonces la población ya habría caído a menos de la mitad por las guerras, el saqueo, el trabajo excesivo y la destrucción de los campos.\nQue hubo una epidemia en la década de 1520 se acepta en general. Cuál fue, se discute. De cuánta gente murió y de qué se ocupa la semana 49.",
                     },
                 ],
             },
@@ -114,7 +114,7 @@ WEEK = {
                 [["hábito", "ropa"], ["animalías", "animales: los caballos"], ["paños blancos", "las hojas de papel"], ["arcabuces", "armas de fuego largas, antecesoras del fusil"]],
             ),
             tramo(
-                "[…] mi tío Ataguallpa, que a la sazón estaba en Caxamarca, el cual los recibió muy bien, y dando de beber al uno de ellos con un vaso de oro de la bebida que nosotros usamos, el español en recibiéndolo de su mano lo derramó, de lo cual se enojó mucho mi tío; y después de esto, aquellos dos españoles le mostraron al dicho mi tío una carta o libro, o no sé qué, diciendo que aquella era la *quillca* de Dios y del rey; y mi tío, como se sintió afrentado del derramar de la chicha, que así se llama nuestra bebida, tomó la carta, o lo que era, y arrojolo por ahí, diciendo «qué sé yo qué me dais ahí; anda, vete».",
+                "[…] mi tío Ataguallpa, que a la sazón estaba en Caxamarca, el cual los recibió muy bien, y dando de beber al uno de ellos con un vaso de oro de la bebida que nosotros usamos, el español en recibiéndolo de su mano lo derramó, de lo cual se enojó mucho mi tío; y después de esto, aquellos dos españoles le mostraron al dicho mi tío una carta o libro, o no sé qué, diciendo que aquella era la *quillca* de Dios y del rey; y mi tío, como se sintió afrentado del derramar de la chicha, que así se llama nuestra bebida, tomó la carta, o lo que era, y arrojolo por allí, diciendo «qué sé yo qué me dais ahí; anda, vete».",
                 [["a la sazón", "en ese momento"], ["quillca", "en quechua, dibujo o signo; los andinos llamaron así a la escritura"], ["afrentado", "ofendido: en los Andes, beber juntos sellaba un trato"]],
             ),
             tramo(
@@ -143,8 +143,8 @@ WEEK = {
             voz(
                 "Waldemar Espinoza Soriano", "*La destrucción del imperio de los incas* (1973)",
                 "Al Tawantinsuyu lo derribaron, en buena parte, los pueblos que tenía sometidos. Huancas, chachapoyas, cañaris y otros vieron en los españoles la ocasión de sacarse de encima al Cusco. Las armas y los caballos ayudaron, pero son causas secundarias.",
-                "Encontró en el Archivo de Indias, en Sevilla, las informaciones que los jefes huancas presentaron entre 1558 y 1561. Ahí está todo lo que pusieron desde 1533: guerreros, cargadores, mujeres, ganado, maíz. Sin esa comida y esa gente, unos cientos de extranjeros no cruzaban la sierra ni aguantaban un sitio de meses.",
-                "Esos papeles son pedidos de recompensa, y al que pide le conviene exagerar. Además, los huancas no eran una nación unida: cada señor jugaba su partida, y varios habían sido socios de los incas. Hablar de liberación, o de traición, les pone ideas de otra época.",
+                "Encontró en el Archivo de Indias, en Sevilla, las informaciones que los jefes huancas presentaron entre 1558 y 1561. Ahí está todo lo que pusieron desde 1533: guerreros, cargadores, mujeres, ganado, maíz. Sin esa comida y esa gente, unos cientos de extranjeros no cruzaban la sierra ni aguantaban un sitio de meses. Tampoco hubo traición, insistía: para él los huancas eran otra nación.",
+                "Esos papeles son pedidos de recompensa, y al que pide le conviene exagerar. Además, sus críticos dudan de que los huancas fueran una nación unida antes de los incas, y eso complica la idea de un pueblo entero que se libera.",
                 postura="Lo derribaron sus propios pueblos",
             ),
             voz(
@@ -231,7 +231,7 @@ WEEK = {
         obra("historia", "John Hemming", "La conquista de los incas", 1970, "El relato largo más leído: va de Cajamarca a la ejecución de Túpac Amaru y no se olvida de los que siguieron peleando."),
         obra("historia", "María Rostworowski", "Doña Francisca Pizarro: una ilustre mestiza", 1989, "La vida de la hija de Inés Huaylas y Francisco Pizarro, criada lejos de su madre y casada en España con su propio tío."),
         obra("novela", "Alonso Cueto", "Francisca, princesa del Perú", 2023, "La misma Francisca, contada como novela por un escritor peruano de hoy. Sirve para preguntarse qué puede inventar la ficción donde el archivo calla."),
-        obra("teatro", "Peter Shaffer", "The Royal Hunt of the Sun (La real cacería del sol)", 1964, "Pizarro y Atahualpa encerrados hablando de la muerte y de Dios. Como historia es libre; como teatro sobre dos mundos, impresiona."),
+        obra("teatro", "Peter Shaffer", "The Royal Hunt of the Sun (La cacería real del sol)", 1964, "Pizarro y Atahualpa encerrados hablando de la muerte y de Dios. Como historia es libre; como teatro sobre dos mundos, impresiona."),
         obra("película", "Werner Herzog", "Aguirre, la ira de Dios", 1972, "Los conquistadores después del oro: una expedición se hunde en la selva y en la locura. Empieza con una bajada por los Andes difícil de olvidar. Mezcla hechos de distintos viajes."),
     ],
     "fuentes": [
@@ -252,11 +252,14 @@ WEEK = {
         ["Siege of Cusco, Wikipedia en inglés: fechas y fuerzas del sitio, según Hemming", "https://en.wikipedia.org/wiki/Siege_of_Cusco"],
         ["Vilcabamba, Peru, Wikipedia en inglés: la ciudad, su caída y su identificación con Espíritu Pampa", "https://en.wikipedia.org/wiki/Vilcabamba,_Peru"],
         ["Túpac Amaru, Wikipedia en inglés: la campaña de 1572 y la ejecución", "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru"],
+        ["*Voices from Vilcabamba* (University Press of Colorado, 2016), introducción: la captura y la muerte de Cura Ocllo y la caída de Vilcabamba", "https://upcolorado.com/media/acfupload/9781607324263_sample.pdf"],
+        ["Entrevista a Waldemar Espinoza Soriano, *La República*, 18 de diciembre de 2022: los huancas y la palabra «traición»", "https://larepublica.pe/cultural/2022/12/18/waldemar-espinoza-los-politicos-nos-estan-destruyendo-literatura"],
         ["Cura Ocllo, Wikipedia en inglés: su captura y su muerte", "https://en.wikipedia.org/wiki/Cura_Ocllo"],
     ],
     "dudas": [
         "No pudimos abrir el libro de Gonzalo Lamana: lo contamos por la presentación de su editorial y por una historiadora que lo cita. La objeción que le hacemos es nuestra.",
-        "No leímos directamente las informaciones de los jefes huancas ni el libro de Espinoza Soriano: seguimos resúmenes y lo que Rostworowski toma de ellos.",
+        "No leímos directamente las informaciones de los jefes huancas ni el libro de Espinoza Soriano: seguimos resúmenes y lo que Rostworowski toma de ellos. Él mismo contó que la primera edición trataba sobre todo de los huancas.",
+        "Que Gonzalo Pizarro se quedó con Cura Ocllo antes del sitio lo vimos contado en obras de consulta. En el relato de Titu Cusi, el que acepta el engaño de Manco se va con la otra mujer, Inguill.",
         "Que Contarhuacho mandó gente a defender Lima sale de papeles que su propia familia presentó para pedir premios; el historiador Rafael Varón avisa que pueden exagerar.",
         "La edad de Túpac Amaru al morir no es segura: Guaman Poma dice quince años, y otros cálculos le dan unos veintisiete.",
         "La muerte de Cura Ocllo la cuentan Titu Cusi y los cronistas españoles con detalles distintos: él dice que fue porque se resistió; ellos, que fue una represalia contra Manco.",

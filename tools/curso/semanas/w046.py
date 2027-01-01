@@ -34,7 +34,7 @@ WEEK = {
                     },
                     {
                         "h": "Los guanches y las otras islas",
-                        "r": "Las **Canarias** estaban habitadas desde hacía siglos por gente emparentada con los bereberes del norte de África. Cuidaban cabras, hacían cerámica y peleaban con piedras y lanzas de madera. «Guanche» es el nombre de los de Tenerife; después se usó para todos.\nDesde el siglo XIV llegaban barcos a cazar esclavos. La conquista empezó en 1402 con nobles normandos al servicio de Castilla y la terminaron los Reyes Católicos.\nEn 1494 más de dos mil hombres entraron en Tenerife. En el barranco de **Acentejo** los guanches les tendieron una emboscada y mataron a la mayoría. Los castellanos volvieron con más gente, caballos y aliados de otra isla, mientras una enfermedad se extendía entre los isleños. Tenerife se rindió en 1496.",
+                        "r": "Las **Canarias** estaban habitadas desde hacía siglos por gente emparentada con los bereberes del norte de África. Cuidaban cabras, hacían cerámica y peleaban con piedras y lanzas de madera. «Guanche» es el nombre de los de Tenerife; después se usó para todos.\nDesde el siglo XIV llegaban barcos a cazar esclavos. La conquista empezó en 1402 con nobles normandos al servicio de Castilla y la terminaron los Reyes Católicos.\nEn 1494 desembarcó en Tenerife un ejército de entre mil y dos mil hombres; las fuentes no coinciden. En el barranco de **Acentejo** los guanches les tendieron una emboscada y mataron al menos a la mitad. Los castellanos volvieron con más gente, caballos y aliados de otra isla, mientras una enfermedad se extendía entre los isleños. Tenerife se rindió en 1496.",
                         "warn": "La conquista de Canarias no es un capítulo anterior y cerrado: cuando Colón hizo escala en las islas, en 1492, todavía faltaba conquistar La Palma y Tenerife.",
                     },
                     {
@@ -76,7 +76,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Cuántos eran?",
-                        "r": "El tesorero real contó unos **60.000** indios en La Española hacia 1508. Nadie había contado a los de 1492. Las Casas habló unas veces de más de un millón y otras de tres. En el siglo XX hubo cálculos que van de 60.000 a casi ocho millones. Cada autor partió de un dato distinto y proyectó hacia atrás.\nUn estudio de ADN publicado en 2020 sugiere algunas decenas de miles para La Española y Puerto Rico juntas. También ese cálculo tiene supuestos.\nEl derrumbe no depende de cuál sea el número. La primera viruela documentada en la isla es de 1518 o 1519, cuando la mayoría ya había muerto. Pudo haber otras enfermedades antes. Por eso muchos historiadores ponen adelante el trabajo forzado, el hambre y las matanzas. La discusión sigue en la semana 49.",
+                        "r": "El tesorero real contó unos **60.000** indios en La Española hacia 1508. Nadie había contado a los de 1492. Las Casas habló unas veces de más de un millón y otras de tres. En el siglo XX hubo cálculos que van de 60.000 a casi ocho millones. El demógrafo Massimo Livi Bacci propone entre 200.000 y 300.000. Cada autor partió de un dato distinto y proyectó hacia atrás.\nUn estudio de ADN publicado en 2020 sugiere algunas decenas de miles para La Española y Puerto Rico juntas. También ese cálculo tiene supuestos.\nEl derrumbe no depende de cuál sea el número. La primera viruela documentada en la isla es de 1518 o 1519, cuando la mayoría ya había muerto. Pudo haber otras enfermedades antes. Por eso muchos historiadores ponen adelante el trabajo forzado, el hambre y las matanzas. La discusión sigue en la semana 49.",
                     },
                 ],
             },
@@ -94,11 +94,11 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: se repitió la receta",
-                        "r": "Cuando faltaron brazos en La Española, los colonos salieron a cazar gente a las islas vecinas. Las Bahamas, donde Colón había desembarcado, quedaron vacías. También empezaron a llevar africanos esclavizados, y creció el azúcar, como en Madeira.\nA los conquistadores que seguían avanzando se les dio un papel para leer: el **Requerimiento**, de 1513. Exigía a los pueblos reconocer al papa y al rey, en castellano y bajo amenaza de guerra. Las preguntas de los frailes habían logrado que la Corona buscara mejores justificaciones.\nEn 1519 salió de Cuba un encomendero que había aprendido el oficio en esas islas. Se llamaba Hernán Cortés, y lo vas a encontrar en la semana 47.",
+                        "r": "Cuando faltaron brazos en La Española, los colonos salieron a cazar gente a las islas vecinas. Las Bahamas, donde Colón había desembarcado, quedaron vacías. También empezaron a llevar africanos esclavizados, y creció el azúcar, como en Madeira. El propio Las Casas aconsejó traerlos para aliviar a los indios. Después escribió que se había equivocado: esclavizarlos a ellos era igual de injusto.\nA los conquistadores que seguían avanzando se les dio un papel para leer: el **Requerimiento**, de 1513. Exigía a los pueblos reconocer al papa y al rey, en castellano y bajo amenaza de guerra. Las preguntas de los frailes habían logrado que la Corona buscara mejores justificaciones.\nEn 1519 salió de Cuba un encomendero que había aprendido el oficio en esas islas. Se llamaba Hernán Cortés, y lo vas a encontrar en la semana 47.",
                     },
                     {
                         "h": "Siguió: los taínos no se borraron",
-                        "r": "Muchos libros dicen que se extinguieron hacia 1550. Sus cacicazgos fueron destruidos, su lengua dejó de hablarse y los papeles españoles dejaron de contarlos. Pero hubo sobrevivientes.\nAlgunos huyeron a las montañas. **Enriquillo**, un cacique emparentado con Anacaona, se alzó en 1519 en la sierra de Bahoruco y resistió hasta firmar la paz en 1533. Otros tuvieron hijos con españoles y con africanos. En un registro de 1514 ya figuran muchos colonos casados con mujeres taínas.\nEl estudio genético encontró que hasta un 14 % de la herencia de los puertorriqueños y de los cubanos actuales viene de aquellos pueblos. Quedan también el casabe, las palabras y grupos que hoy se llaman a sí mismos taínos.",
+                        "r": "Muchos libros dicen que se extinguieron hacia 1550. Sus cacicazgos fueron destruidos, su lengua dejó de hablarse y los papeles españoles dejaron de contarlos. Pero hubo sobrevivientes.\nAlgunos huyeron a las montañas. **Enriquillo**, un cacique emparentado con Anacaona, se alzó en 1519 en la sierra de Bahoruco y resistió hasta firmar la paz en 1533. Otros tuvieron hijos con españoles y con africanos. En un registro de 1514 ya figuran muchos colonos casados con mujeres taínas.\nEl estudio de ADN de 2020 calculó cuánto de la herencia actual viene de los pueblos anteriores a Colón: en promedio, cerca del 14 % en Puerto Rico, el 6 % en la República Dominicana y el 4 % en Cuba. Quedan también el casabe, las palabras y grupos que hoy se llaman a sí mismos taínos.",
                     },
                 ],
             },
@@ -142,13 +142,13 @@ WEEK = {
                 "Edmundo O'Gorman", "*La invención de América* (1958)",
                 "A América nadie la descubrió, porque en 1492 no existía como idea. Colón creyó hasta el final que había llegado a Asia. América fue un invento de los europeos: una manera nueva de pensar esas tierras, que toma forma hacia 1507, cuando reciben nombre propio.",
                 "Solo se puede descubrir algo si uno entiende qué encontró. Decir que Colón descubrió América es cargarle lo que se supo después. El historiador mexicano sigue paso a paso cómo los mapas y las cartas cambiaron la imagen del mundo, que hasta entonces tenía tres partes: Europa, Asia y África.",
-                "La historia transcurre en la cabeza de los europeos. Las tierras estaban llenas de gente que les había puesto nombres, y que tuvo su propia sorpresa. Dussel le reprochó justamente eso: una mirada criolla y eurocéntrica, donde los indios casi no participan.",
+                "La historia transcurre en la cabeza de los europeos. Las tierras estaban llenas de gente que les había puesto nombres, y que tuvo su propia sorpresa. Dussel dijo que la tesis era completamente eurocéntrica.",
                 postura="América fue inventada",
             ),
             voz(
-                "Miguel León-Portilla", "texto de presentación de la Comisión mexicana del V Centenario (1985)",
-                "Conviene hablar de «encuentro de dos mundos». «Descubrimiento» pone a Europa como única protagonista y hiere a los pueblos indígenas. Hubo violencia, y también hubo un acercamiento y una mezcla de la que salieron los países de hoy.",
-                "El gran estudioso de los textos en náhuatl quería que se vieran las dos orillas. Los indígenas, decía, no fueron meros receptores: le dieron al mundo papas, chocolate, tomate y remedios. La fórmula permitía que países con mucha población indígena recordaran la fecha sin celebrar una conquista.",
+                "Miguel León-Portilla", "«Encuentro de dos mundos», artículo en el diario *Novedades* (1985)",
+                "Conviene hablar de «encuentro de dos mundos». «Descubrimiento» mira desde un solo lado, y para los países de gran tradición indígena esa fecha fue también el comienzo de una destrucción. Hubo violencia, y también hubo un acercamiento y una mezcla de la que salieron los países de hoy.",
+                "El gran estudioso de los textos en náhuatl quería que se vieran las dos orillas, y México llevó la propuesta a una reunión internacional en 1984. Los indígenas, decía, no fueron meros receptores: le dieron al mundo papas, chocolate, tomate y remedios. La fórmula permitía que países con mucha población indígena recordaran la fecha sin celebrar una conquista.",
                 "«Encuentro» suena a cita entre iguales. O'Gorman lo acusó en 1987 de esconder los enfrentamientos detrás del mestizaje: si la mezcla salió de la violencia, no se puede festejar una y callar la otra. Muchas organizaciones indígenas dijeron algo parecido.",
                 postura="Un encuentro de dos mundos",
             ),
@@ -204,7 +204,7 @@ WEEK = {
         ["Areíto", "La fiesta taína con canto y baile en la que se contaba la historia del grupo.",
          "Anacaona recibió a los españoles con areítos, y era famosa por componerlos.", "Un simple baile: era también la manera de guardar la memoria sin escritura."],
         ["Abya Yala", "Nombre de la lengua guna, de Panamá, que muchas organizaciones indígenas usan para todo el continente.",
-         "Se lo suele traducir como «tierra en plena madurez», y su uso continental se acordó en 1977.", "El nombre que usaban todos en 1492: cada pueblo nombraba su tierra, y no había uno común."],
+         "Se lo suele traducir como «tierra en plena madurez», y su uso para todo el continente se difundió a partir de los años setenta y ochenta.", "El nombre que usaban todos en 1492: cada pueblo nombraba su tierra, y no había uno común."],
     ],
     "mapa": [
         mapa(
@@ -266,8 +266,11 @@ WEEK = {
         ["Gomes Eanes de Zurara, *The Chronicle of the Discovery and Conquest of Guinea*, vol. I, trad. de C. R. Beazley y E. Prestage", "https://www.gutenberg.org/ebooks/35738"],
         ["Tratado de Tordesillas, versión inglesa del Avalon Project (Yale)", "https://avalon.law.yale.edu/15th_century/mod001.asp"],
         ["Relato judío de la expulsión de 1492, *Internet Jewish History Sourcebook* (Fordham)", "https://sourcebooks.fordham.edu/jewish/1492-jews-spain1.asp"],
-        ["Daniel Fernandes, David Reich y otros, «A genetic history of the pre-contact Caribbean», *Nature* (en línea, 2020)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864882/"],
+        ["Daniel Fernandes, David Reich y otros, «A genetic history of the pre-contact Caribbean», *Nature* (en línea, 2020)", "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/s41586-020-03053-2.pdf"],
+        ["Noble David Cook, reseña de *Conquest*, de Massimo Livi Bacci: la población de La Española", "https://muse.jhu.edu/article/389754/pdf"],
+        ["Wikipedia, «Primera batalla de Acentejo», con las cifras de las crónicas, de Rumeu de Armas y de Aznar Vallejo", "https://es.wikipedia.org/wiki/Primera_batalla_de_Acentejo"],
         ["Edmundo O'Gorman, «La falacia histórica de Miguel León Portilla sobre el “encuentro del Viejo y Nuevo Mundos”», *Quinto Centenario* 12 (1987)", "https://revistas.ucm.es/index.php/QUCE/article/view/QUCE8787120017A"],
+        ["Juan A. Ortega y Medina, «Apéndice polémico (1984-1986)», en *Descubrimiento y conquista* (UNAM): el artículo de León-Portilla y la discusión", "https://historicas.unam.mx/publicaciones/publicadigital/libros/658/658_04_04_SegundaParte.pdf"],
         ["Enrique Dussel, *1492: el encubrimiento del Otro* (1992), edición digital de CLACSO; conferencia 4, sobre el «encuentro»", "https://bibliotecavirtual.clacso.org.ar/ar/libros/dussel/1492/1492.html"],
         ["Biblioteca del Congreso de los Estados Unidos, «How Did America Get Its Name?» (2016): el mapa de 1507", "https://blogs.loc.gov/loc/2016/07/how-did-america-get-its-name/"],
         ["Decreto 1584/2010 de la Argentina: el feriado del 12 de octubre", "https://servicios.infoleg.gob.ar/infolegInternet/anexos/170000-174999/174389/norma.htm"],
@@ -281,8 +284,10 @@ WEEK = {
     "dudas": [
         "El sermón de Montesinos se conoce por lo que Las Casas escribió décadas después. El sentido lo confirman las quejas que llegaron al rey; las palabras exactas, no.",
         "No hay acuerdo sobre cuántos taínos vivían en La Española en 1492. Tampoco es seguro en qué isla desembarcó Colón.",
-        "No pudimos abrir el texto de León-Portilla de 1985: sus razones y su frase las tomamos del artículo de O'Gorman que lo critica, así que pueden estar contadas de un modo poco favorable.",
+        "No pudimos leer el artículo de León-Portilla de 1985: lo contamos por el resumen de Juan A. Ortega y Medina y por la crítica de O'Gorman, que discutían con él.",
         "No leímos completo *La invención de América*: la resumimos por el artículo de O'Gorman de 1987, donde repite su tesis, y por reseñas.",
+        "Las crónicas y los historiadores no coinciden sobre cuántos castellanos pelearon en Acentejo ni cuántos murieron. Las estimaciones van de unos 800 muertos a cerca de 1.400.",
+        "No hay acuerdo sobre cuándo y quién propuso usar «Abya Yala» para todo el continente: unos dicen 1975 o 1977, otros los años ochenta.",
         "Las cifras de Elmina, Madeira, Canarias, las Leyes de Burgos y los expulsados de 1492 las tomamos de obras de consulta generales, sin llegar a los documentos.",
     ],
 }

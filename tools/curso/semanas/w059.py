@@ -17,7 +17,7 @@ WEEK = {
         "Los historiadores discuten si hubo **una «revolución científica»** o muchos cambios, lentos y repartidos por el mundo.",
     ],
     "lesson": {
-        "intro": "La versión corta la conocés: unos genios europeos miraron el cielo, la Iglesia los persiguió y nació la ciencia. Algo de eso pasó. Pero Copérnico era canónigo de una catedral, Galileo se decía buen católico y Newton escribió más de un millón de palabras sobre religión, alquimia y otros temas que sus herederos prefirieron esconder. Falta, además, mucha gente: una silesiana que rehízo tablas de planetas refugiada de una guerra, una pintora que criaba orugas, un africano esclavizado que explicó cómo defenderse de la viruela, cinco astrónomos chinos decapitados por un calendario. Ellos tampoco decían «ciencia» como nosotros. Hablaban de **filosofía natural**: el intento de entender la naturaleza entera, con Dios adentro. Vamos a seguirlos por Roma, Boston, Surinam, Pekín y Jaipur, y a preguntarnos qué fue lo nuevo.",
+        "intro": "La versión corta la conocés: unos genios europeos miraron el cielo, la Iglesia los persiguió y nació la ciencia. Algo de eso pasó. Pero Copérnico era canónigo de una catedral, Galileo se decía buen católico y Newton escribió más de un millón de palabras sobre religión, alquimia y otros temas que sus herederos prefirieron esconder. Falta, además, mucha gente: una silesiana que rehízo tablas de planetas refugiada de una guerra, una pintora que criaba orugas, un africano esclavizado que explicó cómo defenderse de la viruela, cinco astrónomos chinos ejecutados por un calendario. Ellos tampoco decían «ciencia» como nosotros. Hablaban de **filosofía natural**: el intento de entender la naturaleza entera, con Dios adentro. Vamos a seguirlos por Roma, Boston, Surinam, Pekín y Jaipur, y a preguntarnos qué fue lo nuevo.",
         "parts": [
             {
                 "h": "Abrir cuerpos, mover la Tierra, criar orugas",
@@ -43,17 +43,17 @@ WEEK = {
                     },
                     {
                         "h": "Cunitz, Cavendish y una puerta cerrada",
-                        "r": "Casi ninguna universidad aceptaba mujeres. Maria **Cunitz**, en Silesia, aprendió astronomía en su casa. Durante la Guerra de los Treinta Años (semana 58) se refugió en Polonia, en un pueblo de un convento católico, aunque ella era protestante. Ahí rehízo las tablas de Kepler para ubicar los planetas con cuentas más simples. Las publicó en 1650, pagadas por ella, en latín y en alemán. Su marido aclaró en el prólogo que el trabajo era de ella.\nEn Londres, Margaret **Cavendish** firmaba con su nombre libros de filosofía y de ficción, y se reía de los que creían que una lente mostraba la verdad. En mayo de 1667 logró visitar la **Royal Society**, el club de los experimentadores. Le mostraron imanes, microscopios y un pedazo de cordero que se volvía sangre.\nSamuel Pepys anotó en su diario lo que pensó de su vestido. De sus libros, nada.",
+                        "r": "Casi ninguna universidad aceptaba mujeres. Maria **Cunitz**, en Silesia, aprendió astronomía en su casa. Durante la Guerra de los Treinta Años (semana 58) se refugió en Polonia, en un pueblo de un convento católico, aunque ella era protestante. Ahí rehízo las tablas de Kepler para ubicar los planetas con cuentas más simples. Las publicó en 1650, pagadas por ella, en latín y en alemán. Su marido aclaró en el prólogo que el trabajo era de ella.\nEn Londres, Margaret **Cavendish** firmaba con su nombre libros de filosofía y de ficción, y se reía de los que creían que una lente mostraba la verdad. En mayo de 1667 logró visitar la **Royal Society**, el club de los experimentadores. Le mostraron imanes, microscopios y un pedazo de cordero que se volvía sangre.\nSamuel Pepys anotó esa noche en su diario que el vestido era estrafalario y que no le oyó decir nada que valiera la pena. De sus libros, ni una palabra.",
                         "tip": "La Royal Society eligió a sus primeras socias en 1945, casi tres siglos después de aquella visita.",
                     },
                     {
                         "h": "Una pintora en Surinam",
-                        "r": "Mucha gente creía que los insectos nacían del barro o de la carne podrida. Maria Sibylla **Merian** criaba gusanos de seda desde los trece años y sabía que no. Dibujaba en una misma lámina el huevo, la oruga, el capullo, la mariposa y la planta que comían.\nEn 1699, con 52 años, vendió 255 cuadros y se embarcó con su hija menor a Surinam, una colonia holandesa de ingenios de azúcar. Los colonos se burlaban de ella porque buscaba algo que no fuera azúcar. La enfermedad la obligó a volver en 1701, y en 1705 salió su gran libro.\nNo trabajó sola. La ayudaron personas esclavizadas, africanas e indígenas, que conocían las plantas. Junto al dibujo de una flor roja, la flor de pavo real, Merian anotó lo que ellas le contaron: usaban las semillas para abortar, para que sus hijos no nacieran esclavos.",
+                        "r": "Mucha gente creía que los insectos nacían del barro o de la carne podrida. Maria Sibylla **Merian** criaba gusanos de seda desde los trece años y sabía que no. Dibujaba en una misma lámina el huevo, la oruga, el capullo, la mariposa y la planta que comían.\nEn 1699, con 52 años, vendió 255 cuadros y se embarcó con su hija menor a Surinam, una colonia holandesa de ingenios de azúcar. Los colonos se burlaban de ella porque buscaba algo que no fuera azúcar. La enfermedad la obligó a volver en 1701, y en 1705 salió su gran libro.\nNo trabajó sola. La ayudaron personas esclavizadas, africanas e indígenas, que conocían las plantas. Junto al dibujo de la flor de pavo real, roja y amarilla, Merian anotó lo que le contaron las indígenas esclavizadas: usaban las semillas para abortar, para que sus hijos no nacieran esclavos.",
                         "warn": "Merian escribió ese dolor y a la vez se sirvió de ese trabajo forzado. En el libro no están los nombres de quienes la ayudaron. Las dos cosas son ciertas.",
                     },
                     {
                         "h": "Pekín y Jaipur: comparar cielos",
-                        "r": "En China, el calendario lo hacía el Estado: decía cuándo sembrar, casarse y enterrar. Con la dinastía Qing (1644) quedó a cargo de un jesuita alemán, Johann Adam **Schall**. En 1664 el letrado Yang Guangxian acusó a los jesuitas de conspirar y de haber elegido mal la fecha del entierro de un príncipe. Al otro día de la condena a muerte tembló la tierra, y a Schall lo perdonaron. A cinco astrónomos chinos cristianos los decapitaron.\nEn 1668 el joven emperador Kangxi pidió una prueba: predecir el largo de una sombra, tres días seguidos. Ganó Ferdinand Verbiest, otro jesuita, y se quedó con el cargo.\nEn la India, el rajá **Jai Singh** levantó cinco observatorios de piedra. El reloj de sol de Jaipur mide 27 metros. Sus tablas, en persa, usaban las de Samarcanda y también las de París, traídas después de mandar una embajada a Lisboa.",
+                        "r": "En China, el calendario lo hacía el Estado: decía cuándo sembrar, casarse y enterrar. Con la dinastía Qing (1644) quedó a cargo de un jesuita alemán, Johann Adam **Schall**. En 1664 el letrado Yang Guangxian acusó a los jesuitas de conspirar y de haber elegido mal la fecha del entierro de un príncipe. A Schall lo condenaron a muerte. En abril de 1665 tembló la tierra en Pekín, muchos lo tomaron como un aviso del cielo y lo soltaron. A cinco astrónomos chinos cristianos los ejecutaron.\nEn 1668 el joven emperador Kangxi pidió una prueba: predecir el largo de una sombra, tres días seguidos. Ganó Ferdinand Verbiest, otro jesuita, y se quedó con el cargo.\nEn la India, el rajá **Jai Singh** levantó cinco observatorios de piedra. El reloj de sol de Jaipur mide 27 metros. Sus tablas, en persa, usaban las de Samarcanda y también las de París, traídas después de mandar una embajada a Lisboa.",
                     },
                 ],
             },
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: horóscopos, sangrías y dueños",
-                        "r": "En 1700 casi todos vivían como si nada de esto hubiera pasado. Los médicos seguían sangrando a los enfermos. Los campesinos miraban el almanaque con sus pronósticos de la Luna. El mismo Cotton Mather que defendió la inoculación había defendido años antes que las brujas existían, en los tiempos de los juicios de Salem.\nTampoco cambió quién mandaba. Onésimo juntó plata para comprar a otro hombre que lo reemplazara. Mather le dejó usar su tiempo, con condiciones escritas: venir todas las tardes a preparar la leña, palear la nieve, ir al molino si hacía falta, y pagarle cinco libras.\nLos nombres que quedaron en las plantas, las leyes y las lunas fueron casi todos de europeos. Buscar a los otros es un trabajo de los últimos cincuenta años.",
+                        "r": "En 1700 casi todos vivían como si nada de esto hubiera pasado. Los médicos seguían sangrando a los enfermos. Los campesinos miraban el almanaque con sus pronósticos de la Luna. El mismo Cotton Mather que defendió la inoculación había defendido años antes que las brujas existían, en los tiempos de los juicios de Salem.\nTampoco cambió quién mandaba. Onésimo puso plata para la compra de un muchacho negro que lo reemplazara. Mather le dejó usar su tiempo, con condiciones escritas: venir todas las tardes a preparar la leña, palear la nieve, ir al molino si hacía falta, y pagarle cinco libras en seis meses.\nLos nombres que quedaron en las plantas, las leyes y las lunas fueron casi todos de europeos. Buscar a los otros es un trabajo de los últimos cincuenta años.",
                     },
                 ],
             },
@@ -127,12 +127,12 @@ WEEK = {
                 [["sin aportar ninguna solución", "sin contestar esas razones, o sea, sin refutarlas"], ["vehementemente sospechoso", "un grado legal: menos que hereje declarado y más que una sospecha leve. Pedía abjurar en público"]],
             ),
             tramo(
-                "Por lo tanto, queriendo yo quitar de la mente de Vuestras Eminencias y de todo fiel cristiano esta vehemente sospecha, justamente concebida sobre mí, con corazón sincero y fe no fingida abjuro, maldigo y detesto los dichos errores y herejías […]; y juro que en el futuro no diré nunca más ni afirmaré, de palabra o por escrito, cosas por las que se pueda tener de mí una sospecha semejante; y si conozco a algún hereje, o a alguien sospechoso de herejía, lo denunciaré a este Santo Oficio.",
+                "Por lo tanto, queriendo yo quitar de la mente de Vuestras Eminencias y de todo fiel cristiano esta vehemente sospecha, justamente concebida sobre mí, con corazón sincero y fe no fingida abjuro, maldigo y detesto los dichos errores y herejías […]; y juro que en el futuro no diré nunca más ni afirmaré, de palabra o por escrito, cosas por las que se pueda tener de mí una sospecha semejante; y que, si conozco a algún hereje, o a alguien sospechoso de herejía, lo denunciaré a este Santo Oficio.",
                 [["abjuro", "reniego bajo juramento de algo que se creyó o se defendió"], ["Santo Oficio", "el nombre oficial del tribunal de la Inquisición"]],
             ),
         ],
         no_dice="No dice que lo habían amenazado. No discute si la Tierra se mueve: condena la idea por contraria a la Biblia, sin dar una sola razón de astronomía. Tampoco cuenta que el libro había salido con permiso de los censores. Y la sentencia esconde algo en las firmas: en el encabezado figuran diez cardenales y abajo firman siete. Por qué faltan tres, entre ellos el sobrino del papa, se discute: pudo ser desacuerdo o simple ausencia.",
-        compara="Con la carta que Galileo le escribió en 1615 a Cristina de Lorena, la madre del gran duque de Toscana. Ahí habla con su propia voz y pide que no se use la Biblia para cerrar discusiones sobre la naturaleza. Y con el libro que publicó en Holanda en 1638, ya preso y casi ciego, sobre cómo caen y resisten las cosas. El hombre que firmó este papel siguió trabajando.",
+        compara="Con la carta que Galileo le escribió en 1615 a Cristina de Lorena, la madre del gran duque de Toscana. Ahí habla con su propia voz y pide que no se use la Biblia para cerrar discusiones sobre la naturaleza. Y con el libro que publicó en Holanda en 1638, ya preso y quedándose ciego, sobre cómo caen y resisten las cosas. El hombre que firmó este papel siguió trabajando.",
     ),
     "debate": debate(
         pregunta="¿Hubo una «revolución científica»?",
@@ -186,7 +186,7 @@ WEEK = {
                    "Una sola persona se equivoca con facilidad. Si varios miran a los mismos pacientes, el resultado va a convencer a la ciudad y se van a poder poner reglas.",
                    "Ya los invitaron y nadie contestó. Mientras se ponen de acuerdo, la viruela va casa por casa."),
         ],
-        que_paso="Boylston inoculó ese día a Thomas, a Jack y a Jackey. Los tres se curaron, después de unas noches en que el médico, según escribió, estuvo muerto de miedo. Las autoridades lo citaron y le pidieron que parara. Siguió. En noviembre, alguien tiró una granada encendida por una ventana de la casa de Mather; no explotó.\nEn 1726 Boylston publicó la cuenta. De 286 inoculados, 247 por él y el resto por otros dos médicos, murieron 6: unos 2 de cada 100. De 5.759 enfermos por contagio en Boston, murieron 844: unos 15 de cada 100. Otras fuentes dan 5.889 enfermos. Él mismo avisó que algunos ya estaban contagiados al inocularse, y los grupos no eran del todo comparables. Es una de las primeras veces que se discutió un tratamiento con números. En el libro, a Onésimo no lo encontramos.",
+        que_paso="Boylston inoculó ese día a Thomas, a Jack y a Jackey. Los tres se curaron, después de unos días en que el médico, según escribió, pasó un miedo enorme. Las autoridades lo citaron y le pidieron que parara. Siguió. En noviembre, alguien tiró una granada encendida por una ventana de la casa de Mather; no explotó.\nEn 1726 Boylston publicó la cuenta. De 286 inoculados, 247 por él y el resto por otros dos médicos, murieron 6: unos 2 de cada 100. De 5.759 enfermos por contagio en Boston, murieron 844: unos 15 de cada 100. Otras fuentes dan 5.889 enfermos. Él mismo avisó que algunos ya estaban contagiados al inocularse, y los grupos no eran del todo comparables. Es una de las primeras veces que se discutió un tratamiento con números. En el libro, a Onésimo no lo encontramos.",
     ),
     "vocab": [
         ["Heliocentrismo", "La idea de que los planetas, la Tierra incluida, giran alrededor del Sol.", "En 1543 Copérnico la propuso con cuentas completas. En la Antigüedad ya la había pensado Aristarco de Samos.", "Con la imagen de hoy: el Sol es el centro de nuestro sistema, no del universo."],
@@ -200,7 +200,7 @@ WEEK = {
         ["Zij", "En el mundo islámico, un libro de tablas para calcular dónde van a estar el Sol, la Luna y los planetas.", "El de Jai Singh, dedicado al emperador mogol Muhammad Shah.", "Con un horóscopo: el *zij* da posiciones. El astrólogo lo usaba después para interpretar."],
         ["Generación espontánea", "La creencia de que algunos animales nacen solos, del barro o de la carne podrida.", "Merian y Francesco Redi, que tapó frascos con carne en 1668, mostraron que los bichos salen de huevos.", "Con la metamorfosis, que es el cambio de un mismo animal: de oruga a mariposa."],
     ],
-    "lamina": "La flor de pavo real de Surinam, con una oruga en el tallo y la polilla en la que se convierte. Maria Sibylla Merian pintaba juntos al bicho y a la planta que come. Al lado de esta flor anotó lo que le contaron las mujeres esclavizadas.",
+    "lamina": "La flor de pavo real de Surinam, con una oruga en el tallo y la polilla en la que se convierte. Maria Sibylla Merian pintaba juntos al bicho y a la planta que come. Al lado de esta flor anotó lo que le contaron las indígenas esclavizadas.",
     "mapa": [
         mapa("Los lugares de la ciencia nueva", [-100, -25, 130, 62],
              [punto("Boston", -71.06, 42.36, "1721: Onésimo, Mather, Boylston y la pelea por la inoculación", "fuerte"),
@@ -236,7 +236,7 @@ WEEK = {
         hito(1633, "1633", "Galileo abjura en Roma y queda preso en su casa.", clave=True),
         hito(1650, "1650", "Maria Cunitz publica sus tablas de los planetas."),
         hito(1660, "1660", "Se funda la Royal Society de Londres."),
-        hito(1665, "1665", "En Pekín decapitan a cinco astrónomos cristianos. Cuatro años después, un jesuita vuelve a dirigir el calendario."),
+        hito(1665, "1665", "En Pekín ejecutan a cinco astrónomos chinos cristianos. Cuatro años después, un jesuita vuelve a dirigir el calendario."),
         hito(1687, "1687", "Newton publica los *Principios matemáticos*.", clave=True),
         hito(1687.5, "1687", "El emperador mogol Aurangzeb conquista Golconda, famosa por sus diamantes.", mientras="en la India"),
         hito(1705, "1705", "Merian publica en Ámsterdam su libro sobre los insectos de Surinam."),
@@ -247,7 +247,7 @@ WEEK = {
         obra("historia", "Natalie Zemon Davis", "Mujeres de los márgenes. Tres vidas del siglo XVII", 1995, "Una de las tres es Merian, contada con sus silencios: la historiadora se pregunta quiénes eran los esclavizados que la ayudaban."),
         obra("historia", "Dava Sobel", "La hija de Galileo", 1999, "El juicio seguido a través de las cartas de su hija monja, que se ofreció a rezar los salmos por él."),
         obra("teatro", "Bertolt Brecht", "Vida de Galileo", 1943, "Un Galileo comilón, brillante y cobarde. Brecht cambió la obra después de Hiroshima, y se nota: pregunta qué le debe un científico a la gente. No la uses como fuente del juicio."),
-        obra("novela", "John Banville", "Doctor Copernicus", 1976, "Un Copérnico huraño, que le tiene miedo a su propio libro. Es ficción de la buena sobre lo que cuesta cambiar de idea."),
+        obra("novela", "John Banville", "Copérnico", 1976, "Un Copérnico huraño, que le tiene miedo a su propio libro. Es ficción de la buena sobre lo que cuesta cambiar de idea."),
         obra("película", "Joseph Losey", "Galileo", 1975, "La obra de Brecht filmada, con Topol en el papel principal. Sirve para oír el argumento en voz alta."),
         obra("película", "Liliana Cavani", "Galileo", 1968, "Otro Galileo, italiano y más seco, centrado en el choque con la Iglesia. Comparado con el de Losey, se ve cuánto inventa cada uno."),
         obra("sitio", "UNESCO", "El Jantar Mantar de Jaipur", 2010, "La ficha del observatorio, con fotos de los instrumentos de piedra. Está en castellano. Mirá a la gente al lado, para tomar el tamaño."),
@@ -271,6 +271,10 @@ WEEK = {
         ["Diario de Samuel Pepys, 30 de mayo de 1667: la visita de Cavendish a la Royal Society", "https://www.pepysdiary.com/diary/1667/05/30/"],
         ["Museo de Historia Natural de Londres, sobre Maria Sibylla Merian: la lámina 45 y su texto", "https://nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html"],
         ["Catherine Jami, «Revisiting the Calendar Case (1664-1669)», *Korean Journal for the History of Science* 37 (2015)", "https://halshs.archives-ouvertes.fr/halshs-01222267/document"],
+        ["Christopher Cullen y Catherine Jami, sobre las predicciones de la sombra que hizo Verbiest en diciembre de 1668 (2022)", "https://www.gwern.net/doc/science/2022-cullen.pdf"],
+        ["J. J. O'Connor y E. F. Robertson, «Ferdinand Verbiest», MacTutor: la condena de Schall y los terremotos de abril de 1665", "https://mathshistory.st-andrews.ac.uk/Biographies/Verbiest/"],
+        ["Wikipedia, «Yang Guangxian»: el entierro del príncipe y los cinco ejecutados, a partir de un libro de David Mungello", "https://en.wikipedia.org/wiki/Yang_Guangxian"],
+        ["Edhasa, ficha de *Copérnico*, de John Banville", "https://www.edhasa.com.ar/product/copernico/"],
         ["«Astronomical Efforts of Sawai Jai Singh: A Review», Cambridge University Press: el telescopio, las tablas de La Hire y la embajada", "https://cambridge.org/core/services/aop-cambridge-core/content/view/0D9209AE33E92F00255FE4A34A9C19E6/S0252921100106104a.pdf/astronomical-efforts-of-sawai-jai-singh-a-review.pdf"],
         ["UNESCO, «The Jantar Mantar, Jaipur»", "https://whc.unesco.org/en/list/1338"],
         ["Wikipedia, «Cinchona» y «Jesuit's bark»: Calancha, los jesuitas y la leyenda de la condesa", "https://en.wikipedia.org/wiki/Cinchona"],
@@ -285,5 +289,6 @@ WEEK = {
         "El texto de Merian sobre la flor de pavo real lo leímos en la traducción inglesa que publica el Museo de Historia Natural de Londres, no en el original de 1705.",
         "Quién les mostró la quina a los españoles, y si los andinos ya la usaban contra la fiebre, no se pudo documentar: los relatos son posteriores y se contradicen.",
         "La granada contra la casa de Mather y la reacción de Anthony Gottlieb al libro de Shapin las tomamos de resúmenes; no vimos las páginas originales.",
+        "Que a los cinco astrónomos de Pekín los ejecutaron en 1665 está en lo que leímos; la forma exacta de la ejecución no la pudimos confirmar.",
     ],
 }
