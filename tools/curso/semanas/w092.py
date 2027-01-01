@@ -17,7 +17,7 @@ WEEK = {
         "El Estado turco **niega** que haya sido un genocidio. Muchos sobrevivientes rehicieron su vida lejos, y algunos miles, en **Buenos Aires**.",
     ],
     "lesson": {
-        "intro": "En 1915 había en un monasterio de Mush, en el este de la actual Turquía, un libro armenio enorme: unos 28 kilos de pergamino, copiado hacia 1202. Después de las matanzas, cuenta la tradición, dos mujeres que huían lo encontraron tirado. Como no podían con él, lo partieron. Se llevaron una mitad y enterraron la otra en el patio de una iglesia, en Erzurum. Hoy las dos están juntas en Ereván, la capital de Armenia. Nadie anotó los nombres de las mujeres.\nEsta semana vas a ver qué pasó con el mundo del que salió ese libro. El Imperio otomano, que en la semana 44 iba de los Balcanes a La Meca, se deshizo en quince años. Sus gobernantes destruyeron a una parte de su propia gente. Los vencedores de la guerra se repartieron el resto. De ahí salieron casi todas las fronteras de Medio Oriente.",
+        "intro": "En 1915 había en un monasterio de Mush, en el este de la actual Turquía, un libro armenio enorme: unos 28 kilos de pergamino, copiado hacia 1202. Después de las matanzas, cuenta la tradición, dos mujeres que huían lo encontraron tirado. Como no podían con él, lo partieron. Se llevaron una mitad y enterraron la otra en el patio de una iglesia, en Erzurum. Hoy las dos están juntas en Ereván, la capital de Armenia. Nadie anotó los nombres de las mujeres.\nEsta semana vas a ver qué pasó con el mundo del que salió ese libro. El Imperio otomano, que en la semana 44 iba de los Balcanes a La Meca, se deshizo en unos quince años. Sus gobernantes destruyeron a una parte de su propia gente. Los vencedores de la guerra se repartieron el resto. De ahí salieron muchas de las fronteras de Medio Oriente.",
         "parts": [
             {
                 "h": "Siete años de la fiesta al desierto",
@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "El imperio se achica y el partido se endurece",
-                        "r": "En 1912, Grecia, Serbia, Bulgaria y Montenegro atacaron juntos. En las guerras de los Balcanes el imperio perdió casi todo su territorio en Europa. Cientos de miles de musulmanes huyeron o fueron expulsados de allá, y llegaron contando lo que les habían hecho.\nEn enero de 1913 los hombres de Unión y Progreso entraron armados a la sede del gobierno y se quedaron con el poder. Desde entonces hubo un solo partido. Ya no hablaban de una patria de muchos pueblos: querían un país turco y musulmán en **Anatolia**, la gran península que hoy ocupa casi toda Turquía.\nEn 1914 ya expulsaban a griegos de la costa del Egeo. Ese noviembre el imperio estaba en la guerra, del lado de Alemania (la conociste en la semana 91).",
+                        "r": "En 1912, Grecia, Serbia, Bulgaria y Montenegro atacaron juntos. En las guerras de los Balcanes el imperio perdió casi todo su territorio en Europa. Muchísimos musulmanes huyeron o fueron expulsados de allá, y llegaron contando lo que les habían hecho.\nEn enero de 1913 los hombres de Unión y Progreso entraron armados a la sede del gobierno y se quedaron con el poder. Desde entonces hubo un solo partido. Ya no hablaban de una patria de muchos pueblos: querían un país turco y musulmán en **Anatolia**, la gran península que hoy ocupa casi toda Turquía.\nEn 1914 ya expulsaban a griegos de la costa del Egeo. Ese noviembre el imperio estaba en la guerra, del lado de Alemania (la conociste en la semana 91).",
                         "tip": "El partido estaba manejado por un comité central de nueve miembros. Los nombres se mantenían en secreto.",
                     },
                     {
@@ -49,7 +49,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que resistieron y los que ayudaron",
-                        "r": "En la costa del Mediterráneo, unos 4.000 armenios de seis aldeas subieron al monte **Musa Dagh** en vez de obedecer. Aguantaron 53 días. En septiembre un barco francés vio sus señales, y los marinos los llevaron a Egipto.\nEn Alepo funcionó una red clandestina de misioneros, sostenida por cónsules estadounidenses y alemanes. En Harput, el cónsul Davis escondió a unas ochenta personas en su consulado. Alemania era aliada del imperio; su embajada protestó por escrito y no pasó de ahí.\nTambién hubo funcionarios turcos que dijeron que no. Faik Ali, gobernador de Kütahya, se negó a deportar. El gobernador de Diyarbekir hizo matar a dos funcionarios que no quisieron obedecer. Vas a encontrarte con uno de los que se negaron en la decisión de esta semana.",
+                        "r": "En la costa del Mediterráneo, unos 4.000 armenios de seis aldeas subieron al monte **Musa Dagh** en vez de obedecer. Aguantaron 53 días. En septiembre un barco francés vio sus señales, y los marinos los llevaron a Egipto.\nEn Alepo funcionó una red clandestina de misioneros, sostenida por cónsules estadounidenses y alemanes. En Harput, el cónsul Davis escondió a unas ochenta personas en su consulado. Alemania era aliada del imperio; su embajada protestó por escrito, sin conseguir que pararan.\nTambién hubo funcionarios turcos que dijeron que no. Faik Ali, gobernador de Kütahya, se negó a deportar. El gobernador de Diyarbekir hizo matar a dos funcionarios que no quisieron obedecer. Vas a encontrarte con uno de los que se negaron en la decisión de esta semana.",
                     },
                     {
                         "h": "Tres promesas para la misma tierra",
@@ -80,7 +80,7 @@ WEEK = {
                     {
                         "h": "Cómo se sabe",
                         "r": "Hay un problema de archivo. No apareció una orden única, firmada, que diga que había que matarlos a todos. Kévorkian señala que es lo habitual en los crímenes de un Estado de partido único. Según muchos historiadores, las órdenes de deportar iban por la vía oficial, y las de matar, por la del partido.\nIgual hay muchísima prueba. Están los telegramas otomanos sobre las deportaciones, y los informes de los cónsules de Alemania y Austria, que eran aliados, y de Estados Unidos, que era neutral. Están los relatos de los sobrevivientes. Y está lo que juntó la justicia otomana después de la derrota: el **5 de julio de 1919** un tribunal militar de Estambul condenó a muerte a Talat, Enver, Cemal y Nazım. Ya se habían escapado en un barco alemán.",
-                        "tip": "A Talat lo mató en Berlín, en 1921, un armenio que había perdido a su familia, Soghomon Tehlirian. Un jurado alemán lo absolvió. El caso le interesó a un estudiante polaco, Raphael Lemkin.",
+                        "tip": "A Talat lo mató en Berlín, en 1921, un armenio que había perdido a su familia, Soghomon Tehlirian. Cumplía un plan de venganza de un partido armenio. Un jurado alemán lo absolvió. El caso marcó a un joven judío polaco, Raphael Lemkin.",
                     },
                     {
                         "h": "¿De dónde salen las cifras?",
@@ -97,11 +97,11 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: Turquía nace y millones se mudan",
-                        "r": "El tratado de Sèvres, de 1920, dejaba a los turcos un país chico y preveía una Armenia independiente. Un general, **Mustafa Kemal**, que después se llamó Atatürk, no lo aceptó y armó otro gobierno en Ankara. Peleó contra los griegos, que habían desembarcado en Esmirna en 1919, y ganó. En esa guerra los dos ejércitos cometieron atrocidades contra civiles. En septiembre de 1922 Esmirna ardió.\nDos meses después se abolió el sultanato. En enero de 1923 Grecia y Turquía acordaron intercambiar poblaciones por la fuerza: alrededor de 1,2 millones de cristianos ortodoxos por unos 350.000 a 400.000 musulmanes. Decidía la religión. Hubo «griegos» que solo hablaban turco y «turcos» que solo hablaban griego.\nEl tratado de Lausana reemplazó al de Sèvres en julio de 1923. De Armenia ya no hablaba.",
+                        "r": "El tratado de Sèvres, de 1920, dejaba a los turcos un país chico y preveía una Armenia independiente. Un general, **Mustafa Kemal**, que después se llamó Atatürk, no lo aceptó y armó otro gobierno en Ankara. Peleó contra los griegos, que habían desembarcado en Esmirna en 1919, y ganó. En esa guerra los dos ejércitos cometieron atrocidades contra civiles. En septiembre de 1922 Esmirna ardió.\nDos meses después se abolió el sultanato. En enero de 1923 Grecia y Turquía acordaron intercambiar poblaciones por la fuerza: alrededor de 1,2 millones de cristianos ortodoxos por unos 350.000 a 400.000 musulmanes. Decidía la religión. Se mudaron cristianos que hablaban turco y musulmanes que hablaban griego.\nEl tratado de Lausana reemplazó al de Sèvres en julio de 1923. De Armenia ya no hablaba.",
                     },
                     {
                         "h": "Siguió igual: el silencio y la negación",
-                        "r": "En Lausana se declaró una amnistía para los crímenes cometidos entre 1914 y 1922. Varios responsables hicieron carrera en la república.\nLa posición oficial turca admite que murieron muchos armenios inocentes. Dice que fue un traslado por razones de guerra, que los mataron las bandas, el hambre y las epidemias, que murieron más turcos, y que no hay prueba de un plan. No se sostiene frente a los documentos: se deportó lejos del frente, se mató a los hombres aparte y se siguió matando a los que habían llegado. Por eso los especialistas lo llaman **negación** y no una interpretación más. En 1997 la asociación internacional de estudiosos del genocidio lo declaró por unanimidad un caso de genocidio.\nEn Turquía también hay quienes lo investigan y lo cuentan. Taner Akçam, turco, fue de los primeros.",
+                        "r": "En Lausana se declaró una amnistía para los crímenes cometidos entre 1914 y 1922. El movimiento de Kemal se había apoyado también en gente que participó de las matanzas o que se quedó con los bienes, y convenía callar.\nLa posición oficial turca admite que murieron muchos armenios inocentes. Dice que fue un traslado por razones de guerra, que los mataron las bandas, el hambre y las epidemias, que murieron más turcos, y que no hay prueba de un plan. No se sostiene frente a los documentos: se deportó lejos del frente, se mató a los hombres aparte y se siguió matando a los que habían llegado. Por eso los especialistas lo llaman **negación** y no una interpretación más. En 1997 la asociación internacional de estudiosos del genocidio lo declaró un caso de genocidio.\nEn Turquía también hay quienes lo investigan y lo cuentan. Taner Akçam, turco, fue de los primeros.",
                         "more": ["Lemkin inventó la palabra *genocidio*, que publicó en 1944, pensando en los nazis y también en los armenios. En 1948 las Naciones Unidas la hicieron ley. Vas a volver a encontrarla en las semanas 99 y 123."],
                     },
                     {
@@ -165,8 +165,8 @@ WEEK = {
             ),
             voz(
                 "Ronald Grigor Suny", "*«They Can Live in the Desert but Nowhere Else»* (2015)",
-                "No estaba escrito. Fue el resultado de elecciones que hicieron unos dirigentes en plena guerra, movidos por el miedo, el resentimiento y la furia. Veían en los armenios una amenaza que en gran parte imaginaban, y en la matanza, una salida.",
-                "Desconfía de las explicaciones que hablan de dos pueblos enemigos desde siempre, o de los turcos como gente violenta por naturaleza: le parecen casi racistas. Recuerda que en 1908 eran aliados. Por eso busca los momentos en que los jefes pudieron hacer otra cosa. Explicar el miedo de los que mataron, dice, no es justificarlos. Sus bisabuelos murieron en 1915.",
+                "No estaba escrito. Fue el resultado de elecciones que hicieron unos dirigentes en plena guerra, movidos por el miedo y el resentimiento. Veían en los armenios una amenaza que en gran parte imaginaban, y en la matanza, una salida.",
+                "Desconfía de las explicaciones que hablan de dos pueblos enemigos desde siempre, o de los turcos como gente violenta por naturaleza: le parecen casi racistas. Busca, en cambio, los momentos en que los jefes pudieron hacer otra cosa. Sus bisabuelos murieron en 1915.",
                 "Si se pone el acento en las emociones y en la guerra, puede perder peso lo que venía de antes. Akçam cree que contaron más los problemas de fondo del imperio, como el choque repetido entre reformas y matanzas, que lo que pasó en el frente.",
                 postura="Elecciones tomadas en la guerra",
             ),
@@ -190,7 +190,7 @@ WEEK = {
                    "Hay guerra, los rusos avanzan por el este y los británicos atacan los Dardanelos. Un funcionario no elige qué órdenes le gustan. Si cada gobernador decide por su cuenta, no hay Estado.",
                    "Ya sabe cómo termina el viaje. Los que salen de Konya son familias que viven a cientos de kilómetros del frente."),
         ],
-        que_paso="Celal fue a Konya con la promesa de que no se tocaría a los armenios de la ciudad. Cuando llegó, a la mayoría ya la habían deportado. Mandó de vuelta a sus casas a los que todavía esperaban en la estación. Retuvo a los que traían de otras provincias; según contó, llegaron a ser 30.000 o 40.000. Desde la capital le exigían que los hiciera seguir.\nEl 3 de octubre de 1915 lo echaron. En tres días las autoridades informaron la salida de 10.000 personas. No le dieron otro puesto hasta después de la guerra, y su familia pasó apuros.\nA Faik Ali no le aceptaron la renuncia, y volvió a Kütahya. Celal murió en Estambul en febrero de 1926. Al entierro fueron miles de armenios y de turcos.",
+        que_paso="Celal fue a Konya con la promesa de que no se tocaría a los armenios de la ciudad. Cuando llegó, a la mayoría ya la habían deportado. Mandó de vuelta a sus casas a los que todavía esperaban en la estación. Retuvo a los que traían de otras provincias; según contó, llegaron a ser 30.000 o 40.000. Desde la capital le exigían que los hiciera seguir.\nEl 3 de octubre de 1915 lo echaron. En tres días las autoridades informaron la salida de 10.000 personas. No le dieron otro puesto hasta después de la guerra, y su familia pasó apuros.\nFaik Ali volvió a Kütahya y siguió en el cargo. Celal murió en Estambul en febrero de 1926. Al entierro fueron miles de armenios y de turcos.",
     ),
     "vocab": [
         ["Jóvenes Turcos", "Los opositores que obligaron al sultán a devolver la Constitución en 1908. Su grupo principal, el Comité de Unión y Progreso, gobernó solo desde 1913.",
@@ -251,17 +251,17 @@ WEEK = {
         hito(1912.1, "febrero de 1912", "La ley Sáenz Peña establece el voto secreto y obligatorio para los varones argentinos.", mientras="en la Argentina"),
         hito(1913.05, "enero de 1913", "Unión y Progreso toma el poder por la fuerza, en plena guerra de los Balcanes."),
         hito(1915.05, "18 de enero de 1915", "El Japón le presenta a China sus «Veintiuna demandas» para controlarla.", mientras="en el Asia oriental"),
-        hito(1915.31, "24 de abril de 1915", "Detienen a cientos de notables armenios en Estambul. Empieza el genocidio a escala de todo el imperio.", clave=True),
+        hito(1915.31, "24 de abril de 1915", "Detienen a cientos de notables armenios en Estambul. Es el día en que se recuerda el genocidio.", clave=True),
         hito(1916.37, "mayo de 1916", "Gran Bretaña y Francia ratifican en secreto el acuerdo Sykes-Picot.", clave=True),
         hito(1918.83, "30 de octubre de 1918", "El Imperio otomano firma el armisticio y sale de la guerra."),
         hito(1919.5, "5 de julio de 1919", "Un tribunal otomano condena a muerte, en ausencia, a Talat, Enver, Cemal y Nazım."),
         hito(1920.3, "abril de 1920", "En San Remo se reparten los mandatos. En mayo empiezan las protestas en Irak."),
-        hito(1922.83, "1 de noviembre de 1922", "Se abolió el sultanato: termina el Imperio otomano.", clave=True),
+        hito(1922.83, "1 de noviembre de 1922", "La asamblea de Ankara suprime el sultanato: termina el Imperio otomano.", clave=True),
         hito(1923.56, "24 de julio de 1923", "El tratado de Lausana fija las fronteras de Turquía, que en octubre se proclama república."),
     ],
     "seguir": [
         obra("novela", "Franz Werfel", "Los cuarenta días del Musa Dagh", 1933, "La resistencia del monte Musa Dagh contada por un escritor judío austríaco. Se leyó a escondidas en los guetos de la Segunda Guerra, donde la entendían demasiado bien."),
-        obra("novela", "Varujan Vosganian", "El libro de los susurros", 2009, "Un rumano de familia armenia junta las historias que los viejos contaban en voz baja. Hay traducción al castellano, de Joaquín Garrigós (2010)."),
+        obra("novela", "Varujan Vosganian", "El libro de los susurros", 2009, "Un escritor rumano de familia armenia reúne historias de personas reales marcadas por el genocidio y el exilio. Hay traducción al castellano, de Joaquín Garrigós (2010)."),
         obra("historia", "Ronald Grigor Suny", "They Can Live in the Desert but Nowhere Else", 2015, "Una de las tres voces del debate, y el mejor libro para entender cómo se llegó a 1915. Está en inglés."),
         obra("memorias", "Henry Morgenthau", "Ambassador Morgenthau's Story", 1918, "El embajador cuenta sus charlas con Talat y Enver. Leelo sabiendo que lo publicó en plena guerra para convencer. En inglés y gratis en Project Gutenberg.", dp=True),
         obra("película", "Atom Egoyan", "Ararat", 2002, "Un director filma la defensa de Van en el Canadá de hoy, y cada uno de los que trabajan con él carga esa historia de otra manera."),
