@@ -16,8 +16,9 @@ medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 | 5 | Los 21 paisajes y las 126 láminas | hecho (los pies de las estaciones 7 y 10 a 14 los escribe cada semana, en `lamina`) |
 | 6 | Los 12 hilos, las 14 historias por entregas y los 16 recorridos, cada uno leído por otro agente | hecho |
 | 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | hecho |
-| 8 | Pasar a `main` y prender GitHub Pages | lo decide el dueño |
-| 9 | Leer a mano lo de `REVISAR.md`, empezando por la Argentina y los conflictos abiertos | pendiente |
+| 8 | Pasar a `main` | hecho |
+| 9 | Prender GitHub Pages (Settings → Pages → `main`, carpeta `/docs`) | lo hace el dueño |
+| 10 | Leer a mano lo de `REVISAR.md`, empezando por la Argentina y los conflictos abiertos | pendiente |
 
 ## Decisiones
 
@@ -33,5 +34,5 @@ medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 - **Los mapas** se dibujan acá, sobre las costas de Natural Earth (dominio
   público). Las imágenes de fuentes, solo de dominio público o CC0, con su
   crédito en `docs/img/creditos.json`.
-- **La publicación** quedó en la rama de trabajo: el encargo decía «main / una
-  rama» sin elegir. Pasarla a `main` y prender GitHub Pages lo decide el dueño.
+- **La publicación:** sale de `main`, carpeta `docs/`, con GitHub Pages:
+  https://auparrino.github.io/Historia/
