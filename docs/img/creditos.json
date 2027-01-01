@@ -1,0 +1,26 @@
+{
+ "w004-manos": {
+  "archivo": "w004-manos.jpg",
+  "ancho": 900,
+  "alto": 675,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cuevamanos1.JPG",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; Maclemo."
+ },
+ "w012-prisma": {
+  "archivo": "w012-prisma.jpg",
+  "ancho": 900,
+  "alto": 745,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Taylor_Prism-3.jpg",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; This image was produced by me, David Castor (user:dcastor). The pictures I submit to the W."
+ },
+ "w015-rosetta": {
+  "archivo": "w015-rosetta.jpg",
+  "ancho": 900,
+  "alto": 1153,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone_BW.jpeg",
+  "licencia": "Public domain",
+  "credito": "Wikimedia Commons, dominio público; Unknown authorUnknown author."
+ }
+}

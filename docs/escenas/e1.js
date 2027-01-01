@@ -1,10 +1,9 @@
 /*
  * Paisaje 1, el archivo: una mesa de trabajo frente a la ventana.  Afuera,
  * los techos de Sevilla y la Giralda, que es lo que se ve desde el Archivo
- * de Indias; adentro, los estantes con legajos atados con balduque, la
- * lámpara, la lupa sobre una carta, el lápiz (en un archivo no se usa otra
- * cosa) y el café.  El camino es una hoja escrita a mano; los pasos, sellos:
- * de goma el que falta, de lacre el que ya está.
+ * de Indias; adentro, legajos atados con balduque, una lupa, el lápiz (en
+ * un archivo no se usa tinta) y el café.  El camino es una hoja escrita a
+ * mano; los pasos, sellos de goma (lo que falta) y de lacre (lo hecho).
  */
 (function (root) {
   "use strict";
@@ -21,7 +20,7 @@
       if (!N) [[118, 188, 44], [150, 196, 30], [14, 182, 34]].forEach(function (n) { o += R(n[0], n[1], n[2], 3.6, "#fff", 'rx="1.8" opacity=".65"'); });
       o += K.pajaro(120, 208, 0.6, c("#8a7466", "#8d9ac4")) + K.pajaro(136, 214, 0.45, c("#8a7466", "#8d9ac4"));
 
-      // la ciudad de atrás
+      // la ciudad
       var lej = c("#d9b79f", "#3d4270");
       o += p("M0 232Q70 222 150 230T310 226V262H0z", c("#c9b3bb", "#38406e"));
       [[0, 236, 30], [34, 231, 22], [60, 238, 36], [100, 233, 20], [126, 237, 40], [172, 232, 26]].forEach(function (b) { o += R(b[0], b[1], b[2], 30, lej) + p("M" + (b[0] - 2) + " " + (b[1] + 0.5) + "l5-5h" + (b[2] - 6) + "l5 5z", c("#c28a6a", "#4b4268")); });
@@ -41,7 +40,7 @@
       for (i = 0; i < 4; i++) o += p("M" + (-9 + i * 5) + " -58v-6a1.5 1.5 0 0 1 3 0v6z", c("#6b3d28", luz));
       o += R(-12, -72, 24, 2.4, pie) + R(-7, -80, 14, 8, pie) + R(3, -80, 4, 8, som) + R(-8, -81.5, 16, 2, pie) + R(-4, -87, 8, 6, pie) + p("M-4.5 -87q4.5-7 9 0z", c("#b97c4e", "#8a7a92")) + L("M0-90v-7M0-95l3 1.5", c("#7a5a30", "#c4b08c"), 1.2) + "</g>";
 
-      // los techos de adelante: tejas, azoteas y chimeneas
+      // los techos de adelante
       var casa = function (a, b, l, f, tj) {
         var q = R(a, b, l, 264 - b, f) + R(a + l * 0.76, b, l * 0.24, 264 - b, "#3a1c10", 'opacity=".16"');
         if (tj) { q += p("M" + (a - 3) + " " + (b + 1) + "l6-9h" + (l - 6) + "l6 9z", c("#c4673f", "#6a4052")); for (var k = 1; k < l / 5; k++) q += L("M" + (a - 2 + k * 5).toFixed(1) + " " + (b + 0.5) + "l" + (k * 5 < l / 2 ? 2 : -1) + "-8", c("#9c4a2c", "#4a2d42"), 0.8); }
@@ -55,7 +54,7 @@
       o += K.cuerda([34, 239], [56, 240], 1.5, 4, c("#8a6a50", "#3a3560"), function (k) { return R(-2.2, 0, 4.4, 5, c(["#fff", "#5f8fae", "#e9c46a"][k - 1], ["#a8a6c4", "#47648c", "#9a8860"][k - 1])); }) + R(34, 239, 1, 8, c("#8a6a50", "#3a3560")) + R(56, 240, 1, 8, c("#8a6a50", "#3a3560"));
       [[142, 247], [150, 247], [244, 248], [258, 248]].forEach(function (a) { o += C(a[0], a[1] - 4, 3, c("#7d9a55", "#3a5560")) + R(a[0] - 1.8, a[1] - 2.5, 3.6, 2.8, c("#b5562f", "#5a3848")); });
 
-      // el marco de la ventana y el antepecho
+      // la ventana
       var mar = c("#fbf3e0", "#5b4a5c"), mas = c("#d9c39c", "#3d3044");
       [98, 204].forEach(function (a) { o += R(a, 0, 4, 42, mar) + R(a + 3, 0, 1.2, 42, mas); });
       o += R(0, 38, 312, 6, mar) + R(0, 43, 312, 1.8, mas) + R(300, 0, 14, 262, mar) + R(300, 44, 2, 212, mas) + R(0, 256, 316, 8, mar) + R(0, 262, 316, 2.5, mas);
@@ -82,7 +81,7 @@
       });
       // la mesa
       o += R(0, 264, 430, 78, c("#9a5a34", "#4a2e36")) + R(0, 264, 430, 3, c("#c98a58", "#7a4f4c"));
-      [[276, 20, 90], [288, 150, 120], [316, 250, 150], [324, 60, 170], [300, 330, 90]].forEach(function (a) { o += L("M" + a[1] + " " + a[0] + "q" + a[2] / 2 + "-3 " + a[2] + " 0", c("#7f4526", "#39222c"), 1.3, 'opacity=".7"'); });
+      [[288, 150, 120], [316, 250, 150], [324, 60, 170]].forEach(function (a) { o += L("M" + a[1] + " " + a[0] + "q" + a[2] / 2 + "-3 " + a[2] + " 0", c("#7f4526", "#39222c"), 1.3, 'opacity=".7"'); });
       if (N) o += '<defs><radialGradient id="e1-halo"><stop offset="0" stop-color="#ffdc8c" stop-opacity=".85"/><stop offset=".5" stop-color="#ffb95a" stop-opacity=".32"/><stop offset="1" stop-color="#ffb95a" stop-opacity="0"/></radialGradient></defs><ellipse cx="292" cy="296" rx="190" ry="46" fill="url(#e1-halo)"/><ellipse cx="318" cy="222" rx="96" ry="74" fill="url(#e1-halo)" opacity=".55"/>';
 
       // las cajas del escritorio: una cerrada y, encima, otra abierta con carpetas
@@ -92,9 +91,9 @@
       o += caja(370, 273, 66, 25, c("#a8713f", "#8a5a48"), c("#8a5630", "#6a4240"));
 
       // la lámpara
-      o += '<ellipse cx="330" cy="293" rx="25" ry="5" fill=osc opacity=".28"/>' + p("M308 291q0-7 22-8 22 1 22 8 0 4-22 4t-22-4z", oro) + p("M312 290q4-4 18-4.5-14 2-15 6z", "#fff", 'opacity=".4"') + R(327.5, 222, 5, 62, oro) + R(331, 222, 1.5, 62, c("#8f6a20", "#7a5436")) + C(330, 262, 4, c("#d9b45a", "#cf9f58"));
+      o += '<ellipse cx="330" cy="293" rx="25" ry="5" fill=osc opacity=".28"/>' + p("M308 291q0-7 22-8 22 1 22 8 0 4-22 4t-22-4z", oro) + R(327.5, 222, 5, 62, oro) + R(331, 222, 1.5, 62, c("#8f6a20", "#7a5436")) + C(330, 262, 4, c("#d9b45a", "#cf9f58"));
       if (N) o += p("M298 222H362L392 292Q330 304 262 292z", "#ffdc8c", 'opacity=".2"');
-      o += '<ellipse cx="330" cy="222" rx="33" ry="4.5" fill="' + c("#f6e7b8", "#fff3cc") + '"/>' + p("M297 222Q298 200 318 198H342Q362 200 363 222 330 227 297 222z", c("#3f7a5c", "#4f9a70")) + p("M303 218Q305 204 320 201.5 311 207 310 219.5z", "#fff", 'opacity="' + c(0.35, 0.5) + '"') + p("M345 198Q362 200 363 222 356 224 349 224.3 351 208 340 198z", c("#2c5c46", "#357554")) + R(325, 193.5, 10, 5, oro, 'rx="2"') + L("M320 226v9", c("#8f6a20", "#d8b070"), 1) + C(320, 236.5, 1.7, c("#c49a3a", "#e0b868"));
+      o += '<ellipse cx="330" cy="222" rx="33" ry="4.5" fill="' + c("#f6e7b8", "#fff3cc") + '"/>' + p("M297 222Q298 200 318 198H342Q362 200 363 222 330 227 297 222z", c("#3f7a5c", "#4f9a70")) + p("M303 218Q305 204 320 201.5 311 207 310 219.5z", "#fff", 'opacity="' + c(0.35, 0.5) + '"') + p("M345 198Q362 200 363 222 356 224 349 224.3 351 208 340 198z", c("#2c5c46", "#357554")) + R(325, 193.5, 10, 5, oro, 'rx="2"') + L("M320 226v9", c("#8f6a20", "#d8b070"), 1) + C(320, 236.5, 1.7, oro);
 
       // el café
       o += '<ellipse cx="163" cy="289" rx="20" ry="4.8" fill=osc opacity=".25"/><ellipse cx="162" cy="286.5" rx="19" ry="4.8" fill="' + loza + '"/><ellipse cx="162" cy="286" rx="12" ry="2.6" fill="' + c("#dccbaa", "#85767c") + '"/>' + L("M173 274q8-1 7 4t-9 4", loza, 2.6) + p("M150 270H174Q174 286 162 286.5 150 286 150 270z", loza) + p("M167 270H174Q174 286 162 286.5 168 282 167 270z", c("#e3d3b4", "#8d7d84")) + R(150.3, 275, 23.4, 1.8, c("#2c5a78", "#3f5a80")) + '<ellipse cx="162" cy="270" rx="12" ry="2.8" fill="' + c("#efe2c8", "#9a8a8e") + '"/><ellipse cx="162" cy="270.4" rx="10" ry="2" fill="#4a2414"/>';

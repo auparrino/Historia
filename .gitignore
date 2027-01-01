@@ -6,3 +6,4 @@ tools/*/audit/out/
 tools/*/.cache/
 tools/.cache/
 .claude/worktrees/
+.claude/settings.local.json
