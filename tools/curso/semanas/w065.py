@@ -35,7 +35,7 @@ WEEK = {
                     },
                     {
                         "h": "Tomás Katari camina hasta Buenos Aires",
-                        "r": "La primera chispa saltó en Macha, en la provincia de Chayanta, al norte de Potosí. Tomás Katari, un campesino que no sabía leer, denunció al cacique que les había puesto el corregidor y pidió que lo sacaran. En 1778 se fue a pie a Buenos Aires, a unos dos mil kilómetros. Desde 1776 esa zona dependía del nuevo virreinato del Río de la Plata.\nEl virrey Vértiz lo escuchó y mandó una orden a su favor. Cuando Katari volvió, el corregidor Joaquín Alós lo metió preso. Su comunidad capturó a Alós en agosto de 1780 y lo cambió por él.\nDurante unos meses Katari gobernó Macha, y siguió entregando el tributo al rey. En enero de 1781, mientras lo llevaban detenido, sus guardias lo mataron. Sus hermanos o primos, Dámaso y Nicolás, marcharon entonces sobre La Plata, la actual Sucre.",
+                        "r": "La primera chispa saltó en Macha, en la provincia de Chayanta, al norte de Potosí. Tomás Katari, un campesino que no sabía leer, denunció al cacique que les había puesto el corregidor y pidió que lo sacaran. En 1778 se fue a pie a Buenos Aires, a unos dos mil kilómetros. Desde 1776 esa zona dependía del nuevo virreinato del Río de la Plata.\nEl virrey Vértiz lo escuchó y mandó una orden a su favor. Cuando Katari volvió, el corregidor Joaquín Alós lo metió preso. Su comunidad capturó a Alós en agosto de 1780 y lo cambió por él.\nDurante unos meses Katari gobernó Macha, y siguió entregando el tributo al rey. En enero de 1781, mientras lo llevaban detenido, el oficial que lo custodiaba lo mató cuando los suyos atacaron para rescatarlo. Sus hermanos o primos, Dámaso y Nicolás, marcharon entonces sobre La Plata, la actual Sucre.",
                     },
                     {
                         "h": "El cacique que ahorcó al corregidor",
@@ -53,7 +53,7 @@ WEEK = {
                     },
                     {
                         "h": "Los fuegos alrededor de La Paz",
-                        "r": "Julián Apaza era un aymara de Sicasica. Viajaba vendiendo coca y telas. Tomó el nombre de **Túpac Katari**, que unía a los dos jefes anteriores, y el 13 de marzo de 1781 cercó La Paz. La ciudad está en un pozo entre montañas. Los sitiadores dominaban el borde, El Alto, y desde abajo se veían de noche sus fuegos.\nAdentro comieron mulas, perros, gatos y cueros. Un oficial que llegó el 1 de julio calculó que se había enterrado a más de 10.000 personas.\nCuando Katari se iba a otro frente, mandaba **Bartolina Sisa**, lavandera, hilandera y tejedora. Dirigió combates y le envió tropas. Gente de su propio bando la entregó al terminar el primer cerco.",
+                        "r": "Julián Apaza era un aymara de Sicasica. Viajaba vendiendo coca y telas. Tomó el nombre de **Túpac Katari**, que unía a los dos jefes anteriores, y el 13 de marzo de 1781 cercó La Paz. La ciudad está en un pozo entre montañas. Los sitiadores dominaban el borde, El Alto, y desde abajo se veían de noche sus fuegos.\nAdentro comieron mulas, perros, gatos y cueros. Un oficial que llegó el 1 de julio calculó que se había enterrado a más de 10.000 personas.\nCuando Katari se iba a otro frente, mandaba **Bartolina Sisa**, lavandera, hilandera y tejedora. Dirigió combates y le envió tropas. Cayó presa al terminar el primer cerco. Interrogada meses después, dijo, según el acta, para qué peleaban: «para que extinguida la cara blanca, solo reinasen los indios».",
                         "ex": [
                             ["«…los muchachos están buscando lacitos y cueros para asar y comer, van por los cenizales a traficar granos que han botado con la basura».", "El capitán Ledo, sitiado en La Paz, mayo de 1781. Lo transcribe María Eugenia del Valle de Siles; «traficar» quiere decir acá «revolver buscando»"],
                         ],
@@ -87,7 +87,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "¿Cuántos murieron?",
-                        "r": "Vas a leer «cien mil muertos» en casi todos lados. La cifra es de la época: el cura cusqueño Rafael Sahuaraura escribió que los indígenas muertos pasaban de cien mil en los dos virreinatos, según avisos y cartas de las tropas. Nadie los había contado.\nEl naturalista Tadeo Haenke anotó años después «a lo menos diez mil indios». En el siglo XX, el historiador Alberto Flores Galindo bajó el número a unos 50.000. Magnus Mörner comparó padrones del Cusco y encontró pérdidas de algunos miles en esa región. Steve Stern cree que cien mil es posible.\n¿Por qué tanta diferencia? Las listas de tributarios contaban varones que pagaban. Una familia que huía y una familia muerta dejaban el mismo hueco.",
+                        "r": "Vas a leer «cien mil muertos» en casi todos lados. La cifra es de la época: el cura cusqueño Rafael Sahuaraura escribió que los indígenas muertos pasaban de cien mil en los dos virreinatos, según avisos y cartas de las tropas. Nadie los había contado.\nEl naturalista Tadeo Haenke, años después, habló de al menos diez mil indígenas. El historiador Alberto Flores Galindo repitió los cien mil en 1978 y más tarde bajó el número a unos 50.000. Magnus Mörner comparó padrones del Cusco y encontró pérdidas de algunos miles en esa región. Steve Stern cree que cien mil es posible.\n¿Por qué tanta diferencia? Las listas de tributarios contaban varones que pagaban. Una familia que huía y una familia muerta dejaban el mismo hueco.",
                         "warn": "Los muertos de La Paz también se discuten: 10.000 u 11.000 según testigos, y hasta 20.000 en algunos libros. La mayoría cayó por hambre y enfermedades.",
                     },
                     {
@@ -96,7 +96,7 @@ WEEK = {
                     },
                     {
                         "h": "No cambió: el tributo, la mita y el miedo",
-                        "r": "Los indígenas siguieron pagando tributo y yendo a la mita de Potosí, que duró una generación más (semana 51). Entre los criollos quedó el susto. Muchos querían menos impuestos y más cargos, y a la vez temían otro 1780. Ese miedo pesó cuando empezaron las independencias (semana 68).\nEn la Nueva Granada, la actual Colombia, los **comuneros** del Socorro se levantaron en marzo de 1781 contra los impuestos nuevos. Manuela Beltrán rompió el edicto en la plaza. Más de diez mil personas marcharon hacia Bogotá, sonó el nombre de Túpac Amaru y firmaron un acuerdo en Zipaquirá. Cuando volvieron a sus casas, el gobierno lo anuló. A José Antonio Galán, que siguió peleando, lo ejecutaron en 1782.",
+                        "r": "Los indígenas siguieron pagando tributo y yendo a la mita de Potosí, que duró una generación más (semana 51). Entre los criollos quedó el susto. Muchos querían menos impuestos y más cargos, y a la vez temían otro 1780. Ese miedo pesó cuando empezaron las independencias (semana 68).\nEn la Nueva Granada, la actual Colombia, los **comuneros** del Socorro se levantaron en marzo de 1781 contra los impuestos nuevos. Manuela Beltrán rompió el edicto en la plaza. Entre diez mil y veinte mil personas marcharon hacia Bogotá, sonó el nombre de Túpac Amaru y firmaron un acuerdo en Zipaquirá. Cuando volvieron a sus casas, el gobierno lo anuló. A José Antonio Galán, que siguió peleando, lo ejecutaron en 1782.",
                     },
                     {
                         "h": "Del silencio a los billetes",
@@ -161,7 +161,7 @@ WEEK = {
             voz(
                 "Sinclair Thomson", "*We Alone Will Rule* (2002), en castellano *Cuando solo reinasen los indios*",
                 "Vista desde La Paz, la historia es otra. Las comunidades aymaras tenían un proyecto propio: gobernarse ellas mismas. No hace falta medirlas con la vara de las repúblicas criollas que vinieron después. Su idea de poder salía de la vida política de los pueblos.",
-                "Siguió los pleitos de las comunidades durante décadas, mucho antes de 1781. Vio cómo echaban a caciques abusivos y reclamaban que el poder volviera a la comunidad. Por eso lo que otros cuentan como furia le parece el final de un largo aprendizaje político. Aclara que no todos querían lo mismo y que la conciencia de la gente y la de los jefes podía ser distinta.",
+                "Siguió los pleitos de las comunidades desde mucho antes de 1781. Vio cómo echaban a caciques abusivos y reclamaban que el poder volviera a la comunidad. Por eso lo que otros cuentan como furia le parece el final de un largo aprendizaje político. Aclara que no todos querían lo mismo y que la conciencia de la gente y la de los jefes podía ser distinta.",
                 "De lo que pensaba la gente común quedaron pocas palabras, casi siempre en boca de un enemigo, un intérprete o un preso asustado. Deducir un proyecto de lo que alguien hizo es razonable, pero es una deducción.",
                 postura="Un proyecto propio: gobernarse",
             ),
@@ -174,7 +174,7 @@ WEEK = {
             ),
         ],
         acuerdo="Los abusos que denunciaban eran reales: los reconocieron los propios funcionarios al abolir el reparto. El movimiento reunió a gente distinta y se fue haciendo más violento, en los dos bandos. Nadie serio lo cuenta ya como un estallido ciego de campesinos sin ideas.",
-        abierto="Si Túpac Amaru pensaba coronarse. Circuló un bando que lo presenta como rey del Perú, pero se discute si lo escribió él. Tampoco se sabe qué habría pasado entre él y Katari si hubieran ganado, ni cuánto sabían uno del otro.",
+        abierto="Si Túpac Amaru pensaba coronarse. Hay un bando que lo presenta como rey del Perú, con el nombre de José I. Los españoles dijeron que lo llevaba en el bolsillo cuando lo capturaron, y por eso mismo hay historiadores que dudan de que sea auténtico. Tampoco se sabe qué habría pasado entre él y Katari si hubieran ganado, ni cuánto sabían uno del otro.",
     ),
     "decision": decision(
         cuando="fines de noviembre de 1780", lugar="Tungasuca, al sur del Cusco",
@@ -208,7 +208,7 @@ WEEK = {
         ["Arriero", "El que transporta carga con una recua de mulas por cuenta propia o ajena.",
          "Túpac Amaru y varios de sus parientes lo eran; por esos caminos viajaban también las noticias.", "El pastor: el arriero vive de mover mercadería, a veces a semanas de su casa."],
         ["Collao", "La altiplanicie que rodea el lago Titicaca, hoy repartida entre el Perú y Bolivia.",
-         "Azángaro, en el Collao, fue la capital rebelde después de mayo de 1781.", "El Callao, con dos eles y una a, que es el puerto de Lima."],
+         "Azángaro, en el Collao, fue la capital rebelde después de mayo de 1781.", "El Callao, que se escribe con a y es el puerto de Lima."],
         ["Indulto", "El perdón que el gobierno ofrece a alguien acusado o condenado, a veces a cambio de que se rinda.",
          "Diego Cristóbal lo aceptó en enero de 1782 y un año y medio después lo ejecutaron.", "La absolución, que declara a alguien inocente. El indultado sigue siendo culpable para la ley."],
         ["Pasquín", "Un cartel anónimo, muchas veces en verso, que se pegaba de noche en las paredes para criticar al gobierno.",
@@ -246,7 +246,7 @@ WEEK = {
         hito(1780.05, "enero de 1780", "Motín contra la aduana en Arequipa; en los meses siguientes, pasquines en La Paz."),
         hito(1780.84, "4 de noviembre de 1780", "Túpac Amaru apresa al corregidor Arriaga. Empieza la gran rebelión.", clave=True),
         hito(1780.88, "18 de noviembre de 1780", "Los rebeldes ganan en Sangarará."),
-        hito(1781.02, "enero de 1781", "Fracasa el sitio del Cusco. En Chayanta, sus guardias matan a Tomás Katari."),
+        hito(1781.02, "enero de 1781", "Fracasa el sitio del Cusco. En Chayanta, sus custodios matan a Tomás Katari."),
         hito(1781.2, "marzo de 1781", "Túpac Katari cerca La Paz. Los comuneros se levantan en El Socorro.", clave=True),
         hito(1781.38, "18 de mayo de 1781", "Ejecutan en el Cusco a Túpac Amaru, Micaela Bastidas y otros jefes.", clave=True),
         hito(1781.8, "octubre de 1781", "Los ingleses se rinden en Yorktown.", mientras="en los Estados Unidos"),
@@ -261,7 +261,7 @@ WEEK = {
         obra("historia", "María Eugenia del Valle de Siles", "Historia de la rebelión de Tupac Catari, 1781-1782", 1990, "Es enorme y no hace falta leerlo entero. Buscá el capítulo sobre Bartolina Sisa, hecho con sus propias declaraciones."),
         obra("memorias", "Juan Bautista Túpac Amaru", "El dilatado cautiverio", 1825, "Cuarenta años de cárcel contados por el que sobrevivió. Son pocas páginas, está en castellano y se publicó en Buenos Aires.", dp=True),
         obra("poesía", "Alejandro Romualdo", "Canto coral a Túpac Amaru, que es la libertad", 1958, "Uno de los poemas más conocidos sobre el cacique. Salió en el libro *Edición extraordinaria*. Compará a ese héroe invencible con el hombre de las cartas."),
-        obra("teatro", "David Viñas", "Tupac Amaru", 1973, "Un escritor argentino llevó la rebelión a escena en plena década del setenta. Interesa tanto por 1780 como por el momento en que se escribió."),
+        obra("teatro", "David Viñas", "Túpac Amaru", 1974, "Un escritor argentino hizo de la rebelión una obra de teatro en plena década del setenta. Se publicó en un tomo junto con *Dorrego* y *Maniobras*. Interesa tanto por 1780 como por el momento en que se escribió."),
         obra("película", "Federico García Hurtado", "Túpac Amaru", 1984, "Un director nacido en el Cusco llevó la rebelión al cine. Mirala después de leer las cartas y fijate qué lugar le da a Micaela."),
     ],
     "lamina": "Una mujer aymara mira de noche desde el borde del pozo donde está La Paz. Abajo, la ciudad cercada; alrededor, los fuegos de los sitiadores, y atrás el Illimani. Puede ser Bartolina Sisa o cualquiera de las que estuvieron en El Alto en 1781.",
@@ -282,16 +282,20 @@ WEEK = {
         ["Juan Bautista Túpac Amaru, *El dilatado cautiverio*", "https://archive.org/details/el-dilatado-cautiverio-tupac-amaru-el-otro-en-bajas"],
         ["Wikipedia, «Rebelión de Túpac Amaru II»: la cronología según Walker y las cifras de Sahuaraura, Haenke, Mörner, Flores Galindo y Stern", "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_T%C3%BApac_Amaru_II"],
         ["Wikipedia, «Tomás Katari», que sigue a Serulnikov", "https://en.wikipedia.org/wiki/Tom%C3%A1s_Katari"],
+        ["Antonio Gutiérrez Escudero, «Túpac Amaru II, sol vencido: ¿el primer precursor de la emancipación?», *Araucaria*: el bando de la coronación, la sentencia y el ejército de 17.000 hombres", "https://revistascientificas.us.es/index.php/araucaria/article/download/1123/1019/3401"],
+        ["Alberto Flores Galindo, artículo de 1978 sobre Túpac Amaru: la cifra de 100.000 muertos", "https://www.marxists.org/espanol/floresgalindo/1978/tupac-amaru.htm"],
+        ["«Comunero Revolt (New Granada)», *Encyclopedia of Latin American History and Culture*: la marcha, Zipaquirá y Galán", "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/comunero-revolt-new-granada"],
         ["Wikipedia, «Insurrección de los comuneros»", "https://es.wikipedia.org/wiki/Insurrecci%C3%B3n_de_los_comuneros"],
         ["Wikipedia, «Túpac Katari» y «Bartolina Sisa»: la frase atribuida, la ley de 2005 y la federación", "https://es.wikipedia.org/wiki/T%C3%BApac_Katari"],
     ],
     "dudas": [
         "No vimos el original ni la edición completa de la carta de Micaela: leímos los fragmentos que copian dos investigadoras. Entre una edición y otra cambian algunas palabras.",
-        "Las cifras de muertos de Sahuaraura, Haenke, Mörner, Flores Galindo y Stern las tomamos de Wikipedia, que da las páginas. No pudimos abrir esos libros.",
+        "Las cifras de muertos de Sahuaraura, Haenke, Mörner, Flores Galindo y Stern las tomamos de Wikipedia, que da las páginas. No pudimos abrir esos libros. Solo vimos directamente el artículo de 1978 en que Flores Galindo da 100.000.",
         "En Sangarará se repite que murieron 578 hombres, pero las fuentes no coinciden ni en cuántos eran: una relación de la época habla de 600 y los libros, de más de mil.",
         "Los libros de Lewin, Walker, Thomson y O'Phelan los contamos por artículos de sus autores, reseñas y citas de otros historiadores, sin haberlos leído completos.",
         "La fecha de la muerte de Túpac Katari aparece como 13, 14 o 15 de noviembre. Seguimos a Del Valle de Siles: la sentencia se dictó la noche del 13 y se confirmó el 14.",
-        "El bando de la coronación lo mencionamos sin haber podido leerlo ni revisar en detalle la discusión sobre si es auténtico.",
+        "Sobre el bando de la coronación seguimos a Antonio Gutiérrez Escudero, que lo publica y desconfía de él. No revisamos el resto de esa discusión.",
+        "Los catorce caciques con Túpac Amaru y dieciocho en contra, del artículo de O'Phelan, no los pudimos volver a controlar: la página de la revista no abrió en la segunda lectura.",
         "No encontramos quién fue el primero en atribuirle a Katari «Volveré y seré millones». Se suele señalar al escritor boliviano Fausto Reinaga, en la década de 1970.",
     ],
 }

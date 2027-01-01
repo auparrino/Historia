@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un rey de veinte años",
-                        "r": "Macedonia quedaba al norte de Grecia. Los atenienses la tenían por medio bárbara, hasta que su rey Filipo II armó el mejor ejército de la región y les ganó. En 336 a. C. lo asesinaron. Le tocó a su hijo Alejandro, de veinte años, que había tenido de maestro a Aristóteles.\nAl año siguiente la ciudad griega de Tebas se rebeló. Alejandro la tomó. Los soldados, muchos de ellos griegos de ciudades vecinas que odiaban a Tebas, mataron a unas seis mil personas. A las demás, unas treinta mil, las vendieron. La ciudad fue arrasada.\nFue un aviso. Nadie en Grecia volvió a moverse mientras él cruzaba a Asia, en 334, con la bandera de vengar las viejas invasiones persas.",
+                        "r": "Macedonia quedaba al norte de Grecia. Los atenienses la tenían por medio bárbara, hasta que su rey Filipo II armó el mejor ejército de la región y les ganó. En 336 a. C. lo asesinaron. Le tocó a su hijo Alejandro, de veinte años, que había tenido de maestro a Aristóteles.\nAl año siguiente la ciudad griega de Tebas se rebeló. Alejandro la tomó. Los soldados, muchos de ellos griegos de ciudades vecinas que odiaban a Tebas, mataron a unas seis mil personas. A las demás, unas treinta mil, las vendieron. La ciudad fue arrasada.\nFue un aviso, y casi toda Grecia se quedó quieta cuando él cruzó a Asia, en 334, con la bandera de vengar las viejas invasiones persas.",
                     },
                     {
                         "h": "El camino y los muertos",
@@ -31,7 +31,7 @@ WEEK = {
                         "warn": "Casi todo lo que sabemos viene de griegos y romanos que escribieron entre tres y cinco siglos después. Arriano usó memorias de testigos, como el general Ptolomeo, que se guardaba de contar lo que no le convenía.",
                     },
                     {
-                        "h": "Un casamiento de noventa parejas",
+                        "h": "Ochenta casamientos en una fiesta",
                         "r": "Para gobernar un imperio tan grande hacía falta gente que supiera cómo funcionaba, y esa gente era persa. Alejandro empezó a vestirse en parte como un rey persa, sumó soldados iranios y se casó con Roxana, hija de un noble de Bactria.\nEn 324, en Susa, organizó una boda enorme. Él tomó por esposa a una hija de Darío, y unos ochenta de sus compañeros se casaron con hijas de la nobleza persa y meda. A muchos macedonios no les gustó nada.\nMurió en Babilonia un año después, de una fiebre que nadie pudo identificar. Su único hijo todavía no había nacido.",
                         "ex": [
                             ["«El rey murió. Nubes».", "Diario astronómico de Babilonia, tablilla BM 45962 del Museo Británico: la anotación del 11 de junio de 323 a. C."],
@@ -39,7 +39,7 @@ WEEK = {
                     },
                     {
                         "h": "Los generales se reparten el mapa",
-                        "r": "A los jefes que se pelearon por la herencia se los llama ***diádocos***, «sucesores». La guerra duró cuarenta años, y en el medio mataron a la madre, a la mujer y al hijo de Alejandro.\nQuedaron tres reinos grandes. En Egipto, los descendientes de **Ptolomeo**. En el centro de Asia, de Turquía a Irán, los de **Seleuco**. En Macedonia, los de Antígono. En los tres mandaba una minoría que hablaba griego.\nEntre las mujeres de estas familias hubo reinas con poder propio. Arsínoe II, hermana y esposa de Ptolomeo II, tuvo su cara en las monedas y un templo con sacerdotisa.",
+                        "r": "A los jefes que se pelearon por la herencia se los llama ***diádocos***, «sucesores». La guerra duró cuarenta años, y en el medio mataron a la madre, a la mujer y al hijo de Alejandro.\nQuedaron tres reinos grandes. En Egipto, los descendientes de **Ptolomeo**. En el centro de Asia, de Turquía a Irán, los de **Seleuco**. En Macedonia, los de Antígono. En los dos primeros mandaba una minoría que hablaba griego.\nEntre las mujeres de estas familias hubo reinas con poder propio. Arsínoe II, hermana y esposa de Ptolomeo II, tuvo su cara en las monedas y un templo con sacerdotisa.",
                         "tip": "Casarse entre hermanos era un escándalo para los griegos. Los Ptolomeos lo hicieron igual: cuidaba la herencia dentro de la familia y los hacía parecer dioses, como Isis y Osiris.",
                     },
                     {
@@ -49,7 +49,7 @@ WEEK = {
                     },
                     {
                         "h": "Un camellero y una prestamista",
-                        "r": "Egipto es el único lugar donde la arena guardó los papeles de la gente común. En uno, de hacia 255 a. C., un hombre que trabajaba con camellos le escribe a Zenón, administrador griego. No le pagaron el sueldo y quieren arreglarlo con vino malo. Lo tratan con desprecio, dice, porque es un «bárbaro» y no sabe *hellenízein*: hablar griego, o portarse como griego.\nUn siglo más tarde, en el sur, la cosa se ve mezclada. Apolonia, hija de un soldado egipcio, se casa con Driton, oficial de caballería de familia cretense. Ella se llama también Senmontis. Presta plata y trigo, firma contratos en egipcio y en griego, y les pone a sus cinco hijas un nombre en cada lengua.",
+                        "r": "Egipto es casi el único lugar donde la arena seca guardó los papeles de la gente común. En uno, de hacia 255 a. C., un hombre que trabajaba con camellos le escribe a Zenón, administrador griego. No le pagaron el sueldo y quieren arreglarlo con vino malo. Lo tratan con desprecio, dice, porque es un «bárbaro» y no sabe *hellenízein*: hablar griego, o portarse como griego.\nUn siglo más tarde, en el sur, la cosa se ve mezclada. Apolonia se casa en 150 a. C. con Driton, un militar de caballería de familia cretense. Ella se llama también Senmontis: viene de una familia egipcia que pasó a contar como griega porque el padre era soldado. Presta plata y trigo, guarda papeles en egipcio y en griego, y sus cinco hijas llevan un nombre en cada lengua. En la casa trabajan también cuatro esclavas. De ellas no quedó ninguna carta.",
                     },
                 ],
             },
@@ -113,7 +113,7 @@ WEEK = {
                 [["Licópolis", "una ciudad del delta tomada por rebeldes, hacia 197 a. C."], ["impíos", "así llaman a los egipcios que se levantaron"], ["Hermes", "el dios griego que usaban para nombrar al egipcio Tot"]],
             ),
             tramo(
-                "[Que se ponga en cada templo] una imagen de Ptolomeo, el que vive por siempre […], que se llamará «Ptolomeo, el que defendió a Egipto»; y que los sacerdotes atiendan las imágenes tres veces por día. […]\n[Y que este decreto se escriba en una estela] de piedra dura, en letras sagradas, del país y griegas, y se coloque en cada uno de los templos de primer y de segundo orden.",
+                "[Que se ponga en cada templo] una imagen de Ptolomeo, el que vive por siempre […], que se llamará «Ptolomeo, el que defendió a Egipto»; y que los sacerdotes atiendan las imágenes tres veces por día. […]\n[Y que este decreto se escriba en una estela] de piedra dura, en letras sagradas, del país y griegas, y se coloque en cada uno de los templos de primer y de segundo [y de tercer] orden.",
                 [["estela", "una losa de pie con un texto"], ["letras sagradas", "los jeroglíficos"], ["del país", "el demótico, la escritura corriente de los egipcios"]],
             ),
         ],
@@ -148,7 +148,7 @@ WEEK = {
             ),
         ],
         acuerdo="La conquista mató y esclavizó a mucha gente. Alejandro no dejó un plan de gobierno ni un sucesor. Usó las instituciones persas y a parte de su nobleza. Después de él se fundaron ciudades griegas en Asia y en Egipto, y las culturas locales siguieron vivas al lado. Nadie serio defiende hoy el sueño de la hermandad humana.",
-        abierto="Qué quería. No quedó ni una carta suya segura, y los testigos escribieron para quedar bien. Tampoco se sabe cuánta gente murió. Y falta oír mejor a los vencidos: en la tradición de los zoroastrianos de Persia, escrita siglos más tarde, Alejandro es «el maldito» que mató a los sacerdotes.",
+        abierto="Qué quería. De él quedan unas pocas órdenes grabadas en piedra, como las que mandó a la isla de Quíos, y ninguna explica sus planes. Las cartas que circularon con su nombre son en su mayoría inventadas, y los testigos escribieron para quedar bien. Tampoco se sabe cuánta gente murió. Y falta oír mejor a los vencidos: en la tradición de los zoroastrianos de Persia, escrita siglos más tarde, Alejandro es «el maldito» que mató a los sacerdotes.",
     ),
     "decision": decision(
         cuando="verano de 326 a. C.", lugar="a orillas del río Hífasis, hoy Beas, en el Panyab",
@@ -156,7 +156,7 @@ WEEK = {
         sabian="Que quedaban pocos de los que habían salido, y que la enfermedad había matado a más que las batallas. Que la última, contra el rey Poro y sus elefantes, había sido durísima. Que un ejército que no quiere marchar no gana.",
         no_sabian="Cuánto faltaba para el océano: los mapas griegos estaban equivocados, y detrás venían el Ganges y media Asia. Que a Alejandro le quedaban tres años de vida. Que volver también iba a costar miles de muertos.",
         opciones=[
-            opcion("Cruzar y seguir hasta el mar del Este.", "Alejandro",
+            opcion("Cruzar y seguir hasta el mar del Este.", "Alejandro, ante sus oficiales",
                    "Falta poco, dice, y lo conquistado no está firme mientras quede alguien libre al lado. Si nos volvemos, se van a rebelar los de atrás y todo el esfuerzo se pierde. Además, la gloria es de los que no paran.",
                    "Siempre va a haber un vecino más. Los números que da son un deseo, y los que se mueren de fiebre son los otros."),
             opcion("Pedirle al rey, de frente, que dé la vuelta.", "Ceno, en nombre de la tropa",
@@ -166,7 +166,7 @@ WEEK = {
                    "No va a obligar a ningún macedonio. Los que se quieran ir, que vuelvan a casa y cuenten que dejaron a su rey rodeado de enemigos. Con los voluntarios alcanza.",
                    "Es un chantaje: apuesta a que nadie se anime. Y si la mitad se va, los dos pedazos quedan en peligro, a cuatro mil kilómetros de Macedonia."),
         ],
-        que_paso="Ceno habló, y según Arriano hubo aplausos y lágrimas. Alejandro se encerró tres días en su tienda a esperar que se arrepintieran. Nadie se movió. Entonces hizo los sacrificios para cruzar, salieron desfavorables y anunció el regreso: los dioses le daban una salida honrosa. Mandó levantar doce altares enormes y dio la vuelta.\nCeno murió de una enfermedad poco después. El ejército bajó por el Indo peleando y matando, y volvió a Babilonia por el desierto de Gedrosia, donde la sed mató a una multitud, sobre todo de mujeres, chicos y cargadores que iban detrás. Los discursos los escribió Arriano, casi cinco siglos más tarde.",
+        que_paso="Ceno habló, y según Arriano hubo aplausos y lágrimas. Alejandro se encerró tres días en su tienda a esperar que se arrepintieran. Nadie se movió. Entonces hizo los sacrificios para cruzar, salieron desfavorables y anunció el regreso: los dioses le daban una salida honrosa. Mandó levantar doce altares enormes y dio la vuelta.\nCeno murió de una enfermedad poco después. El ejército bajó por el Indo peleando y matando, y volvió a Babilonia por el desierto de Gedrosia, donde el calor y la sed mataron a buena parte de la tropa. Una noche, la crecida de un arroyo se llevó a la mayoría de las mujeres y los chicos que iban detrás. Los discursos los escribió Arriano, casi cinco siglos más tarde.",
     ),
     "vocab": [
         ["Helenístico", "Lo que va de la muerte de Alejandro (323 a. C.) a la de Cleopatra (30 a. C.), cuando hubo reinos de lengua griega en Asia y Egipto. El nombre lo puso Droysen en el siglo XIX.",
@@ -185,8 +185,8 @@ WEEK = {
          "El que abrió Jasón en Jerusalén dividió a la ciudad.", "El gimnasio de hoy, que es para hacer ejercicio y no hace a nadie ciudadano."],
         ["Janucá", "Fiesta judía de ocho días que recuerda la recuperación del Templo de Jerusalén por los macabeos, en 164 a. C.",
          "Se prende una vela más cada noche en un candelabro especial.", "La Pascua judía, que recuerda la salida de Egipto y es mucho más antigua e importante."],
-        ["Anábasis", "«Subida»: en griego, una marcha desde la costa hacia el interior de Asia.",
-         "Arriano tituló así su historia de Alejandro.", "La *Anábasis* de Jenofonte, otro libro: cuenta la retirada de diez mil griegos, setenta años antes."],
+        ["Anábasis", "En griego, «subida»: una marcha desde la costa hacia el interior de Asia, que queda más alto.",
+         "Arriano le puso ese título a su historia de la conquista de Alejandro.", "La *Anábasis* de Jenofonte, otro libro: cuenta la retirada de diez mil griegos, setenta años antes."],
     ],
     "mapa": [
         mapa("La marcha de Alejandro", [18, 20, 80, 46],
@@ -217,10 +217,10 @@ WEEK = {
     ],
     "linea": [
         hito(-336, "336 a. C.", "Asesinan a Filipo II; Alejandro es rey de Macedonia."),
-        hito(-334, "334 a. C.", "Alejandro cruza a Asia.", clave=True),
+        hito(-334, "334 a. C.", "Alejandro cruza a Asia con su ejército.", clave=True),
         hito(-331, "331 a. C.", "Traza Alejandría y vence a Darío III en Gaugamela."),
         hito(-326, "326 a. C.", "El ejército se niega a seguir, a orillas del Hífasis."),
-        hito(-323, "323 a. C.", "Alejandro muere en Babilonia.", clave=True),
+        hito(-323, "323 a. C.", "Alejandro muere en Babilonia, a los 32 años.", clave=True),
         hito(-321, "hacia 321 a. C.", "Chandragupta funda el imperio Maurya.", mientras="en la India"),
         hito(-221, "221 a. C.", "El rey de Qin conquista a los últimos rivales y se hace llamar Primer Emperador.", mientras="en China"),
         hito(-205, "hacia 205 a. C.", "El sur de Egipto se levanta y corona a un faraón propio, Horunnefer."),
@@ -231,14 +231,14 @@ WEEK = {
         hito(-30, "30 a. C.", "Muere Cleopatra VII. Egipto pasa a Roma.", clave=True),
     ],
     "seguir": [
-        obra("historia", "Pierre Briant", "Alejandro Magno", 1974, "Breve y distinto: cuenta la conquista desde el imperio conquistado, por uno de los que más saben de los persas. Hay edición en castellano de 2012."),
+        obra("historia", "Pierre Briant", "Alejandro Magno", 1974, "Breve y distinto: cuenta la conquista desde el imperio conquistado, por uno de los que más saben de los persas. La edición en castellano de Biblioteca Nueva es de 2012."),
         obra("historia", "Robin Lane Fox", "Alejandro Magno. Conquistador del mundo", 1973, "La gran biografía narrada, larga y apasionada. El autor admira a su personaje: leela después de Briant. La editó Acantilado."),
         obra("ensayo", "Irene Vallejo", "El infinito en un junco", 2019, "La historia de los libros empieza en Alejandría, con los reyes que mandaban jinetes a buscar rollos por todo el mundo. Se lee como una novela."),
         obra("crónica", "Arriano", "Anábasis de Alejandro Magno", 150, "El relato antiguo más confiable. El motín del Hífasis está en el libro V. El año es aproximado.", dp=True),
         obra("novela", "Mary Renault", "El muchacho persa", 1972, "La conquista contada por Bagoas, un eunuco persa que pasa de la corte de Darío a la de Alejandro. Una novela que mira desde el lado vencido."),
         obra("poesía", "Constantino Cavafis", "El dios abandona a Antonio", 1911, "Un poeta griego de Alejandría le habla al hombre que está por perder la ciudad. Entra en una página. Está en cualquier edición de sus poemas.", dp=True),
         obra("película", "Oliver Stone", "Alexander (Alejandro Magno)", 2004, "Larga y despareja, con una batalla de Gaugamela muy trabajada y la escena del Hífasis. Buena para discutirla con lo que leíste."),
-        obra("sitio", "Museo Británico", "The Rosetta Stone", 2017, "Fotos en detalle de la piedra y su historia, incluido el reclamo de Egipto para que vuelva. En inglés."),
+        obra("sitio", "Museo Británico", "Everything you ever wanted to know about the Rosetta Stone", 2017, "Una nota del blog del museo: cómo se encontró la piedra, cómo se leyó y dónde estuvo desde 1802. La cuenta el museo que la tiene; Egipto pide que vuelva. En inglés."),
     ],
     "fuentes": [
         ["La piedra de Rosetta, texto griego (Wikisource en alemán, J. Groß)", "https://de.wikisource.org/wiki/Benutzer:Jonathan_Gro%C3%9F/Rosettana"],
@@ -255,6 +255,8 @@ WEEK = {
         ["Reseña de Briant, *Alexandre. Exégèse des lieux communs*, en *Bryn Mawr Classical Review* 2017.12.40", "https://bmcr.brynmawr.edu/2017/2017.12.40/"],
         ["Papiro P. Col. Zen. II 66, la carta del camellero a Zenón", "https://papyri.info/hgv/1781"],
         ["Trismegistos, el archivo de Driton y Apolonia", "https://www.trismegistos.org/arch/detail.php?tm=74"],
+        ["K. Vandorpe, el archivo de Driton, Apolonia y Senmutis (Trismegistos, 2011, PDF)", "https://www.trismegistos.org/arch/archives/pdf/74.pdf"],
+        ["Livius, «Alexander's Letter to the Chians»: una orden suya grabada en piedra", "https://www.livius.org/sources/content/alexander-s-letter-to-the-chians/"],
         ["Roger Bagnall, «Alexandria: Library of Dreams» (2002), según la guía de la Open University", "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1"],
         ["«Religious Persecution or High Taxes? The Causes of the Maccabean Revolt», *The Bible and Interpretation*", "https://bibleinterp.arizona.edu/node/3480"],
         ["«Delphic Maxims in Aï Khanum», *Axon* 1 (2017)", "https://edizionicafoscari.unive.it/en/edizioni4/riviste/axon/2017/1/massime-delfiche-da-ai-khanum"],
@@ -262,7 +264,7 @@ WEEK = {
     ],
     "dudas": [
         "Las cifras de muertos y vendidos de Tebas y de Tiro son de autores antiguos que escribieron siglos después. No hay cómo controlarlas.",
-        "No vimos la carta del camellero completa: la contamos por el resumen de su edición. El verbo *hellenízein* se traduce como «hablar griego» o como «portarse como griego».",
+        "No vimos la carta del camellero completa: la contamos por el resumen de su edición, y no pudimos controlar la palabra griega en el papiro. El verbo *hellenízein* se traduce como «hablar griego» o como «portarse como griego».",
         "A Droysen, Tarn, Bosworth y Briant los seguimos por reseñas, resúmenes y un artículo sobre la discusión, no por los libros enteros.",
         "El año de la *Anábasis* de Arriano es aproximado: se escribió en el siglo II d. C.",
     ],

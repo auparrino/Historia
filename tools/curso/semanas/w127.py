@@ -32,7 +32,7 @@ WEEK = {
                     },
                     {
                         "h": "Leópolis y Donetsk, dos maneras de ser Ucrania",
-                        "r": "Leópolis, Lviv en ucraniano, fue una ciudad de alemanes, armenios, polacos, judíos y ucranianos. Estuvo en Polonia y después en el Imperio austríaco, que dejaba publicar en ucraniano. Del lado ruso, en 1876, un decreto secreto del zar prohibió imprimir libros en esa lengua. Por eso muchas revistas ucranianas salían en Leópolis.\nDonetsk nació en 1869 al lado de una fábrica de rieles. La levantó un galés, John Hughes, y el pueblo se llamó Yúzivka por él. A las minas llegaron sobre todo obreros rusos; los campesinos ucranianos de la zona preferían no bajar.\nEn el siglo XX las dos terminaron en la Ucrania soviética. En el medio hubo un intento de independencia en 1918, la hambruna de Stalin (semana 94) y la ocupación nazi.",
+                        "r": "Leópolis, Lviv en ucraniano, fue una ciudad de alemanes, armenios, polacos, judíos y ucranianos. Estuvo en Polonia y después en el Imperio austríaco, que dejaba publicar en ucraniano. Del lado ruso, en 1876, un decreto secreto del zar prohibió imprimir casi cualquier libro en esa lengua. Por eso muchas revistas ucranianas salían en Leópolis.\nDonetsk nació en 1869 al lado de una fábrica de rieles. La levantó un galés, John Hughes, y el pueblo se llamó Yúzivka por él. A las minas llegaron sobre todo obreros rusos; los campesinos ucranianos de la zona preferían no bajar.\nEn el siglo XX las dos terminaron en la Ucrania soviética. En el medio hubo un intento de independencia en 1918, la hambruna de Stalin (semana 94) y la ocupación nazi.",
                         "tip": "De ahí sale la idea de «dos Ucranias», una que mira a Europa y otra a Rusia. Sirve para empezar y engaña si uno se queda ahí: en 1991 Donetsk también votó por irse, y en 2022 Zelenski, el presidente ucraniano, les habló a los rusos en ruso.",
                     },
                     {
@@ -87,7 +87,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Los chicos que se llevaron",
-                        "r": "El 17 de marzo de 2023 la Corte Penal Internacional, que juzga a personas por crímenes de guerra, ordenó detener a Putin y a su comisionada para la infancia, Maria Lvova-Belova. El cargo: deportar a chicos de las zonas ocupadas a Rusia. Una orden de arresto no es una condena, y Rusia no reconoce a esa corte.\nA fines de 2026 Ucrania decía haber verificado caso por caso a 20.775 chicos. Un equipo de la Universidad de Yale que sigue fotos, documentos y traslados en grupo calcula hasta 38.601. Algunos fueron a campamentos; otros, a familias rusas.\nRusia habla de evacuaciones para protegerlos. La acusación dice que el derecho de la guerra prohíbe esos traslados y que muchos no volvieron.",
+                        "r": "El 17 de marzo de 2023 la Corte Penal Internacional, que juzga a personas por crímenes de guerra, ordenó detener a Putin y a su comisionada para la infancia, Maria Lvova-Belova. El cargo: deportar a chicos de las zonas ocupadas a Rusia. Una orden de arresto no es una condena, y Rusia no reconoce a esa corte.\nA fines de 2026 Ucrania decía haber verificado caso por caso a 20.775 chicos. Un equipo de la Universidad de Yale que sigue fotos, documentos y traslados en grupo calcula hasta 38.601. Algunos fueron a campamentos; otros, a familias rusas.\nEl Kremlin respondió que la orden era inaceptable y que para Rusia no tenía ningún valor. Funcionarios rusos presentaron parte de los traslados como temporarios. El equipo de Yale encontró poca información de que esos chicos hubieran vuelto a su casa.",
                     },
                     {
                         "h": "Un país que se volvió más uno",
@@ -96,7 +96,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: la pelea por quién decide",
-                        "r": "En septiembre de 2022 Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. A fines de 2026 ocupa cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania ofrece frenar la guerra donde está el frente y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
+                        "r": "Meses después de la invasión, Rusia declaró suyas cuatro regiones más: Donetsk, Luhansk, Zaporiyia y Jersón, sin controlarlas del todo. A fines de 2026 ocupa cerca de un quinto de Ucrania.\nLa guerra siguió con drones y bombas planeadoras. Según la ONU, en los primeros diez meses de 2026 murieron más civiles que en todo 2025. Los ataques ucranianos también mataron civiles en Rusia y en las zonas ocupadas, en números que la ONU no puede comprobar.\nEn noviembre de 2026 las dos partes volvieron a hablar en Abu Dabi, con mediación de Estados Unidos. Rusia exige todo el Donbás y una Ucrania neutral. Ucrania ofrece frenar la guerra donde está el frente y pide garantías de que no la ataquen otra vez. Es la misma palabra que se discutía en 1994.",
                     },
                 ],
             },
@@ -129,7 +129,7 @@ WEEK = {
             ),
         ],
         no_dice="No menciona el plebiscito de 1991 al hablar del derecho de Ucrania a existir, y ese voto es la respuesta más directa a su pregunta. Nombra los decretos del zar contra la lengua ucraniana, de 1863 y de 1876, y enseguida los disculpa por el contexto. Tampoco dice nada de mandar un ejército. Fijate en la tensión del final: una soberanía que solo vale si es con Rusia la limita un vecino.",
-        compara="Con el discurso de Zelenski de la noche del 23 de febrero de 2022, dicho en parte en ruso para que lo entendieran del otro lado. «Nos dicen que odiamos la cultura rusa. ¿Cómo se puede odiar una cultura?», pregunta; y sigue: «Somos diferentes. Pero eso no es motivo para ser enemigos». Y con el Memorándum de Budapest, donde Rusia había reconocido por escrito las fronteras que el ensayo discute.",
+        compara="Con el discurso de Zelenski de la noche del 23 de febrero de 2022, dicho en parte en ruso para que lo entendieran del otro lado. «Les dicen que odiamos la cultura rusa. ¿Cómo se puede odiar una cultura?», pregunta; y sigue: «Somos diferentes. Pero eso no es motivo para ser enemigos». Y con el Memorándum de Budapest, donde Rusia había reconocido por escrito las fronteras que el ensayo discute.",
     ),
     "debate": debate(
         pregunta="¿Por qué Rusia invadió Ucrania?",
@@ -164,7 +164,7 @@ WEEK = {
                 postura="El miedo a una democracia vecina",
             ),
         ],
-        acuerdo="Rusia invadió un país soberano cuyas fronteras había reconocido. La Asamblea General de la ONU lo condenó el 2 de marzo de 2022 por 141 votos contra 5, con 35 abstenciones. Hubo ejecuciones de civiles y traslados de chicos. No hay pruebas del «genocidio» contra los rusohablantes que Putin dio como motivo. Estas voces no discuten nada de eso.",
+        acuerdo="Rusia invadió un país soberano cuyas fronteras había reconocido. La Asamblea General de la ONU lo condenó el 2 de marzo de 2022 por 141 votos contra 5, con 35 abstenciones. Hubo ejecuciones de civiles y traslados de chicos. Y la Corte Internacional de Justicia dijo el 16 de marzo de 2022 que no tenía pruebas del «genocidio» que Putin dio como motivo, y ordenó suspender la operación.",
         abierto="Cómo se tomó la decisión y quién la conocía: los archivos del Kremlin están cerrados. También, qué pasaba si la OTAN hubiera dicho que no en 2008, o que sí. Las causas no se excluyen: se discute el orden y el peso.",
     ),
     "decision": decision(
@@ -259,9 +259,8 @@ WEEK = {
         ["Presentación de *La guerra ruso-ucraniana*, de Serhii Plokhy (Península)", "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/382340/la-guerra-ruso-ucraniana.pdf"],
         ["*Encyclopedia of Ukraine* (Instituto Canadiense de Estudios Ucranianos): la Rus de Kiev", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CY%5CKyivanRushDA.htm"],
         ["*Encyclopedia of Ukraine*: el tratado de Pereiáslav", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPereiaslavTreatyof1654.htm"],
-        ["*Encyclopedia of Ukraine*: el decreto de Ems", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmsUkase.htm"],
-        ["*Encyclopedia of Ukraine*: Donetsk", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CD%5CO%5CDonetsk.htm"],
-        ["*Encyclopedia of Ukraine*: Leópolis", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CV%5CLviv.htm"],
+        ["Shaul Stampfer, sobre las pérdidas de la población judía en el levantamiento de Jmelnitski, *Judaica Ukrainica* 4 (2015)", "https://judaicaukrainica.ukma.edu.ua/node/175"],
+        ["*Encyclopedia of Ukraine*: Leópolis; en el mismo sitio, las entradas «Donetsk» y «Ems Ukase»", "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CV%5CLviv.htm"],
         ["Resultados del referéndum de 1991 por región, *Seventeen Moments in Soviet History*", "https://soviethistory.msu.edu/1991/ukrainian-independence/ukrainian-independence-texts/ukrainian-independence-referendum/"],
         ["Declaración de la cumbre de la OTAN en Bucarest (abril de 2008)", "https://www.nato.int/cps/en/natolive/official_texts_8443.htm"],
         ["ONU: la Asamblea General y el referéndum de Crimea (marzo de 2014)", "https://news.un.org/en/story/2014/03/464812"],
@@ -273,12 +272,14 @@ WEEK = {
         ["Mediazona: soldados rusos muertos, con nombre y estimados (18 de diciembre de 2026)", "https://en.zona.media/article/2026/12/18/casualties_eng-trl"],
         ["*The Kyiv Independent*: los chicos trasladados, según Yale y según Ucrania", "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/"],
         ["Reuters, por *bdnews24*: las negociaciones de Abu Dabi (11 de noviembre de 2026)", "https://bdnews24.com/world/9bekx59xtn"],
+        ["Corte Internacional de Justicia, orden del 16 de marzo de 2022", "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-ord-01-00-en.pdf"],
         ["American Craft Council: el gallo de Vasylkiv", "https://www.craftcouncil.org/magazine/article/vasylkiv-cockerel"],
     ],
     "dudas": [
         "La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de mediados de noviembre.",
         "No abrimos el libro de Plokhy: contamos su tesis por entrevistas y por la presentación de la editorial.",
         "Nadie publica una cifra completa de soldados ucranianos muertos. La de «hasta 140.000» es de un centro de estudios de Washington, de enero de 2026.",
+        "Cuántos judíos murieron en las matanzas de 1648 se discute: las crónicas de la época dan números mucho más altos que los cálculos de los historiadores.",
         "La autoría del gallo de Borodianka no está confirmada.",
     ],
 }

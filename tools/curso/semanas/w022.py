@@ -6,10 +6,10 @@ WEEK = {
     "week": 22,
     "title": "El cristianismo y el fin de Roma en Occidente",
     "tema": "Una madre presa en Cartago, un emperador que cambia de dios, los godos en el Danubio y un imperio que se queda sin plata y sin Occidente",
-    "focus": "En una cárcel oscura de Cartago, una mujer de veintidós años le da el pecho a su hijo. Si hace un sacrificio por los emperadores, vuelve a su casa. Dice que no. Dos siglos después los emperadores son cristianos, y en Roma manda un jefe germano. ¿Cómo se llegó hasta ahí?",
+    "focus": "En una cárcel oscura de Cartago, una mujer de veintidós años le da el pecho a su hijo. Si hace un sacrificio por los emperadores, vuelve a su casa. Dice que no. Menos de tres siglos después los emperadores son cristianos, y en Italia manda un jefe de origen bárbaro. ¿Cómo se llegó hasta ahí?",
     "keys": [
         "El cristianismo empezó como un **grupo dentro del judaísmo**. Creció en casas, puertos y familias, con gente libre y esclavizada, y con muchas mujeres.",
-        "Roma lo persiguió **de a ratos**. Las persecuciones de todo el Imperio fueron pocas y tardías: la de Decio, en 250, y la de Diocleciano, desde 303.",
+        "Roma lo persiguió **de a ratos**. Las persecuciones de todo el Imperio fueron pocas y tardías: la de Decio, en 250; la de Valeriano, desde 257; y la de Diocleciano, desde 303.",
         "**Constantino** lo favoreció desde 312-313, pero no lo hizo obligatorio. Eso llegó con **Teodosio**, entre 380 y 392, y trajo perseguidos nuevos.",
         "En **376** los godos pidieron entrar al Imperio, escapando de los hunos. Los maltrataron, se rebelaron y en **378** derrotaron y mataron al emperador Valente.",
         "El Estado romano vivía del **impuesto a la tierra**. Cada provincia perdida era un ejército que no se podía pagar; la peor pérdida fue **Cartago**, en 439.",
@@ -29,8 +29,8 @@ WEEK = {
                     },
                     {
                         "h": "Negarse a hacer un sacrificio",
-                        "r": "Para un romano, honrar a los dioses era un deber público, como pagar impuestos. Los judíos tenían permiso para no hacerlo, porque su religión era antigua. Los cristianos parecían gente nueva y cabezadura que ponía en riesgo a todos.\nDurante dos siglos hubo denuncias y condenas sueltas, según la ciudad y el gobernador. Así murieron en Cartago **Perpetua**, una joven de buena familia, y **Felicidad**, una esclavizada que había parido en la cárcel dos o tres días antes.\nEn 250 el emperador **Decio** ordenó que todos hicieran un sacrificio. En Egipto se conservan los papeles: el 16 de junio, Aurelia Charis, de la aldea de Teadelfia, declaró que siempre había sacrificado y que acababa de hacerlo ante la comisión. Muchos cristianos cumplieron. Otros compraron el papel, se escondieron o murieron.",
-                        "warn": "No vivieron tres siglos escondidos en catacumbas. Las catacumbas eran cementerios. Entre una persecución y otra pasaban décadas, y en 303 la iglesia de Nicomedia estaba en una altura, a la vista del palacio.",
+                        "r": "Para un romano, honrar a los dioses era un deber público, como pagar impuestos. Los judíos tenían permiso para no hacerlo, porque su religión era antigua. Los cristianos parecían gente nueva y cabezadura que ponía en riesgo a todos.\nDurante dos siglos hubo denuncias y condenas sueltas, según la ciudad y el gobernador. Así murieron en Cartago **Perpetua**, una joven de buena familia, y **Felicidad**, una esclavizada que había parido en la cárcel dos o tres días antes.\nEn 250 el emperador **Decio** ordenó que todos hicieran un sacrificio. En Egipto se conservan los papeles: el 16 de junio, Aurelia Charis, de la aldea de Teadelfia, declaró que siempre había sacrificado y que acababa de hacerlo ante la comisión. Muchos cristianos cumplieron. Otros compraron el papel, se escondieron o murieron. En 257 y 258 **Valeriano** fue contra los obispos y los curas. Después vinieron unos cuarenta años de calma.",
+                        "warn": "No vivieron tres siglos escondidos en catacumbas. Las catacumbas eran cementerios. Hubo décadas enteras sin persecución, y en 303 la iglesia de Nicomedia estaba en una altura, a la vista del palacio.",
                     },
                     {
                         "h": "Constantino cambia de dios",
@@ -41,7 +41,7 @@ WEEK = {
                     {
                         "h": "Nicea: un emperador entre obispos",
                         "r": "Los cristianos estaban peleados entre ellos. En Alejandría, un cura llamado **Arrio** enseñaba que el Hijo había sido creado por Dios Padre, y que entonces no era Dios del mismo modo. Su obispo lo echó, y la discusión prendió en todo Oriente.\nConstantino llamó a los obispos a **Nicea**, cerca de su capital, en 325. Les pagó el viaje. Fueron entre doscientos y trescientos, casi todos de Oriente. Algunos tenían edad para recordar la persecución, y ahora un emperador los recibía en su palacio.\nVotaron que el Hijo era «de la misma sustancia» que el Padre. Arrio fue al destierro. La pelea siguió medio siglo, y varios emperadores apoyaron al otro bando.",
-                        "tip": "A los godos los evangelizaron en esos años, con una doctrina cercana a la de Arrio. Cuando llegaron a Roma ya eran cristianos, aunque para los obispos de la ciudad fueran herejes.",
+                        "tip": "A los godos los evangelizaron en las décadas siguientes, con una doctrina cercana a la de Arrio. Cuando llegaron a Roma ya eran cristianos, aunque para los obispos de la ciudad fueran herejes.",
                     },
                     {
                         "h": "Los perseguidos cambian de lugar",
@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que llegaron por el río",
-                        "r": "Hacia 375, los **hunos**, jinetes de las estepas, vencieron a los pueblos del norte del mar Negro. Miles de familias **godas** llegaron al Danubio y pidieron asilo. El emperador de Oriente, **Valente**, lo concedió en 376. Los oficiales romanos hicieron negocio con el hambre de los refugiados, y estalló la rebelión.\nEl 9 de agosto de 378, cerca de Adrianópolis, los godos mataron a Valente. Según Amiano Marcelino, se salvó apenas un tercio de su ejército. En 382 se firmó la paz: los godos quedaron adentro, con sus jefes.\nUno de ellos, **Alarico**, pasó años reclamando tierra, comida y un cargo. No se los dieron. El 24 de agosto de 410 entró en Roma y la saqueó tres días. Era la primera vez en casi ochocientos años.",
+                        "r": "Hacia 375, los **hunos**, jinetes de las estepas, vencieron a los pueblos del norte del mar Negro. Miles de familias **godas** llegaron al Danubio y pidieron asilo. El emperador de Oriente, **Valente**, lo concedió en 376. Los oficiales romanos hicieron negocio con el hambre de los refugiados, y estalló la rebelión.\nEl 9 de agosto de 378, cerca de Adrianópolis, los godos mataron a Valente. Según Amiano Marcelino, se salvó apenas un tercio de su ejército. En 382 se firmó la paz: los godos quedaron adentro, con sus jefes.\n**Alarico**, un jefe godo de la generación siguiente, pasó años reclamando tierra, comida y un cargo. No se los dieron. El 24 de agosto de 410 entró en Roma y la saqueó tres días. Era la primera vez en casi ochocientos años.",
                         "ex": [["«La ciudad que había tomado el mundo entero fue tomada».", "San Jerónimo, carta 127, desde Belén (413); traducción propia de la versión inglesa de W. H. Fremantle (1893)"]],
                     },
                     {
@@ -72,7 +72,7 @@ WEEK = {
                     {
                         "h": "Un ejército se paga con trigo",
                         "r": "Un imperio así es, antes que nada, una máquina de cobrar. Cada campesino entregaba una parte de la cosecha o su valor en oro. Con eso se pagaba a los soldados, que protegían a los campesinos, que pagaban.\nSi se corta un tramo, se corta todo. El norte de África mandaba trigo y dinero, y pedía pocos soldados. Cuando los vándalos tomaron Cartago, Occidente perdió su mejor ingreso. Una flota enorme salió de Constantinopla en 468 para recuperarla, y fracasó.\nLos ricos, que eran senadores con tierras en varias provincias, sabían cómo no pagar. Hacia 440, el cura **Salviano** contaba que en la Galia la carga caía sobre los pobres, y que muchos se escapaban a vivir con los bárbaros.",
-                        "ex": [["Prefieren «vivir libres bajo apariencia de cautiverio que cautivos bajo apariencia de libertad».", "Salviano de Marsella, *Sobre el gobierno de Dios*, V; traducido de la versión inglesa de J. H. Robinson (1904)"]],
+                        "ex": [["Prefieren «vivir libres con apariencia de esclavitud que cautivos con apariencia de libertad».", "Salviano de Marsella, *Sobre el gobierno de Dios*, V; traducido de la versión inglesa de J. H. Robinson (1904)"]],
                         "warn": "Salviano escribía un sermón para avergonzar a los romanos. Exagera las virtudes de los bárbaros a propósito.",
                     },
                     {
@@ -99,7 +99,7 @@ WEEK = {
                     },
                     {
                         "h": "Mujeres que dijeron que no, y esclavos que siguieron siéndolo",
-                        "r": "La Iglesia abrió una salida que casi no existía: no casarse. **Marcela**, una viuda rica de Roma, rechazó a un antiguo cónsul y armó en su casa una comunidad de mujeres que estudiaban la Biblia. **Melania la Joven** convenció a su marido de vivir en castidad y vendió tierras en media Europa. Al mismo tiempo, el sacerdocio y el obispado quedaron para los varones.\nDicen que Melania liberó a ocho mil personas esclavizadas. Las demás quedaron para su cuñado, casi regaladas: tres monedas.\nCasi nadie propuso abolir la esclavitud. Un concilio reunido en Gangra, en la actual Turquía, a mediados del siglo IV, condenó al que le enseñara a un esclavo a dejar a su amo con la excusa de la piedad.",
+                        "r": "La Iglesia abrió una salida que casi no existía: no casarse. **Marcela**, una viuda rica de Roma, rechazó a un antiguo cónsul y armó en su casa una comunidad de mujeres que estudiaban la Biblia. **Melania la Joven** convenció a su marido de vivir en castidad y vendió tierras en media Europa. Al mismo tiempo, el sacerdocio y el obispado quedaron para los varones.\nDicen que Melania liberó a ocho mil personas esclavizadas. Las demás pasaron a un pariente suyo, casi regaladas: tres monedas. El que lo cuenta asegura que ellas mismas lo prefirieron; qué pensaban, no lo sabemos.\nCasi nadie propuso abolir la esclavitud. Un concilio reunido en Gangra, en la actual Turquía, a mediados del siglo IV, condenó al que le enseñara a un esclavo a dejar a su amo con la excusa de la piedad.",
                         "tip": "Ocho mil es la cifra de su amigo Paladio, que escribía para elogiarla. Aun rebajada, dice mucho de cuánta gente podía ser propiedad de una sola familia.",
                     },
                     {
@@ -173,7 +173,7 @@ WEEK = {
                 "Kyle Harper", "*El fatal destino de Roma* (2017)",
                 "Hay que meter a la naturaleza en la historia. Roma creció en siglos de clima benigno y fue castigada después por tres grandes epidemias, en los siglos II, III y VI, y por un clima más frío e inestable. Un imperio lleno de ciudades y caminos era ideal para los microbios.",
                 "Junta textos con polen, anillos de árboles, hielos y ADN de bacterias. Señala que una epidemia puede matar mucho más que una batalla. No dice que la peste volteara a Occidente en el siglo V: dice que Roma llegó a esa crisis con menos gente y menos margen.",
-                "John Haldon y otros cinco especialistas le contestaron en 2018, en tres artículos. Aceptan que el ambiente importa, pero dicen que elige los datos que le sirven, que las cifras de muertos son muy inciertas (para la peste antonina van del 1 al 25 por ciento) y que la gente casi no decide nada en su relato.",
+                "John Haldon y otros cinco especialistas le contestaron en 2018, en tres artículos. Aceptan que el ambiente importa, pero dicen que elige los datos que le sirven, que simplifica discusiones abiertas, como la de la peste antonina, la del siglo II. Una reseña de 2019 recuerda que para esa peste hay cálculos que van del 1 al 25 por ciento de la población, y que el lector casi no se entera.",
                 postura="El clima y los microbios pesaron",
             ),
         ],
@@ -287,6 +287,9 @@ WEEK = {
         ["Ward-Perkins y Heather, segunda parte del diálogo", "https://blog.oup.com/2005/12/the_fall_of_rom_2/"],
         ["James J. O'Donnell, reseña de Heather y de Ward-Perkins, *Bryn Mawr Classical Review* (2005)", "https://bmcr.brynmawr.edu/2005/2005.07.69"],
         ["Reseña de Ward-Perkins en *Trabajos y Comunicaciones* (UNLP, 2006-2007)", "https://trabajosycomunicaciones.fahce.unlp.edu.ar/article/download/TYC2006n32-33a11/pdf_128/7794"],
+        ["Eusebio de Cesarea, *Vida de Constantino*, I, 28; III, 6-9; y IV, 61-62: la cruz, el viaje de los obispos y el bautismo", "https://www.newadvent.org/fathers/25023.htm"],
+        ["«Imperial Religious Policy and Valerian's Persecution of the Church, A.D. 257-260», *Church History*, resumen", "https://cambridge.org/core/journals/church-history/article/imperial-religious-policy-and-valerians-persecution-of-the-church-ad-257260/010A5C01BD238CB6A27E8B625710F2C2"],
+        ["Bryan Ward-Perkins, extracto de *The Fall of Rome* en el blog de Oxford University Press (2005): Britania y la Edad del Hierro", "https://blog.oup.com/2005/10/a_return_to_pre/"],
         ["Reseña de Kyle Harper, *The Fate of Rome*, *Bryn Mawr Classical Review* (2019)", "https://bmcr.brynmawr.edu/2019/2019.10.21/"],
         ["Haldon, Elton, Huebner, Izdebski, Mordechai y Newfield, respuesta a Harper, *History Compass* (2018), resumen", "https://cris.huji.ac.il/en/publications/plagues-climate-change-and-the-end-of-an-empire-a-response-to-kyl-5/"],
         ["Wikipedia, «Fall of the Western Roman Empire», «Sack of Rome (410)», «Galla Placidia» y «Romulus Augustulus», como orientación", "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"],
@@ -297,6 +300,8 @@ WEEK = {
         "La cantidad de godos que cruzó el Danubio no se sabe: un autor antiguo, Eunapio, habla de doscientos mil, y Peter Heather calcula unos diez mil guerreros tervingios y unas cincuenta mil personas en ese grupo.",
         "La cuenta de Hopkins y Stark sobre el crecimiento de los cristianos la tomamos de resúmenes. Es un modelo, y otros historiadores lo critican.",
         "Salviano, Sócrates y Jerónimo van traducidos desde versiones inglesas viejas, no desde el original.",
+        "Las críticas de Haldon y sus colegas a Harper las conocemos por resúmenes. No pudimos abrir los tres artículos.",
+        "Paladio dice, en la traducción que leímos, que Melania dejó a las personas esclavizadas a su hermano; suele entenderse que era un hermano de su marido.",
         "Que Demandt haya reunido más de doscientas causas de la caída lo tomamos de referencias de otros, sin ver su libro.",
     ],
 }

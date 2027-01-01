@@ -38,12 +38,12 @@ WEEK = {
                     },
                     {
                         "h": "Kerma, la otra potencia del Nilo",
-                        "r": "Río arriba, en lo que hoy es el norte de Sudán, estaba **Nubia**. Ahí creció Kerma, una ciudad amurallada con panaderías, talleres, mercados y un templo de adobe que todavía se levanta casi veinte metros. Los nubios lo llaman *deffufa*. Desde 2500 a. C. fue la capital de un reino que los egipcios llamaban Kush.\nSus reyes se enterraban bajo túmulos enormes, rodeados de miles de cráneos de vaca y de personas sacrificadas. Vendían oro, marfil y ganado, y tenían arqueros famosos.\nEgipto construyó fuertes para frenarlos. Hacia 1550 a. C. fue Kush el que atacó: una inscripción en la tumba de un gobernador egipcio, en Elkab, cuenta que vino con aliados de Punt y del desierto. Cincuenta años después, los faraones volvieron y conquistaron Kerma.",
+                        "r": "Río arriba, en lo que hoy es el norte de Sudán, estaba **Nubia**. Ahí creció Kerma, una ciudad amurallada con panaderías, talleres, mercados y un templo de adobe que todavía se levanta casi veinte metros. Los nubios lo llaman *deffufa*. Desde 2500 a. C. fue la capital de un reino que los egipcios llamaban Kush.\nSus reyes se enterraban bajo túmulos enormes, rodeados de miles de cráneos de vaca y de personas sacrificadas. Vendían oro, marfil y ganado, y tenían arqueros famosos.\nEgipto construyó fuertes para frenarlos. Hacia 1550 a. C. fue Kush el que atacó: una inscripción en la tumba de un gobernador egipcio, en Elkab, cuenta que vino con aliados de Punt y del desierto. Unos cincuenta años después, los faraones atacaron Kerma. Hubo revueltas y nuevas campañas, y hacia 1450 a. C. la conquista quedó firme.",
                     },
                     {
                         "h": "Hatshepsut, rey de Egipto",
-                        "r": "Hacia 1479 a. C. murió el faraón y el heredero era un nene. Gobernó en su nombre la viuda, **Hatshepsut**, que era su tía y madrastra. Era lo acostumbrado. Pocos años después ella dio un paso raro: se hizo coronar rey, junto al chico, y mandó en primer lugar.\nEn muchas estatuas aparece con falda corta y barba postiza. No engañaba a nadie, porque los textos la nombran como mujer: así se representaba a un rey. Gobernó unos veinte años, levantó un templo en Deir el-Bahari y mandó barcos al país de Punt, que volvieron con árboles de mirra.\nMucho después de su muerte, el sobrino hizo borrar su nombre y romper sus imágenes.",
-                        "warn": "Durante un siglo se contó como la venganza contra una madrastra malvada. En 2025, Jun Yi Wong revisó las excavaciones y mostró que a muchas de sus estatuas las rompieron como se rompían las de otros reyes, para «desactivarlas». La persecución existió; el odio personal es una suposición.",
+                        "r": "Hacia 1479 a. C. murió el faraón y el heredero era un nene. Gobernó en su nombre la viuda, **Hatshepsut**, que era su tía y madrastra. Era lo acostumbrado. Pocos años después ella dio un paso raro: se hizo coronar rey, junto al chico, y mandó en primer lugar.\nEn muchas estatuas aparece con falda corta y barba postiza. No engañaba a nadie, porque los textos la nombran como mujer: así se representaba a un rey. Gobernó unos veinte años, levantó un templo en Deir el-Bahari y mandó barcos al país de Punt, que volvieron con árboles de mirra.\nAños después de su muerte, hacia el final de su propio reinado, el sobrino hizo borrar su nombre y romper sus imágenes.",
+                        "warn": "Durante un siglo se contó como la venganza contra una madrastra malvada. En 2025, Jun Yi Wong revisó las excavaciones y mostró que a muchas de sus estatuas las rompieron como se rompían las de otros reyes, para «desactivarlas», y que parte del daño es posterior, de gente que buscaba piedra. La persecución existió; el odio personal es una suposición.",
                     },
                     {
                         "h": "El faraón de un solo sol",
@@ -83,7 +83,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: el sur gobernó el norte",
-                        "r": "Más de tres siglos después del abandono de Deir el-Medina, los reyes de Kush bajaron por el río y se hicieron faraones de todo Egipto. Es la dinastía XXV. El más conocido, Taharqa, reinó entre 690 y 664 a. C., y construyó templos desde el delta hasta Sudán.\nSe presentaban como los que venían a restaurar Maat y los viejos ritos. Volvieron a enterrarse bajo pirámides, chicas y empinadas. En Sudán se conservan más pirámides que en Egipto.\nCerca de Kerma, en 2003, el equipo de Bonnet encontró siete estatuas de estos reyes escondidas en un pozo. Seguían honrando el lugar donde había empezado todo.",
+                        "r": "Más de tres siglos después del abandono de Deir el-Medina, los reyes de Kush bajaron por el río y se hicieron faraones de todo Egipto. Es la dinastía XXV. El más conocido, Taharqa, reinó entre 690 y 664 a. C., y construyó templos desde el delta hasta Sudán.\nSe presentaban como los que venían a restaurar Maat y los viejos ritos. Volvieron a enterrarse bajo pirámides, chicas y empinadas. En Sudán se conservan más pirámides que en Egipto.\nCerca de Kerma, en 2003, el equipo de Bonnet encontró siete estatuas rotas, enterradas en un pozo: eran de Taharqa, de su sucesor y de tres reyes que ya gobernaban solo Kush. Unos ochocientos años después de la caída de Kerma, los reyes del sur seguían haciéndose ver ahí.",
                     },
                     {
                         "h": "Siguió igual: el río y los que siembran",
@@ -109,7 +109,7 @@ WEEK = {
         para_quien="Para el archivo de la oficina y, quizás, para cubrirse. Si el visir preguntaba qué había hecho cada uno, ahí estaba anotado con día y mes. No es un volante de los huelguistas ni un relato para el público.",
         tramos=[
             tramo(
-                "El día 10 de Mechir “cruzaron los cinco muros de la necrópolis y dijeron: ‘Hace 18 días que pasamos hambre’ ”, y se ubicaron detrás del templo de Tutmosis III. En vano los escribas de la necrópolis y los dos jefes de los obreros trataron de hacerlos volver con “grandes juramentos”: los obreros fueron prudentes y se quedaron afuera. Al día siguiente avanzaron más, hasta la puerta de la esquina sur del templo de Ramsés II; al tercer día llegaron a entrar en el edificio.",
+                "El día 10 de Mechir “cruzaron los cinco muros de la necrópolis y dijeron: ‘Hace 18 días que pasamos hambre’; se ubicaron detrás del templo de Tutmosis III”. En vano los escribas de la necrópolis y los dos jefes de los obreros trataron de hacerlos volver con “grandes juramentos”: los obreros fueron prudentes y se quedaron afuera. Al día siguiente avanzaron más, hasta la puerta de la esquina sur del templo de Ramsés II; al tercer día llegaron a entrar en el edificio.",
                 [["Mechir", "el sexto mes del año egipcio, en la estación de la siembra"], ["los cinco muros", "los puestos de control que separaban la zona de las tumbas; otros traducen «los cinco puestos de guardia»"], ["18 días", "el día 10 no cierra con 18 días de ese mes; hay varias explicaciones, y una es que cuentan desde la última entrega"], ["templo de Ramsés II", "el Ramesseum, que tenía grandes depósitos de grano"]],
             ),
             tramo(
@@ -148,8 +148,8 @@ WEEK = {
             voz(
                 "Verena Schuenemann, Johannes Krause y otros", "«Ancient Egyptian mummy genomes…», *Nature Communications* (2017)",
                 "El ADN de momias de Abusir el-Meleq, en el Egipto Medio, se parece más al de las poblaciones antiguas del Cercano Oriente que el de los egipcios actuales. La mayor parte de la herencia del África subsahariana habría llegado después de la época romana.",
-                "Fue el primer estudio grande con ADN antiguo del país: noventa genomas mitocondriales, los que se heredan por la madre, y tres personas con datos de todo el genoma. Cubre unos 1.300 años y no depende de describir caras ni de interpretar pinturas.",
-                "Es un solo cementerio, del norte y de época tardía. Los propios autores avisan que el sur pudo ser distinto y más cercano a Nubia. Y los genes no dicen qué lengua hablaba alguien, a qué dioses rezaba ni de qué mundo se sentía parte.",
+                "Fue el primer estudio grande con ADN antiguo del país: noventa genomas mitocondriales, los que se heredan por la madre, y tres personas con datos de todo el genoma. Las momias van del Imperio Nuevo a la época romana, y el método no depende de describir caras ni de interpretar pinturas.",
+                "Es un solo cementerio, y de los últimos mil trescientos años de una historia mucho más larga. Los propios autores avisan que el sur pudo ser distinto y más cercano a Nubia. Y los genes no dicen qué lengua hablaba alguien, a qué dioses rezaba ni de qué mundo se sentía parte.",
                 postura="El ADN apunta al Cercano Oriente",
             ),
         ],
@@ -160,7 +160,7 @@ WEEK = {
         cuando="día 10 del sexto mes, año 29 de Ramsés III (hacia 1157 a. C.)", lugar="Deir el-Medina, frente a Tebas",
         situacion="Sos uno de los artesanos que trabajan en la tumba del rey. Hace dos semanas y media que no llega el grano. En tu casa se muele lo último, y los vecinos ya no tienen para prestarte.\nLa obra está rodeada de puestos de guardia. Nadie puede pasarlos en grupo sin permiso, y lo que ustedes hacen es un trabajo sagrado: sin tumba, el rey no llega al otro mundo. Los dos capataces piden paciencia. Son gente del pueblo, hijos y nietos de artesanos, igual que vos. Alguien dice que abajo, junto a los campos, los templos tienen los depósitos llenos. Todos te miran.",
         sabian="Que los atrasos venían de meses. Que eran muy difíciles de reemplazar, porque nadie más sabía hacer ese trabajo. Que en los templos de los reyes muertos había grano guardado. Que ante Maat tenían razón.",
-        no_sabian="Si la policía iba a pegarles o a acompañarlos. Si al faraón le llegaría el mensaje. Que en los depósitos del visir faltaba grano de verdad, y que el problema iba a durar años.",
+        no_sabian="Si la policía iba a pegarles o a acompañarlos. Si al faraón le llegaría el mensaje. Que, semanas después, el propio visir iba a decir que no quedaba grano, y que el problema iba a durar años.",
         opciones=[
             opcion("Pasar todos juntos los puestos de guardia y sentarse junto a un templo.", "la cuadrilla, el día 10",
                    "Solo si dejan de trabajar van a prestarles atención. Juntos es difícil castigarlos, y al lado de un templo es difícil pegarles. Piden lo que ya se les debe.",
@@ -250,12 +250,15 @@ WEEK = {
         ["Verena Schuenemann y otros, «Ancient Egyptian mummy genomes…», *Nature Communications* 8 (2017)", "https://www.nature.com/articles/ncomms15694"],
         ["El genoma de Nuwayrat, *Nature* (2025)", "https://www.nature.com/articles/s41586-025-09195-5"],
         ["«Were the Ancient Egyptians Black or White?», Frank Yurco, *BAR* 15:5 (1989), ficha", "https://library.biblicalarchaeology.org/article/were-the-ancient-egyptians-black-or-white/"],
+        ["*The Art Newspaper* (24 de junio de 2025): el estudio de Wong y las estatuas «desactivadas»", "https://www.theartnewspaper.com/2025/06/24/ancient-egyptian-queen-statues-not-destroyed-out-of-hatred-but-deactivated-study-finds"],
+        ["Charles Bonnet, informe sobre el depósito de estatuas reales de Kerma (2003), en francés", "https://kerma.ch/documents/Publications_PDF/Bonnet_2003_Depot_Statues_Royales_Kerma.pdf"],
         ["Wikipedia, «Ancient Egyptian race controversy», «Deir el-Medina» y «Hatshepsut», como orientación", "https://en.wikipedia.org/wiki/Deir_el-Medina"],
     ],
     "dudas": [
         "Las fechas egipcias tan antiguas se mueven unos años según la cronología: la huelga puede ser de 1157 o de 1155 a. C., y los papiros de Merer, de cien años más o menos.",
         "Las razones de Yurco las tomamos de resúmenes y de citas de otros, porque el artículo completo está detrás de un muro de pago.",
         "La inscripción de Elkab que cuenta la invasión de Kush la conocemos por resúmenes del trabajo de Vivian Davies; no pudimos leer la traducción entera.",
+        "La cantidad de casas de Deir el-Medina, los cinco mil óstraca del pozo y los miles de cráneos de vaca de Kerma son las cifras que se repiten siempre; no las cotejamos con los informes de excavación.",
         "El museo de Turín y la traducción de Frandsen no coinciden en el nombre del mes de la huelga. Seguimos a Erman y a Frandsen.",
     ],
 }

@@ -24,11 +24,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una isla partida en tres",
-                        "r": "El censo de 1789 contó 434.429 esclavizados, 30.831 blancos y 24.848 personas libres «de color». Los dueños escondían gente para pagar menos impuestos, así que los números verdaderos eran más altos. Para 1791, el historiador David Geggus calcula unos 510.000 esclavizados.\nLos blancos no eran un bloque: había dueños de ingenios y había carpinteros, soldados y buscavidas. La ***gente de color libre***, muchas veces hijos de un colono y una mujer africana o criolla, podía tener tierra, plata y también esclavizados. Lo que no tenía era igualdad. En 1790, Vincent Ogé, un comerciante de ese grupo, se levantó en armas para pedir derechos políticos. En febrero de 1791 lo ejecutaron en la rueda.\nLos amos discutían entre ellos sobre la libertad, en voz alta, delante de quienes les servían la mesa.",
+                        "r": "El censo de 1789 contó 434.429 esclavizados, 30.831 blancos y 24.848 personas libres «de color». Los dueños escondían gente para pagar menos impuestos, así que los números verdaderos eran más altos. Para 1791, el historiador David Geggus calcula que los esclavizados eran cerca de medio millón, probablemente algo menos de 510.000.\nLos blancos no eran un bloque: había dueños de ingenios y había carpinteros, soldados y buscavidas. La ***gente de color libre***, muchas veces hijos de un colono y una mujer africana o criolla, podía tener tierra, plata y también esclavizados. Lo que no tenía era igualdad. En 1790, Vincent Ogé, un comerciante de ese grupo, se levantó en armas para pedir derechos políticos. En febrero de 1791 lo ejecutaron en la rueda.\nLos amos discutían entre ellos sobre la libertad, en voz alta, delante de quienes les servían la mesa.",
                         "table": {
                             "head": ["Quiénes", "Censo de 1789", "Cálculo de Geggus para 1791"],
                             "rows": [
-                                ["Esclavizados", "434.429", "unos 510.000"],
+                                ["Esclavizados", "434.429", "algo menos de 510.000"],
                                 ["Blancos", "30.831", "unos 35.000"],
                                 ["Libres de color", "24.848", "unos 32.000"],
                             ],
@@ -60,8 +60,8 @@ WEEK = {
                     },
                     {
                         "h": "De la guerra total al 1.º de enero",
-                        "r": "Leclerc le escribió a Napoleón que había que matar a los habitantes de las montañas mayores de doce años. Murió de fiebre en noviembre de 1802. Su reemplazante, Rochambeau, mandó ahogar prisioneros en la bahía y trajo perros para que los despedazaran.\nEn octubre de 1802, los generales negros y mestizos que servían a Francia cambiaron de bando. Jean-Jacques Dessalines, que había trabajado en la caña como esclavizado, quedó al frente. Su ejército se llamó ***ejército indígena***. Unos cientos de polacos, mandados por Napoleón a sofocar la rebelión, se pasaron de lado.\nLa tradición cuenta que en mayo de 1803 Dessalines le arrancó la franja blanca a la bandera francesa y que su ahijada, la costurera Catherine Flon, cosió juntas la azul y la roja.\nEl 18 de noviembre de 1803 vencieron en Vertières, junto al Cabo. Los franceses evacuaron. El 1.º de enero de 1804, en la ciudad de Gonaïves, los generales juraron la independencia.",
-                        "warn": "De los muertos hay cálculos muy distintos. Para la población de la isla se repiten entre 200.000 y 350.000 en trece años, sin un registro que lo pruebe. De la expedición francesa, entre 30.000 y 60.000 hombres según quién cuente los refuerzos, sobrevivió una pequeña parte.",
+                        "r": "Leclerc le escribió a Napoleón que había que matar a los habitantes de las montañas mayores de doce años. Bajo su mando ya ahogaban prisioneros en el mar. Murió de fiebre en noviembre de 1802. Su reemplazante, Rochambeau, siguió con las matanzas y trajo perros para que despedazaran a los prisioneros.\nEn octubre de 1802, los generales negros y mestizos que servían a Francia cambiaron de bando. Jean-Jacques Dessalines, que había nacido esclavizado en una hacienda del norte, quedó al frente. Su ejército se llamó ***ejército indígena***. Unos cientos de polacos, mandados por Napoleón a sofocar la rebelión, se pasaron de lado.\nLa tradición cuenta que en mayo de 1803 Dessalines le arrancó la franja blanca a la bandera francesa y que su ahijada, la costurera Catherine Flon, cosió juntas la azul y la roja.\nEl 18 de noviembre de 1803 vencieron en Vertières, junto al Cabo. Los franceses evacuaron. El 1.º de enero de 1804, en la ciudad de Gonaïves, los generales juraron la independencia.",
+                        "warn": "De los muertos hay cálculos muy distintos. Para la población de la isla se repiten entre 200.000 y 350.000 en trece años, sin un registro que lo pruebe. De la expedición francesa, entre 30.000 y 60.000 hombres según quién cuente los refuerzos, sobrevivió una pequeña parte. La Fundación Napoleón da otra cuenta, solo para 1802-1804 y para todas las Antillas francesas: unos 100.000 muertos, siete de cada diez negros.",
                     },
                     {
                         "h": "1804: la matanza de los franceses",
@@ -136,7 +136,7 @@ WEEK = {
                 [["nuestros vecinos", "Jamaica, Cuba y las demás islas donde la esclavitud seguía"], ["las Antillas", "las islas del Caribe"]],
             ),
         ],
-        no_dice="La palabra «venganza» está; la orden concreta de matar a los civiles, todavía no. Lo que llama «ejemplo terrible» empezó semanas después. Tampoco cuenta que Dessalines sirvió unos meses a las órdenes de Leclerc, ni que persiguió a jefes rebeldes africanos que no lo obedecían. Promete no llevar la libertad a las otras islas, o sea que deja a los esclavizados de Jamaica y de Cuba con sus leyes. Y cerca del final le advierte al pueblo que, si rechaza las leyes que él le dicte o las recibe protestando, merecerá la suerte de los pueblos ingratos. De repartir tierra, ni una palabra.",
+        no_dice="En los tramos que salteamos, el discurso va más lejos: se queja de que todavía haya franceses en la isla, los llama asesinos, pregunta a la gente qué espera para vengar a sus muertos y dice «empecemos por los franceses». No da una orden con fecha ni aclara qué va a pasar con las mujeres y los chicos. La matanza empezó semanas después. Tampoco cuenta que Dessalines sirvió unos meses a las órdenes de Leclerc, ni que persiguió a jefes rebeldes africanos que no lo obedecían. Promete no llevar la libertad a las otras islas, o sea que deja a los esclavizados de Jamaica y de Cuba con sus leyes. Y cerca del final le advierte al pueblo que, si rechaza las leyes que él le dicte o las recibe protestando, merecerá la suerte de los pueblos ingratos. De repartir tierra, ni una palabra.",
         compara="Con la Constitución de 1805, para ver qué se hizo con estas ideas: abolición, propiedad y quién es haitiano. Con la declaración de los Estados Unidos (semana 64), que habla de derechos naturales y calla sobre la esclavitud. Y con la ordenanza de Carlos X, que veinte años después todavía le dice a Haití «la parte francesa de Saint-Domingue».",
     ),
     "debate": debate(
@@ -177,7 +177,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="noviembre de 1801", lugar="el norte de Saint-Domingue",
-        situacion="Estás en el consejo de Toussaint Louverture. Él gobierna la isla entera en nombre de Francia. Hace unas semanas, los cultivadores del norte se alzaron y mataron a unos trescientos blancos, según se cuenta. Gritaban el nombre del general Moïse, a quien Toussaint llama sobrino y que manda en esa provincia.\nMoïse perdió un ojo en la guerra y es el oficial más querido del norte. No niega que le molesta el sistema de trabajo: «no puedo resolverme a ser el verdugo de mi color», viene diciendo. Toussaint lo tiene preso.\nMientras tanto, Francia e Inglaterra acaban de firmar los preliminares de paz. Eso le deja a Napoleón los barcos libres. Hay que decidir qué hacer con la tierra, y qué decirle a la gente.",
+        situacion="Estás en el consejo de Toussaint Louverture. Él gobierna la isla entera en nombre de Francia. Hace unas semanas, los cultivadores del norte se alzaron y mataron a los blancos que encontraban en el camino. Gritaban el nombre del general Moïse, a quien Toussaint llama sobrino y que manda en esa provincia.\nMoïse perdió un ojo en la guerra y es un oficial muy querido en el norte. No niega que le molesta el sistema de trabajo: «no puedo resolverme a ser el verdugo de mi color», viene diciendo. Toussaint lo tiene preso.\nMientras tanto, Francia e Inglaterra acaban de firmar los preliminares de paz. Eso le deja a Napoleón los barcos libres. Hay que decidir qué hacer con la tierra, y qué decirle a la gente.",
         sabian="Que sin azúcar ni café no había con qué comprar pólvora. Que los cultivadores odiaban trabajar encerrados para los viejos dueños. Que a Napoleón no le había gustado la Constitución.",
         no_sabian="Que una flota iba a zarpar de Francia en menos de un mes. Que traía la orden de deportar a los jefes negros. Que Francia volvería a aceptar la esclavitud en 1802. Que la fiebre amarilla iba a destruir a ese ejército.",
         opciones=[
@@ -218,7 +218,7 @@ WEEK = {
              [punto("El Cabo", -72.2, 19.76, "Cap-Français, la ciudad rica; en sus afueras empezó todo y, en Vertières, terminó", "fuerte"),
               punto("Gonaïves", -72.69, 19.45, "acá se juró la independencia, el 1.º de enero de 1804"),
               punto("Port-de-Paix", -72.83, 19.94, "a sus puertas, las mujeres arrastraron los cañones"),
-              punto("Crête-à-Pierrot", -72.48, 19.13, "el fuerte que costó cientos de muertos a los franceses en marzo de 1802"),
+              punto("Crête-à-Pierrot", -72.48, 19.13, "el fuerte que a los franceses les llevó tres semanas tomar, en marzo de 1802"),
               punto("Arcahaie", -72.52, 18.77, "según la tradición, acá se cosió la bandera en mayo de 1803"),
               punto("Puerto Príncipe", -72.34, 18.54, "ante este puerto fondearon los barcos de 1825"),
               punto("Los Cayos", -73.75, 18.19, "de acá salió la expedición de Bolívar en 1816"),
@@ -251,10 +251,10 @@ WEEK = {
         hito(1825.5, "julio de 1825", "Haití acepta pagar 150 millones de francos a cambio de que Francia lo reconozca.", clave=True),
     ],
     "seguir": [
-        obra("historia", "C. L. R. James", "Los jacobinos negros", 1938, "El clásico, traducido al castellano. Se lee como una novela de guerra y todavía da que discutir. Empezá por el capítulo sobre la propiedad y los dueños."),
+        obra("historia", "C. L. R. James", "Los jacobinos negros", 1938, "El clásico, traducido al castellano. Se lee como una novela de guerra y todavía da que discutir. Empezá por los dos primeros capítulos, sobre la vida de los esclavizados y la de los dueños."),
         obra("ensayo", "Michel-Rolph Trouillot", "Silenciando el pasado", 1995, "Un libro corto sobre cómo se hacen los silencios de la historia, con Haití en el centro. Sirve para leer con otros ojos cualquier manual."),
-        obra("novela", "Isabel Allende", "La isla bajo el mar", 2009, "La vida de Zarité, una mujer esclavizada en Saint-Domingue, entre 1770 y los primeros años de la rebelión. Es ficción, y es una puerta de entrada fácil."),
-        obra("novela", "Victor Hugo", "Bug-Jargal", 1826, "La primera novela de Hugo, sobre la rebelión de 1791. Leela como fuente: muestra lo que un joven francés podía imaginar, y lo que no.", dp=True),
+        obra("novela", "Isabel Allende", "La isla bajo el mar", 2009, "La vida de Zarité, una mujer esclavizada, primero en Saint-Domingue y, después de la rebelión, en Nueva Orleans, entre 1770 y 1810. Es ficción, y es una puerta de entrada fácil."),
+        obra("novela", "Victor Hugo", "Bug-Jargal", 1826, "Una novela de juventud de Hugo, sobre la rebelión de 1791. Leela como fuente: muestra lo que un joven francés podía imaginar, y lo que no.", dp=True),
         obra("película", "Gillo Pontecorvo", "Queimada", 1969, "Marlon Brando hace de un agente inglés que enciende una revuelta de esclavizados por negocio y después vuelve a apagarla. La isla es inventada; los problemas, no."),
         obra("serie", "Philippe Niang", "Toussaint Louverture", 2012, "Una producción de la televisión francesa, en dos partes, con Jimmy Jean-Louis. Se toma libertades: un buen ejercicio es anotar cuáles."),
     ],
@@ -273,6 +273,9 @@ WEEK = {
         ["Thomas Madiou, *Histoire d'Haïti*, tomo III (1848): Boisrond-Tonnerre, las mujeres de Port-de-Paix, las víctimas de 1804", "https://archive.org/details/histoiredhaiti03madi"],
         ["Philippe Girard, «The many meanings of the Haitian declaration of independence», blog de Oxford University Press (2014)", "https://blog.oup.com/2014/01/haitian-declaration-of-independence-meaning-audience/"],
         ["Oficina del Historiador, Departamento de Estado de los Estados Unidos: la política hacia Haití y el reconocimiento de 1862", "https://history.state.gov/milestones/1784-1800/haitian-rev"],
+        ["Kim Oosterlinck y otros, «The Odious Haitian Independence Debt», *Journal of Globalization and Development* (2021): los catorce barcos, la rebaja de 1838 y el peso de la deuda", "https://repository.graduateinstitute.ch/record/300359/files/10.1515_jgd-2021-0057.pdf"],
+        ["Biblioteca Nacional de Francia, «The 1802 Expedition to Saint-Domingue (Haiti) and the Louisiana Purchase»: los prisioneros ahogados, la ley de mayo de 1802 y la Luisiana", "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"],
+        ["Fundación Napoleón, «Did Napoleon enact “genocide” in the French colonies?»: los muertos de 1802 a 1804", "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleon-the-dark-side-did-napoleon-enact-genocide-in-the-french-colonies-3-min-read"],
         ["Wikipedia en inglés, «Haitian independence debt»: los barcos, las cuotas, el recálculo de 1838 y la investigación de *The New York Times*", "https://en.wikipedia.org/wiki/Haitian_independence_debt"],
         ["Wikipedia en inglés, «1804 Haitian massacre»: el rango de víctimas, la carta de Leclerc, los que se negaron", "https://en.wikipedia.org/wiki/1804_Haitian_massacre"],
         ["Wikipedia en inglés, «Haitian Revolution» y «Saint-Domingue expedition»: fechas de la guerra y cálculos de muertos", "https://en.wikipedia.org/wiki/Saint-Domingue_expedition"],
@@ -283,6 +286,7 @@ WEEK = {
     "dudas": [
         "El artículo de John Thornton lo contamos por el resumen y la crítica que hace David Geggus: no pudimos abrir el original.",
         "Los cálculos de muertos de la guerra, y los de la expedición francesa, salen de obras generales que no explican bien cómo cuentan.",
+        "El tope de 7.000 víctimas para la matanza de 1804 lo tomamos de un resumen general. La cifra de tres mil sí la leímos en Madiou.",
         "Que Pétion le pidió a Bolívar la libertad de los esclavizados lo repiten todos los relatos. No llegamos a ver la carta original.",
         "La historia de Catherine Flon, que habría cosido la bandera en Arcahaie, es una tradición: los rebeldes ya usaban banderas azules y rojas antes de esa fecha.",
         "El programa de Moïse, con reparto de tierras, lo escribió Madiou unos cuarenta años después, y James avisa que su autenticidad se discute.",

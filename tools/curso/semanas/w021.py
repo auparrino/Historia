@@ -66,7 +66,7 @@ WEEK = {
                     },
                     {
                         "h": "El desierto también se cruzaba",
-                        "r": "Mucho antes de los imperios de Ghana y de Malí, había gente que atravesaba el Sahara. En los oasis de la actual Libia, los **garamantes** regaban con túneles excavados bajo la arena y comerciaban hacia los dos lados. También vendían personas.\nEn Kissi, en Burkina Faso, las tumbas guardan miles de cuentas. El vidrio de muchas se fabricó en Medio Oriente, y hay caracoles que vienen, casi seguro, del océano Índico. Pasaron de mano en mano.\nEl camello, que aguanta días sin agua, fue haciendo más fácil el cruce. Esas caravanas chicas abrieron la ruta que después, con el oro, se volvió enorme. Esa parte sigue en la semana 36.",
+                        "r": "Mucho antes de los imperios de Ghana y de Malí, había gente que atravesaba el Sahara. En los oasis de la actual Libia, los **garamantes** regaban con túneles excavados bajo la arena y comerciaban hacia los dos lados. Es probable que también vendieran personas, aunque todavía no apareció una prueba directa.\nEn Kissi, en Burkina Faso, las tumbas guardan miles de cuentas, más de mil de ellas de vidrio. La mayor parte de ese vidrio se fabricó en Medio Oriente, y hay caracoles que vienen, casi seguro, del océano Índico. Pasaron de mano en mano.\nEl camello, que aguanta días sin agua, fue haciendo más fácil el cruce. Esas caravanas chicas abrieron la ruta que después, con el oro, se volvió enorme. Esa parte sigue en la semana 36.",
                     },
                     {
                         "h": "Comprar oro sin decir una palabra",
@@ -86,7 +86,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: reinos que se apagan y se transforman",
-                        "r": "A mediados del siglo IV dejaron de enterrarse reyes en Meroe, y la ciudad decayó rápido. Durante mucho tiempo se dijo que la destruyó Ezana de Aksum. El historiador George Hatke revisó las inscripciones y no lo encontró: ninguna nombra a Meroe ni a su rey. Kush ya estaba en problemas.\nEn su lugar crecieron reinos nubios que se hicieron cristianos. Cuando un ejército árabe llegó a Dongola, en 652, sus arqueros lo frenaron, y las dos partes firmaron un acuerdo que duró siglos.\nAksum siguió fuerte hasta el siglo VI. Después perdió el control del mar Rojo y dejó de acuñar moneda. La corte se fue hacia el sur, pero la Iglesia y la escritura quedaron.",
+                        "r": "A mediados del siglo IV dejaron de enterrarse reyes en Meroe, y la ciudad decayó rápido. Durante mucho tiempo se dijo que la destruyó Ezana de Aksum. El historiador George Hatke revisó las inscripciones y no lo encontró: Ezana cuenta que peleó con gente de Kush, más al norte, pero nunca nombra a Meroe ni a su rey. Un rey de Aksum anterior, quizás Usanas, sí había llegado hasta ahí y exigido tributo. Kush ya estaba en problemas.\nEn su lugar crecieron reinos nubios que se hicieron cristianos. Cuando un ejército árabe llegó a Dongola, en 652, sus arqueros lo frenaron, y las dos partes firmaron un acuerdo que duró siglos.\nAksum siguió fuerte hasta el siglo VI. Después perdió el control del mar Rojo y dejó de acuñar moneda. La corte se fue hacia el sur, pero la Iglesia y la escritura quedaron.",
                     },
                     {
                         "h": "Cambió: el hierro y las lenguas llegan al sur",
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: quién cuenta esta historia",
-                        "r": "Desde mediados del siglo XX, con las independencias, hubo universidades africanas con sus propios historiadores. Aprendieron a usar los relatos orales como fuente, a cruzarlos con la arqueología y a sacar fechas de las palabras.\nEn 1964 la UNESCO lanzó una *Historia general de África* en ocho tomos. El primero lo dirigió Joseph Ki-Zerbo, de Burkina Faso, y está dedicado justamente al método.\nTodavía falta muchísimo, y lo que hay corre peligro. Miles de esculturas nok se vendieron a coleccionistas sin que nadie anotara de dónde salían. En Jartum, el Museo Nacional de Sudán fue saqueado durante la guerra que empezó en 2023: se perdieron, entre miles de piezas, joyas de Napata y de Meroe. Algunas se fueron recuperando.",
+                        "r": "Desde mediados del siglo XX, con las independencias, hubo universidades africanas con sus propios historiadores. Aprendieron a usar los relatos orales como fuente, a cruzarlos con la arqueología y a sacar fechas de las palabras.\nEn 1964 la UNESCO lanzó una *Historia general de África* en ocho tomos. El primero lo dirigió Joseph Ki-Zerbo, de Burkina Faso, y está dedicado justamente al método.\nTodavía falta muchísimo, y lo que hay corre peligro. Miles de esculturas nok se vendieron a coleccionistas sin que nadie anotara de dónde salían. En Jartum, el Museo Nacional de Sudán fue saqueado durante la guerra que empezó en 2023: según el recuento conocido en 2026 faltan al menos cuatro mil piezas, entre ellas joyas de oro de las tumbas reales de Napata y de Meroe.",
                     },
                 ],
             },
@@ -125,7 +125,7 @@ WEEK = {
             ),
             tramo(
                 "Dos y tres veces habían roto sus juramentos solemnes, y habían matado a sus vecinos sin piedad, y habían despojado a los enviados y mensajeros que yo les mandé […]. Y como les había hecho advertencias y no quisieron escucharme […], les hice la guerra.\n[…] Seguí a los que huían durante veintitrés días, matando a unos, tomando prisioneros a otros y juntando botín […]. Quemé sus ciudades, las de ladrillo y las de cañas, y se llevaron su comida, su cobre y su hierro […], y destruyeron las estatuas de sus templos, los depósitos de alimento y los árboles de algodón, y los arrojaron al río Sida.",
-                [["ciudades de ladrillo", "las de Kush; las de cañas eran de los noba"], ["su cobre y su hierro", "el metal era botín valioso"], ["árboles de algodón", "en Meroe se cultivaba y se tejía algodón"], ["Sida", "el Nilo"]],
+                [["ciudades de ladrillo", "las había construido la gente de Kush; los noba habían tomado algunas y vivían sobre todo en pueblos de cañas"], ["su cobre y su hierro", "el metal era botín valioso"], ["árboles de algodón", "en Meroe se cultivaba y se tejía algodón"], ["Sida", "el Nilo"]],
             ),
             tramo(
                 "Lo que me dio el Señor del Cielo es esto: hombres cautivos, 214; mujeres cautivas, 415; total de cautivos, 629. Hombres muertos, 602; mujeres y niños muertos, 156 […]. Total de prisioneros y muertos, 1.387. El botín: vacas, 10.560; ovejas, 51.050. […]\n¡Que el Señor del Cielo haga fuerte mi reino! Y así como hoy venció por mí a mi enemigo, que venza por mí adonde yo vaya. […] Gobernaré al pueblo con rectitud y justicia, y no lo oprimiré.",
@@ -149,15 +149,15 @@ WEEK = {
             voz(
                 "Cesar Fortes-Lima, Carina Schlebusch y otros", "«The genetic legacy of the expansion of Bantu-speaking peoples in Africa», *Nature* 625 (2024)",
                 "Hubo migración de personas. Grupos chicos se separaban, fundaban aldeas más lejos y de ahí salía otro grupo. Viajaron primero por la selva del Congo y se mezclaron con la gente que encontraban.",
-                "Compararon el ADN de 1.763 personas de 147 poblaciones, en catorce países, y el de doce que vivieron hace entre uno y siete siglos. La variedad genética baja a medida que uno se aleja del oeste de África: es la huella que dejan muchas fundaciones en cadena. Genes, lenguas y distancias se corresponden bastante bien.",
+                "Compararon el ADN de 1.763 personas de catorce países, la mayoría hablantes de lenguas bantúes, y el de doce que vivieron hace entre uno y siete siglos. La variedad genética baja a medida que uno se aleja del oeste de África: es la huella que dejan muchas fundaciones en cadena. Genes, lenguas y distancias se corresponden bastante bien.",
                 "Casi todo es ADN de gente de hoy, y los antiguos que estudiaron son recientes. Con eso se ve el resultado, no cada paso. Los propios autores avisan que pudo haber migraciones encimadas, y que las lenguas actuales solas no alcanzan para trazar el camino.",
                 postura="Viajó la gente, fundando de a poco",
             ),
             voz(
                 "Dirk Seidensticker, Wannes Hubau y otros", "«Population collapse in Congo rainforest from 400 CE…», *Science Advances* 7 (2021)",
                 "No hubo una sola expansión continua. Los primeros agricultores de la selva del Congo casi desaparecieron entre los años 400 y 600. Siglos después entró otra ola, y es probable que muchas de las lenguas que hoy se hablan ahí vengan de esa segunda.",
-                "Juntaron 1.149 fechas de carbono 14 y 115 estilos de cerámica de 726 sitios. En ocho regiones distintas se repite el mismo dibujo: mucha actividad, un vacío de unos cuatro siglos y mucha actividad otra vez. Después del vacío, las vasijas son diferentes.",
-                "Las fechas cuentan restos encontrados, no personas. En una selva donde casi no hay caminos ni excavaciones, un vacío puede ser falta de búsqueda. Ellos responden que el hueco aparece a la vez en todas las regiones. La causa que sugieren, una epidemia, no está probada.",
+                "Juntaron 1.149 fechas de carbono 14 y 115 estilos de cerámica de 726 sitios. Sumando todo, el dibujo es claro: mucha actividad, unos cuatro siglos con muy poca y mucha actividad otra vez. Donde hay más fechas, en el sur de Camerún, Gabón y el bajo Congo, se repite en cada región. Después del vacío, las vasijas son diferentes.",
+                "Las fechas cuentan restos encontrados, no personas. En una selva donde casi no hay caminos ni excavaciones, un vacío puede ser falta de búsqueda. Ellos responden que las fechas y las vasijas, contadas por separado, muestran la misma caída. Pero no cayó todo a la vez: en el norte y el oeste de la cuenca fue más suave y llegó más de un siglo después. La causa que sugieren, una epidemia, no está probada.",
                 postura="Varias olas, con un derrumbe en el medio",
             ),
         ],
@@ -180,7 +180,7 @@ WEEK = {
                    "Si el dios nuevo dio la victoria, callarlo es ingratitud. Una sola palabra para todos une al reino y deja claro de qué lado está el rey.",
                    "Obliga a la gente a elegir ya. Si la próxima guerra sale mal, van a decir que fue el castigo de Mahrem."),
         ],
-        que_paso="Las monedas de oro de Ezana cambiaron el disco y la luna por la cruz. Las de plata y cobre, no. En griego se declaró creyente en la Trinidad; en ge'ez siguió hablando del «Señor del Cielo». El historiador Aaron Butts cree que era a propósito: un mensaje para cada público. Otros lo leyeron como etapas de una conversión.\nEn 356 el emperador Constancio les escribió a Ezana y a Sazana. Pedía que mandaran a Frumencio, ya obispo, a Egipto, para revisar si enseñaba la doctrina correcta. No consta que haya ido.\nLa fe se extendió despacio, durante siglos. Nadie dejó por escrito qué se discutió en palacio: la escena de arriba está armada con las monedas, las piedras y esa carta.",
+        que_paso="Las monedas de oro de Ezana cambiaron el disco y la luna por la cruz. Las de plata y cobre no llevaron cruz: en muchas el lugar del símbolo quedó vacío. En griego se declaró creyente en la Trinidad; en ge'ez siguió hablando del «Señor del Cielo». El historiador Aaron Butts cree que era a propósito: un mensaje para cada público. Otros lo leyeron como etapas de una conversión.\nEn 356 el emperador Constancio les escribió a Ezana y a Sazana. Pedía que mandaran a Frumencio, ya obispo, a Egipto, para revisar si enseñaba la doctrina correcta. No consta que haya ido.\nLa fe se extendió despacio, durante siglos. Nadie dejó por escrito qué se discutió en palacio: la escena de arriba está armada con las monedas, las piedras y esa carta.",
     ),
     "vocab": [
         ["Terracota", "Barro cocido al horno, sin esmalte. Dura miles de años, mientras que la madera y la tela se pudren.", "Las cabezas nok son de terracota; quizás hubo otras de madera que se perdieron.", "No es lo mismo que la porcelana, que lleva una arcilla blanca especial y se cuece a mucha más temperatura."],
@@ -273,6 +273,7 @@ WEEK = {
         "Que Usanas fuera el hermano mayor de Ezana es la lectura de Aaron Butts; George Hatke lo considera su padre.",
         "Las fechas de Ezana son aproximadas. Lo único firme es que reinaba, junto con Sazana, cuando el emperador Constancio les escribió, hacia 356.",
         "No hay acuerdo sobre dónde se inventó el hierro africano ni desde cuándo. Hay fechas muy antiguas, pero la curva del carbono 14 es casi plana entre 800 y 400 a. C. y no deja afinar.",
+        "Que los garamantes vendieran personas lo suponen varios investigadores. Sonja Magnavita advierte que, para antes de la llegada de los árabes, no hay una prueba directa.",
         "Lo que Vansina sostenía lo tomamos del resumen y de las notas de su artículo; no pudimos leer el texto completo.",
         "La frase de Trevor-Roper la vimos citada por otro autor, y las versiones cambian alguna palabra. No vimos la publicación original de 1963.",
         "Que la cabeza de Augusto fuera un trofeo de la guerra de la kandake es lo más probable, pero ningún texto lo dice.",

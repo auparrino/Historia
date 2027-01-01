@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "La Venta y Chavín: dos lugares para quedarse mudo",
-                        "r": "Hacia 900 a. C. San Lorenzo se apagaba y crecía **La Venta**, más cerca del mar. Ahí levantaron un gran montículo de tierra y enterraron cientos de piezas de jade y de otras piedras verdes. El jade venía de Guatemala. En una ofrenda, unas quince figuritas de pie parecen estar en plena reunión. Las hicieron, las acomodaron y las taparon.\nEn los Andes del Perú, a más de 3.000 metros, funcionaba por esos siglos **Chavín de Huántar**. Era un templo de piedra con pasillos oscuros por dentro. En el cruce de dos galerías hay un pilar de granito de unos cuatro metros y medio, con cara de felino y colmillos.\nEn 2001 aparecieron ahí veinte trompetas de caracol marino, gastadas por el uso. Imaginate el sonido, sin ver de dónde viene.",
+                        "r": "Hacia 900 a. C. San Lorenzo se apagaba y crecía **La Venta**, más cerca del mar. Ahí levantaron un gran montículo de tierra y enterraron cientos de piezas de jade y de otras piedras verdes. El jade venía de Guatemala. En una ofrenda, dieciséis figuritas de pie parecen estar en plena reunión. Las hicieron, las acomodaron y las taparon.\nEn los Andes del Perú, a más de 3.000 metros, funcionaba por esos siglos **Chavín de Huántar**. Era un templo de piedra con pasillos oscuros por dentro. En el cruce de dos galerías hay un pilar de granito de unos cuatro metros y medio, con cara de felino y colmillos.\nEn 2001 aparecieron ahí veinte trompetas de caracol marino, gastadas por el uso. Imaginate el sonido, sin ver de dónde viene.",
                     },
                 ],
             },
@@ -63,12 +63,12 @@ WEEK = {
                     },
                     {
                         "h": "¿Por qué obedecían?",
-                        "r": "Una pirámide necesita a cientos de personas que carguen piedras en vez de pescar. ¿Las obligaban? En Caral no se encontraron murallas defensivas ni armas de guerra. Shady cree que la religión fue el instrumento que unía y también el que obligaba. Jonathan Haas imagina otra cosa: centros que competían por atraer gente con los monumentos y las fiestas más grandes.\nEn Chavín hay una pista química. En un estudio de 2025, seis de veintitrés objetos, casi todos tubitos de hueso, tenían rastros de tabaco silvestre o de vilca, una semilla que provoca visiones. Estaban en cuartos donde entraban pocos. Los autores creen que dejar afuera a la mayoría era una manera de mandar.",
-                        "warn": "«Sin armas» no es «sin violencia». En Caral se hallaron restos humanos que sus excavadores interpretan como sacrificios, y el cuerpo de una víctima mostraba mala alimentación y anemia.",
+                        "r": "Una pirámide necesita a cientos de personas que carguen piedras en vez de pescar. ¿Las obligaban? En Caral no se encontraron murallas defensivas ni armas de guerra. Shady cree que la religión fue el instrumento que unía y también el que obligaba. Jonathan Haas también cree que había una obligación religiosa, pero no ve una capital que mandara: imagina centros que competían por atraer gente con los monumentos y las fiestas más grandes.\nEn Chavín hay una pista química. En un estudio de 2025, seis de veintitrés objetos, casi todos tubitos de hueso, tenían rastros de tabaco silvestre o de vilca, una semilla que provoca visiones. Estaban en cuartos donde entraban pocos. Los autores creen que dejar afuera a la mayoría era una manera de mandar.",
+                        "warn": "«Sin armas» no es «sin violencia». En lo alto de la Pirámide Mayor de Caral apareció, metido en la construcción, un varón de 20 a 25 años con un golpe en la frente recibido cerca de la muerte. Los médicos que lo estudiaron creen que fue sacrificado. Tenía marcas de mala alimentación y la espalda gastada de cargar peso: quizás fue uno de los que llevaban las piedras.",
                     },
                     {
                         "h": "¿La madre de todas?",
-                        "r": "En 1942 un grupo de estudiosos se reunió en Chiapas a discutir qué eran esas piedras del golfo. El mexicano Alfonso Caso propuso que aquella cultura había sido la madre de las que vinieron después: la maya, la zapoteca, la de Teotihuacan. La idea tuvo un éxito enorme.\nEn 2005 dos estudios chocaron de frente. Jeffrey Blomster y sus colegas analizaron la química de 725 piezas de cerámica y concluyeron que San Lorenzo exportaba vasijas y casi no recibía. Meses después, James Stoltman, con Joyce Marcus y Kent Flannery, miró al microscopio los minerales de otras veinte: cinco de las halladas en San Lorenzo venían de Oaxaca.\nPara unos, los olmecas marcaron el camino. Para otros fueron una hermana entre varias, que se copiaban y competían.",
+                        "r": "En 1942 un grupo de estudiosos se reunió en Chiapas a discutir qué eran esas piedras del golfo. El mexicano Alfonso Caso propuso que aquella cultura había sido la madre de las que vinieron después: la maya, la zapoteca, la de Teotihuacan. La idea tuvo un éxito enorme.\nEn 2005 dos estudios chocaron de frente. Jeffrey Blomster y sus colegas analizaron la química de 725 piezas de cerámica y concluyeron que San Lorenzo exportaba vasijas con su estilo a otras regiones. Meses después, James Stoltman, con Joyce Marcus y Kent Flannery, miró otros pedazos al microscopio, mineral por mineral: cinco de los hallados en San Lorenzo venían de Oaxaca. Las vasijas, decían, iban y venían.\nPara unos, los olmecas marcaron el camino. Para otros fueron una hermana entre varias, que se copiaban y competían.",
                         "ex": [["Caso la veía «como madre de otras culturas, como la maya, la teotihuacana, la zapoteca, la de El Tajín y otras».", "Citado por Wigberto Jiménez Moreno, «El enigma de los olmecas», *Cuadernos Americanos* (1942), págs. 116-117"]],
                     },
                     {
@@ -76,7 +76,7 @@ WEEK = {
                         "r": "De Uruk tenemos recibos y de Egipto, diarios. Acá no. Una piedra hallada en Veracruz, el bloque de Cascajal, tiene 62 signos en fila, y algunos creen que es la escritura más vieja de América. La encontraron unos obreros en una cantera, fuera de una excavación. Nadie la leyó y hay quien duda de ella.\nEntonces se trabaja como en la escena de un robo. Cada huella contesta una pregunta chica, y ninguna alcanza sola.\nFijate también en lo que se pierde. Nombres, idiomas, peleas, chistes y rezos no dejan semillas. Por eso, cuando leas «los olmecas creían que…», preguntá de dónde salió.",
                         "table": {"head": ["La huella", "Qué puede contestar"],
                                   "rows": [["Una bolsa de junco", "cuándo se rellenó ese muro"],
-                                           ["Excremento fósil", "qué comió una persona esa semana"],
+                                           ["Excremento fósil", "qué comió una persona en esos días"],
                                            ["El mineral de una vasija", "de qué zona era el barro"],
                                            ["Una costilla", "parentescos lejanos, por el ADN"]]},
                     },
@@ -121,7 +121,7 @@ WEEK = {
                 [["iris", "la parte de color del ojo, alrededor de la pupila"], ["relieve", "lo que sobresale de la superficie de la piedra"]],
             ),
             tramo(
-                "El casco y las orejas. Lleva un tocado ajustado, con una franja ancha en el medio y un adorno redondo sobre la frente. Una ranura honda lo rodea, quizás para encajar algo que se perdió. Los lóbulos de las orejas están perforados y atravesados por piezas rectangulares. Por detrás caen dos tiras que Stirling tomó por pelo. En otra cabeza, de La Venta, él encontró restos de pintura de un rojo violáceo: es posible que todas hayan tenido color.",
+                "El casco y las orejas. Lleva un tocado ajustado, con una franja ancha en el medio y un adorno redondo sobre la frente. Una ranura honda lo recorre por delante, quizás para encajar algo que se perdió. Los lóbulos de las orejas están perforados y atravesados por piezas rectangulares. Por detrás caen dos tiras que Stirling tomó por pelo. En otra cabeza, de La Venta, él encontró restos de pintura de un rojo violáceo: es posible que todas hayan tenido color.",
                 [["tocado", "lo que se lleva en la cabeza; acá parece un casco, y se discute si era de guerra, de juego o de ceremonia"], ["lóbulo", "la parte blanda de abajo de la oreja"]],
             ),
             tramo(
@@ -177,7 +177,7 @@ WEEK = {
                    "Se aprovechan el laboratorio y la revista, y queda claro qué puso cada uno antes de que haya algo que repartir.",
                    "Pedir garantías a quien llega con la ayuda es incómodo y puede espantarlo. Un papel tampoco controla los titulares."),
         ],
-        que_paso="Shady aceptó. En diciembre de 2000 llegaron los resultados: las bolsas tenían unos 4.600 años. El artículo de los tres salió en *Science* el 27 de abril de 2001 y dio la vuelta al mundo. Muchos diarios presentaron a los estadounidenses como los descubridores. Haas mandó en mayo una carta de disculpas; ella no quiso seguir trabajando con ellos.\nEn 2004 la pareja publicó en *Nature* su estudio de los valles vecinos y Shady los acusó de plagio. Las instituciones de ambos los absolvieron. Un consejo del Museo Field le reprochó a Haas haber aprobado comunicados que le daban a ella muy poco crédito. Cada equipo siguió por su lado. Shady consiguió presupuesto del Estado peruano y Caral es Patrimonio de la Humanidad desde 2009.",
+        que_paso="Shady aceptó. En diciembre de 2000 llegaron los resultados: las bolsas tenían unos 4.600 años. El artículo de los tres salió en *Science* el 27 de abril de 2001 y dio la vuelta al mundo. Muchos diarios presentaron a los estadounidenses como los descubridores. Haas mandó en mayo una carta de aclaración, con disculpas públicas por lo que les tocara en la confusión. Él y Creamer culpan sobre todo a los periodistas. Shady no quiso seguir trabajando con ellos.\nEn 2004 la pareja publicó en *Nature* su estudio de los valles vecinos y Shady los acusó de plagio. Las instituciones de ambos los absolvieron. Un consejo del Museo Field le reprochó a Haas haber aprobado comunicados y páginas web que le daban a ella muy poco crédito. Cada equipo siguió por su lado. Shady consiguió presupuesto del Estado peruano y Caral es Patrimonio de la Humanidad desde 2009.",
     ),
     "vocab": [
         ["Precerámico", "En los Andes, la época en que ya había pueblos, cultivos y hasta templos, pero todavía no se hacían vasijas de barro cocido.",
@@ -251,6 +251,8 @@ WEEK = {
     ],
     "fuentes": [
         ["Kenneth Miller, «Showdown at the O.K. Caral», *Discover* (septiembre de 2005)", "https://www.discovermagazine.com/showdown-at-the-ok-caral-15615"],
+        ["El artículo de *Discover*, copia completa en PDF", "https://www.latinamericanstudies.org/caral/Caral.pdf"],
+        ["Lombardi y García Cáceres, los restos humanos de la Pirámide Mayor de Caral, *Journal of Biological Research* (2005)", "https://pagepressjournals.org/jbr/article/download/10182/9648/55116"],
         ["John F. Ross, «First City in the New World?», *Smithsonian* (2002)", "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/"],
         ["Ruth Shady, «El sistema social de la Civilización Caral y su trascendencia», *Nayra Kunan Pacha* 1", "https://zonacaral.gob.pe/wp-content/uploads/2025/12/Nayra_kunan_pacha.pdf"],
         ["Zona Arqueológica Caral: el entierro de una mujer de élite en Áspero (2025)", "https://www.gob.pe/institucion/caral/noticias/1155966-civilizacion-caral-descubren-entierro-de-una-mujer-de-elite-y-evidencias-de-las-relaciones-interculturales"],
@@ -266,6 +268,10 @@ WEEK = {
         ["Wigberto Jiménez Moreno, «El enigma de los olmecas» (1942)", "https://www.mesoweb.com/es/publicaciones/Jimenez/Jimenez1942-OCR.pdf"],
         ["El estudio de Stoltman y otros, contado por la Universidad de Wisconsin (2005)", "https://news.wisc.edu/new-analysis-of-pottery-stirs-olmec-trade-controversy/"],
         ["El estudio de Blomster y otros, contado por *Science News* (2005)", "https://www.sciencenews.org/article/pottery-points-mother-culture"],
+        ["Blomster, Neff y Glascock, *Science* (2005), resumen", "https://doi.org/10.1126/science.1107599"],
+        ["Stoltman, Marcus, Flannery y otros, *PNAS* (2005), resumen", "https://doi.org/10.1073/pnas.0505117102"],
+        ["Smarthistory, la Ofrenda 4 de La Venta", "https://smarthistory.org/?p=14926"],
+        ["Universidad Veracruzana, historia del Museo de Antropología de Xalapa", "https://www.uv.mx/max/historia-del-max"],
         ["Inomata y otros, Aguada Fénix, *Nature* (2020)", "https://par.nsf.gov/servlets/purl/10161818"],
         ["Los tubos de Chavín, Universidad de Florida (2025)", "https://news.ufl.edu/2025/05/andes-psychedelics"],
         ["Las trompetas de Chavín, Universidad de Stanford", "https://ccrma.stanford.edu/groups/chavin/pututus.html"],
@@ -274,6 +280,8 @@ WEEK = {
     ],
     "dudas": [
         "La población de San Lorenzo va de unas 1.000 a más de 10.000 personas según el método. La cifra alta la conocemos por una conferencia de Ann Cyphers; no pudimos leer completo el estudio donde la explica.",
+        "Que los olmecas hablaran una lengua de la familia de las que hablan hoy los popolucas y los zoques es una hipótesis conocida. No volvimos a los trabajos de los lingüistas que la propusieron.",
+        "El joven de la Pirámide Mayor pudo ser sacrificado, pero el esqueleto estaba muy roto: los propios autores hablan de lo más probable, y lo de que fuera un cargador es una hipótesis.",
         "El quipu de Caral se fechó por el lugar donde estaba. No encontramos un fechado directo de las cuerdas.",
         "Las cabezas colosales son difíciles de fechar, porque casi todas se movieron. Las fechas salen de lo que se encontró cerca.",
         "Del libro de Michael Moseley de 1975 y del debate de la cerámica olmeca leímos resúmenes y crónicas, no los textos completos.",

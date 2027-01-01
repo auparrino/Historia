@@ -38,7 +38,7 @@ WEEK = {
                     },
                     {
                         "h": "El hermano menor de Jesús",
-                        "r": "**Hong Xiuquan** era hijo de campesinos hakka, un grupo han del sur que hablaba su propia lengua y era mirado de reojo por sus vecinos. Estudió para los exámenes que daban acceso al gobierno y lo bocharon cuatro veces. Después de la tercera enfermó y soñó que subía al cielo. Años más tarde leyó unos folletos cristianos y entendió el sueño a su manera: había visto a Dios, su padre, y a Jesús, su hermano mayor. Tenía que limpiar el mundo de demonios.\nEn enero de 1851 proclamó en el sur el *Taiping Tianguo*, el **Reino Celestial de la Gran Paz**. Lo seguían hakkas, mineros, carboneros, campesinos endeudados. En marzo de 1853 tomaron Nankín y la hicieron su capital. Ahí mataron a los manchúes de la ciudad: hombres, mujeres y chicos. Se suele hablar de unas 40.000 víctimas.",
+                        "r": "**Hong Xiuquan** era hijo de campesinos hakka, un grupo han del sur que hablaba su propia lengua y era mirado de reojo por sus vecinos. Estudió para los exámenes que daban acceso al gobierno y lo bocharon cuatro veces. Después de la tercera enfermó y soñó que subía al cielo. Años más tarde leyó unos folletos cristianos y entendió el sueño a su manera: había visto a Dios, su padre, y a Jesús, su hermano mayor. Tenía que limpiar el mundo de demonios.\nEn enero de 1851 proclamó en el sur el *Taiping Tianguo*, el **Reino Celestial de la Gran Paz**. Lo seguían hakkas, mineros, carboneros, campesinos endeudados. En marzo de 1853 tomaron Nankín y la hicieron su capital. Ahí mataron a los manchúes de la ciudad: hombres, mujeres y chicos. Los cálculos van de 30.000 a 40.000 víctimas.",
                         "ex": [
                             ["«Que el campo se cultive entre todos, la comida se coma entre todos, la ropa se vista entre todos y el dinero se gaste entre todos; que en ningún lugar haya desigualdad y nadie pase hambre ni frío».", "*El sistema de tierras de la Dinastía Celestial*, ley Taiping de 1853; traducción nuestra del chino"],
                         ],
@@ -60,7 +60,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "La plata se iba por el río",
-                        "r": "En la semana 51 vimos la plata de América entrar en China. Con el opio empezó a salir. En 1836 el funcionario Xu Naiji calculaba la pérdida en más de diez millones de taeles por año. El *tael* era una medida de plata, de unos 37 gramos.\n¿A quién le dolía? La gente común ganaba monedas de cobre, pero los impuestos se calculaban en plata. Antes, un tael valía unas mil monedas. En 1836 valía 1.200 o 1.300. Un campesino con la misma cosecha debía, de golpe, un cuarto más.\nAlgunos historiadores agregan otra causa: las guerras de independencia habían frenado las minas de México y del Perú, y faltaba plata en todo el mundo. El opio agravó un problema que venía de varios lados.",
+                        "r": "En la semana 51 vimos la plata de América entrar en China. Con el opio empezó a salir. En 1836 el funcionario Xu Naiji calculaba la pérdida en más de diez millones de taeles por año. El *tael* era una medida de plata, de unos 37 gramos.\n¿A quién le dolía? La gente común ganaba monedas de cobre, pero los impuestos se calculaban en plata. Antes, un tael valía unas mil monedas. En 1836 valía 1.200 o 1.300. Un campesino con la misma cosecha debía, de golpe, un cuarto más.\nLa historiadora Man-houng Lin puso el acento en otra causa: las guerras de independencia de América Latina cortaron la provisión de plata en todo el mundo, y eso la hizo salir de China. Otros especialistas no aceptan su conclusión. La discusión sigue: cuánto pesó el opio y cuánto lo que pasaba en México y en el Perú.",
                         "ex": [
                             ["Un impuesto fijado en dólares y un sueldo en pesos. Cuando sube el dólar, el impuesto crece aunque nadie haya cambiado la ley.", "Un ejemplo de hoy, para entender el mecanismo"],
                         ],
@@ -75,7 +75,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que se fueron, o los que se llevaron",
-                        "r": "Con el hambre y la guerra en el sur, Macao se volvió un puerto de gente. Los enganchadores prometían trabajo, prestaban plata para el juego o directamente secuestraban. El **culí** firmaba un contrato por ocho años, muchas veces sin entenderlo.\nEntre 1847 y 1874 llegaron a Cuba y al Perú hasta 225.000, casi todos varones. Ocho de cada diez fueron al azúcar. En Cuba cortaban caña al lado de africanos esclavizados. En el Perú, que había abolido la esclavitud en 1854, ocuparon el lugar de los libertos, y una parte fue a las islas del guano, el abono de aves marinas que se exportaba a Europa. En el viaje a Cuba moría, en promedio, uno de cada siete.\nHubo motines, fugas y denuncias. En 1874 una comisión del gobierno chino fue a Cuba y les tomó declaración. Ese año Macao cerró el negocio.",
+                        "r": "Con el hambre y la guerra en el sur, Macao se volvió un puerto de gente. Los enganchadores prometían trabajo, prestaban plata para el juego o directamente secuestraban. El **culí** firmaba un contrato por ocho años, muchas veces sin entenderlo.\nEntre 1847 y 1874 llegaron a Cuba y al Perú hasta 225.000, casi todos varones. Ocho de cada diez fueron al azúcar. En Cuba cortaban caña al lado de africanos esclavizados. En el Perú, que había abolido la esclavitud en 1854, ocuparon el lugar de los libertos, y una parte fue a las islas del guano, el abono de aves marinas que se exportaba a Europa. En el viaje a Cuba, entre 1847 y 1859, murió uno de cada siete.\nHubo motines, fugas y denuncias. En 1874 una comisión del gobierno chino fue a Cuba y les tomó declaración. Informó que habían llegado más de 140.000 y que quedaban vivos unos 60.000. Ese año Macao cerró el negocio.",
                         "tip": "En la guerra de independencia de Cuba pelearon chinos que habían dejado las plantaciones. Y en el Perú, las fondas de sus descendientes todavía se llaman *chifas*.",
                     },
                 ],
@@ -93,7 +93,7 @@ WEEK = {
                     },
                     {
                         "h": "Qiu Jin se desata los pies",
-                        "r": "**Qiu Jin** nació en 1875 en una familia acomodada. Tuvo los pies vendados, aprendió a montar a caballo y la casaron con un hombre que no eligió. En 1903 dejó marido y dos hijos y se fue a estudiar al Japón. Ahí se unió a los que querían echar a los Qing y escribió, en lengua sencilla, para «doscientos millones de mujeres».\nDe vuelta, dirigió en Shaoxing una escuela donde las alumnas hacían gimnasia y tiro. Era también la tapadera de un levantamiento. En julio de 1907 un compañero mató al gobernador de otra provincia. Le avisaron que venían por ella y no se escapó. La decapitaron a los 31 años.\nSe le atribuye un último verso, hecho con su apellido, que quiere decir «otoño»: «Viento de otoño, lluvia de otoño: matan de tristeza».",
+                        "r": "**Qiu Jin** nació en 1875 en una familia acomodada. Tuvo los pies vendados, aprendió a montar a caballo y la casaron con un hombre que no eligió. En 1904 dejó marido y dos hijos y se fue a estudiar al Japón. Ahí se unió a los que querían echar a los Qing y escribió, en lengua sencilla, para «doscientos millones de mujeres».\nDe vuelta, dirigió en Shaoxing una escuela que era la tapadera de un levantamiento. Ahí se practicaba con fusiles, y ella animaba a las alumnas a sumarse. En julio de 1907 un compañero mató al gobernador de otra provincia. Le avisaron que venían por ella y no se escapó. La decapitaron a los 31 años.\nSe le atribuye un último verso, hecho con su apellido, que quiere decir «otoño»: «Viento de otoño, lluvia de otoño: matan de tristeza».",
                         "tip": "Cinco años después, la república prohibió vendar los pies. La costumbre siguió décadas en muchas aldeas. Y a las mujeres el voto no se lo dieron.",
                     },
                     {
@@ -263,7 +263,7 @@ WEEK = {
         obra("historia", "Jonathan Spence", "En busca de la China moderna", 1990, "La historia general más amable de leer, del siglo XVII a fines del XX. Spence cuenta como un novelista y conoce los archivos. El año es el del original inglés."),
         obra("historia", "Julia Lovell", "The Opium War: Drugs, Dreams and the Making of China", 2011, "La guerra contada desde los dos lados y, después, la historia de cómo se la recordó. Está en inglés."),
         obra("historia", "Humberto Rodríguez Pastor", "Hijos del Celeste Imperio en el Perú (1850-1900)", 1989, "Los culíes de las haciendas peruanas: qué comían, cómo protestaban, cómo se quedaron. Acerca esta semana a nuestro continente."),
-        obra("historia", "Jung Chang", "Cixi, la emperatriz", 2013, "Una defensa apasionada de la emperatriz viuda. Leela sabiendo que es un alegato: otros historiadores la discuten."),
+        obra("historia", "Jung Chang", "Cixí, la emperatriz", 2013, "Una defensa apasionada de la emperatriz viuda. Leela sabiendo que es un alegato: otros historiadores la discuten."),
         obra("novela", "Amitav Ghosh", "Mar de amapolas", 2008, "Una campesina india atada al opio, un barco que espera en Calcuta y una tripulación de medio mundo, en vísperas de la guerra. Es la primera de tres."),
         obra("cuento", "Lu Xun", "Medicina", 1919, "Un padre busca un remedio atroz para su hijo el día en que ejecutan a un revolucionario. El nombre del muerto es un guiño a Qiu Jin. Diez páginas que no se olvidan."),
         obra("película", "Xie Jin", "La guerra del opio", 1997, "Una superproducción china estrenada el mes anterior a la devolución de Hong Kong. Sirve para ver el relato oficial con toda su fuerza."),
@@ -290,16 +290,21 @@ WEEK = {
         ["Wikipedia, «Taiping Rebellion» y «Taiping Heavenly Kingdom»: fechas, cálculos de muertos y reformas", "https://en.wikipedia.org/wiki/Taiping_Rebellion"],
         ["Wikipedia, «First Opium War»: la votación del Parlamento y el avance de la guerra", "https://en.wikipedia.org/wiki/First_Opium_War"],
         ["Wikipedia, «Coolie»: el tráfico desde Macao y la mortalidad en los barcos", "https://en.wikipedia.org/wiki/Coolie"],
+        ["Informe de la comisión china sobre los culíes de Cuba, resumido en la correspondencia diplomática de Estados Unidos (1875)", "https://history.state.gov/historicaldocuments/frus1875v01/d155"],
+        ["Harvard, Fairbank Center, sobre Man-houng Lin, *China Upside Down* (2006)", "https://fairbank.fas.harvard.edu/research/publications/china-upside-down-currency-society-and-ideologies-1808-1856/"],
+        ["Chinese University of Hong Kong, *Renditions*: Qiu Jin", "https://www.cuhk.edu.hk/renditions/authors/qiujin.html"],
+        ["«Qiu Jin», enciclopedia Gale de mujeres en la historia", "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/qiu-jin-c-1875-1907"],
         ["Wikipedia, «Qiu Jin»", "https://en.wikipedia.org/wiki/Qiu_Jin"],
         ["Wikipedia, «Empress Dowager Cixi»", "https://en.wikipedia.org/wiki/Empress_Dowager_Cixi"],
         ["Wikipedia, «1911 Revolution»", "https://en.wikipedia.org/wiki/1911_Revolution"],
     ],
     "dudas": [
+        "Qiu Jin nació en 1875 según la mayoría de las fuentes, pero otras dan 1877, 1878 o 1879. También se discute si viajó al Japón en 1903 o en 1904; seguimos a la Universidad China de Hong Kong, que da 1904.",
         "El camino de la carta a la reina se cuenta con fechas que no encajan: un historiador dice que llegó a Londres en enero de 1840, demasiado pronto para un barco que estaba en Cantón a fines de 1839. Por eso no damos la fecha.",
         "No pudimos abrir los libros de Fairbank y Teng, de Cohen ni de Lovell. Contamos sus ideas por la editorial y por reseñas, con palabras nuestras.",
-        "Los 40.000 manchúes muertos en Nankín en 1853 vienen de obras generales. No encontramos el registro original, y puede ser una cifra redonda.",
+        "Los 30.000 o 40.000 manchúes muertos en Nankín en 1853 vienen de obras generales. No encontramos el registro original, y pueden ser cifras redondas.",
         "Para los cristianos chinos muertos por los bóxers circula la cifra de 32.000. No hallamos de qué recuento sale, así que no la damos en la lección.",
-        "Que las guerras de independencia de América frenaran la plata y empeoraran la crisis china es una tesis conocida, que aquí contamos sin haber podido abrir el estudio que la defiende.",
+        "El libro de Man-houng Lin sobre la plata (*China Upside Down*, 2006) lo contamos por la presentación de Harvard y por reseñas: no pudimos abrirlo.",
         "El verso «Viento de otoño, lluvia de otoño» se atribuye a Qiu Jin desde su muerte. No pudimos comprobar si lo compuso ella ni en qué momento.",
     ],
 }

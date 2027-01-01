@@ -28,16 +28,16 @@ WEEK = {
                     },
                     {
                         "h": "Cuencos feos por todos lados",
-                        "r": "Los arqueólogos encuentran en Uruk un cuenco tosco, sin adornos, con el borde cortado en diagonal. Lo llaman **cuenco de borde biselado**. En los sitios de esa época son, más o menos, tres de cada cuatro piezas de cerámica. Muchos contienen cerca de un litro.\nLa explicación clásica es que servían para repartir la ración de cebada a los trabajadores. Otros creen que eran moldes para hornear pan. Jill Goulder hizo la prueba en 2010, y le salieron buenos panes. En un sitio del Irak actual, el análisis de los restos pegados encontró carne y lácteos: ahí se usaron para guisos.\nPudieron servir para varias cosas. En todos los casos hay alguien que da de comer a muchos, y que necesita vajilla barata.",
+                        "r": "Los arqueólogos encuentran en Uruk un cuenco tosco, sin adornos, con el borde cortado en diagonal. Lo llaman **cuenco de borde biselado**. En los sitios de esa época son, más o menos, tres de cada cuatro piezas de cerámica. Muchos contienen cerca de un litro.\nLa explicación clásica es que servían para repartir la ración de cebada a los trabajadores. Otros creen que eran moldes para hornear pan. Jill Goulder hizo la prueba en 2010, y le salieron buenos panes. En un sitio del Irak actual, el análisis de los restos pegados encontró carne y, quizás, lácteos: ahí parece que se usaron para guisos.\nPudieron servir para varias cosas. Lo que se ve es que alguien daba de comer a muchos y necesitaba vajilla barata.",
                     },
                     {
                         "h": "Escribir para no olvidarse del grano",
                         "r": "Antes de la escritura ya se contaba. Había fichas de arcilla, una por cada cosa contada, y sellos para marcar quién se hacía responsable. Hacia 3300 a. C., en Uruk, alguien sumó a los números unos dibujitos: una espiga, una cabeza, un cuenco. Cabeza más cuenco quería decir «ración».\nDe esas tablillas se conocen entre cinco y seis mil. Cerca del 85 % son cuentas. Casi todo el resto son listas de palabras, seguramente para aprender el oficio: animales, vasijas, cargos.\nUna registra unos 135.000 litros de cebada en 37 meses, a cargo de **Kushim**. Puede ser el nombre de una persona, o el de un cargo o una oficina.",
-                        "tip": "No sabemos bien qué lengua hablaban los que inventaron esos signos. Los números y los dibujos se entendían igual. Más tarde, la misma escritura se usó para el sumerio y después para el acadio, que es pariente del árabe y del hebreo.",
+                        "tip": "No sabemos bien qué lengua hablaban los que inventaron esos signos. Un dibujo de una espiga se entiende en cualquier idioma. Más tarde, la misma escritura se usó para el sumerio y después para el acadio, que es pariente del árabe y del hebreo.",
                     },
                     {
                         "h": "Las que tejían",
-                        "r": "Pasaron mil años. Hacia 2100 a. C., los reyes de la ciudad de Ur gobernaban toda la región y sus oficinas anotaban hasta el último litro. En la provincia de Lagash, miles de personas trabajaban la lana en grandes talleres. Las que tejían eran casi siempre mujeres.\nCobraban en cebada. Una ración corriente era de treinta litros por mes para una mujer y hasta sesenta para un hombre. Aparte se daba un poco de aceite y de lana. En un taller de la suma sacerdotisa de la diosa Bau, los chicos aparecen en la lista con media ración, o con un tercio, y las ancianas con veinte litros.\nLa tela servía para conseguir afuera lo que ahí no había, como el cobre.",
+                        "r": "Pasaron mil años. Hacia 2100 a. C., los reyes de la ciudad de Ur gobernaban toda la región y sus oficinas anotaban hasta el último litro. En la provincia de Lagash, miles de personas trabajaban la lana en grandes talleres. Las que tejían eran casi siempre mujeres.\nCobraban en cebada. Una ración corriente era de treinta litros por mes para una mujer y hasta sesenta para un hombre. Aparte se daba un poco de aceite y de lana. En un taller de la suma sacerdotisa de la diosa Bau, muchas empezaron cobrando cuarenta litros y unos nueve años después la mayoría recibía treinta. Los chicos aparecen en la lista con quince o con diez litros, y las ancianas con veinte.\nLa tela servía para conseguir afuera lo que ahí no había, como el cobre.",
                         "warn": "¿Eran esclavas? Algunas, sí. Otras eran trabajadoras dependientes, atadas al taller pero sin dueño. Los registros no siempre aclaran, y los especialistas no se ponen de acuerdo.",
                     },
                     {
@@ -81,11 +81,11 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: las ciudades del sur se vaciaron",
-                        "r": "El hijo de Hammurabi perdió el control del sur. Hubo rebeliones, y él derribó las murallas de Ur y de Uruk. Después del décimo año de su reinado, los textos de las dos ciudades casi se cortan. Quedaron en gran parte abandonadas durante siglos. No está claro cuánto pesó la guerra y cuánto el agua que dejó de llegar.\nHacia 1595 a. C., un ejército hitita bajó desde la actual Turquía y saqueó Babilonia. Se terminó la familia de Hammurabi.\nUruk volvió a poblarse, y se siguió escribiendo sobre arcilla hasta los primeros tiempos del Imperio romano. Una de sus últimas tablillas, un almanaque de los astros, es del año 79 u 80 después de Cristo.",
+                        "r": "El hijo de Hammurabi perdió el control del sur. Hubo rebeliones, y él derribó las murallas de Ur y de Uruk. Hacia el año doce de su reinado ya casi no hay textos de ninguna de las dos. Quedaron en gran parte abandonadas durante siglos, y mucha gente de Uruk se refugió en Kish, más al norte. No está claro cuánto pesó la guerra y cuánto el agua que dejó de llegar.\nHacia 1595 a. C., un ejército hitita bajó desde la actual Turquía y saqueó Babilonia. Se terminó la familia de Hammurabi.\nUruk volvió a poblarse, y se siguió escribiendo sobre arcilla hasta los primeros tiempos del Imperio romano. Una de sus últimas tablillas, un almanaque de los astros, es del año 79 u 80 después de Cristo.",
                     },
                     {
                         "h": "Siguió igual: sembrar, tejer y deber",
-                        "r": "Cambiaron los reyes y las lenguas. La mayoría siguió viviendo en el campo, sembrando cebada y juntando deudas. Y la esclavitud no se discutía: los perdones devolvían la libertad a gente libre que la había perdido por deber. Al que ya era esclavo lo dejaban donde estaba.\nLa idea de limpiar las deudas también siguió. En la Biblia, el libro del Deuteronomio manda perdonarlas cada siete años. Había una diferencia grande: los reyes de Babilonia lo hacían cuando querían, y ahí pasaba a ser una obligación con fecha.\nLa pregunta de fondo llegó hasta nosotros. Cuando alguien no puede pagar, ¿qué vale más, el contrato o la persona?",
+                        "r": "Cambiaron los reyes y las lenguas. La mayoría siguió viviendo en el campo, sembrando cebada y juntando deudas. Y la esclavitud no se discutía: los perdones devolvían la libertad a gente libre que la había perdido por deber. Al que ya era esclavo lo dejaban donde estaba.\nLa idea de limpiar las deudas también siguió. En la Biblia, el libro del Deuteronomio manda perdonarlas cada siete años, aunque solo entre israelitas: al extranjero se le podía seguir cobrando. Había una diferencia grande: los reyes de Babilonia lo hacían cuando querían, y ahí pasaba a ser una obligación con fecha.\nLa pregunta de fondo llegó hasta nosotros. Cuando alguien no puede pagar, ¿qué vale más, el contrato o la persona?",
                     },
                 ],
             },
@@ -167,7 +167,7 @@ WEEK = {
         sabian="Que los reyes anteriores habían perdonado deudas al asumir, y que la gente contaba con eso. Que la ley de Hammurabi ya limitaba a tres años el servicio por deudas. Que después de cada perdón las deudas habían vuelto.",
         no_sabian="Si los prestamistas iban a obedecer o a disfrazar los contratos. Si después alguien querría prestar semilla. Que a la dinastía le quedaban unos cincuenta años.",
         opciones=[
-            opcion("Cancelar las deudas de cebada y de plata de la gente común y liberar a los esclavizados por ellas.", "los reyes anteriores, desde Hammurabi",
+            opcion("Cancelar las deudas de cebada y de plata de la gente común y liberar a los esclavizados por ellas.", "varios reyes anteriores, entre ellos el hijo de Hammurabi",
                    "Devuelve familias al campo, al impuesto y al ejército. Es lo que se espera de un rey justo, y los dioses miran. Un pueblo lleno de deudores es un pueblo que se escapa.",
                    "Los que prestaron pierden lo suyo sin haber hecho nada ilegal. Y si creen que se va a repetir, van a prestar menos o más caro."),
             opcion("Perdonar solo lo que se le debe al palacio.", "una parte de los perdones reales ya era eso",
@@ -234,11 +234,11 @@ WEEK = {
     "seguir": [
         obra("historia", "Mario Liverani", "Uruk, la primera ciudad", 2006, "Un libro corto que explica cómo se pasa de una aldea a una ciudad con oficinas. Es el mejor comienzo; el original italiano es de 1998."),
         obra("ensayo", "James C. Scott", "Contra el Estado", 2017, "La voz más provocadora del debate, entera. Leelo sabiendo que los especialistas le discuten varias cosas."),
-        obra("ensayo", "David Graeber", "En deuda. Una historia alternativa de la economía", 2011, "Un antropólogo cuenta cinco mil años de deudas y arranca por la Mesopotamia. Discutible en los detalles y difícil de soltar."),
+        obra("ensayo", "David Graeber", "En deuda. Una historia alternativa de la economía", 2011, "Un antropólogo cuenta cinco mil años de deudas y se detiene bastante en la Mesopotamia. Discutible en los detalles y difícil de soltar."),
         obra("poesía", "Anónimo (traducción de Joaquín Sanmartín)", "Epopeya de Gilgameš, rey de Uruk", 2005, "El poema completo, traducido del original, con notas que ayudan. La amistad y el miedo a morir se entienden sin notas."),
         obra("poesía", "Sophus Helle (traductor)", "Enheduana: The Complete Poems of the World's First Author", 2023, "Todos los poemas que se le atribuyen, con ensayos sobre si los escribió ella. Está en inglés."),
         obra("historieta", "Lucho Olivera", "Gilgamesh el inmortal", 1969, "Un clásico de la historieta argentina: el rey de Uruk consigue la vida eterna y la arrastra hasta el futuro. Ciencia ficción con sombras espesas."),
-        obra("documental", "Jean-Claude Lubtchansky", "Il était une fois la Mésopotamie", 1998, "Cincuenta minutos sobre cómo se redescubrieron estas ciudades, a partir de un libro de Jean Bottéro y Marie-Joseph Stève. Está en francés."),
+        obra("documental", "Jean-Claude Lubtchansky", "Il était une fois la Mésopotamie", 1998, "Cincuenta y dos minutos sobre cómo se redescubrieron estas ciudades, a partir de un libro de Jean Bottéro y Marie-Joseph Stève. Está en francés."),
     ],
     "fuentes": [
         ["Robert Francis Harper, *The Code of Hammurabi* (1904): las leyes y el epílogo", "https://archive.org/details/codeofhammurabi00harp"],
@@ -255,6 +255,7 @@ WEEK = {
         ["Walther Sallaberger y Alexander Pruß, «Home and Work in Early Bronze Age Mesopotamia» (2015)", "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_pruss_2015_labor.pdf"],
         ["Jill Goulder, «Administrators' bread», *Antiquity* 84 (2010), resumen", "https://resolve.cambridge.org/core/journals/antiquity/article/administrators-bread-an-experimentbased-reassessment-of-the-functional-and-cultural-role-of-the-uruk-bevelrim-bowl/1F7E7522C1BA952347B319E2D14441A6"],
         ["«Meat stews were on the menu in Mesopotamia», *The Past*: los restos de comida en los cuencos", "https://the-past.com/news/meat-stews-were-on-the-menu-in-mesopotamia-study-finds/"],
+        ["Robert K. Englund, trabajo de 2011 en la CDLI: un 85 % de tablillas de cuentas y un 15 % de listas de palabras, en promedio (visto en extracto)", "https://cdli.ucla.edu/staff/englund/publications/englund2011a.pdf"],
         ["«Early Urbanism in Northern Mesopotamia», *Journal of Archaeological Research* (2020)", "https://link.springer.com/article/10.1007/s10814-019-09136-7"],
         ["James C. Scott, *Against the Grain* (2017), texto en línea", "https://theanarchistlibrary.org/library/james-c-scott-against-the-grain.lt.pdf"],
         ["Juan Oliva y Juan Manuel Duque Santana, reseña de *Contra el Estado*, *Aula Orientalis* 42/2 (2024)", "https://ub.edu/ipoa/wp-content/uploads/2024/12/20242Articulo-Recension-Oliva-Duque.pdf"],
@@ -264,10 +265,11 @@ WEEK = {
         ["Wikipedia, «Proto-cuneiform», «Uruk», «Uruk period», «Beveled rim bowl», «Enheduanna» y «Code of Hammurabi», como orientación", "https://en.wikipedia.org/wiki/Proto-cuneiform"],
     ],
     "dudas": [
+        "Que tres de cada cuatro piezas de cerámica sean cuencos de borde biselado es un dato de una obra de consulta general, y cambia de un sitio a otro.",
         "Las fechas siguen la cronología media, la más usada. Otras las corren varias décadas: Ammi-saduqa puede haber empezado a reinar en 1646 o en 1638 a. C.",
         "No pudimos confirmar en qué año de su reinado se publicó el edicto de Ammi-saduqa. Lo ubicamos al comienzo porque era la costumbre al asumir.",
-        "Las ideas de Service las tomamos de reseñas y de trabajos posteriores, porque no pudimos leer su libro.",
+        "Las ideas de Service las tomamos de reseñas y de trabajos posteriores, porque no pudimos leer su libro. Lo mismo vale para la respuesta de Fried.",
         "El edicto lo leímos en los artículos que tradujo Westbrook, no en la edición completa.",
-        "El tamaño y la población de Uruk son cálculos hechos sobre restos en la superficie, y cambian de un autor a otro.",
+        "El tamaño y la población de Uruk son cálculos hechos sobre restos en la superficie, y cambian de un autor a otro. Los que damos vienen de obras de consulta generales; no los pudimos controlar en un estudio arqueológico.",
     ],
 }

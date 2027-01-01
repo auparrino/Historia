@@ -8,7 +8,7 @@ WEEK = {
     "tema": "Un barco hundido, las cartas de Ugarit, los pueblos del mar, la sequía, y lo que nació después: el hierro y el alfabeto",
     "focus": "Un rey de la costa siria dicta una carta. Hay siete barcos enemigos, ya quemaron pueblos, y su ejército y su flota están lejos, al servicio de un aliado. Pocos años después su ciudad arde y nadie la reconstruye. En la misma época se caen los hititas y los palacios de Grecia. ¿Qué pasó?",
     "keys": [
-        "Hacia 1300 a. C., el Mediterráneo oriental estaba **conectado**: reyes que se escribían, barcos con carga de siete regiones, cobre de Chipre y estaño traído de Asia central.",
+        "Hacia 1300 a. C., el Mediterráneo oriental estaba **conectado**: reyes que se escribían, barcos con carga de siete regiones, cobre de Chipre y estaño traído, en parte, desde Asia central.",
         "Entre 1250 y 1150 a. C., más o menos, desaparecieron el **Imperio hitita**, los **palacios micénicos** de Grecia y ciudades como **Ugarit**.",
         "«1177 a. C.» es una fecha simbólica: la batalla de **Ramsés III** contra los **pueblos del mar**. El derrumbe llevó décadas.",
         "Las causas que se discuten son invasiones, sequía, hambre, terremotos, rebeliones y comercio cortado. La mayoría de los historiadores **suma varias**.",
@@ -23,12 +23,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un barco con cosas de siete países",
-                        "r": "El barco se hundió hacia 1300 a. C. frente a **Uluburun**, un cabo del sur de la actual Turquía. Medía unos quince metros. Los arqueólogos bajaron más de veintidós mil veces, entre 1984 y 1994, en turnos de veinte minutos.\nSubieron diez toneladas de cobre de Chipre y una de estaño, que probablemente venía de lo que hoy es Afganistán. Mezcladas dan bronce para armar a unos trescientos soldados. También había vidrio azul de la Mesopotamia, ébano de Nubia, jarras cananeas con resina, granadas e higos, marfil de hipopótamo y un escarabajo de oro con el nombre de Nefertiti.\nNadie sabe quién lo mandó ni a dónde iba. La carga sola ya cuenta bastante.",
-                        "tip": "El bronce necesita estaño, y el estaño hay que traerlo de muy lejos. Cada espada de esta época dependía de una ruta larguísima.",
+                        "r": "El barco se hundió hacia 1300 a. C. frente a **Uluburun**, un cabo del sur de la actual Turquía. Medía unos quince metros. Los arqueólogos bajaron más de veintidós mil veces, entre 1984 y 1994, en turnos de veinte minutos.\nSubieron diez toneladas de cobre de Chipre y una de estaño. Un análisis de 2022 encontró que un tercio de ese estaño venía de lo que hoy son Uzbekistán y Tayikistán, y el resto de los montes Tauro, en Turquía. Alcanzaba para armar con bronce a unos trescientos soldados. También había vidrio azul de la Mesopotamia, ébano de Nubia, jarras cananeas con resina, granadas e higos, marfil de hipopótamo y un escarabajo de oro con el nombre de Nefertiti.\nNadie sabe quién lo mandó ni a dónde iba. La carga sola ya cuenta bastante.",
+                        "tip": "El bronce necesita estaño, que se encuentra en pocos lugares. Una espada de esta época podía depender de una ruta de miles de kilómetros.",
                     },
                     {
                         "h": "Reyes que se llaman «hermano»",
-                        "r": "En **Amarna**, en Egipto, apareció un archivo de cartas en tablillas de arcilla. Son del siglo XIV a. C. y están casi todas en acadio, la lengua de la Mesopotamia, que era el inglés de entonces. Los reyes de Egipto, de Babilonia, de Asiria, de los hititas y de Chipre se trataban de «hermano», se pedían oro, mandaban médicos y arreglaban casamientos.\nLos reyes chicos escribían distinto. Al poderoso le decían «mi señor» o «mi padre». Entre los chicos estaba **Ugarit**, un puerto de la costa siria con unos siete u ocho mil habitantes, rico por el comercio y vasallo del gran rey **hitita**, que gobernaba desde Hattusa, en el centro de Turquía.",
+                        "r": "En **Amarna**, en Egipto, apareció un archivo de cartas en tablillas de arcilla. Son del siglo XIV a. C. y están casi todas en acadio, la lengua de la Mesopotamia, que era el inglés de entonces. Los reyes de Egipto, de Babilonia, de Asiria, de los hititas y de Chipre se trataban de «hermano», se pedían oro, mandaban médicos y arreglaban casamientos.\nLos reyes chicos escribían distinto. Al poderoso le decían «mi señor» o «mi padre». Entre los chicos estaba **Ugarit**, un puerto de la costa siria con entre siete mil y diez mil habitantes, según quién calcule, rico por el comercio y vasallo del gran rey **hitita**, que gobernaba desde Hattusa, en el centro de Turquía.",
                         "warn": "«Padre», «hijo» y «hermano» son acá palabras de la diplomacia. Dicen quién está arriba y quién abajo; no hablan de parentesco.",
                     },
                     {
@@ -44,7 +44,7 @@ WEEK = {
                     },
                     {
                         "h": "Barcos en el horizonte",
-                        "r": "También aparecen barcos enemigos. En Pilos, una serie de tablillas reparte cientos de hombres a lo largo de la costa. El encabezado dice: «Así cuidan la costa los vigías». En Ugarit, las cartas mencionan siete barcos una vez y veinte otra. Y un rey hitita quiere interrogar a un hombre que estuvo prisionero de los shikila, gente «que vive en barcos».\nLos egipcios les pusieron nombre a esos grupos: sherden, shekelesh, peleset, lukka. Hoy los llamamos **pueblos del mar**, un rótulo que inventaron los egiptólogos del siglo XIX. Algunos ya habían peleado como soldados a sueldo del faraón. Otros viajaban con familias y carretas.",
+                        "r": "También aparecen barcos enemigos. En Pilos, una serie de tablillas reparte cientos de hombres a lo largo de la costa. El encabezado dice: «Así cuidan la costa los vigías». No dice de quién la cuidaban. En Ugarit, las cartas mencionan siete barcos una vez y veinte otra. Y un rey hitita quiere interrogar a un hombre que estuvo prisionero de los shikila, gente «que vive en barcos».\nLos egipcios les pusieron nombre a esos grupos: sherden, shekelesh, peleset, lukka. Hoy los llamamos **pueblos del mar**, un rótulo que inventaron los egiptólogos del siglo XIX. Algunos ya habían peleado como soldados a sueldo del faraón. Otros viajaban con familias y carretas.",
                         "warn": "No eran un pueblo ni tenían un jefe común, que se sepa. Casi todo lo que sabemos de ellos lo escribieron sus enemigos egipcios.",
                     },
                     {
@@ -97,7 +97,7 @@ WEEK = {
                     {
                         "h": "Nació: veintidós letras",
                         "r": "En la costa del actual Líbano, **Tiro**, **Sidón** y **Biblos** quedaron en pie, y sin un gran rey que les cobrara. Los griegos llamaron **fenicios** a esa gente, que se puso a navegar por su cuenta. Según la tradición, colonos de Tiro fundaron **Cartago**, en la actual Túnez, en 814 a. C.; el carbono 14 da también fines del siglo IX.\nEn esos barcos viajaba un alfabeto de veintidós letras, solo consonantes. No lo inventaron de cero: la idea de escribir un signo por sonido ya tenía siglos en la región, y Ugarit tuvo su propio alfabeto en cuñas. Los griegos lo copiaron y le agregaron las vocales; de ahí salió el latino.\n*Álef* y *bet*, buey y casa: «alfabeto».",
-                        "more": ["Con miles de signos, escribir era un oficio de años. Con veintidós lo podía aprender un comerciante. Eso no quiere decir que todos leyeran: durante muchísimo tiempo siguió siendo cosa de pocos."],
+                        "more": ["Con cientos de signos, escribir era un oficio de años. Veintidós los podía aprender un comerciante. Eso no quiere decir que todos leyeran: durante muchísimo tiempo siguió siendo cosa de pocos."],
                     },
                 ],
             },
@@ -127,7 +127,7 @@ WEEK = {
             ),
         ],
         no_dice="No nombra al enemigo, y eso que se la cita desde hace décadas como prueba de los «pueblos del mar». Tampoco tiene fecha. Durante décadas se contó que la habían encontrado adentro del horno, a medio cocer, porque la ciudad cayó antes de poder mandarla. Es una historia perfecta y es falsa: una revisión del lugar mostró que estaba guardada en un canasto, en el piso de arriba, y era probablemente una copia de archivo. Pudo escribirse años antes del final.",
-        compara="Con la pared de Ramsés III en Medinet Habu. Ahí, desde Hatti hasta Alashiya, «ninguno se mantuvo en pie ante sus manos», y solo el faraón los frenó. Es propaganda grabada en un templo. La carta es un papel de oficina: habla de siete barcos, no del fin del mundo. Compará también con la respuesta del gobernador de Alashiya, que acusa a los propios marineros de Ugarit.",
+        compara="Con la pared de Ramsés III en Medinet Habu. Ahí, desde Hatti hasta Alashiya, «ninguno se mantuvo en pie ante sus manos», y solo el faraón los frenó. Es propaganda grabada en un templo. La carta es un mensaje de trabajo: habla de siete barcos, no del fin del mundo. Compará también con la respuesta del gobernador de Alashiya, que acusa a los propios marineros de Ugarit.",
     ),
     "debate": debate(
         pregunta="¿Qué tiró abajo al mundo del bronce?",
@@ -157,7 +157,7 @@ WEEK = {
             voz(
                 "Jesse Millek", "*Destruction and Its Impact on Ancient Societies at the End of the Bronze Age* (2023)",
                 "La ola de destrucción casi no existió. De 153 destrucciones que se repiten en los libros, 94 están mal fechadas, apenas probadas o nunca ocurrieron. De las 59 que quedan, la mayoría afectó a un edificio o a una parte del lugar.",
-                "Revisó los informes de excavación uno por uno y siguió las citas hacia atrás: muchas veces un libro copia a otro, y al final del hilo hay una habitación con ceniza. Chipre y el centro del Levante casi no tienen daños. Y el comercio de cerámica micénica se había achicado décadas antes del 1200.",
+                "Revisó los informes de excavación uno por uno y siguió las citas hacia atrás: muchas veces un libro copia a otro, y al final del hilo hay una habitación con ceniza. En el centro del Levante no encontró ninguna destrucción de esa época, y en Chipre descartó más de la mitad. Y el comercio de cerámica micénica se había achicado décadas antes del 1200.",
                 "Aunque se hayan quemado menos edificios, el Imperio hitita, los palacios griegos y Ugarit dejaron de existir, y Grecia dejó de escribir. Una sociedad puede venirse abajo sin que arda cada casa.",
                 postura="Mucho menos de lo que se cuenta",
             ),
@@ -169,7 +169,7 @@ WEEK = {
         cuando="algún momento entre 1200 y 1185 a. C.", lugar="el palacio de Ugarit",
         situacion="Sos Ammurapi, rey de Ugarit. Hace poco que tenés el trono. Los reyes de Ugarit le deben obediencia al gran rey hitita desde hace más de un siglo, y cuando él pidió ayuda, mandaste: la infantería y los carros al norte, los barcos a Lukka.\nEsta mañana llegó un corredor de la costa. Hubo humo en dos aldeas. Son pocos barcos, pero nadie sabe cuántos vienen atrás. En la ciudad hay comerciantes de media docena de países, familias, depósitos que no están llenos y casi ningún soldado. Tus cartas tardan días o semanas. El rey de Karkemish, pariente del gran rey y encargado de Siria, promete refuerzos desde hace rato.",
         sabian="Que los atacantes llegan rápido, queman y se van. Que la ciudad tiene murallas. Que el gran rey hitita no perdona a un vasallo que lo abandona, y que él también está en apuros. Que en la región falta grano.",
-        no_sabian="Si los siete barcos eran una banda de piratas o la punta de algo más grande. Que Hatti estaba por desaparecer. Que nadie, nunca, iba a reconstruir la ciudad: recién unos 650 años después volvió a vivir gente ahí.",
+        no_sabian="Si los siete barcos eran una banda de piratas o la punta de algo más grande. Que Hatti estaba por desaparecer. Que la ciudad iba a quedar vacía unos 650 años.",
         opciones=[
             opcion("Meter a todos adentro, reforzar las murallas y aguantar.", "la carta con consejos que recibió el rey, enviada probablemente desde Karkemish",
                    "La muralla no se va a Lukka. Juntás infantería y carros, los que haya, ponés vigías y resistís hasta que lleguen los refuerzos.",
@@ -180,17 +180,17 @@ WEEK = {
             opcion("Llamar de vuelta al ejército y a la flota, aunque el gran rey se ofenda.", "nadie, que conste en las cartas",
                    "Sin ciudad no hay vasallo. El primer deber de un rey es defender su puerto.",
                    "La orden tarda semanas en llegar. Si los hititas ganan su guerra, el castigo te espera a vos; si la pierden por tu culpa, los próximos en la fila son ustedes."),
-            opcion("Irse: salvar a la familia, el tesoro y los archivos.", "los vecinos que enterraron sus joyas y escaparon; quizás, al final, el rey",
+            opcion("Irse: salvar a la familia, el tesoro y los archivos.", "los vecinos que enterraron sus cosas de valor y no volvieron",
                    "Una ciudad se puede volver a levantar y un muerto no. Ya hay gente con parientes en Chipre y tierra adentro.",
                    "Un rey que se va primero deja de ser rey. Y afuera también hay hambre."),
         ],
-        que_paso="Ammurapi escribió. Hay una carta suya a Karkemish, conservada en copia: avisó dos, tres veces; el enemigo ya está en Ras Ibn Hani, a pocos kilómetros, y la vanguardia llegó a Ugarit; que manden soldados y carros. Otra carta prometía que los refuerzos estaban en camino. No llegaron, o llegaron tarde.\nLa ciudad cayó con pelea en las calles. Una carta del rey de Beirut parece indicar que el rey de Ugarit ya se había ido. No sabemos dónde murió ni quién lo venció. Hatti desapareció en los mismos años. En Karkemish, en cambio, la familia real siguió gobernando por generaciones.",
+        que_paso="Ammurapi escribió. Hay una carta suya a Karkemish, conservada en copia: avisó dos, tres veces; el enemigo ya está en Ras Ibn Hani, a pocos kilómetros, y la vanguardia llegó a Ugarit; que manden soldados y carros. Otra carta prometía que los refuerzos estaban en camino. No llegaron, o llegaron tarde.\nLa ciudad ardió, y las puntas de flecha desparramadas entre las ruinas muestran que hubo combate. Del rey no sabemos nada más: ni si escapó, ni dónde murió, ni quién lo venció. Hatti desapareció en los mismos años. En Karkemish, en cambio, la familia real siguió gobernando por generaciones.",
     ),
     "vocab": [
         ["Edad del Bronce", "La época en que las mejores armas y herramientas eran de bronce. En el Mediterráneo oriental va, más o menos, de 3300 a 1200 a. C.",
          "El barco de Uluburun se hundió en su último tramo, el Bronce Tardío.", "Una época igual para todos. En América los metales tuvieron otra historia, y nadie vivió ahí una «Edad del Bronce»."],
-        ["Bronce", "Mezcla de unas nueve o diez partes de cobre con una de estaño: más dura que el cobre solo y fácil de volcar en moldes.",
-         "En Uluburun había diez toneladas de cobre y una de estaño, la proporción justa.", "El latón, que es cobre con cinc, y que se usó mucho después."],
+        ["Lingote", "Un bloque de metal fundido en una forma fácil de cargar y de contar, para derretirlo después y hacer otra cosa.",
+         "Los de cobre de Uluburun tienen cuatro puntas, como un cuero de buey estirado: son las «orejas» que vio el buzo.", "Una moneda. Las monedas aparecieron varios siglos después; en esta época el metal se pesaba."],
         ["Vasallo", "Un rey o señor que reconoce a otro más fuerte: le paga, le manda soldados y conserva el gobierno de su casa.",
          "Ugarit, con rey propio, le debía tropas y barcos al gran rey hitita.", "Una provincia, que es gobernada directamente por un funcionario del imperio."],
         ["Economía de palacio", "Un sistema en el que el palacio junta buena parte de lo que se produce, lo anota y lo reparte en raciones.",
@@ -252,9 +252,9 @@ WEEK = {
         hito(-814, "814 a. C., según la tradición", "Colonos de Tiro fundan Cartago.", clave=True),
     ],
     "seguir": [
-        obra("historia", "Eric H. Cline", "1177 a. C. El año en que la civilización se derrumbó", 2014, "El libro que puso esta historia en las vidrieras. Se lee como un policial con doce sospechosos. En castellano lo publicó Crítica en 2015."),
+        obra("historia", "Eric H. Cline", "1177 a. C. El año en que la civilización se derrumbó", 2014, "El libro que puso esta historia en las vidrieras. Se lee como un policial con muchos sospechosos. En castellano lo publicó Crítica en 2015."),
         obra("historia", "Eric H. Cline", "Después de 1177 a. C. La supervivencia de las civilizaciones", 2024, "La continuación: quién cayó, quién aguantó y quién salió ganando. Hay traducción de Crítica, de 2025."),
-        obra("poesía", "Homero", "Odisea", -700, "En el canto XIV, Ulises miente y cuenta que fue pirata en Egipto: nueve barcos, campos saqueados, mujeres y chicos capturados, y la derrota. Siete siglos antes, los escribas de Ugarit contaban lo mismo del otro lado.", dp=True),
+        obra("poesía", "Homero", "Odisea", -700, "En el canto XIV, Ulises miente y cuenta que fue pirata en Egipto: nueve barcos, campos saqueados, mujeres y chicos capturados, y la derrota. Unos cinco siglos antes, los escribas de Ugarit contaban algo parecido desde el lado de los atacados.", dp=True),
         obra("historieta", "Eric Shanower", "La edad de bronce: Mil naves", 2001, "La guerra de Troya dibujada con ropas, barcos y palacios sacados de las excavaciones. La editó Azake en castellano; hoy se busca usada."),
         obra("novela", "Mika Waltari", "Sinuhé, el egipcio", 1945, "Un médico recorre el mundo de las cartas de Amarna: Egipto, Babilonia, los hititas, Creta. Es ficción y se toma libertades, pero el mapa conectado está ahí."),
         obra("documental", "Michael Wood", "In Search of the Trojan War", 1985, "Seis capítulos de la BBC por Troya, Micenas y Hattusa. Está en inglés y es de otra época, y todavía contagia la curiosidad."),
@@ -262,6 +262,8 @@ WEEK = {
     ],
     "fuentes": [
         ["Eric Cline, *1177 B.C.*, edición revisada (Princeton, 2021): la carta, Uluburun, las cartas de hambre, el final de Ugarit y el error del horno", "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Cline2021-1177BC.pdf"],
+        ["W. Powell y otros, «Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia», *Science Advances* (2022): de dónde venía el estaño", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885"],
+        ["«The Ugarit Archives», *Archaeology* (2021): los archivos, el hambre y la población de la ciudad", "https://archaeology.org/issues/online/collection/ugarit-bronze-age-archive/"],
         ["Alessandro Guidi, reseña de Millek, *Destruction and Its Impact…*, *Bryn Mawr Classical Review*: las cifras de destrucciones", "https://bmcr.brynmawr.edu/2026/2026.11.20/"],
         ["David Gill, reseña de Drews, *The End of the Bronze Age*, *Bryn Mawr Classical Review* (1994): la tesis militar y los porcentajes de bronce y hierro", "https://bmcr.brynmawr.edu/1994/1994.01.09/"],
         ["D. Kaniewski y otros, «Environmental Roots of the Late Bronze Age Crisis», *PLoS ONE* 8 (2013)", "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0071004"],
@@ -281,5 +283,7 @@ WEEK = {
         "La carta no tiene fecha ni nombra al rey que la escribe. Casi todos la atribuyen a Ammurapi, el último, pero no es seguro que sea de los días finales.",
         "Los porcentajes de bronce y hierro vienen de una reseña del libro de Drews, que los da sin el número de piezas.",
         "Qué decía exactamente Barbara Olsen sobre las trabajadoras de Pilos lo sabemos por una reseña de su libro.",
+        "Las cifras de Jesse Millek también las tomamos de una reseña, no del libro.",
+        "No sabemos qué fue del último rey de Ugarit: no encontramos ningún texto que lo cuente.",
     ],
 }

@@ -16,7 +16,7 @@ WEEK = {
         "En **81 a. C.** la corte discutió si el Estado debía quedarse con el negocio de la **sal y el hierro**. Guardamos los argumentos de los dos lados.",
     ],
     "lesson": {
-        "intro": "Un soldado llamado Heifu le escribe a su hermano desde un sitio. Pide plata y ropa de verano: si la tela está barata en el pueblo, que la madre le haga una camisa; si está cara, que mande las monedas y él se arregla. Pregunta por las tías, por los vecinos y por la mujer recién casada del otro hermano, que pelea al lado de él. La carta está escrita en una tablita de madera, hacia 223 a. C., y el ejército en el que sirve está por conquistar todo lo que hoy es el centro de China.\nEsta semana miramos ese imperio desde arriba y desde abajo: el hombre que lo fundó, los que levantaron sus murallas, y la dinastía que lo heredó y trató de no repetir sus errores.",
+        "intro": "Un soldado llamado Heifu le escribe a su hermano desde un sitio. Pide plata y ropa de verano: si la tela está barata en el pueblo, que la madre le haga una camisa; si está cara, que mande las monedas y él se arregla. Pregunta por las tías, por los vecinos y por la mujer recién casada del otro hermano, que pelea al lado de él. La carta está escrita en una tablita de madera, hacia 223 a. C., y el ejército en el que sirve, el del reino de Qin, está terminando de conquistar a sus vecinos.\nEsta semana miramos ese imperio desde arriba y desde abajo: el hombre que lo fundó, los que levantaron sus murallas, y la dinastía que lo heredó y trató de no repetir sus errores.",
         "parts": [
             {
                 "h": "De siete reinos a un imperio",
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Setecientos mil hombres y un ejército de barro",
-                        "r": "El emperador construyó como si no hubiera límite: caminos, un canal hacia el sur, un palacio, una tumba y un muro que unía tramos viejos con otros nuevos en la frontera norte. Sima Qian dice que en el palacio y en la tumba trabajaron más de 700.000 condenados.\nEn 1974 unos campesinos que cavaban un pozo para agua encontraron la cabeza de un soldado de barro. Hoy se calcula que enterraron unos ocho mil, de tamaño natural. Cerca de ahí aparecieron también los que trabajaron. Sobre los huesos de uno había un pedazo de teja con su nombre: Yu, de la aldea Yongli, a más de mil kilómetros. Estaba pagando una multa con trabajo.",
+                        "r": "El emperador construyó como si no hubiera límite: caminos, un canal hacia el sur, un palacio, una tumba y un muro que unía tramos viejos con otros nuevos en la frontera norte. Sima Qian dice que en el palacio y en la tumba trabajaron más de 700.000 condenados.\nEn 1974 unos campesinos que cavaban un pozo para agua encontraron la cabeza de un soldado de barro. Hoy se calcula que enterraron unos ocho mil, de tamaño natural. Cerca de ahí aparecieron también los que trabajaron. Sobre los huesos de uno había un pedazo de teja con su nombre: Yu, de la aldea Yongli, a más de ochocientos kilómetros en línea recta. Estaba pagando una multa con trabajo.",
                         "warn": "La Gran Muralla de las fotos es otra: la hicieron los Ming, mil seiscientos años después. La de Qin era sobre todo de tierra apisonada y pasaba en general más al norte.",
                     },
                     {
@@ -71,7 +71,7 @@ WEEK = {
                     },
                     {
                         "h": "Conquistar es una cosa; gobernar, otra",
-                        "r": "Medio siglo después de la caída, el joven funcionario **Jia Yi** se preguntó cómo un reino que había vencido a seis pudo caer por la rebelión de un peón con un palo. Su respuesta: lo que sirve para tomar el poder no sirve para conservarlo. Qin trató a los conquistados como a un ejército en campaña.\nHacía falta aflojar y nadie aflojó. El Segundo Emperador podía soltar a los condenados, abrir los graneros y parar las obras. Según Jia Yi, con eso la gente habría aceptado a Qin.",
+                        "r": "Unos treinta años después de la caída, el joven funcionario **Jia Yi** se preguntó cómo un reino que había vencido a seis pudo caer por la rebelión de un peón con un palo. Su respuesta: lo que sirve para tomar el poder no sirve para conservarlo. Qin trató a los conquistados como a un ejército en campaña.\nHacía falta aflojar y nadie aflojó. El Segundo Emperador podía soltar a los condenados, abrir los graneros y parar las obras. Según Jia Yi, con eso la gente habría aceptado a Qin.",
                     },
                     {
                         "h": "El espejo del norte: los xiongnu",
@@ -87,11 +87,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió el horizonte: el viaje de Zhang Qian",
-                        "r": "El emperador Wu quiso terminar con los pagos y atacar. Buscaba aliados, y hacia 138 a. C. mandó al oeste a **Zhang Qian** con unos cien hombres. Los xiongnu lo agarraron y lo retuvieron más de diez años. Se casó, tuvo un hijo, se escapó, siguió viaje y volvió trece años después con un solo compañero, Ganfu, un esclavo de origen nómada que cazaba para que no se murieran de hambre.\nNo consiguió la alianza. Trajo noticias de reinos que nadie en la corte conocía, con caballos magníficos. Detrás fueron soldados, embajadas y comerciantes. A esa red de caminos un geógrafo alemán le puso en el siglo XIX el nombre de **Ruta de la Seda**.",
+                        "r": "El emperador Wu quiso terminar con los pagos y atacar. Buscaba aliados, y hacia 138 a. C. mandó al oeste a **Zhang Qian** con unos cien hombres. Los xiongnu lo agarraron y lo retuvieron más de diez años. Se casó con una mujer xiongnu, tuvo un hijo, se escapó y siguió viaje. A la vuelta lo agarraron otra vez, un año más. Llegó a la corte trece años después de salir. De los cien hombres quedaban él y Ganfu, un esclavo de origen nómada que cazaba para que no se murieran de hambre. Con ellos llegó también la mujer: los historiadores chinos la mencionan, pero no anotaron su nombre.\nNo consiguió la alianza. Trajo noticias de reinos que nadie en la corte conocía, con caballos magníficos. Detrás fueron soldados, embajadas y comerciantes. A esa red de caminos un geógrafo alemán le puso en el siglo XIX el nombre de **Ruta de la Seda**.",
                     },
                     {
                         "h": "Cambió el escritorio: del bambú al papel",
-                        "r": "Un libro era un rollo de tiras de bambú atadas con hilo. Pesaba como leña. En una tumba de Fangmatan, en el noroeste, apareció un pedacito de papel con un mapa dibujado, del siglo II a. C. Es de los más viejos que se conocen.\nLa tradición da otra fecha: el año 105, cuando **Cai Lun**, un eunuco de la corte, le presentó al emperador una receta con corteza de árbol, trapos y redes viejas. Él mejoró y difundió algo que ya existía. De China el papel pasó al resto de Asia y tardó más de mil años en llegar a Europa.",
+                        "r": "Un libro era un rollo de tiras de bambú atadas con hilo. Pesaba como leña. En una tumba de Fangmatan, en el noroeste, apareció un pedacito de papel con un mapa dibujado, del siglo II a. C. Suele contarse como el papel más viejo que se conoce, aunque algunos discuten si ya era papel de verdad.\nLa tradición da otra fecha: el año 105, cuando **Cai Lun**, un eunuco de la corte, le presentó al emperador una receta con corteza de árbol, trapos y redes viejas. Él mejoró y difundió algo que ya existía. De China el papel pasó al resto de Asia y tardó más de mil años en llegar a Europa.",
                         "warn": "Un *eunuco* era un varón castrado que servía en el palacio. Por vivir cerca del emperador, algunos juntaron muchísimo poder.",
                     },
                     {
@@ -136,7 +136,7 @@ WEEK = {
                 [["rescate", "plata con la que se evitaba un castigo en el cuerpo"], ["ocho monedas por jornada", "una multa de una armadura eran 168 días de trabajo"]],
             ),
             tramo(
-                "Los condenados a los muros y las condenadas al mortero visten ropa roja y llevan pañuelo rojo, argolla y grillos. […] Si uno de ellos rompe una vasija, una herramienta de hierro o de madera, o parte la llanta de un carro, se lo azota en el momento. Por algo que vale una moneda, diez golpes; por lo que vale veinte o más, se lo azota a fondo. Si el funcionario a cargo no lo azota en el momento, que pague la mitad.",
+                "Los condenados a los muros y las condenadas al mortero visten ropa roja y llevan pañuelo rojo, argolla y grillos. […] Si uno de ellos rompe una vasija, una herramienta de hierro o de madera, o parte la llanta de un carro, se lo azota en el momento. Por algo que vale una moneda, diez golpes; por lo que vale veinte o más, se lo azota a fondo. […] Si el funcionario a cargo no lo azota en el momento, que pague la mitad.",
                 [["a los muros… al mortero", "la pena más dura de trabajo forzado: los varones apisonaban muros y las mujeres molían grano, aunque en la práctica hacían de todo"], ["argolla y grillos", "el texto enumera tres hierros distintos, para el cuello y las piernas"]],
             ),
         ],
@@ -174,7 +174,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="81 a. C.", lugar="Chang'an, la capital de los Han",
-        situacion="Sos Tian Qianqiu, el canciller. Estás tan viejo que te dejan entrar al palacio en un carrito. Desde hace unos 35 años, solo el Estado puede fabricar herramientas de hierro y vender sal; también se quedó con las bebidas y compra mercadería barata en un lugar para venderla cara en otro. Con eso se pagaron las guerras contra los xiongnu.\nEl emperador es un chico de unos trece años. El que manda de verdad, el regente Huo Guang, hizo venir de las provincias a más de sesenta letrados para preguntarles qué sufre el pueblo. Contestan todos lo mismo: que se terminen los monopolios. Enfrente está Sang Hongyang, que los inventó. Hablan durante días. Vos presidís, y todos miran qué vas a decir.",
+        situacion="Sos Tian Qianqiu, el canciller. Estás tan viejo que te dejan entrar al palacio en un carrito. Desde hace unos 35 años, solo el Estado puede fabricar herramientas de hierro y vender sal; también se quedó con las bebidas y compra mercadería barata en un lugar para venderla cara en otro. Con eso se pagaron las guerras contra los xiongnu.\nEl emperador es un chico de unos trece años. El que manda de verdad, el regente Huo Guang, hizo venir de las provincias a más de sesenta letrados para preguntarles qué sufre el pueblo. Contestan todos lo mismo: que se terminen los monopolios. Enfrente está Sang Hongyang, que los inventó. La discusión es larga. Vos presidís, y todos miran qué vas a decir.",
         sabian="Que los años de guerra habían vaciado el país. Que al que fabricaba hierro por su cuenta le ponían grillos en el pie. Que las herramientas del Estado eran caras y malas, según los letrados, y que los fuertes de la frontera costaban una fortuna.",
         no_sabian="Que los xiongnu se iban a dividir una generación después. Que Huo Guang y Sang Hongyang estaban a un año de enfrentarse a muerte. Que un funcionario pasaría en limpio la discusión y que se la iba a seguir leyendo dos mil años más tarde.",
         opciones=[
@@ -183,7 +183,7 @@ WEEK = {
                    "Las herramientas salen grandes para cumplir la cuota y no cortan ni el pasto. Los pobres terminan arando con madera y comiendo sin sal."),
             opcion("Abolir todos los monopolios y volver a los impuestos sobre el campo.", "los letrados de las provincias, todos a una",
                    "El gobierno no tiene que competir con el pueblo por la ganancia. Si los de arriba buscan el negocio, los de abajo aprenden. Cuando el hierro era de las familias, las herramientas salían bien y se cobraban en grano.",
-                   "No dicen de dónde va a salir la plata para la frontera. «Con virtud, los enemigos vienen solos» suena bien en la capital y mal en un fuerte."),
+                   "No dicen de dónde va a salir la plata para la frontera. Que con un gobierno virtuoso los enemigos se acercan solos suena bien en la capital y mal en un fuerte."),
             opcion("Ceder en algo chico: soltar las bebidas y dejar la sal y el hierro.", "el propio canciller, junto con Sang, al final",
                    "Hace falta mostrar que se escuchó a los letrados. Las bebidas son lo que menos deja y lo que más molesta. Lo grande no se toca.",
                    "El campesino que hace cola por un arado malo sigue igual. Y el que preside y no dice qué piensa queda mal con los dos lados."),
@@ -202,7 +202,7 @@ WEEK = {
         ["Leva", "Llamado obligatorio a trabajar o a pelear para el Estado durante un tiempo.",
          "Con la leva anual se arreglaban canales, caminos y muros de cada pueblo.", "El trabajo de los condenados, que no tenía turno ni vuelta a casa."],
         ["Tiras de bambú", "Listones finos en los que se escribía con pincel y tinta, atados en rollos. Fueron el libro chino antes del papel.",
-         "La tumba de Xi tenía 1.155, y con ellas se reconstruyeron leyes, una crónica y calendarios para elegir días de suerte.", "Los huesos de dragón, de mil años antes, que se usaban para preguntarles a los antepasados."],
+         "La tumba de Xi tenía 1.155, y con ellas se reconstruyeron leyes, una crónica y calendarios para elegir días de suerte.", "Los huesos y caparazones grabados, de mil años antes, que se usaban para preguntarles a los antepasados."],
         ["Xiongnu", "Confederación de pueblos pastores de la estepa, al norte de China, que formó un imperio desde 209 a. C.",
          "Modun entrenó a sus jinetes para tirar todos adonde él tirara una flecha que silbaba.", "Los hunos que llegaron a Europa cinco siglos después: se discute si tienen relación."],
         ["Heqin", "«Paz y parentesco»: el trato por el que los Han entregaban una princesa y regalos todos los años a cambio de que no los atacaran.",
@@ -217,7 +217,7 @@ WEEK = {
              [punto("Xianyang", 108.71, 34.33, "la capital de Qin; al lado los Han levantaron la suya, Chang'an, hoy Xi'an", "fuerte"),
               punto("Shuihudi", 113.75, 31.02, "donde enterraron a Xi con sus leyes"),
               punto("Liye", 109.3, 28.8, "una oficina de provincia: sus archivos aparecieron en un pozo"),
-              punto("Bochang", 118.12, 37.15, "la comarca de Yu, el de la teja, a mil kilómetros de la tumba donde murió"),
+              punto("Bochang", 118.12, 37.15, "la comarca de Yu, el de la teja, a más de ochocientos kilómetros de la tumba donde murió"),
               punto("Dazexiang", 117.05, 33.5, "la lluvia, los novecientos y el comienzo de la rebelión"),
               punto("Dujiangyan", 103.61, 31, "las obras que repartían el agua del río en Sichuan"),
               punto("Canal Ling", 110.67, 25.6, "unió dos ríos para llevar tropas al sur"),
@@ -274,6 +274,7 @@ WEEK = {
         ["Yuri Pines, «Legalism in Chinese Philosophy», *Stanford Encyclopedia of Philosophy*", "https://plato.stanford.edu/entries/chinese-legalism/"],
         ["Mao Zedong, discursos en la segunda sesión del VIII Congreso, mayo de 1958 (en inglés, tomados de una publicación de los guardias rojos)", "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_10.htm"],
         ["Yuri Pines, «Liu Zehua (1935-2018)», *Early China* (2019): la revista quemada", "https://doi.org/10.1017/eac.2019.3"],
+        ["Cabinet, Universidad de Oxford, «Origins of paper»: el papel de Fangmatan y Cai Lun (en inglés)", "https://www.cabinet.ox.ac.uk/node/7013"],
         ["Wikipedia, «Burning of books and burying of scholars»: el resumen de lo que sostienen Kern, Nylan y Li Kaiyuan", "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars"],
     ],
     "dudas": [
@@ -281,5 +282,7 @@ WEEK = {
         "Las leyes de Shuihudi no aclaran a quién se multaba por llegar tarde: a los trabajadores o al encargado de llevarlos. Los especialistas no están de acuerdo.",
         "El número de soldados de barro (unos ocho mil) es un cálculo por el tamaño de las fosas: la mayoría sigue bajo tierra.",
         "La carta de Heifu se fecha hacia 223 a. C. por el mes, el día y la batalla que nombra; no lleva el año escrito.",
+        "La población del imperio de Qin (entre 20 y 40 millones) es una estimación moderna: en la segunda lectura no pudimos volver a abrir el artículo que la trae.",
+        "Si el pedacito de Fangmatan es papel de verdad se discute; lo supimos por resúmenes, sin leer el estudio del material.",
     ],
 }

@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un bulto marrón en el deshielo",
-                        "r": "El 19 de septiembre de 1991, Erika y Helmut Simon bajaban de un pico de los Alpes. Ella trabajaba en la oficina de personal de un diario de Núremberg; él era el encargado de una biblioteca. Había sido un verano muy caluroso y el hielo se había retirado. En una zanja vieron algo oscuro y Helmut pensó que alguien había dejado basura.\nEra la espalda desnuda de una persona, boca abajo, metida en el hielo hasta el pecho. Helmut sacó una sola foto. En el refugio le contaron al encargado, Markus Pirpamer, que llamó a la policía de los dos países porque no estaba claro de qué lado de la frontera quedaba.\nTodos pensaron lo mismo: un montañista accidentado. Ese verano los glaciares de Austria ya habían devuelto otros cinco cuerpos.",
+                        "r": "El 19 de septiembre de 1991, Erika y Helmut Simon bajaban de un pico de los Alpes. Ella trabajaba en la oficina de personal de un diario de Núremberg; él era el conserje de una biblioteca pública. Había sido un verano muy caluroso y el hielo se había retirado. En una zanja vieron algo oscuro y Helmut pensó que alguien había dejado basura.\nEra la espalda desnuda de una persona, boca abajo, metida en el hielo hasta el pecho. Helmut sacó una sola foto. En el refugio le contaron al encargado, Markus Pirpamer, que llamó a la policía de los dos países porque no estaba claro de qué lado de la frontera quedaba.\nTodos pensaron lo mismo: un montañista accidentado. Ese verano los glaciares de Austria ya habían devuelto otros cinco cuerpos.",
                     },
                     {
                         "h": "El hacha que no encajaba",
@@ -32,7 +32,7 @@ WEEK = {
                     },
                     {
                         "h": "Un reloj adentro de los huesos",
-                        "r": "¿Cómo se mide la edad de un muerto? En el aire hay una forma rara del carbono, el **carbono 14**, que es radiactiva: se va deshaciendo sola. Las plantas lo toman del aire, los animales comen plantas, nosotros comemos las dos cosas. Mientras vivís, lo reponés. Cuando morís, dejás de comer y el carbono 14 empieza a bajar.\nBaja a un ritmo conocido: cada 5.730 años queda la mitad. Si medís cuánto queda, sabés hace cuánto murió. Lo descubrió el químico Willard Libby en los años cuarenta y le dieron el Nobel en 1960.\nTiene límites. Solo sirve para lo que estuvo vivo: madera, hueso, tela. Más allá de unos 50.000 años casi no queda nada que medir. Y da un rango, nunca un día exacto.",
+                        "r": "¿Cómo se mide la edad de un muerto? En el aire hay una forma rara del carbono, el **carbono 14**, que es radiactiva: se va deshaciendo sola. Las plantas lo toman del aire, los animales comen plantas, nosotros comemos las dos cosas. Mientras vivís, lo reponés. Cuando morís, dejás de comer y el carbono 14 empieza a bajar.\nBaja a un ritmo conocido: cada 5.730 años queda la mitad. Si medís cuánto queda, sabés hace cuánto murió. El método lo desarrolló el químico Willard Libby en los años cuarenta, y por eso le dieron el Nobel en 1960.\nTiene límites. Solo sirve para lo que estuvo vivo: madera, hueso, tela. Más allá de unos 50.000 años casi no queda nada que medir. Y da un rango, nunca un día exacto.",
                         "ex": [
                             ["Imaginate una vela que arde siempre igual. Si sabés cuánto medía y cuánto queda, sabés cuándo la prendieron.", "Una comparación para entender la idea"],
                         ],
@@ -44,11 +44,11 @@ WEEK = {
                     },
                     {
                         "h": "Diez años sin ver la flecha",
-                        "r": "Durante una década se contó que había muerto de frío y cansancio. El cuerpo había pasado por médicos, radiografías y congresos. En 2001, el radiólogo Paul Gostner miró otra placa en Bolzano y vio una mancha con forma de triángulo debajo del hombro izquierdo. Era una punta de flecha de piedra.\nLe habían tirado por la espalda. La punta cortó una arteria y se desangró en minutos. Tenía además un golpe en la cabeza y un corte profundo en la mano derecha, de unos días antes: había peleado.\nAsí, un accidente pasó a ser un asesinato. El hacha de cobre, lo más valioso que llevaba, quedó tirada al lado. ¿Por qué no se la robaron? Se han propuesto muchas respuestas. Pruebas, ninguna.",
+                        "r": "Durante una década se contó que había muerto de frío y cansancio. El cuerpo había pasado por médicos, radiografías y congresos. En 2001, el radiólogo Paul Gostner miró otra placa en Bolzano y vio una mancha con forma de triángulo debajo del hombro izquierdo. Era una punta de flecha de piedra.\nLe habían tirado por la espalda. La punta cortó una arteria y se desangró en minutos. Tenía además un golpe fuerte en la cabeza, tal vez del mismo momento, por la caída o por otro ataque. Y un corte profundo en la mano derecha, de unos días antes: ya había peleado.\nAsí, un accidente pasó a ser un asesinato. El hacha de cobre, lo más valioso que llevaba, quedó tirada al lado. ¿Por qué no se la robaron? Se han propuesto muchas respuestas. Pruebas, ninguna.",
                         "table": {
                             "head": ["Se decía", "Qué apareció", "Ahora se dice"],
                             "rows": [
-                                ["Un montañista de este siglo", "El hacha y el carbono 14", "Murió hace más de 5.000 años"],
+                                ["Un montañista del siglo XX", "El hacha y el carbono 14", "Murió hace más de 5.000 años"],
                                 ["Murió en otoño, de frío", "El polen y la flecha (2001)", "Lo mataron en primavera o a principios del verano"],
                                 ["El cobre era de la zona", "El análisis del metal (2017)", "Venía del sur de la Toscana, a cientos de kilómetros"],
                                 ["Tenía antepasados de las estepas", "Un ADN más limpio (2023)", "Era contaminación: venían de Anatolia"],
@@ -57,7 +57,7 @@ WEEK = {
                     },
                     {
                         "h": "Lo que no sabemos, dicho con todas las letras",
-                        "r": "No sabemos su nombre ni su lengua. Tampoco su oficio: se dijo que era pastor, jefe, comerciante, chamán, fugitivo. El museo que lo cuida repasa la lista y no se queda con ninguno.\nTampoco hay acuerdo sobre cómo llegó a la zanja. Para Spindler, huyó, murió ahí y el hielo lo selló como una cápsula. Un equipo italiano propuso en 2010 que lo habían enterrado arriba con una ceremonia. En 2022, arqueólogos especialistas en hielo dijeron que murió sobre la nieve y que después, con los deshielos, resbaló hasta ahí con sus cosas.\nDecir «no se sabe» forma parte del trabajo. Un relato sin ningún agujero tendría que hacerte desconfiar.",
+                        "r": "No sabemos su nombre ni su lengua. Tampoco su oficio: se dijo que era pastor, jefe, comerciante, chamán, fugitivo. El museo que lo cuida repasa la lista y deja la pregunta abierta: por el hacha, piensa que era un hombre importante; seguro cazaba, como casi todos ahí.\nTampoco hay acuerdo sobre cómo llegó a la zanja. Para Spindler, huyó, murió ahí y el hielo lo selló como una cápsula. Un equipo italiano propuso en 2010 que lo habían enterrado arriba con una ceremonia. En 2022, arqueólogos especialistas en hielo dijeron que murió sobre la nieve y que después, con los deshielos, resbaló hasta ahí con sus cosas.\nDecir «no se sabe» forma parte del trabajo. Un relato sin ningún agujero tendría que hacerte desconfiar.",
                     },
                 ],
             },
@@ -131,7 +131,7 @@ WEEK = {
                 "**El fuego portátil.** Dos recipientes cilíndricos de corteza de abedul, cosidos con fibra de tilo, de unos 20 centímetros de alto. Uno estaba tiznado por dentro y tenía hojas de arce recién cortadas y pedacitos de carbón. Seguramente llevaba brasas envueltas en hojas: así se mantienen prendidas unas horas y alcanza con soplar.\nLas hojas frescas dan además un dato que nadie buscó dejar. En los Alpes hay hojas de arce recién salidas a fines de la primavera. Eso ayuda a saber en qué época murió.",
             ),
             tramo(
-                "**Lo que estaba sin terminar.** Un arco de tejo de 1,82 metros, más alto que él, todavía con las marcas del hacha y sin cuerda puesta. Un carcaj de piel con catorce flechas: doce eran solo varas, y las dos terminadas estaban rotas. Un puñal con hoja de piedra de tanto afilarla muy chica.\nEs el equipo de alguien a quien le faltaba material y tiempo. En los últimos días no había podido conseguir piedra buena. Estaba mal armado, y lo sabía.",
+                "**Lo que estaba sin terminar.** Un arco de tejo de 1,82 metros, más alto que él, todavía con las marcas del hacha. La cuerda, de fibras animales, estaba guardada aparte. Un carcaj de piel con catorce flechas: doce eran solo varas, y las dos terminadas aparecieron rotas. Un puñal con hoja de piedra de tanto afilarla muy chica.\nEs el equipo de alguien a quien le faltaba material y tiempo. Según quienes estudiaron sus herramientas, hacía tiempo que no conseguía piedra buena. Tenía con qué hacer un arco y flechas, pero ese día no estaban listos.",
                 [["carcaj", "la bolsa para llevar las flechas"]],
             ),
             tramo(
@@ -164,7 +164,7 @@ WEEK = {
                 "Hayden White", "*Metahistoria* (1973)",
                 "Los hechos se encuentran; el relato se arma. Para convertir una lista de sucesos en una historia hay que darle principio, final y un tono: tragedia, comedia, epopeya, sátira. Esa forma la pone el que escribe, con los recursos de un novelista.",
                 "Leyó a los grandes historiadores del siglo XIX como se lee literatura y encontró moldes repetidos. La misma revolución es un triunfo en un libro y una tragedia en otro, con los mismos datos. La diferencia está en dónde empieza cada uno, dónde corta y a quién sigue. Ningún documento te dice dónde poner el punto final.",
-                "Si el relato es un molde que se elige, ¿se podría contar el Holocausto como se quiera? Carlo Ginzburg y otros se lo preguntaron en un encuentro organizado por Saul Friedländer, que salió como libro en 1992. Hay relatos que los hechos no dejan en pie. White contestó que él no proponía confundir los hechos reales con los imaginados.",
+                "Si el relato es un molde que se elige, ¿se podría contar el Holocausto como se quiera? Carlo Ginzburg y otros se lo preguntaron en un encuentro organizado por Saul Friedländer, que salió como libro en 1992. Ginzburg defendió lo que llamó el principio de realidad: el relato se arma, sí, pero lo que pasó le pone un límite. White también escribió en ese libro, y la discusión sigue.",
                 postura="También es un relato",
             ),
             voz(
@@ -181,7 +181,7 @@ WEEK = {
     "decision": decision(
         cuando="20 de septiembre de 1991", lugar="el paso de Hauslabjoch, a 3.200 metros",
         situacion="Sos Anton Koler, gendarme austríaco, y sacar muertos del hielo es parte de tu trabajo. Este verano, en Austria, ya van cinco. Hace tres semanas levantaste a una pareja de Viena perdida en 1934.\nBajás del helicóptero a primera hora de la tarde. El cuerpo está entero, sin olor, atrapado en hielo sucio. Al lado hay un hacha extraña, piel, cuerdas, maderas. El encargado del refugio ya las tocó. Sacás un par de fotos. Trajiste un martillo neumático chico, que tu puesto acaba de comprar.\nEmpezás a picar acostado, con el brazo en el agua helada. No ves dónde pega la punta. Varias veces sentís que entra en el cuerpo. El tiempo se está cerrando y el helicóptero cuesta una fortuna.",
-        sabian="Que no había ningún desaparecido reciente. Que el hacha era rara y el muerto, probablemente, del siglo anterior. Que en la montaña el clima cambia en minutos. Que por ley hay que levantar el cuerpo e identificarlo.",
+        sabian="Que no había ningún desaparecido reciente. Que el hacha era rara y el muerto, probablemente, del siglo anterior. Que en la montaña el clima cambia en minutos. Que a un muerto hay que bajarlo y tratar de saber quién es.",
         no_sabian="Que tenía más de cinco mil años. Que cada hilo y cada pelo servían, y que importaba anotar dónde estaba cada cosa. Que la zanja quedaba del lado italiano por unos pocos metros.",
         opciones=[
             opcion("Terminar hoy, con el martillo.", "Koler, ese día",
@@ -243,7 +243,7 @@ WEEK = {
         hito(525, "525", "Dionisio el Exiguo cuenta los años desde el nacimiento de Jesús."),
         hito(1688, "1688", "Cellarius publica su manual de historia de la Edad Media."),
         hito(1824, "1824", "Ranke promete mostrar el pasado «cómo fue en realidad»."),
-        hito(1824.9, "diciembre de 1824", "El ejército de Sucre derrota al último virrey en Ayacucho.", mientras="en el Perú"),
+        hito(1824.9, "diciembre de 1824", "El ejército de Sucre derrota en Ayacucho al del virrey La Serna.", mientras="en el Perú"),
         hito(1836, "1836", "Thomsen publica su guía de las edades de piedra, bronce y hierro."),
         hito(1949, "1949", "El equipo de Libby prueba el carbono 14 con objetos de edad conocida.", clave=True),
         hito(1991.72, "19 de septiembre de 1991", "Los Simon encuentran el cuerpo en el hielo.", clave=True),
@@ -258,7 +258,7 @@ WEEK = {
         obra("historia", "Konrad Spindler", "El hombre de los hielos", 1993, "El arqueólogo que lo reconoció cuenta la investigación desde adentro. Ojo: es anterior a la flecha, y vas a poder ver qué cosas ya no se sostienen."),
         obra("novela", "Josephine Tey", "La hija del tiempo", 1951, "Un inspector internado en un hospital, aburrido, decide averiguar si Ricardo III mató a sus sobrinos. Solo con libros y papeles."),
         obra("película", "Daniel Vigne", "El regreso de Martin Guerre", 1982, "Davis asesoró la filmación y por eso escribió el libro. Comparar los dos es un buen ejercicio."),
-        obra("película", "Felix Randau", "El hombre que salió del hielo (Der Mann aus dem Eis)", 2017, "Una ficción sobre los últimos días de Ötzi. Mirala preguntándote qué está probado y qué se inventaron."),
+        obra("película", "Felix Randau", "El hombre que salió del hielo (Der Mann aus dem Eis)", 2017, "Una ficción sobre los últimos días de Ötzi; en España se llamó *Ötzi, el hombre de hielo*. Mirala preguntándote qué está probado y qué se inventaron."),
         obra("sitio", "Museo Arqueológico del Tirol del Sur", "iceman.it", 2026, "Fotos y fichas de cada objeto, con la lista de descubrimientos año por año. En inglés, alemán e italiano."),
     ],
     "fuentes": [
@@ -279,12 +279,13 @@ WEEK = {
         ["Marc Bloch, *Apologie pour l'histoire*, texto francés", "https://moodle2.units.it/mod/resource/view.php?id=178178"],
         ["Las ideas de Hayden White, resumidas para estudiantes (Universidad de Oxford)", "https://users.ox.ac.uk/~spet0201/lectures/histlink/whiteho.html"],
         ["La polémica entre Finlay y Davis en la *American Historical Review* de 1988, reseñada", "https://userpages.umbc.edu/~jamie/html/on__the_return_of_martin_guerr.html"],
+        ["Anaclet Pons y Justo Serna, sobre la crítica de Ginzburg a White (Universitat de València)", "https://www.uv.es/jserna/AntiWhite.htm"],
         ["Dionisio, Beda y la cuenta de los años (Linda Hall Library)", "https://www.lindahall.org/about/news/scientist-of-the-day/venerable-bede"],
         ["Peter Rowley-Conwy, sobre el origen escandinavo de la palabra «prehistoria», *European Journal of Archaeology* (2006)", "https://www.cambridge.org/core/journals/european-journal-of-archaeology/article/concept-of-prehistory-and-the-invention-of-the-terms-prehistoric-and-prehistorian-the-scandinavian-origin-18331850/828DA949B8BFA799C924CFE79CBCB80E"],
         ["El carbono 14 explicado (National Geographic)", "https://www.nationalgeographic.com/culture/article/radiocarbon-dating-explained"],
     ],
     "dudas": [
-        "El libro de Natalie Zemon Davis, la respuesta de Finlay y *Metahistoria* de White los conocemos por reseñas y resúmenes; no pudimos abrir los originales.",
+        "El libro de Natalie Zemon Davis, la respuesta de Finlay *Metahistoria* de White y su cruce con Ginzburg los conocemos por reseñas y resúmenes; no pudimos abrir los originales.",
         "El relato minuto a minuto de la tarde del 20 de septiembre de 1991 sale de un solo libro, el de la periodista Brenda Fowler, hecho con entrevistas.",
         "No todos cuentan igual quién bautizó a Ötzi: el museo nombra al periodista Karl Wendl.",
     ],

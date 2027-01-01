@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Octubre: las mujeres traen al rey",
-                        "r": "El 5 de octubre las vendedoras de París entraron a la municipalidad a buscar pan y armas. Después salieron hacia Versalles. Un tal Stanislas Maillard, que había estado en la Bastilla, se puso al frente con un tambor. Meses más tarde declaró que eran seis o siete mil, con palos de escoba, horquillas, espadas y algunos fusiles.\nLlegaron empapadas. Se sentaron en los bancos de los diputados y exigieron harina. Un grupito habló con el rey, que prometió comida. A la madrugada siguiente otros entraron al palacio y mataron a dos guardias.\nEse mediodía la familia real salió para París, escoltada por una multitud. Ya no volvió a vivir en Versalles. El pan había empezado la marcha y el resultado fue político: desde entonces el rey gobernó bajo la mirada de la ciudad.",
+                        "r": "El 5 de octubre las vendedoras de París entraron a la municipalidad a buscar pan y armas. Después salieron hacia Versalles. Un tal Stanislas Maillard, que había estado en la Bastilla, se puso al frente con un tambor. Meses más tarde declaró que eran seis o siete mil. Habían juntado palos de escoba, horquillas, espadas y algunos fusiles; según él, las convenció de dejarlos antes de salir, pero llevaban dos cañones.\nLlegaron empapadas. Se sentaron en los bancos de los diputados y exigieron harina. Un grupito habló con el rey, que prometió comida. A la madrugada siguiente otros entraron al palacio y mataron a dos guardias.\nEse mediodía la familia real salió para París, escoltada por una multitud. Ya no volvió a vivir en Versalles. El pan había empezado la marcha y el resultado fue político: desde entonces el rey gobernó bajo la mirada de la ciudad.",
                         "tip": "Maillard contó todo ante un tribunal que investigaba los hechos, y le convenía aparecer como el que calmó a las mujeres. Por eso sabemos tanto de él y tan poco de ellas.",
                     },
                     {
@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "El año del Terror",
-                        "r": "En enero de 1793 la nueva asamblea, la **Convención**, mandó al rey a la guillotina. En primavera Francia peleaba contra media Europa y tenía una rebelión adentro. La Convención creó un comité de pocos hombres para dirigir la guerra, el de Salvación Pública. Su figura más conocida fue Maximilien **Robespierre**, un abogado que en 1791 había pedido abolir la pena de muerte.\nSe fijaron precios máximos para el pan y otras cosas. En septiembre una ley mandó arrestar a los «sospechosos», con una definición tan amplia que entraba casi cualquiera. Fueron presas unas 300.000 personas. Los tribunales dictaron 16.594 condenas a muerte; en París, 2.639. Entre diez y veinte mil más murieron sin juicio o en la cárcel.\nEn junio de 1794 se les sacó a los acusados el derecho a defenderse. El 27 de julio la propia Convención, con miedo a ser la próxima, arrestó a Robespierre. Lo guillotinaron al día siguiente.",
+                        "r": "En enero de 1793 la nueva asamblea, la **Convención**, mandó al rey a la guillotina. En primavera Francia peleaba contra media Europa y tenía una rebelión adentro. La Convención creó un comité de pocos hombres para dirigir la guerra, el de Salvación Pública. Su figura más conocida fue Maximilien **Robespierre**, un abogado que en 1791 había pedido abolir la pena de muerte.\nSe fijaron precios máximos para el pan y otras cosas. En septiembre una ley mandó arrestar a los «sospechosos», con una definición tan amplia que entraba casi cualquiera. Hubo unas 300.000 personas arrestadas, en la cárcel o vigiladas en su casa. Los tribunales dictaron 16.594 condenas a muerte; en París, 2.639. Entre diez y veinte mil más murieron sin juicio o en la cárcel.\nEn junio de 1794 se les sacó a los acusados el derecho a defenderse. El 27 de julio la propia Convención, con miedo a ser la próxima, arrestó a Robespierre. Lo guillotinaron al día siguiente.",
                         "warn": "Se suele decir que la Convención votó «el Terror a la orden del día». Se gritó en la sala y se repitió mucho, pero la historiadora Annie Jourdan recuerda que nunca se aprobó como decreto. «El Terror», con mayúscula, es sobre todo el nombre que quedó después.",
                     },
                     {
@@ -80,7 +80,7 @@ WEEK = {
                         "h": "La guerra lo endurece todo",
                         "r": "Hasta 1792 la Revolución había sido violenta a ratos. Con la guerra cambió de escala. Había ejércitos extranjeros en el país, generales que se pasaban al enemigo y un rey que se había querido escapar. Las conspiraciones existían de verdad. También se las imaginaba en todas partes.\nEn París presionaban los ***sans-culottes***, artesanos, tenderos y obreros que usaban pantalón largo y no el calzón corto de los ricos. Pedían precios fijos y mano dura. Los diputados los necesitaban y les temían.\nAsí, medidas pensadas para una emergencia se volvieron la manera normal de gobernar. Cuando en el verano de 1794 la guerra ya se ganaba, la guillotina trabajaba más que nunca.",
                         "ex": [
-                            ["«Este hombre tiene que reinar o morir».", "Louis-Antoine de Saint-Just, de 25 años, a la Convención sobre Luis XVI, 13 de noviembre de 1792. Traducción nuestra de la versión inglesa de la Universidad George Mason"],
+                            ["«Este hombre tiene que reinar o morir».", "Louis-Antoine de Saint-Just, de 25 años, a la Convención sobre Luis XVI, 13 de noviembre de 1792. Traducción nuestra del francés"],
                         ],
                     },
                 ],
@@ -141,7 +141,7 @@ WEEK = {
         contexto="Los franceses discuten esto desde 1789, y durante mucho tiempo cada partido político tuvo su propia versión. En el siglo XX mandó en la universidad una lectura de izquierda, la de Georges Lefebvre y su discípulo Albert Soboul. Desde los años sesenta la atacaron Alfred Cobban en Inglaterra y François Furet en Francia. Después llegaron preguntas nuevas: qué pasó con las mujeres, qué sentía la gente. Las cuatro voces usan casi los mismos hechos y miran lugares distintos.",
         voces=[
             voz(
-                "Albert Soboul", "*Histoire de la Révolution française* (1962)",
+                "Albert Soboul", "*Précis d'histoire de la Révolution française* (1962), en castellano *Compendio de la historia de la Revolución Francesa*",
                 "Fue una revolución burguesa con apoyo popular. La burguesía, la gente con dinero y estudios que no era noble, venía creciendo desde hacía siglos y el viejo orden le quedaba chico. Para vencer a los nobles necesitó a los campesinos y a los *sans-culottes*. El gobierno de 1793 y 1794 fue el precio de esa alianza.",
                 "Mira qué leyes quedaron: propiedad libre, comercio sin trabas, fin de los señoríos, sindicatos prohibidos. Todo eso le servía al que tenía capital. Y pasó años en los archivos de los barrios de París, donde encontró a los *sans-culottes* con nombre y oficio. Sin ellos, sostiene, los reyes de Europa habrían ganado y lo de 1789 se habría perdido.",
                 "Cobban revisó quiénes eran los diputados y encontró sobre todo abogados y funcionarios, pocos empresarios. Además, muchos nobles invertían en negocios y muchos ricos del Tercer Estado soñaban con ser nobles. La industria francesa tampoco despegó después de 1789.",
@@ -188,7 +188,7 @@ WEEK = {
                    "Odia la monarquía, pero no al hombre. Propone mandarlo a los Estados Unidos, que ese rey ayudó a liberar. Y avisa que muerto es más útil a sus hermanos exiliados, que heredarían la causa.",
                    "Un rey vivo puede volver. Nadie garantiza que llegue a América, ni que se quede ahí. Y el pueblo que lo derribó pide justicia, no un viaje."),
         ],
-        que_paso="Fue declarado culpable casi por unanimidad. La consulta al pueblo perdió por unos 424 votos contra 287. La votación de la pena duró día y medio sin parar. Hubo 361 votos por la muerte sin condiciones y 26 más por la muerte con un pedido de discutir un aplazamiento, sobre 721. El aplazamiento perdió, 380 contra 310. Lo guillotinaron el 21 de enero.\nVergniaud, que quería consultar al pueblo, terminó votando la muerte. Lo ejecutaron en octubre. Paine votó la prisión y el destierro, y pasó casi un año preso. Saint-Just y Robespierre murieron el 28 de julio de 1794. En febrero la guerra se había extendido a Inglaterra, y en marzo también a España. Y en 1814 un hermano de Luis volvió como rey.",
+        que_paso="Fue declarado culpable casi por unanimidad. La consulta al pueblo perdió por unos 423 votos contra 286. La votación de la pena duró día y medio sin parar. Hubo 361 votos por la muerte sin condiciones y 26 más por la muerte con un pedido de discutir un aplazamiento, sobre 721. El aplazamiento perdió, 380 contra 310. Lo guillotinaron el 21 de enero.\nVergniaud, que quería consultar al pueblo, terminó votando la muerte. Lo ejecutaron en octubre. Paine votó la prisión y el destierro, y pasó casi un año preso. Saint-Just y Robespierre murieron el 28 de julio de 1794. En febrero la guerra se había extendido a Inglaterra, y en marzo también a España. Y en 1814 un hermano de Luis volvió como rey.",
     ),
     "vocab": [
         ["Antiguo Régimen", "El nombre que los revolucionarios le pusieron al orden anterior a 1789: rey absoluto, privilegios y leyes distintas según el nacimiento.",
@@ -220,7 +220,7 @@ WEEK = {
               punto("Versalles", 2.13, 48.8, "el palacio del rey; unos 20 kilómetros a pie"),
               punto("Varennes", 5.03, 49.23, "donde pararon al rey en junio de 1791"),
               punto("Nantes", -1.55, 47.22, "los ahogamientos en el Loira, 1793-1794"),
-              punto("Cholet", -0.88, 47.06, "la ciudad más grande que tuvieron los rebeldes"),
+              punto("Cholet", -0.88, 47.06, "la tomaron los rebeldes en marzo de 1793; en octubre los derrotaron ahí"),
               punto("Lyon", 4.84, 45.76, "se levantó contra París en 1793 y fue castigada"),
               punto("Montauban", 1.35, 44.02, "donde nació Olympe de Gouges")],
              zonas=[zona("La Vendée en armas", [[-2, 47.1], [-1.2, 47.3], [-0.3, 47.2], [-0.2, 46.8], [-0.7, 46.5], [-1.6, 46.5], [-2, 46.8]],
@@ -246,7 +246,7 @@ WEEK = {
         hito(1793.06, "21 de enero de 1793", "Guillotinan a Luis XVI. En marzo se levanta la Vendée.", clave=True),
         hito(1793.7, "septiembre de 1793", "El emperador Qianlong recibe a una embajada inglesa y rechaza sus pedidos de comercio.", mientras="en China"),
         hito(1793.84, "30 de octubre de 1793", "La Convención prohíbe los clubes de mujeres. El 3 de noviembre guillotinan a Olympe de Gouges."),
-        hito(1794.57, "28 de julio de 1794", "Cae Robespierre y el Terror se termina.", clave=True),
+        hito(1794.57, "28 de julio de 1794", "Guillotinan a Robespierre, arrestado el día anterior. El Terror se va apagando.", clave=True),
         hito(1799.86, "9 de noviembre de 1799", "Golpe de Estado de Napoleón Bonaparte. En 1804 publica el Código Civil y se corona emperador."),
         hito(1815.46, "18 de junio de 1815", "Napoleón pierde la batalla de Waterloo y deja el poder.", clave=True),
     ],
@@ -265,7 +265,8 @@ WEEK = {
         ["Declaración de Stanislas Maillard sobre la marcha a Versalles, «Liberty, Equality, Fraternity» (Universidad George Mason)", "https://revolution.chnm.org/d/473"],
         ["Discusión y prohibición de los clubes de mujeres, 29 y 30 de octubre de 1793 (Universidad George Mason)", "https://revolution.chnm.org/d/294"],
         ["«Women and the Revolution», ensayo de la misma colección: clubes, divorcio, herencia", "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/women-and-the-revolution"],
-        ["Discurso de Saint-Just del 13 de noviembre de 1792", "https://revolution.chnm.org/d/320"],
+        ["Discurso de Saint-Just del 13 de noviembre de 1792, en francés: *Les plus beaux discours de Saint-Just*", "https://archive.org/details/lesplusbeauxdisc00sain"],
+        ["El mismo discurso, traducido al inglés (Universidad George Mason)", "https://revolution.chnm.org/d/320"],
         ["Discursos de Robespierre del 3 y del 28 de diciembre de 1792", "https://revolution.chnm.org/d/326"],
         ["Ley Le Chapelier, 14 de junio de 1791", "https://revolution.chnm.org/d/370"],
         ["Código Civil de 1804, extractos", "https://revolution.chnm.org/d/509"],
@@ -275,7 +276,12 @@ WEEK = {
         ["Annie Jourdan, «Comment vint la Terreur», *La Vie des idées* (2016): reseña de Tackett", "https://laviedesidees.fr/Comment-vint-la-Terreur.html"],
         ["Pierre Campion, «Penser l'Histoire en historien»: lectura del libro de Furet, con citas y páginas", "https://www.lycee-chateaubriand.fr/le-cru/wp-content/uploads/sites/3/2016/06/campion_furet.pdf"],
         ["Artículo sobre la historiografía de la Revolución y la posición de Soboul, *Historia Crítica* (Bogotá)", "https://revistas.uniandes.edu.co/index.php/hiscrit/article/download/3659/2902/19035"],
-        ["Reseña del libro de Joan Landes", "https://greatnonfictionbooks.blogspot.com/2014/06"],
+        ["Joan Landes, *Women and the Public Sphere*: ficha y resumen del libro (Universidad de Carolina del Norte)", "https://gwonline.unc.edu/node/5688"],
+        ["Suzanne Desan, *The Family on Trial in Revolutionary France*: resumen de la Universidad de Wisconsin", "https://history.wisc.edu/publications/the-family-on-trial-in-revolutionary-france/"],
+        ["Carla Hesse, *The Other Enlightenment*: reseña de la Universidad Estatal de California en Long Beach", "https://cla.csulb.edu/ebro/the-other-enlightenment-how-french-women-became-modern"],
+        ["El divorcio prohibido, 1816-1884 (Ministerio de Justicia de Francia)", "https://www.justice.gouv.fr/actualites/actualite/quand-divorce-etait-interdit-1816-1884"],
+        ["Jean-Clément Martin, «Sur la guerre de Vendée et le concept de génocide» (2018)", "https://moodle2.units.it/pluginfile.php/588440/mod_resource/content/1/Jean-Cl%C3%A9ment%20Martin%20%20Sur%20la%20guerre%20de%20Vend%C3%A9e%20et%20le%20concept%20de%20g%C3%A9nocide%202018..pdf"],
+        ["Cálculos de víctimas del Terror y de la Vendée, antología de historiadores (Universidad de Trieste)", "https://moodle2.units.it/pluginfile.php/586055/mod_resource/content/1/Contabilit%C3%A0%20numerica%20delle%20vittime%20e%20recenti%20definizioni%20del%20Terrore..docx"],
         ["Fundación Napoleón, «Bilan humain des guerres napoléoniennes» (2020)", "https://www.napoleon.org/wp-content/uploads/2020/12/pointhistoirebilanguerresnapoleoniennes2020.pdf"],
         ["«Guerre de Vendée» (Wikipedia en francés): los cálculos de Hussenet y Martin y la discusión sobre el genocidio", "https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e"],
         ["«Reign of Terror» (Wikipedia en inglés): arrestos, condenas y muertes sin juicio", "https://en.wikipedia.org/wiki/Reign_of_Terror"],
@@ -283,8 +289,8 @@ WEEK = {
     ],
     "dudas": [
         "No abrimos los libros de Soboul, Furet, Landes y Tackett: los contamos por reseñas y artículos que los citan. A Desan, Hesse y Cobban, también por lo que otros dicen de ellos.",
-        "Las cifras del Terror y de la Vendée salen de resúmenes que citan a los especialistas (Greer, Hussenet, Martin), no de sus libros.",
-        "Las actas de la votación sobre la consulta al pueblo dan números que cambian por uno: 424 contra 287, o 423 contra 286.",
+        "Las cifras del Terror y de la Vendée salen de resúmenes que citan a los especialistas (Greer, Hussenet, Martin), no de sus libros. Lo más flojo son los ahogados de Nantes: esos números los vimos solo en Wikipedia.",
+        "Las actas de la votación sobre la consulta al pueblo dan números que cambian por uno: 423 contra 286 o 424 contra 287.",
         "No leímos el discurso de Vergniaud sobre la consulta al pueblo: sus razones están contadas en resumen, sin su texto delante.",
         "Cuántas mujeres marcharon a Versalles no se sabe. Los seis o siete mil son el cálculo de Maillard, que quería quedar bien.",
     ],

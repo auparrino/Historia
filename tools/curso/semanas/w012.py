@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un nombre en la piedra de un faraón",
-                        "r": "Hacia 1207 a. C., el faraón Merneptah hizo grabar una lista de pueblos vencidos en Canaán. Entre ellos hay uno que dice **Israel**, y lo marca con el signo de «gente», no con el de «ciudad». Afirma que lo dejó sin semilla. Es la mención más vieja que se conoce, y el faraón se equivocó.\nPor esa época aparecen en las montañas unas trescientas aldeas nuevas. Casas parecidas, sin palacios, sin templos grandes, casi sin lujo. Están levantadas sobre terreno vacío, sin señales de guerra. La cerámica se parece a la de los cananeos de los valles. Por eso la mayoría de los arqueólogos piensa que los primeros israelitas eran, en buena parte, cananeos que se mudaron a las alturas cuando se derrumbó el mundo de las ciudades (semana 11).",
+                        "r": "Hacia 1207 a. C., el faraón Merneptah hizo grabar una lista de pueblos vencidos en Canaán. Entre ellos hay uno que dice **Israel**, y lo marca con el signo de «gente», no con el de «ciudad». Afirma que lo dejó sin semilla. Es la mención más vieja que se conoce, y el faraón se equivocó.\nPor esa época aparecen en las montañas unas 250 aldeas, casi todas nuevas. Casas parecidas, sin palacios, sin templos grandes, casi sin lujo. Están levantadas sobre terreno vacío, sin señales de guerra. La cerámica se parece a la de los cananeos de los valles. Por eso la mayoría de los arqueólogos piensa que los primeros israelitas eran, en buena parte, cananeos que se mudaron a las alturas cuando se derrumbó el mundo de las ciudades (semana 11).",
                         "warn": "La Biblia cuenta otra cosa: una salida de Egipto y una conquista con Josué. No se halló ningún rastro de un viaje de cientos de miles de personas. Algunos investigadores creen posible que un grupo chico haya traído ese recuerdo.",
                     },
                     {
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Samaria: los que se fueron y los que llegaron",
-                        "r": "Israel se rebeló y perdió. Samaria cayó entre 722 y 720 a. C., después de un sitio largo. El rey **Sargón II** dice que se llevó a 27.280 o 27.290 personas: las copias no coinciden. Las mandaron al norte de la Mesopotamia y a los pueblos de los medos, en el oeste de Irán. En su lugar instaló a gente de Babilonia, de Siria y de Arabia.\nNo era un castigo improvisado. Los asirios mudaban poblaciones enteras, en familia, con sus herramientas. Elegían artesanos, soldados, escribas. Así rompían las comunidades rebeldes y llevaban brazos adonde hacían falta. Un cálculo basado en sus propias inscripciones da unos 4,4 millones de trasladados en tres siglos, con un margen enorme.",
+                        "r": "Israel se rebeló y perdió. Samaria cayó entre 722 y 720 a. C., después de un sitio largo. El rey **Sargón II** dice que se llevó a 27.280 personas; hay copias de sus textos con otros números. Las mandaron al norte de la Mesopotamia y a los pueblos de los medos, en el oeste de Irán. En su lugar instaló a gente de otras tierras conquistadas; la Biblia nombra ciudades de Babilonia y de Siria.\nNo era un castigo improvisado. Los asirios mudaban poblaciones enteras, en familia, con sus herramientas. Buscaban sobre todo artesanos, soldados y gente de letras. Así rompían las comunidades rebeldes y llevaban brazos adonde hacían falta. Un cálculo basado en sus propias inscripciones da unos 4,4 millones de trasladados en tres siglos, con un margen enorme.",
                         "warn": "De acá sale la leyenda de las «diez tribus perdidas». No se perdieron en ningún lugar misterioso. Muchos siguieron en su tierra, otros escaparon a Judá, y los deportados se fueron mezclando: aparecen en contratos y cartas asirias.",
                     },
                     {
@@ -49,11 +49,11 @@ WEEK = {
                     },
                     {
                         "h": "587: se acaba el reino",
-                        "r": "Asiria desapareció un siglo después, derrotada por babilonios y medos. El lugar lo tomó **Babilonia**. Judá probó otra vez a elegir bando y eligió mal. En marzo de 597 a. C., el rey **Nabucodonosor** tomó Jerusalén y se llevó al joven rey Joaquín. Lo anotó una crónica babilónica, con el día exacto.\nEl siguiente rey también se rebeló. En 587 o 586 a. C. los babilonios volvieron, quemaron el templo, tiraron las murallas y deportaron a más gente. ¿A cuántos? El libro de Jeremías suma 4.600 en tres tandas. El de los Reyes habla de diez mil solo en la primera. En las dos cuentas, los que se quedaron eran muchos más.",
+                        "r": "Asiria desapareció un siglo después, derrotada por babilonios y medos. El lugar lo tomó **Babilonia**. Judá probó otra vez a elegir bando y eligió mal. En marzo de 597 a. C., el rey **Nabucodonosor** tomó Jerusalén y se llevó al joven rey Joaquín. Lo anotó una crónica babilónica, con el día exacto.\nEl siguiente rey también se rebeló. En 587 o 586 a. C. los babilonios volvieron, quemaron el templo, tiraron las murallas y deportaron a más gente. ¿A cuántos? El libro de Jeremías suma 4.600 en tres tandas. El de los Reyes habla de diez mil solo en la primera. Las cuentas no coinciden, pero ninguna vacía el país: los dos libros dicen que los más pobres se quedaron, a cargo de las viñas y los campos.",
                     },
                     {
                         "h": "Vivir en Babilonia, y volver o no",
-                        "r": "En las ruinas de Babilonia aparecieron recibos de raciones. Uno entrega aceite a «Yaukinu, rey de Yahudu», y a sus cinco hijos: es Joaquín, preso y alimentado por el palacio. Otras doscientas tablillas, de entre 572 y 477 a. C., vienen de un pueblito llamado *Al-Yahudu*, «Villa Judá». Ahí los nietos de los deportados alquilan tierra, pagan impuestos, arreglan canales, prestan plata y se casan.\nEn 539 a. C. el rey persa Ciro tomó Babilonia (semana 13) y los que quisieron pudieron volver. Algunos fueron, y hacia 515 a. C. había otra vez un templo en Jerusalén. Muchos se quedaron. Babilonia fue una gran ciudad judía durante los mil años siguientes.",
+                        "r": "En las ruinas de Babilonia aparecieron recibos de raciones. Uno entrega aceite a «Yaukinu, rey de Yahudu», y a sus cinco hijos: es Joaquín, preso y alimentado por el palacio. Otras doscientas tablillas, de entre 572 y 477 a. C., vienen de un pueblito llamado *Al-Yahudu*, «Villa Judá», y de otros cercanos. Ahí los nietos de los deportados alquilan tierra, pagan impuestos, arreglan canales, prestan plata y se casan.\nEn 539 a. C. el rey persa Ciro tomó Babilonia (semana 13) y los que quisieron pudieron volver. Algunos fueron, y hacia 515 a. C. había otra vez un templo en Jerusalén. Muchos se quedaron. La región fue uno de los grandes centros de la vida judía durante más de mil años.",
                     },
                 ],
             },
@@ -83,14 +83,14 @@ WEEK = {
                     },
                     {
                         "h": "Siguió: la reina del cielo",
-                        "r": "El libro da la versión de los que ganaron la discusión religiosa. La pala da otra. En las casas de Judá se hallaron cientos de figuritas de mujer con los pechos grandes. En inscripciones del siglo VIII a. C. alguien bendice «por Yahvé y por su Aserá», el nombre de una vieja diosa cananea.\nEl libro de Jeremías conserva una escena notable. Después de la caída, unas mujeres refugiadas en Egipto le contestan al profeta. Dicen que cuando le ofrecían incienso a la reina del cielo tenían pan de sobra, y que desde que dejaron de hacerlo les falta todo. Jeremías las reta. Ellas no le dan la razón.",
+                        "r": "El libro da la versión de los que ganaron la discusión religiosa. La pala da otra. En las casas de Judá se hallaron cientos de figuritas de mujer con los pechos grandes. En inscripciones del siglo VIII a. C. alguien bendice «por Yahvé y su Aserá». Aserá era una vieja diosa cananea, aunque algunos especialistas creen que ahí la palabra nombra un objeto sagrado.\nEl libro de Jeremías conserva una escena notable. Después de la caída, un grupo de refugiados en Egipto, mujeres y hombres, le contesta al profeta. Dicen que cuando le ofrecían incienso a la reina del cielo tenían pan de sobra, y que desde que dejaron de hacerlo les falta todo. Jeremías los reta. El libro no cuenta que lo hayan escuchado.",
                         "ex": [
                             ["«Mas desde que cesamos de ofrecer sahumerios á la reina del cielo, y de derramarle libaciones, nos falta todo, y á cuchillo y á hambre somos consumidos.»", "Jeremías 44, 18, en la versión Reina-Valera antigua (1909)"],
                         ],
                     },
                     {
                         "h": "Qué confirma la arqueología y qué no",
-                        "r": "Cuanto más atrás va el relato, menos se puede comprobar. Conviene ver las piezas por separado.",
+                        "r": "Cuanto más atrás va el relato, menos se puede comprobar. Para la época de Abraham o de Moisés solo está la Biblia. Desde el siglo IX a. C. hay piedras, tablillas y ruinas para poner al lado, y a veces también se contradicen entre ellas: los asirios dicen que conquistaron Samaria, pero en la ciudad se hallaron pocas señales de destrucción. No encontrar algo tampoco prueba siempre que no haya existido; depende de cuánto se buscó y de qué rastro debería haber dejado. Conviene ver las piezas por separado.",
                         "table": {
                             "head": ["Lo que cuenta la Biblia", "Lo que se sabe por afuera"],
                             "rows": [
@@ -98,7 +98,8 @@ WEEK = {
                                 ["Éxodo y conquista", "Sin rastros de una salida masiva. Jericó casi no estaba habitada en esa fecha"],
                                 ["David y Salomón", "Hubo una «casa de David». Se discute si fue un gran reino o una jefatura de montaña"],
                                 ["Ajab, Jehú, Ezequías", "Figuran con su nombre en textos asirios"],
-                                ["Caída de Samaria, de Laquis y de Jerusalén", "Confirmadas por crónicas de los vencedores y por capas de incendio"],
+                                ["Caída de Samaria", "La cuentan los textos asirios y una crónica babilónica. En las ruinas hay pocas señales de destrucción"],
+                                ["Caída de Laquis y de Jerusalén", "Laquis: relieves, rampa y ceniza. Jerusalén: una crónica para 597 a. C. y capas de incendio para 587 o 586"],
                                 ["Exilio y vuelta", "Recibos de Babilonia, tablillas de Al-Yahudu. La vuelta fue de a poco"],
                             ],
                         },
@@ -127,8 +128,8 @@ WEEK = {
                 [["yugo", "el madero que se les pone a los bueyes; acá, la obediencia al rey"], ["ariete", "un tronco con punta de metal para golpear murallas"], ["200.150", "una cifra altísima para un reino tan chico; muchos historiadores creen que está inflada"], ["terraplenes", "fuertes de tierra para que nadie entre ni salga"]],
             ),
             tramo(
-                "Sus ciudades, las que yo había saqueado, las separé de su país y se las di a Mitinti, rey de Asdod, a Padi, rey de Ecrón, y a Silli-Bel, rey de Gaza. Así le achiqué la tierra.\nA Ezequías lo aplastó el esplendor terrible de mi majestad. Lo abandonaron los árabes y las tropas que había metido en Jerusalén para reforzarla. Además de treinta talentos de oro y ochocientos de plata, piedras preciosas, camas y sillones con marfil, cuero de elefante y toda clase de tesoros, hizo llevar detrás de mí, a Nínive, mi ciudad real, a sus hijas, a las mujeres de su palacio, a sus músicos y a sus músicas. Y mandó un mensajero a entregar el tributo y a declararse mi siervo.",
-                [["Asdod, Ecrón, Gaza", "ciudades filisteas, vecinas de Judá, que habían quedado del lado asirio"], ["talento", "unos treinta kilos: cerca de una tonelada de oro"], ["Nínive", "la capital asiria, junto a la actual Mosul, en Irak"]],
+                "Sus ciudades, las que yo había saqueado, las separé de su país y se las di a Mitinti, rey de Asdod, a Padi, rey de Ecrón, y a Silli-Bel, rey de Gaza. Así le achiqué la tierra. Al tributo de antes le sumé otros pagos y regalos para mi majestad.\nA Ezequías lo aplastó el esplendor terrible de mi majestad. Lo abandonaron los árabes y las tropas que había metido en Jerusalén para reforzarla. Además de treinta talentos de oro y ochocientos de plata, piedras preciosas, camas y sillones con marfil, cuero de elefante y toda clase de tesoros, hizo llevar detrás de mí, a Nínive, mi ciudad real, a sus hijas, a las mujeres de su palacio, a sus músicos y a sus músicas. Y mandó un mensajero a entregar el tributo y a declararse mi siervo.",
+                [["Asdod, Ecrón, Gaza", "ciudades filisteas, vecinas de Judá. Ecrón se había rebelado, pero su rey Padi era fiel a los asirios y ellos lo repusieron"], ["talento", "unos treinta kilos: cerca de una tonelada de oro"], ["Nínive", "la capital asiria, junto a la actual Mosul, en Irak"]],
             ),
         ],
         no_dice="No dice que tomó Jerusalén, y en un texto donde cada ciudad «se cerca y se toma», ese silencio grita. Tampoco explica por qué se fue. La toma de Laquis, la más importante de la campaña, no está en el prisma; sí en los relieves del palacio. Y de las hijas de Ezequías, entregadas como parte del pago, no da ni los nombres.",
@@ -138,7 +139,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿La Biblia sirve como fuente de historia?",
-        contexto="En el siglo XIX muchos arqueólogos iban a Palestina con la pala en una mano y la Biblia en la otra, a demostrar que todo era cierto. Hacia 1970 el entusiasmo se agotó: las pruebas no aparecían. En los años noventa la discusión se puso agria, con dos bandos que se apodaron «maximalistas» y «minimalistas». Ninguno aceptó el apodo.",
+        contexto="En el siglo XIX muchos arqueólogos iban a Palestina con la pala en una mano y la Biblia en la otra, a demostrar que todo era cierto. Hacia 1970 el entusiasmo se agotó: las pruebas no aparecían. En los años noventa la discusión se puso agria. A los que confiaban en el relato bíblico los llamaron «maximalistas»; a los que desconfiaban, «minimalistas». Eran apodos puestos por los rivales.",
         voces=[
             voz(
                 "Kenneth Kitchen", "*On the Reliability of the Old Testament* (2003)",
@@ -169,12 +170,12 @@ WEEK = {
                 postura="Un núcleo real que hay que limpiar",
             ),
         ],
-        acuerdo="Casi todos aceptan que desde el siglo IX a. C. hay reyes de Israel y de Judá comprobados por fuentes de afuera, y que Samaria, Laquis y Jerusalén cayeron como se cuenta. También que los libros tienen varios autores y varias épocas, y que las historias más antiguas no se pueden confirmar. Ninguna excavación puede probar ni refutar la fe.",
+        acuerdo="Casi todos aceptan que desde el siglo IX a. C. hay reyes de Israel y de Judá comprobados por fuentes de afuera, y que Samaria y Laquis cayeron ante los asirios y Jerusalén ante los babilonios. También que los libros tienen varios autores y varias épocas, y que las historias más antiguas no se pueden confirmar. Ninguna excavación puede probar ni refutar la fe.",
         abierto="Qué tamaño tuvo el reino de David y Salomón. Si detrás del Éxodo hay algún recuerdo real. Cuánto se escribió antes, durante y después del exilio. Y por qué se fue Senaquerib: enfermedad, el ejército de Egipto y Nubia, un arreglo con Ezequías, o que con el tributo ya le alcanzaba.",
     ),
     "decision": decision(
         cuando="año 701 a. C.", lugar="Jerusalén",
-        situacion="Sos Ezequías, rey de Judá. Hace unos años dejaste de pagarles a los asirios. Reforzaste las murallas, aseguraste el agua, contrataste soldados y te pusiste al frente de los reyes de la costa. Parecía el momento: había muerto Sargón y los babilonios también se rebelaban.\nAhora Senaquerib está en Laquis, a una jornada larga. Desde acá se ve humo. Cada día entran por la puerta familias con lo que pudieron cargar. Egipto mandó un ejército y los asirios dicen que lo derrotaron. Un oficial enemigo habla al pie de la muralla, en hebreo, para que lo entiendan todos: que se rindan, que van a comer de su viña y de su higuera, y que después los llevarán a una tierra parecida a esta.",
+        situacion="Sos Ezequías, rey de Judá. Hace unos años dejaste de pagarles a los asirios. Reforzaste las murallas, aseguraste el agua, contrataste soldados y te pusiste al frente de los reyes de la costa. Parecía el momento: había muerto Sargón y los babilonios también se rebelaban.\nAhora Senaquerib está en Laquis, a unos cuarenta y cinco kilómetros. Las noticias que llegan son malas. Cada día entran por la puerta familias con lo que pudieron cargar. Egipto mandó un ejército y los asirios dicen que lo derrotaron. Un oficial enemigo habla al pie de la muralla, en hebreo, para que lo entiendan todos: que se rindan, que van a comer de su viña y de su higuera, y que después los llevarán a una tierra parecida a esta.",
         sabian="Lo que le pasó a Samaria veinte años antes. Que los asirios suelen dejar en su trono al rey que paga a tiempo. Que la ciudad tiene agua, murallas y demasiada gente adentro. Que la ayuda de Egipto es dudosa.",
         no_sabian="Si Senaquerib venía por plata o a borrar el reino. Si la comida alcanzaba para un sitio de años. Que Jerusalén no iba a caer, y que esa salvación convencería a mucha gente de que era una ciudad invencible.",
         opciones=[
@@ -191,7 +192,7 @@ WEEK = {
                    "Solos no podemos. Los faraones nubios tienen carros y arqueros, y tampoco quieren a los asirios en su frontera.",
                    "El oficial asirio lo dijo con una imagen que se acordaron todos: Egipto es un bastón de caña rajada, que lastima la mano del que se apoya."),
         ],
-        que_paso="Ezequías hizo dos cosas: pagó y no abrió. Entregó la plata del templo, el oro de las puertas y a sus propias hijas. Senaquerib se fue sin entrar. La Biblia dice que un ángel destruyó su ejército en una noche; el griego Heródoto, que unos ratones les comieron las cuerdas de los arcos; el prisma no explica nada.\nJudá quedó chica y arruinada, y siguió pagando. Ezequías murió pocos años después, en su cama. A Senaquerib lo mataron en 681 a. C. y los textos acusan a sus hijos. Jerusalén duró un siglo más. Y en 587 a. C., cuando vinieron los babilonios, muchos todavía estaban seguros de que no podía caer.",
+        que_paso="Ezequías hizo dos cosas: pagó y no abrió. Entregó la plata del templo, el oro de las puertas y a sus propias hijas. Senaquerib se fue sin entrar. La Biblia dice que un ángel destruyó su ejército en una noche; el griego Heródoto, que en la frontera de Egipto unos ratones de campo les comieron los arcos a los asirios; el prisma no explica nada.\nJudá quedó chica y arruinada, y siguió pagando. Ezequías siguió siendo rey hasta su muerte, que unos ponen hacia 697 y otros hacia 687 a. C. A Senaquerib lo mataron en 681 a. C. y los textos acusan a sus hijos. Jerusalén duró un siglo más. Y en 587 a. C., cuando vinieron los babilonios, muchos todavía estaban seguros de que no podía caer.",
     ),
     "vocab": [
         ["Israel (el reino)", "El reino del norte, con capital en Samaria, que existió desde el siglo X o IX a. C. hasta 722-720 a. C.",
@@ -213,7 +214,7 @@ WEEK = {
         ["Monoteísmo", "Creer que existe un solo dios, para todo el mundo.",
          "Aparece con claridad en textos escritos durante el exilio o después.", "Adorar a un solo dios sin negar a los otros, que era probablemente lo que pedían los primeros profetas."],
         ["Aserá", "Diosa madre de los cananeos. Algunas inscripciones la nombran junto a Yahvé.",
-         "La de Khirbet el-Qom, del siglo VIII a. C., estudiada por William Dever.", "Un poste de madera sagrado que la Biblia llama con la misma palabra: no siempre se sabe a cuál de los dos se refiere."],
+         "La de Khirbet el-Qom, del siglo VIII a. C., que dio a conocer William Dever.", "Un poste de madera sagrado que la Biblia llama con la misma palabra: no siempre se sabe a cuál de los dos se refiere."],
         ["Talento", "Medida de peso del mundo antiguo, de unos treinta kilos según el lugar.",
          "Ezequías entregó treinta talentos de oro: cerca de una tonelada.", "El talento como capacidad. El sentido actual viene de una parábola del Evangelio que habla de estas monedas."],
     ],
@@ -258,7 +259,7 @@ WEEK = {
         hito(-515, "hacia 515 a. C.", "Hay un nuevo templo en Jerusalén."),
     ],
     "seguir": [
-        obra("historia", "Israel Finkelstein y Neil Asher Silberman", "La Biblia desenterrada", 2001, "Un arqueólogo y un periodista recorren la Biblia libro por libro y cuentan qué apareció en cada lugar. Se consigue en castellano (Siglo XXI)."),
+        obra("historia", "Israel Finkelstein y Neil Asher Silberman", "La Biblia desenterrada", 2001, "Un arqueólogo y un historiador recorren la Biblia libro por libro y cuentan qué apareció en cada lugar. Se consigue en castellano (Siglo XXI)."),
         obra("historia", "Mario Liverani", "Más allá de la Biblia. Historia antigua de Israel", 2003, "Primero cuenta la historia normal de un reino chico; después, la que sus escritores armaron en el exilio. La tradujo Crítica."),
         obra("poesía", "Anónimo", "Salmo 137 y 2 Reyes 17 a 25", None, "Para leer la fuente misma. El salmo son nueve versos sobre el exilio: empieza con ternura y termina con un deseo de venganza que asusta.", dp=True),
         obra("poesía", "Lord Byron", "La destrucción de Senaquerib", 1815, "Seis estrofas galopadas sobre la noche en que el ángel pasó por el campamento. Muestra cuánto duró la versión de los vencidos.", dp=True),
@@ -268,6 +269,9 @@ WEEK = {
         obra("museo", "Museo Británico", "Los relieves de Laquis", None, "La sala del palacio de Nínive, rearmada en Londres. En su sitio se ven las paredes: la rampa, los arqueros, las familias que se van."),
     ],
     "fuentes": [
+        ["Shuichi Hasegawa, Christoph Levin y Karen Radner (eds.), *The Last Days of the Kingdom of Israel* (2018): la caída de Samaria en los textos y en las excavaciones", "https://epub.ub.uni-muenchen.de/58861/1/Radner_Hasegawa_Levin_BZAW_511_2018.pdf"],
+        ["Israel Finkelstein y Neil A. Silberman, *The Bible Unearthed* (2001), pp. 105 a 120: las aldeas de las montañas", "https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/016.-I.Finkelstein_N.A-Silberman-105-120_01.pdf"],
+        ["Heródoto, *Historia*, libro II, 141, traducción inglesa de G. C. Macaulay: los ratones", "https://www.gutenberg.org/ebooks/2707"],
         ["Daniel D. Luckenbill, *The Annals of Sennacherib* (Chicago, 1924): el prisma, el epígrafe de Laquis y la discusión sobre la campaña", "https://isac-assets.s3.amazonaws.com/isac-publications/oip2.pdf"],
         ["2 Reyes 18, 19 y 22, Jeremías 44 y 52 y Salmo 137, versión Reina-Valera antigua", "https://www.biblegateway.com/passage/?search=2%20Reyes%2018&version=RVA"],
         ["Karen Radner, «The “Lost Tribes of Israel” in the Context of the Resettlement Programme of the Assyrian Empire» (2018): cuántos, quiénes y adónde", "https://epub.ub.uni-muenchen.de/58863/1/Radner_Lost_tribes_of_Israel_BZAW_511_2018.pdf"],
@@ -279,12 +283,14 @@ WEEK = {
         ["Reseña de Kenneth Kitchen, *On the Reliability of the Old Testament*, *Themelios*", "https://www.thegospelcoalition.org/themelios/review/on-the-reliability-of-the-old-testament/"],
         ["Reseña de Thomas L. Thompson, *The Mythic Past*, *Kirkus Reviews*", "https://www.kirkusreviews.com/book-reviews/thomas-l-thompson/the-mythic-past/"],
         ["«Biblical minimalism», Wikipedia: el panorama del debate", "https://en.wikipedia.org/wiki/Biblical_minimalism"],
-        ["Crónica de Jerusalén (ABC 5), Livius: la toma de 597 a. C.", "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/"],
+        ["Crónica de Jerusalén (ABC 5), Livius: la toma de 597 a. C.", "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/?level=2"],
         ["Las tablillas de Al-Yahudu, Wikipedia", "https://en.wikipedia.org/wiki/Al-Yahudu_Tablets"],
         ["Las raciones del rey Joaquín, Wikipedia, con la traducción de los recibos", "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"],
         ["La estela de Tel Dan, Wikipedia", "https://en.wikipedia.org/wiki/Tel_Dan_stele"],
     ],
     "dudas": [
+        "Se discute si la «Aserá» de las inscripciones es la diosa o un objeto de culto. Las traducciones de esos textos breves tampoco son todas iguales.",
+        "No se sabe bien cuántos israelitas fueron deportados en total ni de dónde venía toda la gente que los asirios llevaron a Samaria. Hay textos que hablan de tribus árabes, pero no dicen cuántas personas eran.",
         "Algunas palabras del prisma son oscuras. Donde ponemos «rampas y arietes», el traductor de 1924 duda y deja signos de pregunta.",
         "El cálculo de 4,4 millones de trasladados por los asirios proyecta los números de sus propias inscripciones, que pueden estar inflados. El margen que da es de casi un millón para cada lado.",
         "No leímos completos los libros de Kitchen ni de Thompson: sus argumentos los tomamos de reseñas y de resúmenes.",

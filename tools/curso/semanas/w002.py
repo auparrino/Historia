@@ -12,7 +12,7 @@ WEEK = {
         "Primero **caminamos en dos pies** y recién millones de años después creció el cerebro. Lucy, hace 3,2 millones de años, ya andaba derecha con una cabeza de chimpancé.",
         "Los *Homo sapiens* más viejos que conocemos están en **África**, hace unos 300.000 años, y en lugares muy alejados entre sí.",
         "La **Eva mitocondrial** existió, pero no fue la primera mujer ni la única de su tiempo. Es un punto en el árbol de las madres.",
-        "Nos cruzamos con **neandertales** y **denisovanos**. Una parte de la gente actual lleva pedacitos de su ADN.",
+        "Nos cruzamos con **neandertales** y **denisovanos**. Muchísima gente lleva hoy pedacitos de su ADN.",
         "Durante décadas la ciencia europea no quiso ver el origen africano. Un fraude inglés, el de **Piltdown**, duró 41 años porque decía lo que muchos querían oír.",
     ],
     "lesson": {
@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Olvidate de la fila",
-                        "r": "Conocés el dibujo: un mono encorvado, otro menos encorvado, un hombre con lanza, un oficinista. Es simpático y está mal. Parece que cada uno se convierte en el siguiente y que la meta éramos nosotros.\nLa evolución humana se parece más a un **arbusto**. Hubo muchas ramas a la vez y casi todas se cortaron. Hace menos de 300.000 años vivían en el mundo los primeros *Homo sapiens*, los neandertales, los denisovanos, los últimos *Homo erectus*, el pequeño *Homo naledi* en Sudáfrica y, un poco después, otro más chico en la isla de Flores.\nA toda la rama que va desde la separación con los chimpancés hasta nosotros se la llama **homininos**. Que hoy quede una sola especie es la excepción.",
+                        "r": "Conocés el dibujo: un mono encorvado, otro menos encorvado, un hombre con lanza, un oficinista. Es simpático y está mal. Parece que cada uno se convierte en el siguiente y que la meta éramos nosotros.\nLa evolución humana se parece más a un **arbusto**. Hubo muchas ramas a la vez y casi todas se cortaron. Hace menos de 300.000 años vivían en el mundo los primeros *Homo sapiens*, los neandertales, los denisovanos, los últimos *Homo erectus*, el pequeño *Homo naledi* en Sudáfrica y, bastante después, otro más chico en la isla de Flores.\nA toda la rama que va desde la separación con los chimpancés hasta nosotros se la llama **homininos**. Que hoy quede una sola especie es la excepción.",
                         "warn": "No venimos de los chimpancés. Ellos y nosotros venimos de un antepasado común que ya no existe. Son primos, y llevan los mismos millones de años de evolución que nosotros.",
                     },
                     {
@@ -46,7 +46,7 @@ WEEK = {
                     },
                     {
                         "h": "Los otros humanos, y una nena con dos familias",
-                        "r": "Los **neandertales** vivieron en Europa y el oeste de Asia durante cientos de miles de años. Cazaban animales grandes, hacían ropa, cuidaban heridos y a veces enterraban a sus muertos. Su cerebro era tan grande como el nuestro.\nEn 2010 se leyó su genoma, a partir de tres huesos. La gente que desciende de los que salieron de África lleva cerca de un dos por ciento. Ese mismo año, la punta de un dedo hallada en la cueva de Denisova, en Siberia, resultó ser de otro grupo desconocido: los **denisovanos**. En Nueva Guinea hay personas con alrededor de un cuatro por ciento de ese origen.\nY en 2018, otro huesito de la misma cueva contó algo que nadie esperaba encontrar. Era de una chica que murió hace unos 90.000 años. La madre era neandertal. El padre, denisovano.",
+                        "r": "Los **neandertales** vivieron en Europa y el oeste de Asia durante cientos de miles de años. Cazaban animales grandes, hacían ropa, cuidaban heridos y a veces enterraban a sus muertos. Su cerebro era tan grande como el nuestro.\nEn 2010 se leyó su genoma, a partir de tres huesos. Casi toda la gente que desciende de los que salieron de África lleva cerca de un dos por ciento. Ese mismo año, la punta de un dedo hallada en la cueva de Denisova, en Siberia, resultó ser de otro grupo desconocido: los **denisovanos**. En Nueva Guinea hay personas con alrededor de un cuatro por ciento de ese origen.\nY en 2018, otro huesito de la misma cueva contó algo que nadie esperaba encontrar. Era de una chica que murió hace unos 90.000 años. La madre era neandertal. El padre, denisovano.",
                     },
                 ],
             },
@@ -63,8 +63,8 @@ WEEK = {
                     },
                     {
                         "h": "Leer cenizas y leer genes",
-                        "r": "El carbono 14 de la semana 1 acá no alcanza: se agota en unos 50.000 años. Para lo más viejo se usan los volcanes. La ceniza trae minerales con un potasio que se convierte en gas argón a ritmo fijo. Si un hueso está entre dos capas de ceniza, tiene una edad entre las dos. África oriental es una bendición porque tuvo volcanes todo el tiempo.\nLa otra herramienta es el ADN. En las **mitocondrias**, unas piezas que tienen todas las células, hay un ADN chiquito que se hereda solo de la madre. En 1987, Rebecca Cann y sus colegas compararon el de 147 personas de varios continentes. Todas las líneas se juntaban en una mujer que vivió hace unos 200.000 años, probablemente en África. Las ramas más antiguas y variadas también eran africanas.",
-                        "warn": "A esa mujer un periodista la llamó «Eva». No era la única ni la primera: vivían miles más, y muchas también son antepasadas tuyas. Lo que pasa es que sus líneas de madre a hija se cortaron en algún momento, cuando alguna tuvo solo varones o no tuvo hijos.",
+                        "r": "El carbono 14 de la semana 1 acá no alcanza: se agota en unos 50.000 años. Para lo más viejo se usan los volcanes. La ceniza trae minerales con un potasio que se convierte en gas argón a ritmo fijo. Si un hueso está entre dos capas de ceniza, tiene una edad entre las dos. África oriental es una bendición porque tuvo volcanes todo el tiempo.\nLa otra herramienta es el ADN. En las **mitocondrias**, unas piezas que tienen casi todas las células, hay un ADN chiquito que se hereda solo de la madre. En 1987, Rebecca Cann y sus colegas compararon el de 147 personas de varios continentes. Todas las líneas se juntaban en una mujer que vivió hace unos 200.000 años, probablemente en África. Las ramas más antiguas y variadas también eran africanas.",
+                        "warn": "A esa mujer la prensa la llamó «Eva». No era la única ni la primera: vivían miles más, y muchas también son antepasadas tuyas. Lo que pasa es que sus líneas de madre a hija se cortaron en algún momento, cuando alguna tuvo solo varones o no tuvo hijos.",
                     },
                 ],
             },
@@ -73,14 +73,14 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El hombre de Piltdown, o la mentira perfecta",
-                        "r": "Charles Darwin lo había dicho en 1871: como los gorilas y los chimpancés son africanos, era más probable que nuestros primeros antepasados vivieran ahí. Casi nadie le hizo caso. Europa estaba repartiéndose África, y a muchos sabios les parecía absurdo que la cuna de la humanidad quedara en el continente que ellos llamaban atrasado.\nEn 1912, en Piltdown, al sur de Londres, apareció justo lo que querían: un cráneo grande con mandíbula de mono. El antepasado era inglés y había empezado por pensar.\nEra falso. En 1953 se demostró que alguien había juntado un cráneo humano con una mandíbula de orangután, limado los dientes y teñido todo. Un estudio de 2016 señala a Charles Dawson, el abogado que lo «encontró».",
+                        "r": "Charles Darwin lo había dicho en 1871: como los gorilas y los chimpancés son africanos, era más probable que nuestros primeros antepasados vivieran ahí. Casi nadie le hizo caso. En las décadas siguientes Europa se repartió África, y a muchos sabios les parecía absurdo que la cuna de la humanidad quedara en el continente que ellos llamaban atrasado.\nEn 1912, en Piltdown, al sur de Londres, apareció justo lo que querían: un cráneo grande con mandíbula de mono. El antepasado era inglés y había empezado por pensar.\nEra falso. En 1953 se demostró que alguien había juntado un cráneo humano con una mandíbula de orangután, limado los dientes y teñido todo. Un estudio de 2016 señala a Charles Dawson, el abogado que lo «encontró», aunque no descarta que tuviera ayuda.",
                         "ex": [
                             ["«…es algo más probable que nuestros primeros progenitores hayan vivido en el continente africano que en otra parte».", "Charles Darwin, *El origen del hombre* (1871), capítulo 6; traducción nuestra del inglés"],
                         ],
                     },
                     {
                         "h": "El color de piel es un detalle reciente",
-                        "r": "Con el origen africano cayó otra idea: que la humanidad se divide en unas pocas razas separadas hace muchísimo. Los números muestran otra cosa. Hay más variedad genética dentro de África que en todo el resto del mundo junto, porque ahí la gente tuvo más tiempo para diferenciarse. Los que salieron eran un grupo chico y se llevaron solo una parte.\nEl color de piel depende de un puñado de genes y cambió varias veces según el sol. Un estudio de 2017 mostró que variantes de piel clara y oscura circulan en África desde hace cientos de miles de años. En Europa la piel muy clara es cosa de los últimos milenios. Acordate de Ötzi.\nDos vecinos de una aldea etíope pueden ser genéticamente más distintos entre sí que un noruego y un coreano.",
+                        "r": "Con el origen africano cayó otra idea: que la humanidad se divide en unas pocas razas separadas hace muchísimo. Los números muestran otra cosa. Hay más variedad genética dentro de África que en todo el resto del mundo junto, porque ahí la gente tuvo más tiempo para diferenciarse. Los que salieron eran un grupo chico y se llevaron solo una parte.\nEl color de piel depende de un puñado de genes y cambió varias veces según el sol. Un estudio de 2017 mostró que variantes de piel clara y oscura circulan en África desde hace cientos de miles de años. En Europa la piel muy clara es cosa de los últimos milenios. Acordate de Ötzi.\nEn 2010 se compararon los genes de varios hombres de pueblos cazadores del sur de África, los que afuera llaman bosquimanos. En promedio, dos de ellos eran más distintos entre sí que un europeo y un asiático.",
                     },
                     {
                         "h": "Lo que siguió igual",
@@ -95,7 +95,7 @@ WEEK = {
         tipo="resto arqueológico",
         titulo="Las huellas de Laetoli",
         fecha="hace 3,66 millones de años",
-        autor="Cinco caminantes, casi seguro de la especie de Lucy",
+        autor="Cinco caminantes, probablemente de la especie de Lucy",
         donde="En el lugar donde se hicieron, en el norte de Tanzania. Están tapadas con tierra para protegerlas; en los museos se ven copias.",
         derechos="dp",
         traduccion="descripcion",
@@ -115,12 +115,12 @@ WEEK = {
                 [["el largo del pie", "la altura se estima comparando con pies de la misma especie; es un cálculo aproximado"]],
             ),
             tramo(
-                "**El segundo grupo.** Son catorce huellas más, encontradas en unos pozos abiertos para construir un museo. Van en la misma dirección y a la misma velocidad. Uno de los dos era muy alto para su especie: alrededor de 1,65 metros.\nEn algunas pisadas se ve una raya de diez centímetros detrás del talón: arrastraba un poco los pies. En la parte norte del pozo quedaron también las marcas de las gotas de lluvia.",
+                "**El segundo grupo.** Son catorce huellas más, encontradas en unos pozos abiertos para construir un museo. Van en la misma dirección y a la misma velocidad. Uno de los dos era muy alto para su especie: alrededor de 1,65 metros.\nEn algunas de sus pisadas se ve una raya de diez centímetros detrás del talón: quizás arrastraba un poco los pies. En la parte norte del pozo quedaron también las marcas de las gotas de lluvia.",
                 [["un museo", "el trabajo era parte del estudio previo a la obra, para ver si había algo debajo"]],
             ),
         ],
-        no_dice="No dicen quiénes eran entre ellos. Se los dibujó como una parejita con un hijo, el hombre abrazando a la mujer. Eso es lo que imaginaron los dibujantes. Podían ser dos hembras y una cría, o hermanos. Tampoco dicen adónde iban, ni si huían del volcán: el paso es tranquilo.",
-        compara="Con el esqueleto de Lucy, que es de la misma especie y medio millón de años posterior. Los huesos muestran que podía caminar y que también trepaba. Las huellas muestran cómo caminaba de verdad un día cualquiera. Un estudio de 2025 filmó a parejas y a padres con hijos caminando para ver quiénes van al mismo paso.",
+        no_dice="No dicen quiénes eran entre ellos. Se los dibujó como una parejita con un hijo, el hombre abrazando a la mujer. Eso es lo que imaginaron los dibujantes, y todavía se discute. También podían ser dos hembras y una cría, o hermanos. Tampoco dicen adónde iban, ni si huían del volcán: el paso es tranquilo.",
+        compara="Con el esqueleto de Lucy, que es de la misma especie y medio millón de años posterior. Los huesos muestran que podía caminar y que también trepaba. Las huellas muestran cómo caminaba de verdad un día cualquiera. Un estudio de 2025 filmó a parejas y a padres con hijos caminando para ver quiénes van al mismo paso. Las parejas abrazadas lo hacían mucho más seguido que los padres con sus hijos, y el autor cree que en Laetoli iba una pareja. Es un indicio tomado de gente de hoy, no una prueba.",
     ),
     "debate": debate(
         pregunta="¿Salimos de un solo lugar o de toda África?",
@@ -130,7 +130,7 @@ WEEK = {
                 "Chris Stringer", "«Genetic and fossil evidence for the origin of modern humans», con Peter Andrews (1988), y *The Origin of Our Species* (2011)",
                 "Nuestra especie se formó en África hace relativamente poco. Después, un grupo salió y se extendió por el mundo, y ocupó el lugar de los humanos que ya vivían en Europa y Asia.",
                 "Los fósiles con forma moderna son más antiguos en África que en cualquier otra parte. En Europa, los neandertales no se van pareciendo de a poco a nosotros: un día hay unos y después hay otros. Y el ADN de la gente de hoy tiene sus ramas más viejas en África. Las dos pruebas, hechas por gente distinta, apuntan al mismo sitio.",
-                "En la primera versión no había lugar para los cruces, y el genoma neandertal de 2010 mostró que los hubo. Stringer lo admitió y corrigió su modelo. Algunos hablan ahora de un reemplazo «con filtraciones». Tampoco aparece un punto de partida único dentro de África.",
+                "En las primeras versiones los cruces casi no contaban, y el genoma neandertal de 2010 mostró que los hubo. Stringer reconoció que se había equivocado en eso y corrigió su modelo. Algunos hablan ahora de un reemplazo «con filtraciones». Tampoco aparece un punto de partida único dentro de África.",
                 postura="Un origen africano reciente",
             ),
             voz(
@@ -153,11 +153,11 @@ WEEK = {
     ),
     "decision": decision(
         cuando="fines de diciembre de 1924", lugar="Johannesburgo, Sudáfrica",
-        situacion="Sos Raymond Dart, tenés 31 años y enseñás anatomía en una universidad nueva, pobre y lejos de todo. Hace unos meses una alumna, Josephine Salmons, te trajo un cráneo fósil de mono que había visto sobre una chimenea. Venía de una cantera de cal en Taung. Pediste que te guardaran lo que apareciera.\nLlegó algo mejor. En tu casa, con las agujas de tejer de tu mujer afiladas, picaste la roca durante semanas. Dos días antes de Navidad se abrió, y te miró una cara: un chico con todos los dientes de leche. El cerebro es chico, de simio. Pero el agujero por donde entra la columna está abajo, como en alguien que camina derecho.\nTus maestros están en Londres. Ellos creen en Piltdown.",
+        situacion="Sos Raymond Dart, tenés 31 años y enseñás anatomía en una universidad nueva, pobre y lejos de todo. Este mismo año una alumna, Josephine Salmons, te trajo un cráneo fósil de mono que había visto sobre una chimenea. Venía de una cantera de cal en Taung. Pediste que te guardaran lo que apareciera.\nLlegó algo mejor. En tu casa, con las agujas de tejer de tu mujer afiladas, picaste la roca durante semanas. Dos días antes de Navidad se abrió, y te miró una cara: un chico con todos los dientes de leche. El cerebro es chico, de simio. Pero el agujero por donde entra la columna está abajo, como en alguien que camina derecho.\nTus maestros están en Londres. Ellos creen en Piltdown.",
         sabian="Que Darwin había propuesto África. Que los grandes expertos buscaban en Europa y Asia. Que era un solo cráneo, y de un nene, y que las crías de simio se parecen más a nosotros que los adultos. Que no tenía con qué compararlo a mano.",
         no_sabian="Que Piltdown era una falsificación. Que iban a aparecer adultos de la misma especie, a pocas horas de viaje. Que el chico tenía más de dos millones y medio de años.",
         opciones=[
-            opcion("Publicar ya: es un antepasado nuestro, y es africano.", "Raymond Dart",
+            opcion("Publicar ya: es un antepasado nuestro, y es africano.", "Raymond Dart, el que tenía el cráneo",
                    "El hallazgo es claro y otro se puede adelantar. La cantera sigue dinamitando la roca: si la noticia no sale, lo que queda ahí adentro se convierte en cal.",
                    "Con un solo cráneo infantil, sin colecciones para comparar y sin una fecha segura, van a decir que te apuraste. Y quizás con razón."),
             opcion("Esperar a tener un adulto y mandar copias a Londres.", "los anatomistas de Londres, cuando les tocó opinar",
@@ -204,7 +204,7 @@ WEEK = {
     "linea": [
         hito(-7000000, "hace unos 7 millones de años", "*Sahelanthropus* vive en el actual Chad. Quizás ya caminaba en dos pies."),
         hito(-3660000, "hace 3,66 millones de años", "Tres individuos cruzan la ceniza mojada de Laetoli.", clave=True),
-        hito(-3200000, "hace 3,2 millones de años", "Vive Lucy, en Etiopía."),
+        hito(-3200000, "hace 3,2 millones de años", "Vive Lucy en la actual Etiopía y ya camina derecha."),
         hito(-1900000, "hace casi 2 millones de años", "Aparece *Homo erectus* en África. Poco después hay grupos en Georgia y en Java."),
         hito(-1000000, "hace 1 millón de años", "Alguien usa fuego en la cueva de Wonderwerk, Sudáfrica."),
         hito(-430000, "hace 430.000 años", "Antepasados de los neandertales dejan sus huesos en una sima de Atapuerca.", mientras="en España"),
@@ -226,6 +226,8 @@ WEEK = {
         obra("documental", "Mark Mannucci", "Unknown: Cave of Bones", 2023, "Los hallazgos de Homo naledi en Sudáfrica. Mirala con pinzas: muchos colegas dicen que no hay pruebas de que enterraran a sus muertos."),
     ],
     "fuentes": [
+        ["Stephan Schuster y otros, los genomas del sur de África, *Nature* (2010)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890430/"],
+        ["National Geographic, entrevista con Chris Stringer sobre los cruces con neandertales (2014)", "https://www.nationalgeographic.com/news/2014/5/140502-neanderthal-stone-age-humans-anthropology-science-evolution-denisovan"],
         ["Fidelis Masao y otros, «New footprints from Laetoli (Tanzania)», *eLife* 5 (2016)", "https://elifesciences.org/articles/19568"],
         ["Smithsonian, las huellas de Laetoli", "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails"],
         ["Wataru Nakahashi, sobre quiénes caminaban en Laetoli (2025)", "https://doi.org/10.1017/ehs.2025.10"],

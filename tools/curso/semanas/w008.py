@@ -38,7 +38,7 @@ WEEK = {
                     },
                     {
                         "h": "Muchas Chinas antes de China",
-                        "r": "Durante mucho tiempo se contó que la civilización china nació en un solo lugar, sobre el río Amarillo. Las excavaciones muestran varios.\nCerca de la actual Hangzhou, en el delta del Yangtsé, estaba **Liangzhu** (3300-2300 a. C.): una ciudad de canales con diques enormes que frenaban el agua de la montaña. Comían arroz y enterraban a sus jefes con cientos de piezas de jade pulidas con arena y paciencia.\nMás al norte, hacia 1900 a. C., creció **Erlitou**, con un recinto amurallado de grandes edificios, calles con huellas de carros y talleres donde se fundieron los primeros vasos rituales de bronce. Muchos arqueólogos chinos la identifican con los Xia, la primera dinastía de las crónicas. Otros prefieren esperar, porque en Erlitou no apareció ningún texto que lo diga.",
+                        "r": "Durante mucho tiempo se contó que la civilización china nació en un solo lugar, sobre el río Amarillo. Las excavaciones muestran varios.\nCerca de la actual Hangzhou, en el delta del Yangtsé, estaba **Liangzhu** (3300-2300 a. C.): una ciudad de canales con diques enormes que frenaban el agua de la montaña. Comían arroz y enterraban a sus jefes con cientos de piezas de jade pulidas con arena y paciencia.\nMás al norte creció **Erlitou** (desde 1900 o 1750 a. C., según cómo se lean las pruebas de carbono), con un recinto amurallado de grandes edificios, calles con huellas de carros y talleres donde se fundieron los primeros vasos rituales de bronce. Muchos arqueólogos chinos la identifican con los Xia, la primera dinastía de las crónicas. Otros prefieren esperar, porque en Erlitou no apareció ningún texto que lo diga.",
                     },
                     {
                         "h": "Los Shang le preguntan a los muertos",
@@ -47,11 +47,11 @@ WEEK = {
                     },
                     {
                         "h": "Fu Hao",
-                        "r": "En 1976, la arqueóloga **Zheng Zhenxiang** siguió cavando en un lugar de Anyang donde casi todos pensaban que no había nada. La sonda subió con pedazos de laca roja. Abajo había una tumba real sin saquear, con más de 1.900 objetos.\nEl nombre grabado en los bronces ya se conocía por los huesos: **Fu Hao**, esposa de Wu Ding. En unas doscientas inscripciones se la ve reuniendo tropas, peleando contra pueblos vecinos y dirigiendo sacrificios. Una menciona una expedición de 13.000 hombres, aunque hay quien lee que ella mandaba 3.000 y otro jefe, el resto.\nLa enterraron con hachas de guerra de bronce, espejos, horquillas de hueso y jades que ya eran antigüedades. También, con seis perros y dieciséis personas.",
+                        "r": "En 1976, la arqueóloga **Zheng Zhenxiang** siguió cavando en un lugar de Anyang donde casi todos pensaban que no había nada. La sonda subió con pedazos de laca roja. Abajo había una tumba real sin saquear, con más de 1.900 objetos.\nEl nombre grabado en los bronces ya se conocía por los huesos: **Fu Hao**, esposa de Wu Ding. En más de cien inscripciones se la ve reuniendo tropas, peleando contra pueblos vecinos y dirigiendo sacrificios. Una habla de juntar 13.000 hombres para una expedición: 3.000 de ella y 10.000 más. Se discute si los mandó a todos o solo a los suyos.\nLa enterraron con hachas de guerra de bronce, espejos, horquillas de hueso y jades que ya eran antigüedades. También, con seis perros y dieciséis personas.",
                     },
                     {
                         "h": "Los que no eligieron estar ahí",
-                        "r": "En el cementerio real de Anyang hay más de 2.500 pozos de sacrificio. Los especialistas calculan que en unos dos siglos los reyes Shang hicieron matar ahí a más de 13.000 personas, casi siempre varones jóvenes. Los huesos oraculares preguntan cuántos conviene ofrecer, con la misma letra pareja con que preguntan por la lluvia.\nMuchas víctimas aparecen nombradas como *qiang*, un pueblo de pastores del oeste. En 2017, un equipo dirigido por Christina Cheung estudió los huesos de 68 de ellas. Su alimentación de la infancia era distinta de la de la gente de la ciudad, y la de los últimos años, parecida. Habían vivido en Anyang un tiempo antes de morir, probablemente como esclavos.",
+                        "r": "En el cementerio real de Anyang hay más de 2.500 pozos de sacrificio. Los especialistas calculan que en toda la ciudad, en unos dos siglos, los reyes Shang hicieron matar a más de 13.000 personas, casi siempre varones jóvenes. Los huesos oraculares preguntan cuántos conviene ofrecer, con la misma letra pareja con que preguntan por la lluvia.\nMuchas víctimas aparecen nombradas como *qiang*, un pueblo de pastores del oeste. En 2017, un equipo dirigido por Christina Cheung estudió los huesos de 68 de ellas. Su alimentación de la infancia era distinta de la de la gente de la ciudad, y la de los últimos años, parecida. Habían vivido en Anyang un tiempo antes de morir, probablemente como esclavos.",
                         "warn": "No hace falta pensar en un pueblo raro o cruel por naturaleza. Era un Estado que convertía la guerra en ceremonia, y la ceremonia en prueba de que el rey tenía de su lado a los muertos.",
                     },
                 ],
@@ -79,7 +79,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: se acabaron las ciudades del Indo",
-                        "r": "Hacia 1900 a. C. los vecinos de Mohenjo-daro dejaron de limpiar las cloacas. Se construyó sobre las calles. En un par de siglos, las ciudades grandes se vaciaron.\nCon ellas desaparecieron los sellos, las pesas y los signos. Nadie los necesitaba para vender en la aldea de al lado. La gente siguió viviendo en pueblos más chicos, muchos de ellos hacia el este, donde la lluvia era más segura.\nEl olvido fue tan completo que los textos sagrados de la India no mencionan esas ciudades. Volvieron en la década de 1920, cuando Daya Ram Sahni y Rakhaldas Banerji excavaron y John Marshall anunció el hallazgo.",
+                        "r": "Hacia 1900 a. C. los vecinos de Mohenjo-daro dejaron de limpiar las cloacas. Se construyó sobre las calles. En un par de siglos, las ciudades grandes se vaciaron.\nCon ellas desaparecieron los sellos, las pesas y los signos. Nadie los necesitaba para vender en la aldea de al lado. La gente siguió viviendo en pueblos más chicos, muchos de ellos hacia el este, donde la lluvia era más segura.\nEl olvido fue tan completo que en los textos sagrados de la India nadie pudo señalar con seguridad una mención de esas ciudades. Volvieron en la década de 1920, cuando Daya Ram Sahni y Rakhaldas Banerji excavaron y John Marshall anunció el hallazgo.",
                     },
                     {
                         "h": "Siguió igual: la escritura china",
@@ -128,7 +128,7 @@ WEEK = {
                 "Mortimer Wheeler", "«Harappa 1946», *Ancient India* 3 (1947)",
                 "Las ciudades cayeron en manos de invasores. Los himnos del *Rigveda* cuentan que el dios Indra destruye fortalezas, y en Mohenjo-daro hay esqueletos tirados en las calles. Indra, escribió, «está acusado».",
                 "Había excavado en Harappa unas murallas que nadie esperaba. Tenía un texto que hablaba de ciudades fortificadas, cadáveres sin enterrar y un final más o menos en la época en que se suponía que habían llegado los hablantes de sánscrito. Juntó las piezas y cerraban bien.",
-                "En 1964 George Dales revisó los informes. Eran 37 esqueletos de épocas distintas, sin armas, sin incendio y sin nadie muerto defendiendo la ciudadela. La matanza, dijo, era un mito. El propio Wheeler fue bajando el tono.",
+                "En 1964 George Dales revisó los informes. En toda la ciudad había unos 37 esqueletos, enteros o en partes, y nada probaba que fueran de la misma época. No encontró armas de guerra, señales de un gran incendio ni un solo cuerpo en la ciudadela, que era lo que había que defender. La matanza, dijo, era un mito.",
                 postura="Una invasión",
             ),
             voz(
@@ -149,12 +149,12 @@ WEEK = {
                 "Vagheesh Narasimhan, David Reich y otros", "«The formation of human populations in South and Central Asia», *Science* (2019)",
                 "Las ciudades decayeron solas, y después llegó gente. En la primera mitad del segundo milenio antes de Cristo, grupos que descendían de pastores de las estepas se fueron mezclando con los descendientes del Indo. De ahí vienen muchos indios y paquistaníes actuales, y quizás las lenguas del norte.",
                 "Analizan el ADN de 523 personas antiguas de Asia central y del norte del sur de Asia. Antes de 2000 a. C. no encuentran esa herencia en la gente ligada al Indo; después, sí. El genoma de una mujer de Rakhigarhi, publicado el mismo año, tampoco la tiene.",
-                "Hay un solo genoma de una ciudad del Indo, porque el calor destruye el ADN. Los genes no dicen si se llegó en paz, por casamientos o a la fuerza, y no prueban qué lengua hablaba nadie.",
+                "Hay un solo genoma sacado de una ciudad del Indo: se probó con 61 esqueletos de Rakhigarhi y sirvió uno, porque el calor destruye el ADN. Los genes no dicen si se llegó en paz, por casamientos o a la fuerza, y no prueban qué lengua hablaba nadie.",
                 postura="Una migración lenta, y más tarde",
             ),
         ],
         acuerdo="No hay pruebas de una matanza ni de una guerra que terminara con las ciudades. El abandono fue gradual, a partir de 1900 a. C. más o menos, y coincidió con un clima más seco. Los habitantes no desaparecieron: se mudaron, y sus descendientes viven hoy en todo el sur de Asia, mezclados con gente que llegó en distintos momentos.",
-        abierto="Qué lengua hablaban, quién decidía y por qué nadie volvió a hacer pesas ni sellos. El tema sigue en las escuelas: en 2024, los manuales nacionales de la India pasaron a hablar de «unas raíces de 5.000 años sin cortes» y de civilización «Sindhu-Sarasvati», y muchos historiadores protestaron. Lo que cuenta este párrafo llega hasta comienzos de 2026.",
+        abierto="Qué lengua hablaban, quién decidía y por qué nadie volvió a hacer pesas ni sellos. El tema sigue en las escuelas: en 2024, un manual nacional de la India para los últimos años de la secundaria pasó a destacar una continuidad de 5.000 años sin cortes, y otro, para chicos de sexto, usó el nombre «Sindhu-Sarasvati». La comisión que preparó este último la presidía Michel Danino, el de la tercera voz; él dice que el nombre viene de la arqueología y no de la política. Varios historiadores protestaron. Lo que cuenta este párrafo llega hasta 2024.",
     ),
     "decision": decision(
         cuando="1903", lugar="China, en los últimos años del imperio",
@@ -188,8 +188,8 @@ WEEK = {
          "Wu Ding creía que un dolor de muelas podía ser el enojo de un tío muerto.", "Adorar a un dios creador: los antepasados son parientes, con sus gustos y sus rencores."],
         ["Tierra apisonada", "Pared o plataforma hecha con capas de tierra golpeadas dentro de un molde de madera hasta quedar duras como piedra.",
          "Así se hicieron los grandes edificios de Erlitou y de Anyang.", "El adobe, que son ladrillos de barro secados al sol y apilados."],
-        ["Bronce", "Una mezcla de cobre con un poco de estaño: más dura que el cobre solo y más fácil de colar en un molde.",
-         "Los fundidores Shang armaban moldes de barro en varias piezas, como un rompecabezas.", "El latón, que lleva zinc en lugar de estaño y es más amarillo."],
+        ["Bronce ritual", "Vaso hecho con una mezcla de cobre y un poco de estaño, para servirles comida y bebida a los antepasados.",
+         "Los fundidores Shang armaban moldes de barro en varias piezas, como un rompecabezas.", "La vajilla de todos los días, que era de barro."],
         ["Sello del Indo", "Cuadradito de piedra blanda con un animal y unos pocos signos tallados al revés, para marcar arcilla.",
          "El animal más repetido parece un toro de un solo cuerno, y nadie sabe qué significa.", "Una moneda: no se usaba para pagar, servía para identificar una carga o a una persona."],
         ["Cornalina", "Piedra semipreciosa, anaranjada o roja. Los artesanos del Indo la perforaban y le dibujaban líneas blancas.",
@@ -221,7 +221,7 @@ WEEK = {
         hito(-2600, "hacia 2600 a. C.", "Crecen las grandes ciudades del Indo.", clave=True),
         hito(-2580, "hacia 2600-2560 a. C.", "Se construye la Gran Pirámide de Guiza.", mientras="en Egipto"),
         hito(-1900, "hacia 1900 a. C.", "Las ciudades del Indo empiezan a vaciarse.", clave=True),
-        hito(-1850, "hacia 1900-1500 a. C.", "Erlitou funde los primeros vasos rituales de bronce de China."),
+        hito(-1700, "entre 1900 y 1500 a. C.", "Erlitou funde los primeros vasos rituales de bronce de China."),
         hito(-1754, "hacia 1750 a. C.", "Hammurabi manda grabar sus leyes en Babilonia.", mientras="en la Mesopotamia"),
         hito(-1250, "hacia 1250 a. C.", "Con el rey Wu Ding empiezan los huesos oraculares con texto.", clave=True),
         hito(-1200, "hacia 1200 a. C.", "Muere Fu Hao y la entierran en Anyang."),
@@ -255,13 +255,17 @@ WEEK = {
         ["Vagheesh Narasimhan y otros, «The formation of human populations in South and Central Asia», *Science* (2019)", "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Science_NarasimhanPatterson_CentralSouthAsia_1.pdf"],
         ["Vasant Shinde y otros, «An Ancient Harappan Genome…», *Cell* (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6800651"],
         ["*Scroll.in* (2024): los cambios en el manual de historia de la India", "https://scroll.in/latest/1066223/ncert-revises-class-12-history-textbook-to-cast-doubts-about-aryan-migration-theory"],
+        ["*Organiser* (2024), revista cercana al gobierno indio: Michel Danino defiende el nombre «Sindhu-Sarasvati» en el manual de sexto", "https://organiser.org/2024/08/24/252986/bharat/michel-danino-defends-inclusion-of-sindhu-sarasvati-in-new-ncert-textbooks-says-this-is-not-a-hindutva-thing/"],
+        ["Swarajya, reseña de *The Lost River*, de Michel Danino", "https://swarajyamag.com/reviews/book-review-the-lost-river"],
+        ["Universidad de Washington: la tumba de Fu Hao", "https://depts.washington.edu/chinaciv/archae/tfuhmain.htm"],
         ["Harappa.com: las pesas cúbicas", "https://www.harappa.com/blog/cubical-weights"],
         ["Wikipedia, «Indus Valley Civilisation», «Mohenjo-daro», «Oracle bone» y «Erlitou», como orientación", "https://en.wikipedia.org/wiki/Mohenjo-daro"],
     ],
     "dudas": [
         "La historia de que Wang Yirong descubrió los huesos en un remedio para la malaria se contó años después y nadie la pudo probar. En el texto no la damos por cierta.",
         "No leímos el libro de Michel Danino: su posición la tomamos de reseñas, casi todas favorables.",
+        "Erlitou se fechaba hacia 1900-1500 a. C.; los estudios de carbono posteriores a 2007 la acortan a 1750-1530, más o menos. Todavía se usan las dos fechas.",
         "No pudimos ver el artículo original de Wheeler; la frase sobre Indra la citamos por Dales, que la transcribe.",
-        "Cuántos soldados mandó Fu Hao depende de cómo se lea una sola inscripción: 3.000 o 13.000.",
+        "Cuántos soldados mandó Fu Hao depende de cómo se lea una sola inscripción, que separa a «los 3.000 de Fu Hao» de otros 10.000. El museo de Taipéi le atribuye los 13.000.",
     ],
 }

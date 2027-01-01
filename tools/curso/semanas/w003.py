@@ -89,7 +89,7 @@ WEEK = {
                         "more": ["Cómo trabajar con relatos orales, qué pueden decir y qué no, se ve con calma en la semana 133."],
                     },
                     {
-                        "h": "«Siempre estuvimos acá»",
+                        "h": "Estar desde siempre",
                         "r": "En 1996 apareció en Kennewick, al noroeste de los Estados Unidos, un esqueleto de más de 8.000 años. Los **umatilla** y otros pueblos lo llamaron el Anciano y pidieron enterrarlo: su historia dice que son de esa tierra. Un grupo de científicos fue a juicio para estudiarlo y ganó, con el argumento de que no estaba probado el parentesco.\nEn 2015 se leyó su ADN. Estaba emparentado con los pueblos indígenas de hoy, y entre los más cercanos había uno de los que lo reclamaban. En 2017 lo enterraron más de doscientas personas de cinco pueblos.\nEl escritor sioux Vine Deloria Jr. denunciaba en 1995 que la ciencia trataba esos relatos como mentiras. Se puede no compartir su rechazo a la llegada por Beringia y escuchar la queja: durante un siglo se investigó a esos pueblos sin preguntarles.",
                     },
                     {
@@ -116,7 +116,7 @@ WEEK = {
         para_quien="Para nadie. Nadie dejó esas cosas pensando en nosotros, y ahí está parte de su valor: la basura no miente a propósito. El informe sí tenía público: los colegas que no creían que pudiera haber gente ahí en esa época.",
         tramos=[
             tramo(
-                "**La huella.** Cerca de un fogón, sobre una capa fina de barro, hay tres pisadas humanas. En la foto de la más clara se distinguen el talón y los dedos. A su alrededor no hay nada que diga quién era. Las descripciones no coinciden: unas hablan de un adulto de unos setenta kilos y otras, de un chico.",
+                "**La huella.** Cerca de un fogón, sobre una capa fina de barro, hay tres pisadas humanas. En la foto de la más clara se distinguen el talón y los dedos. A su alrededor no hay nada que diga quién era. Las descripciones no coinciden: la prensa de 1997 habló de un chico; otras, de un adolescente o de un adulto menudo.",
                 [["fogón", "lugar donde se hacía fuego; en Monte Verde hay dos grandes al aire libre y varios chicos, forrados de arcilla, adentro"]],
             ),
             tramo(
@@ -137,7 +137,7 @@ WEEK = {
         voces=[
             voz(
                 "Todd Surovell, César Méndez y otros", "«A mid-Holocene age for Monte Verde…», *Science* (2026)",
-                "El campamento de Monte Verde no puede tener más de 8.200 años. La madera vieja que dio las fechas habría sido arrastrada desde terrenos más antiguos. Sin ese apoyo, hay que pensar en una llegada a América del Sur más tardía.",
+                "El campamento de Monte Verde no puede tener más de 8.200 años, y quizás tenga apenas 4.200. La madera vieja que dio las fechas habría sido arrastrada desde terrenos más antiguos. Sin ese apoyo, hay que pensar en una llegada a América del Sur más tardía.",
                 "Estudiaron las barrancas del arroyo, cerca del sitio. Dicen que bajo el nivel del campamento hay ceniza de una erupción de hace 11.000 años, así que lo de arriba tiene que ser más nuevo. También recuerdan que nadie de afuera había revisado las fechas en casi cincuenta años. El arqueólogo chileno Calogero Santoro calificó el argumento de simple y convincente.",
                 "No trabajaron en el lugar exacto, que está destruido, sino en cortes a decenas o cientos de metros. Michael Waters y otros geólogos sostienen que la ceniza no está debajo del campamento, y que ni siquiera está probado que sea de esa erupción. Además, otros indicios anteriores a Clovis no dependen de Monte Verde.",
                 postura="Más tarde de lo que se dice",
@@ -146,7 +146,7 @@ WEEK = {
                 "Tom Dillehay y Mario Pino", "*Monte Verde. Un asentamiento humano del pleistoceno tardío en el sur de Chile* (Dillehay, 2004); «Monte Verde II…», *Antiquity* (2023)",
                 "Hubo gente en el sur de Chile hace unos 14.500 años. Vivía de las plantas, las algas y la caza, y se quedaba mucho tiempo en el mismo lugar. Si estaba tan lejos del estrecho de Bering, la entrada al continente fue anterior.",
                 "Tienen decenas de fechas que coinciden, tomadas de cosas distintas: carbón de los fogones, madera, algas. La turba que tapa el campamento también dio esa edad. Hay cuerdas, pisadas y fogones en una capa delgada y ordenada, difícil de explicar si un arroyo hubiera revuelto todo. La costa, libre de hielo antes que el interior, ofrece un camino posible.",
-                "El informe grande salió con cientos de errores: se corrigieron más de 950 en una fe de erratas. Casi todo lo excavó un solo equipo, y el sitio ya no se puede volver a excavar. Las visitas y el prestigio no reemplazan una comprobación independiente.",
+                "El informe grande, de 1997, salió con muchos errores, porque la editorial no pasó las correcciones de las pruebas de imprenta. La fe de erratas recién se publicó en 2002. Casi todo lo excavó un solo equipo, y el sitio ya no se puede volver a excavar. Las visitas y el prestigio no reemplazan una comprobación independiente.",
                 postura="Antes de Clovis, quizás por la costa",
             ),
             voz(
@@ -160,7 +160,7 @@ WEEK = {
                 "Paulette Steeves", "*The Indigenous Paleolithic of the Western Hemisphere* (2021)",
                 "La gente está en América desde hace mucho más, quizás más de 100.000 años. El límite de Clovis no sale de las pruebas: lo sostuvo una arqueología hecha por blancos que negaba la antigüedad de los pueblos originarios.",
                 "La arqueóloga, cree y métis, reúne más de 160 sitios propuestos como anteriores a Clovis y muestra con qué rapidez se los descartó. Pide que las historias orales se tomen como una fuente, y dice que reconocer esa antigüedad les devuelve a los pueblos indígenas un vínculo con su tierra que la arqueología había cortado.",
-                "Una reseña muy favorable, la de Justin Holcomb y Curtis Runnels, le reprocha que no cuenta las críticas que recibieron muchos de esos sitios. En los más viejos no está claro que las piedras sean herramientas. Y el ADN separa a los antepasados americanos de sus parientes de Asia hace unos 25.000 años.",
+                "Una reseña favorable, la de Justin Holcomb y Curtis Runnels, le reprocha que no cuenta las críticas que recibieron muchos de esos sitios. En los más viejos no está claro que las piedras sean herramientas. Y el ADN separa a los antepasados americanos de sus parientes de Asia hace unos 25.000 años.",
                 postura="Muchísimo antes, y con otra mirada",
             ),
         ],
@@ -169,9 +169,9 @@ WEEK = {
     ),
     "decision": decision(
         cuando="enero de 1997", lugar="Monte Verde, cerca de Puerto Montt, Chile",
-        situacion="Sos arqueólogo y llevás media carrera diciendo que nadie probó que hubiera gente en América antes de Clovis. Te invitaron, con otros especialistas, a comprobarlo. Primero estuviste en Kentucky mirando los objetos. Después en Valdivia, con más cajas y más charlas. Ahora estás parado al lado del arroyo, y del campamento queda muy poco: una topadora arrasó casi todo en 1988.\nViste puntas de piedra que son indiscutibles y piedras que podrían ser del río. Tenés en la valija las pruebas de imprenta de un libro de mil páginas. Esta noche hay que decidir qué va a decir el grupo. Si firman, cambian los manuales.",
+        situacion="Sos arqueólogo y llevás media carrera diciendo que nadie probó que hubiera gente en América antes de Clovis. Te invitaron, con otros especialistas, a comprobarlo. Primero estuviste en Kentucky mirando los objetos. Después en Valdivia, con más cajas y más charlas. Ahora estás parado al lado del arroyo, y del campamento queda muy poco: una topadora arrasó casi todo en 1988.\nViste puntas de piedra que son indiscutibles y piedras que podrían ser del río. Tenés en la valija las pruebas de imprenta de un libro de mil páginas. En la última reunión hay que decidir qué va a decir el grupo. Si firman, cambian los manuales.",
         sabian="Que las fechas daban unos 12.500 años de carbono 14, que son unos 14.500 de calendario. Que en otras partes los hallazgos muy viejos habían resultado errores. Que en 1993 tres arqueólogos, Meltzer y el propio Dillehay entre ellos, habían visitado el sitio brasileño de Pedra Furada y no quedaron convencidos.",
-        no_sabian="Que el libro tenía cientos de errores sin corregir. Que dos años después un colega los iba a publicar. Que aparecerían otros sitios anteriores a Clovis, y que en 2026 se volvería a discutir la edad del lugar.",
+        no_sabian="Que el libro iba a salir con muchos errores sin corregir. Que dos años después un colega los iba a señalar en público. Que aparecerían otros sitios anteriores a Clovis, y que en 2026 se volvería a discutir la edad del lugar.",
         opciones=[
             opcion("Firmar que Monte Verde es un campamento humano y que tiene esa edad.", "el grupo de la visita, con David Meltzer y Donald Grayson a la cabeza",
                    "Hay puntas, cuerdas y fogones, y las fechas coinciden entre sí. Seguir pidiendo más sería tener una regla que nadie puede cumplir. El que estuvo equivocado tiene que poder decirlo.",
@@ -183,7 +183,7 @@ WEEK = {
                    "La opinión de unos pocos expertos no confirma una hipótesis. Además, en América del Sur ya había datos de otros sitios anteriores a Clovis. El acuerdo tiene que salir de leer las pruebas con detalle.",
                    "Sin una declaración fuerte, muchos colegas ni van a abrir el libro. En la práctica, el silencio le sirve a la idea vieja."),
         ],
-        que_paso="Firmaron, también Haynes, el geólogo que había construido la hipótesis de Clovis. Dijeron que el nivel principal era un sitio humano de esa edad y que había habido «completa unanimidad». Sobre otro nivel más hondo, de unos 33.000 años, no se pronunciaron. También pidieron a los lectores que revisaran los informes por su cuenta.\nFiedel lo hizo, y en 1999 publicó una lista larga de contradicciones. El equipo de Dillehay respondió y sacó una fe de erratas. Monte Verde quedó en los manuales casi treinta años. En 2026 Surovell y Méndez reabrieron la cuestión. Meltzer, el de la visita, les contestó: no lo convencieron, y aunque tuvieran razón, dijo, hay gente anterior a Clovis en otros lados.",
+        que_paso="Firmaron, también Haynes, el geólogo que había construido la hipótesis de Clovis. Dijeron que el nivel principal era un sitio humano de esa edad y que había habido «completa unanimidad». Sobre otro nivel más hondo, de unos 33.000 años, no se pronunciaron. También pidieron a los lectores que revisaran los informes por su cuenta.\nFiedel lo hizo, y en 1999 publicó una lista larga de contradicciones. El equipo de Dillehay respondió, y en 2002 la editorial sacó una fe de erratas. Monte Verde quedó en los manuales casi treinta años. En 2026 Surovell y Méndez reabrieron la cuestión. Meltzer, el de la visita, les contestó: no lo convencieron, y aunque tuvieran razón, dijo, hay gente anterior a Clovis en otros lados.",
     ),
     "vocab": [
         ["Sahul", "El continente que formaban Australia, Nueva Guinea y Tasmania cuando el mar estaba más bajo.",
@@ -194,8 +194,8 @@ WEEK = {
          "Los cazadores de Beringia no sabían que estaban entre dos continentes.", "Un puente angosto. Le dicen «puente de Bering», pero era un territorio ancho donde se podía vivir por generaciones."],
         ["Clovis", "Un tipo de punta de lanza con una acanaladura en la base, de hace unos 13.000 años, y la gente que la usaba en América del Norte.",
          "En Montana enterraron a un nene con más de cien objetos Clovis.", "Un pueblo con una sola lengua y un solo nombre: la palabra describe una manera de tallar piedra."],
-        ["Edad de Hielo", "El último período muy frío. Su momento peor fue hace unos 23.000 a 19.000 años, con glaciares sobre medio Canadá y el norte de Europa.",
-         "En la Edad de Hielo se podía ir de Siberia a Alaska sin mojarse.", "Un mundo todo congelado: en África, Australia y buena parte de América no había glaciares, aunque hacía más frío y llovía menos."],
+        ["Edad de Hielo", "El último período muy frío. Su momento peor fue hace unos 23.000 a 19.000 años, con glaciares sobre casi todo Canadá y el norte de Europa.",
+         "En la Edad de Hielo se podía ir de Siberia a Alaska sin mojarse.", "Un mundo todo congelado: en África, Australia y buena parte de América casi no había glaciares, salvo en las montañas, aunque hacía más frío y llovía menos."],
         ["Corredor sin hielo", "La franja de tierra que se abrió en el oeste de Canadá cuando se separaron los dos grandes glaciares.",
          "Cuando se abrió el corredor sin hielo, todavía no había pasto ni bisontes.", "La ruta de la costa, que se liberó antes y pasaba por las islas y playas del Pacífico."],
         ["Megafauna", "Los animales grandes, de más de unos 45 kilos. Se usa sobre todo para los que se extinguieron al final de la Edad de Hielo.",
@@ -259,15 +259,15 @@ WEEK = {
         obra("serie", "Bentley Dean y Martin Butler", "First Footprints", 2013, "Cuatro capítulos sobre los primeros pobladores de Australia, filmados con las comunidades. En inglés."),
     ],
     "fuentes": [
-        ["Mario Pino y Tom Dillehay, «Monte Verde II: an assessment of new radiocarbon dates and their sedimentological context», *Antiquity* 97 (2023)", "https://doi.org/10.15184/aqy.2023.32"],
-        ["Todd Surovell y otros, «A mid-Holocene age for Monte Verde…», *Science* 391 (2026), resumen", "https://www.usgs.gov/publications/a-mid-holocene-age-monte-verde-challenges-timeline-human-colonization-south-america"],
         ["Tres críticas al artículo de 2026: Waters y otros, Dillehay y otros, Meltzer y otros (mayo de 2026)", "https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf"],
         ["Tom Dillehay y otros, respuesta en *PaleoAmerica* (agosto de 2026)", "https://doi.org/10.1080/20555563.2026.2699017"],
         ["Kristina Killgrove, sobre la polémica de 2026, *Live Science*", "https://www.livescience.com/archaeology/americas/monte-verde-one-of-the-earliest-indigenous-sites-in-south-america-is-much-younger-than-thought-study-claims-but-others-call-it-egregiously-poor-geological-work"],
         ["*National Geographic*, sobre la nueva datación de Monte Verde (2026): la opinión de Calogero Santoro", "https://www.nationalgeographic.com/history/article/monte-verde-redated"],
         ["David Meltzer y otros, «On the Pleistocene antiquity of Monte Verde, southern Chile», *American Antiquity* 62 (1997), resumen", "https://www.cambridge.org/core/journals/american-antiquity/article/on-the-pleistocene-antiquity-of-monte-verde-southern-chile/C2881B00F15E74B27780CD989E6AB595"],
         ["Mark Rose, «The Importance of Monte Verde», *Archaeology* (1999): Folsom, Clovis, Haynes y la visita de 1997", "https://archive.archaeology.org/online/features/clovis/rose1.html"],
-        ["Stuart Fiedel, su crítica al informe de Monte Verde, *Archaeology* (1999)", "https://archive.archaeology.org/online/features/clovis/fiedel.html"],
+        ["Tom Dillehay y otros, «Correcting Fiedel, Once Again…», *Radiocarbon* (2022): los errores del informe y la fe de erratas", "https://www.cambridge.org/core/product/F189594A2525F64CF7B6ED0DE52D0868/core-reader"],
+        ["*The Christian Science Monitor*, sobre la visita a Monte Verde y la huella (12 de febrero de 1997)", "https://csmonitor.com/1997/0212/021297.us.us.6.html"],
+        ["*Archaeology*, el entierro del Anciano de Kennewick (2017)", "https://archaeology.org/news/2017/02/21/170221-washington-kennewick-man-reburied/"],
         ["Gustavo Politis, reseña de *Monte Verde* de Dillehay, *Chungara* 37 (2005)", "https://www.chungara.cl/Vols/2005/Vol37-2/Monte_verde.pdf"],
         ["Universidad de Utah, el proyecto sobre la papa de Monte Verde", "https://anthro.utah.edu/research/archaeobotany/monte_verde.php"],
         ["Chris Clarkson y otros, «Human occupation of northern Australia by 65,000 years ago», *Nature* (2017)", "https://faculty.washington.edu/bmarwick/PDFs/Clarkson_Jacobs_Marwick_2017.pdf"],
@@ -292,7 +292,7 @@ WEEK = {
     ],
     "dudas": [
         "La edad de Monte Verde está en plena discusión. Contamos lo publicado hasta agosto de 2026; del artículo de *Science* leímos el resumen y lo que citan sus críticos, no el texto entero.",
-        "Las descripciones de la huella de Monte Verde no coinciden en si era de un adulto o de un chico.",
+        "Las descripciones de la huella de Monte Verde no coinciden en si era de un adulto, de un adolescente o de un chico.",
         "Las papas de Monte Verde se identificaron como *Solanum maglia* en 1987; un equipo que incluye al propio Dillehay revisa esa identificación.",
         "Del informe de la visita de 1997 leímos el resumen y las frases que citan otros. No vimos el artículo completo.",
         "No encontramos una cifra segura de cuánta gente salió de África en la migración principal: los cálculos genéticos hablan de pocos miles y cambian según el método.",

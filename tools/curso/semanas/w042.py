@@ -144,7 +144,7 @@ WEEK = {
         voces=[
             voz(
                 "Louis Baudin", "*El imperio socialista de los incas* (1928)",
-                "Sobre las viejas comunidades campesinas, los incas montaron un socialismo de Estado: censos, trabajo obligatorio, reservas y reparto. Nadie moría de hambre y nadie era libre de hacer otra cosa. La persona terminó absorbida por el Estado, gota a gota.",
+                "Sobre las viejas comunidades campesinas, los incas montaron un socialismo de Estado: censos, trabajo obligatorio, reservas y reparto. Nadie moría de hambre y nadie era libre de hacer otra cosa. La persona terminó absorbida por el Estado.",
                 "Era economista y liberal, y no escribía para elogiar. Se apoya en los cronistas: un mínimo de comida asegurado, pobreza extrema casi desconocida, estadísticas, un funcionario para cada grupo. Reconoce que no era un socialismo puro, porque había propiedad en manos de nobles y señores, y que se aplicó distinto en cada región. Un capítulo se llama, en la versión inglesa, «A Menagerie of Happy Men»: algo así como un zoológico de hombres felices.",
                 "Murra lo respetaba, y le señaló algo incómodo: el economista conservador repetía el relato que los nobles incas les habían contado a los españoles, el de los reyes que civilizaron a unos salvajes. Casi todo lo que les atribuye, del ayllu a las terrazas, era mucho más viejo que ellos.",
                 postura="Socialismo de Estado, y lo lamenta",

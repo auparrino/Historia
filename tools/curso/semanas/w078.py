@@ -29,7 +29,7 @@ WEEK = {
                     },
                     {
                         "h": "Una viuda, una cervecería y una bomba",
-                        "r": "Broad Street, en el Soho, era una calle de talleres y piezas alquiladas. Tenía una bomba de mano muy querida, porque su agua era fresca. La noche del 31 de agosto de 1854 la gente empezó a caer. En diez días murieron más de quinientas personas.\nEl médico **John Snow** vivía cerca y ya sospechaba del agua desde 1849. Buscó a los muertos en el registro y fue a preguntar. En un asilo de pobres rodeado de casas con muertos vivían 535 personas y murieron cinco: tenía pozo propio. En la cervecería de la calle no murió nadie. Los obreros, explicó el dueño, tomaban cerveza.\nY había una viuda en Hampstead, lejos de todo. Le gustaba tanto el agua de Broad Street que se la hacía llevar en carro. Tomó de esa botella y murió. El 8 de septiembre las autoridades del barrio sacaron la manija de la bomba.",
+                        "r": "Broad Street, en el Soho, era una calle de talleres y piezas alquiladas. Tenía una bomba de mano muy querida, porque su agua era fresca. La noche del 31 de agosto de 1854 la gente empezó a caer. En diez días murieron más de quinientas personas.\nEl médico **John Snow** vivía cerca y ya sospechaba del agua desde 1849. Buscó a los muertos en el registro y fue a preguntar. En un asilo de pobres rodeado de casas con muertos vivían 535 personas y murieron cinco: tenía pozo propio. En la cervecería de la calle no murió nadie. Los obreros tomaban la cerveza que les daba la casa, explicó el dueño, y había un pozo propio.\nY había una viuda en Hampstead, lejos de todo. Le gustaba tanto el agua de Broad Street que se la hacía llevar en carro. Tomó de esa botella y murió. El 8 de septiembre las autoridades del barrio sacaron la manija de la bomba.",
                         "warn": "El cuento dice que sacar la manija frenó la epidemia. El propio Snow escribió que los casos ya venían bajando y que no se podía saber. El mapa famoso tampoco fue la pista: muestra muertes hasta el 30 de septiembre, así que lo terminó después.",
                     },
                     {
@@ -37,12 +37,12 @@ WEEK = {
                         "r": "Viena, 1847. En el hospital general había dos salas de parto. En la que atendían estudiantes de medicina, muchas madres morían de **fiebre puerperal**, una infección después del parto: en 1846, más de once de cada cien. En la sala de las parteras morían menos de tres. Las mujeres lo sabían, y algunas rogaban que no las mandaran a la primera.\nEl húngaro **Ignaz Semmelweis** ató cabos cuando un amigo murió tras cortarse en una autopsia. Los estudiantes venían de abrir cadáveres y llevaban algo en las manos. Ordenó lavárselas con cal clorada. En abril moría el 18 % de las parturientas; en junio, el 2 %.\nMuchos colegas lo rechazaron. No podía explicar qué era ese «algo», y estaba diciendo que los médicos mataban a sus pacientes. Él, cada vez más furioso, los insultó por carta. Murió en un asilo para enfermos mentales en 1865.",
                     },
                     {
-                        "h": "Crimea: dos mujeres y una cloaca tapada",
-                        "r": "En la guerra de Crimea (1853-1856), a los soldados británicos los mataron sobre todo las enfermedades. **Florence Nightingale** llegó al hospital de Scutari, frente a Constantinopla, con 38 enfermeras. Puso orden en la comida, la ropa y la limpieza, y juntó datos. En 1855 una comisión enviada desde Londres encontró el edificio sobre una cloaca tapada y un caballo muerto bloqueando un caño de agua. Cuando lo limpiaron, las muertes cayeron. Después de la guerra ella dibujó gráficos para que los ministros lo entendieran.\n**Mary Seacole**, jamaiquina, hija de una curandera negra y un escocés, había atendido enfermos de cólera en Panamá. Se ofreció como enfermera en Londres y la rechazaron. Viajó por su cuenta y abrió cerca del frente un negocio con comida, tragos y remedios. También asistió a heridos en el campo de batalla.",
+                        "h": "Crimea: dos mujeres y un hospital sucio",
+                        "r": "En la guerra de Crimea (1853-1856), a los soldados británicos los mataron sobre todo las enfermedades. **Florence Nightingale** llegó al hospital de Scutari, frente a Constantinopla, con 38 enfermeras. Puso orden en la comida, la ropa y la limpieza, y juntó datos. En marzo de 1855 una comisión enviada desde Londres empezó a destapar y lavar las cloacas, a sacar carros de basura y a enterrar animales muertos. En las semanas siguientes las muertes cayeron. Después de la guerra ella dibujó gráficos para que los ministros lo entendieran.\n**Mary Seacole**, jamaiquina, hija de una curandera negra y un escocés, había atendido enfermos de cólera en Panamá. Se ofreció como enfermera en Londres y la rechazaron. Viajó por su cuenta y abrió cerca del frente un negocio con comida, tragos y remedios. También asistió a heridos en el campo de batalla.",
                         "ex": [
                             ["«¿Evitaban estas señoras mi ayuda porque mi sangre corría bajo una piel algo más oscura que la suya?»", "Mary Seacole, *Wonderful Adventures of Mrs. Seacole in Many Lands* (1857), cap. VIII. Traducción nuestra"],
                         ],
-                        "warn": "Algunos relatos las ponen a competir. La socióloga Lynn McDonald sostiene que a Seacole se le atribuye de más como enfermera. Su libro alcanza para conocerla: una empresaria que sabía curar y que viajó sin permiso de nadie.",
+                        "warn": "Cuánto hizo la limpieza se discute. El investigador Mike Hinton compara las cifras de Scutari con las del frente, ve que bajaron a la par y piensa que pesó más la mejora de los soldados allá.\nAlgunos relatos ponen a competir a las dos mujeres. La socióloga Lynn McDonald sostiene que a Seacole se le atribuye de más como enfermera. Su libro alcanza para conocerla: una empresaria que sabía curar y que viajó sin permiso de nadie.",
                     },
                     {
                         "h": "Los microbios: ver al culpable",
@@ -75,7 +75,7 @@ WEEK = {
                     },
                     {
                         "h": "Ciudades que crecían más rápido que sus caños",
-                        "r": "La fábrica y el puerto juntaron en pocas décadas a cientos de miles de personas. Las casas se dividían en piezas, y las piezas en rincones. El pozo de agua quedaba a metros del pozo ciego, donde iban los excrementos.\nEn Buenos Aires pasó lo mismo. En 1867 y 1868 el cólera mató en la provincia a unas 15.000 personas; en 1871 la fiebre amarilla mató en la ciudad a más de 13.000. El médico **Guillermo Rawson**, primer profesor de higiene del país, contó los conventillos: en 1883 eran 1.868, con 64.126 personas.\nA los lectores ricos les habló por donde les dolía. La enfermedad sale de esas piezas, les dijo, y llega hasta la cuna del palacio.",
+                        "r": "La fábrica y el puerto juntaron en pocas décadas a cientos de miles de personas. Las casas se dividían en piezas, y las piezas en rincones. El pozo de agua quedaba a metros del pozo ciego, donde iban los excrementos.\nEn Buenos Aires pasó lo mismo. En 1867 y 1868 el cólera mató en la provincia a unas 15.000 personas; en 1871 la fiebre amarilla mató en la ciudad a más de 13.000. El médico **Guillermo Rawson**, primer profesor de higiene del país, contó los conventillos: en 1883 eran 1.868, con 64.126 personas.\nA los lectores ricos les habló por donde les dolía. El aire de esas piezas, les dijo, puede llegar hasta un palacio y enfermar a un hijo. Era la teoría del miasma, puesta a trabajar por los pobres.",
                         "ex": [
                             ["«…la sociedad entera, los ricos y los poderosos, lo mismo que los pobres y desgraciados, están solidariamente interesados en suprimir con todas sus fuerzas esos focos de infección…».", "Guillermo Rawson, *Estudio sobre las casas de inquilinato de Buenos Aires*, en *Escritos y discursos* (1891)"],
                         ],
@@ -100,7 +100,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió de a poco: mujeres con guardapolvo",
-                        "r": "Nightingale abrió en Londres una escuela de enfermeras en 1860. Cuidar enfermos pasó a ser un oficio con estudio, sueldo y uniforme, aunque siempre por debajo del médico.\nSer médica costaba más. **Cecilia Grierson**, maestra, hija de una familia de origen escocés e irlandés, entró en la Facultad de Medicina de Buenos Aires en 1883. Le hicieron explicar por escrito por qué quería estudiar. Se recibió en 1889, la primera en la Argentina. Fundó una escuela de enfermeras y enseñó primeros auxilios.\nNo la dejaron operar en el hospital ni le dieron la cátedra. Tenía el mismo título que los demás.",
+                        "r": "Nightingale abrió en Londres una escuela de enfermeras en 1860. Cuidar enfermos pasó a ser un oficio con estudio, sueldo y uniforme, aunque siempre por debajo del médico.\nSer médica costaba más. **Cecilia Grierson**, maestra, hija de una familia de origen escocés e irlandés, entró en la Facultad de Medicina de Buenos Aires en 1883. Se recibió en 1889, la primera en la Argentina. Fundó una escuela de enfermeras y enseñó primeros auxilios.\nQuiso enseñar en la Facultad y ser médica jefa de sala, y no lo consiguió. Tenía el mismo título que los demás.",
                     },
                     {
                         "h": "Siguió igual: el cólera no se fue",
@@ -151,7 +151,7 @@ WEEK = {
             voz(
                 "Thomas McKeown", "«Reasons for the Decline of Mortality…» (1962, con R. G. Record) y *The Modern Rise of Population* (1976)",
                 "La medicina tuvo poco que ver, y las obras de higiene, menos de lo que se cree. La causa principal fue que la gente vivía mejor y, sobre todo, comía mejor. Un cuerpo bien alimentado resiste infecciones que matan a uno con hambre.",
-                "Va descartando. La mayoría moría de enfermedades que se contagian por el aire, como la tuberculosis, y una cloaca no las frena. La tuberculosis ya había caído muchísimo antes de que existiera un remedio. Las del agua, como el cólera, eran una parte chica de las muertes. Si no fue el médico ni el caño, queda el plato.",
+                "Va descartando. La mayor parte de la mejora vino de enfermedades que se contagian por el aire, como la tuberculosis, y una cloaca no las frena. La tuberculosis ya había caído muchísimo antes de que existiera un remedio. Las del agua, como el cólera, eran una parte chica de esa baja. Si no fue el médico ni el caño, queda el plato.",
                 "Explica por descarte: no muestra con pruebas directas que se comiera mejor justo entonces. Además, las causas de muerte del siglo XIX están mal anotadas. Si se confunde una tuberculosis con una bronquitis, la cuenta cambia entera.",
                 postura="Fue, sobre todo, la comida",
             ),
@@ -182,7 +182,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="la noche del jueves 7 de septiembre de 1854", lugar="la parroquia de St. James, Londres",
-        situacion="Sos uno de los Guardianes de la parroquia, los vecinos que administran la ayuda a los pobres. En una semana murieron cientos de personas a pocas cuadras de acá. Una noche llegó a haber 82 cuerpos juntos en la sala de los muertos.\nEntra un médico del barrio, John Snow, y pide hablar. Trae una lista. De 83 muertos de los primeros días, a 61 sus familias los vieron tomar agua de la bomba de Broad Street. Propone sacarle la manija.\nLa bomba es la preferida del barrio. El agua sale clara. Algunos enfermos creen que les hace bien y la piden. Afuera, casi todos los médicos dicen que el veneno está en el aire.",
+        situacion="Sos uno de los Guardianes de la parroquia, los vecinos que administran la ayuda a los pobres. En una semana murieron cientos de personas a pocas cuadras de acá.\nEntra un médico del barrio, John Snow, y pide hablar. Trae una lista. De 83 muertos de los primeros días, a 61 sus familias los vieron tomar agua de la bomba de Broad Street. Propone sacarle la manija.\nLa bomba es la preferida del barrio. El agua sale clara. Algunos enfermos creen que les hace bien y la piden. Afuera, casi todos los médicos dicen que el veneno está en el aire.",
         sabian="Que la gente moría cerca de la bomba. Que en el asilo de pobres, con pozo propio, casi no había muertos. Que los casos nuevos eran menos cada día, y que tres de cada cuatro vecinos de las calles más golpeadas se habían ido.",
         no_sabian="Que existía una bacteria del cólera. Que un pozo ciego roto filtraba al pozo de la bomba. Que al día siguiente, en la casa de al lado, iba a caer enfermo el padre del primer bebé, y que sus desechos irían al mismo lugar.",
         opciones=[
@@ -204,7 +204,7 @@ WEEK = {
         ["Pandemia", "Epidemia que se extiende por muchos países o por varios continentes al mismo tiempo.",
          "La que salió de Bengala en 1817 llegó en pocos años a China, Omán y el Cáucaso.", "*Epidemia*, que es un aumento fuerte de casos en un lugar, y *endemia*, una enfermedad que está siempre presente en una zona."],
         ["Microbio", "Ser vivo tan chico que solo se ve con microscopio. Las bacterias son microbios, y la mayoría no nos hace nada.",
-         "Con microbios se hacen el pan, el yogur y la cerveza que salvó a los obreros de Broad Street.", "Un *virus*, mucho más chico, que solo se multiplica adentro de una célula. La viruela la causa un virus."],
+         "Con microbios se hacen el pan, el yogur y la cerveza, como la que tomaban los obreros de Broad Street.", "Un *virus*, mucho más chico, que solo se multiplica adentro de una célula. La viruela la causa un virus."],
         ["Teoría microbiana", "La idea de que cada enfermedad infecciosa la causa un microbio particular, que pasa de un enfermo a un sano.",
          "Koch la puso a prueba con la tuberculosis: aisló la bacteria, la crió aparte y con ella enfermó animales.", "La teoría de los *miasmas*, que culpaba al aire podrido y no buscaba un culpable distinto para cada enfermedad."],
         ["Epidemiología", "El estudio de cómo se reparten las enfermedades entre la gente: quién se enferma, dónde, cuándo y en qué se diferencia del que no.",
@@ -266,7 +266,6 @@ WEEK = {
         ["Guillermo Rawson, *Escritos y discursos* (Buenos Aires, 1891), tomo I: el estudio sobre las casas de inquilinato", "https://archive.org/details/escritosydiscur00rawsgoog"],
         ["James Colgrove, «The McKeown Thesis: A Historical Controversy and Its Enduring Influence», *American Journal of Public Health* 92 (2002)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447153/"],
         ["Simon Szreter, «Rethinking McKeown», *American Journal of Public Health* 92 (2002)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447152/"],
-        ["Simon Szreter, «The Importance of Social Intervention…», *Social History of Medicine* 1 (1988): ficha", "https://doi.org/10.1093/shm/1.1.1"],
         ["Toke Aidt, Romola Davenport y Felix Gray, «New Perspectives on the Contribution of Sanitary Investments to Mortality Decline in English Cities, 1845-1909», *Economic History Review* 76 (2023)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952366/"],
         ["David Cutler y Grant Miller, «The Role of Public Health Improvements in Health Advances», *Demography* 42 (2005): resumen", "https://doi.org/10.1353/dem.2005.0002"],
         ["D. Mark Anderson, Kerwin Charles y Daniel Rees, «Reexamining the Contribution of Public Health Efforts to the Decline in Urban Mortality», *American Economic Journal: Applied Economics* 14 (2022): resumen", "https://doi.org/10.1257/app.20190034"],
@@ -275,6 +274,9 @@ WEEK = {
         ["Elias Nosrati, Michael Kelly y Simon Szreter, «Infant Mortality and Social Causality», *British Journal of Sociology* 75 (2024): Newsholme y las cifras de 1911", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617806/"],
         ["Patricia Watterson, tesis sobre la mortalidad infantil en Inglaterra y Gales (London School of Hygiene, 1987)", "https://researchonline.lshtm.ac.uk/id/eprint/4656739/"],
         ["Hansard, 15 de junio de 1915: nacimientos y muertes de menores de un año por trimestre, 1910-1915", "https://api.parliament.uk/historic-hansard/written-answers/1915/jun/15/birth-bate-and-infantile-mortality"],
+        ["Mike Hinton, «Resolved Near the Front»: las muertes de Scutari comparadas con las del frente", "https://www.friendsofmillbank.org/downloads/Resolved_Near_the_Front-Hinton.pdf"],
+        ["Lynn McDonald, «Florence Nightingale and her Crimean War Statistics», Gresham College: la limpieza de Scutari en 1855", "https://www.gresham.ac.uk/node/12867"],
+        ["Universidad de Buenos Aires, nota sobre Cecilia Grierson, con sus propias palabras sobre la cátedra", "https://www.uba.ar/ubanoticias/noticias/194"],
         ["Lynn McDonald, «Mary Seacole and Claims of Evidence-Based Practice and Global Influence», *Nursing Open* (2016)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5047327/"],
         ["Natasha McEnroe, «Celebrating Florence Nightingale's Bicentenary», *The Lancet* (2020)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7252134/"],
         ["Science Museum (Londres), «Cholera in Victorian London»: Chadwick, el Gran Hedor y Bazalgette", "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/cholera-victorian-london"],
@@ -294,6 +296,7 @@ WEEK = {
         "La mortalidad infantil inglesa tuvo su pico en 1899, pero no damos el número: la tesis que consultamos dice 183 por mil y otras series dan una cifra más baja. La de 1914 la calculamos con los nacimientos y las muertes que se informaron al Parlamento.",
         "Que la manija de Broad Street se volvió a poner después de la epidemia lo encontramos en Wikipedia y no en un documento de la parroquia.",
         "Los presos de Río deportados al Acre son 461 en la cuenta más repetida y 1.400 en informes oficiales que cita Francisco Bento da Silva. No sabemos cuál está completa.",
+        "En 1904, cuántos de los deportados al Acre tuvieron juicio no lo pudimos comprobar en los archivos; seguimos a los historiadores de la revuelta.",
         "Las cifras de Hamburgo, de las salas de parto de Viena y del cólera en París salen de Wikipedia; no pudimos abrir los estudios de donde las toma.",
     ],
 }

@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El pan de cada día",
-                        "r": "Una casa de Pompeya no siempre tenía horno. El pan se compraba en la calle: ya se excavaron más de treinta panaderías. Muchas molían su propio grano, con piedras pesadas que hacía girar un burro.\nEn 2023 los arqueólogos presentaron una que estaba pegada a una casa elegante. Las ventanas eran chicas, altas y con rejas. La única salida daba a la casa del dueño. En el piso había marcas para ordenar las vueltas de los animales, que trabajaban con los ojos tapados. El director del sitio, Gabriel Zuchtriegel, cree que ahí encerraban a personas esclavizadas.\nEn el siglo II, Apuleyo metió a un personaje de novela en un molino así. Vio hombres con la espalda llena de golpes, la frente marcada con letras y anillas en los pies, blancos de harina.",
+                        "r": "Una casa de Pompeya no siempre tenía horno. El pan se compraba en la calle: los arqueólogos ya excavaron decenas de panaderías. Muchas molían su propio grano, con piedras pesadas que hacía girar un burro.\nEn 2023 los arqueólogos presentaron una que estaba pegada a una casa elegante. Las ventanas eran chicas, altas y con rejas. La única salida daba a la casa del dueño. En el piso había marcas para ordenar las vueltas de los animales, que trabajaban con los ojos tapados. El director del sitio, Gabriel Zuchtriegel, cree que ahí encerraban a personas esclavizadas.\nEn el siglo II, Apuleyo metió a un personaje de novela en un molino así. Vio hombres con la espalda llena de golpes, la frente marcada con letras y anillas en los pies, blancos de harina.",
                         "ex": [["«…las frentes marcadas con letras, el pelo a medio rapar y los pies con anillas».", "Apuleyo, *Las metamorfosis* (o *El asno de oro*), libro IX, 12; traducido del latín. Es ficción, pero describe un mundo que sus lectores conocían"]],
                     },
                     {
@@ -37,13 +37,13 @@ WEEK = {
                     },
                     {
                         "h": "Esclavos y libertos",
-                        "r": "Nadie contó a los esclavizados de todo el Imperio. El historiador Walter Scheidel propuso un 10 por ciento como piso, con más en Italia. Algunos nacían en la casa; a otros los traía la guerra o el comercio, o los habían recogido de bebés.\nLa vida dependía del dueño. Había mineros, nodrizas, maestros y contadores. Roma liberaba con bastante frecuencia, y el **liberto**, el que había sido liberado, podía llegar a ciudadano. Seguía debiéndole servicios a su antiguo amo.\nTambién estaba el terror. En el año 61 un esclavo mató al prefecto de Roma, Pedanio Segundo. La costumbre mandaba ejecutar a todos los esclavos que vivían bajo ese techo: eran cuatrocientos, con mujeres y chicos. Mucha gente salió a la calle a impedirlo. El Senado votó que sí, y Nerón puso soldados a lo largo del camino.",
-                        "tip": "El Céler del pan aparece después en una lista de libertos. Parece que sobrevivió al Vesubio y que consiguió la libertad.",
+                        "r": "Nadie contó a los esclavizados de todo el Imperio. El historiador Walter Scheidel propuso alrededor de un 10 por ciento, con más en Italia; otros calculan casi el doble. Algunos nacían en la casa; a otros los traía la guerra o el comercio, o los habían recogido de bebés.\nLa vida dependía del dueño. Había mineros, nodrizas, maestros y contadores. Roma liberaba con bastante frecuencia, y el **liberto**, el que había sido liberado, podía llegar a ciudadano. Seguía debiéndole servicios a su antiguo amo.\nTambién estaba el terror. En el año 61 un esclavo mató al prefecto de Roma, Pedanio Segundo. La costumbre mandaba ejecutar a todos los esclavos que vivían bajo ese techo: eran cuatrocientos, con mujeres y chicos. Mucha gente salió a la calle a impedirlo. El Senado votó que sí, y Nerón puso soldados a lo largo del camino.",
+                        "tip": "En unas listas de mármol de Herculano figura un liberto llamado Quinto Granio Céler. Quizás es el del pan, ya libre. Muchas páginas aseguran que además sobrevivió al Vesubio, pero eso no está probado.",
                     },
                     {
                         "h": "Nacer, y que te dejen vivir",
-                        "r": "En junio del año 1 a. C., Hilarión, un trabajador egipcio, le escribió desde Alejandría a Alis, que esperaba un hijo. Le pide que cuide al nene que ya tienen y promete mandarle la paga. Después dice: «si es varón, dejalo; si es nena, exponela».\n**Exponer** a un bebé era abandonarlo. A veces moría. Otras veces alguien lo recogía, y era común criarlo como esclavo. La ley romana lo permitía. No se sabe con qué frecuencia pasaba.\nAun los hijos queridos corrían peligro. Con los censos de Egipto, Roger Bagnall y Bruce Frier calcularon para las mujeres una esperanza de vida al nacer de entre 22 y 25 años. Más o menos un tercio de las nenas moría antes de cumplir uno.",
-                        "warn": "Una esperanza de vida de 25 años no quiere decir que la gente fuera vieja a los 25. El promedio baja por todos los chicos que morían. Quien llegaba a los diez tenía una buena posibilidad de conocer a sus hijos grandes.",
+                        "r": "En junio del año 1 a. C., Hilarión, un trabajador egipcio, le escribió desde Alejandría a Alis, que esperaba un hijo. Le pide que cuide al nene que ya tienen y promete mandarle la paga. Después dice: «si es varón, dejalo; si es nena, exponela».\n**Exponer** a un bebé era abandonarlo. A veces moría. Otras veces alguien lo recogía, y era común criarlo como esclavo. La ley romana lo permitía. No se sabe con qué frecuencia pasaba.\nAun los hijos queridos corrían peligro. Con los censos de Egipto, Roger Bagnall y Bruce Frier calcularon para las mujeres una esperanza de vida al nacer de unos 22 años y medio. Los censos registraban mal a los bebés, así que esa parte de la cuenta sale de comparar con otras poblaciones.",
+                        "warn": "Una esperanza de vida de 22 años no quiere decir que la gente fuera vieja a los 22. El promedio baja por todos los chicos que morían. Quien llegaba a los diez tenía una buena posibilidad de conocer a sus hijos grandes.",
                     },
                     {
                         "h": "Medias para la frontera",
@@ -83,7 +83,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: llegó una enfermedad sin nombre",
-                        "r": "En 165 el ejército peleaba en la Mesopotamia. La tradición dice que los soldados trajeron de ahí una enfermedad nueva, con fiebre y una erupción oscura en todo el cuerpo. El médico Galeno la vio y la describió. Volvió en oleadas durante más de veinte años.\nEn Soknopaiou Nesos, una aldea de Egipto, había 244 varones registrados en septiembre de 178. En enero murieron 59, y en febrero, 19. Casi uno de cada tres en dos meses. Otros lugares quizás casi no la sintieron.\nPor eso las cuentas para todo el Imperio van del 2 por ciento a un tercio de la población. Se la llama peste antonina por la familia de los emperadores.",
+                        "r": "En 165 el ejército peleaba en la Mesopotamia. La tradición dice que los soldados trajeron de ahí una enfermedad nueva, con fiebre y una erupción oscura en todo el cuerpo. El médico Galeno la vio y la describió. Volvió en oleadas durante más de veinte años.\nEn Soknopaiou Nesos, una aldea de Egipto, había 244 varones registrados en septiembre de 178. En enero de 179 murieron 59, y en febrero, 19. Casi uno de cada tres en dos meses. Otros lugares quizás casi no la sintieron.\nPor eso las cuentas para todo el Imperio van del 1 al 25 por ciento de la población, y algunas más arriba. Se la llama peste antonina por la familia de los emperadores.",
                         "warn": "Muchos libros dicen que fue viruela. En 2022, Newfield, Duggan y Poinar advirtieron que los genes de ese virus hacen dudar de que existiera entonces una viruela como la que conocemos. Que sepamos, nadie encontró el germen en un esqueleto de esa epidemia.",
                     },
                     {
@@ -92,7 +92,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: la cosecha manda",
-                        "r": "Con todos sus caminos y sus barcos, era un mundo de campesinos. Un mal año se pagaba con hambre. Las ciudades tenían reservas; las aldeas, mucho menos.\nTambién siguió la esclavitud. Los emperadores le pusieron algún límite a la crueldad de los amos, y casi ninguna voz de la época propuso terminar con ella. Los libertos compraban esclavos.\nY siguió la desigualdad ante la ley, que empeoró. Entre los siglos II y III los tribunales se acostumbraron a distinguir entre gente «más honorable» y gente «más humilde», y por el mismo delito a los segundos les tocaba el látigo o las minas. En ese mundo crecían unas comunidades chicas que se juntaban antes del amanecer a cantarle a Cristo. Las vas a encontrar en la decisión, y otra vez en la semana 22.",
+                        "r": "Con todos sus caminos y sus barcos, era un mundo de campesinos. Un mal año se pagaba con hambre. Las ciudades tenían reservas; las aldeas, mucho menos.\nTambién siguió la esclavitud. Los emperadores le pusieron algún límite a la crueldad de los amos, y casi ninguna voz de la época propuso terminar con ella. Los libertos compraban esclavos.\nY siguió la desigualdad ante la ley, que empeoró. Entre los siglos II y III los tribunales se acostumbraron a distinguir entre gente «más honorable» y gente «más humilde», y por el mismo delito a los primeros los desterraban y a los segundos les tocaban los palos o las minas. En ese mundo crecían unas comunidades chicas que se juntaban antes del amanecer a cantarle a Cristo. Las vas a encontrar en la decisión, y otra vez en la semana 22.",
                     },
                 ],
             },
@@ -149,7 +149,7 @@ WEEK = {
             voz(
                 "Willem Jongman, Jan Jacobs y Geertje Klein Goldewijk", "«Health and wealth in the Roman Empire», *Economics & Human Biology* (2019)",
                 "Las dos cosas son ciertas a la vez. La gente tuvo más carne, más objetos y mejores casas, y también cuerpos menos sanos. Pagaron con salud la riqueza material.",
-                "Juntaron medidas de huesos de unos 10.000 esqueletos. El largo de los huesos, que depende de cómo se comió y cuánto se enfermó uno de chico, baja en los últimos siglos antes de Cristo y se recupera despacio desde el siglo II. Otros indicios de consumo hacen el camino contrario. Su explicación: ciudades apretadas y bien conectadas, ideales para los gérmenes.",
+                "Juntaron medidas de huesos de unos 10.000 esqueletos. El largo de los huesos, que depende de cómo se comió y cuánto se enfermó uno de chico, baja en los dos últimos siglos antes de Cristo y se recupera despacio desde el siglo II. Otros indicios de consumo hacen el camino contrario. Su explicación: ciudades apretadas y bien conectadas, ideales para los gérmenes.",
                 "Los esqueletos están mal repartidos en el tiempo y en el mapa, y casi nunca se sabe si eran de ricos o de pobres. Otros especialistas leen los huesos más cortos de una manera más simple: la mayoría comía mal.",
                 postura="Más cosas, menos salud",
             ),
@@ -157,7 +157,7 @@ WEEK = {
                 "David Mattingly", "*Imperialism, Power, and Identity* (2011)",
                 "Preguntar cómo vivía «el romano promedio» esconde lo importante. El Imperio mejoró unas vidas y destruyó otras. Por eso propone mirarlo desde los gobernados, y comparar experiencias muy distintas.",
                 "Excavó en Britania, en el norte de África y en Jordania. Estudia los censos y los impuestos, las tierras quitadas, la violencia sexual y las minas de cobre de Faynan, que dejaron el suelo contaminado. Por cada notable de provincia que ganó con Roma, sostiene, hubo un centenar de personas explotadas para mantenerlo.",
-                "Buena parte de los trabajadores de las minas eran libres, como él mismo reconoce. Y mirar sobre todo el abuso puede dejar en segundo plano a los provincianos que usaron las leyes, los caminos y la ciudadanía en su favor.",
+                "La mayoría de las minas no habría funcionado sin trabajadores libres, como él mismo reconoce. Y mirar sobre todo el abuso puede dejar en segundo plano a los provincianos que usaron las leyes, los caminos y la ciudadanía en su favor.",
                 postura="Depende de qué lado del poder estabas",
             ),
         ],
@@ -249,9 +249,8 @@ WEEK = {
     "fuentes": [
         ["*Tab. Vindol.* 291 y 292: las cartas de Claudia Severa", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"],
         ["*Tab. Vindol.* 154: el informe de la primera cohorte de tungros", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol154"],
-        ["*Tab. Vindol.* 164: los *Brittunculi*", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol164"],
+        ["*Tab. Vindol.* 164: los *Brittunculi* (y 346, en el mismo sitio: las medias y las sandalias)", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol164"],
         ["*Tab. Vindol.* 344: el hombre azotado", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol344"],
-        ["*Tab. Vindol.* 346: las medias y las sandalias", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol346"],
         ["Plinio el Joven, *Cartas* X, 96 y 97, en latín", "https://www.thelatinlibrary.com/pliny.ep10.html"],
         ["Tertuliano, *Apologético* 2, traducción inglesa", "https://www.newadvent.org/fathers/0301.htm"],
         ["Tácito, *Anales* XIV, 31-37 (Boudica) y 42-45 (Pedanio Segundo), trad. inglesa de Church y Brodribb", "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_14"],
@@ -260,7 +259,9 @@ WEEK = {
         ["Apuleyo, *Las metamorfosis*, libro IX, en latín", "https://www.thelatinlibrary.com/apuleius/apuleius9.shtml"],
         ["«Archaeologists Discover a Brutal Bakery-Prison at Pompeii», *Smithsonian Magazine* (2023)", "https://www.smithsonianmag.com/smart-news/archaeologists-discover-a-brutal-bakery-prison-at-pompeii-180983420/"],
         ["Pompeii in Pictures, IX.11.2: los carteles de las Asellinas (*CIL* IV 7862-7866)", "https://pompeiiinpictures.com/pompeiiinpictures/r9/9%2011%2002.htm"],
-        ["«Re-creating 2,000-year-old bread found in Pompeii», *National Geographic*: las panaderías excavadas", "https://www.nationalgeographic.com/magazine/article/re-creating-2000-year-old-bread-found-in-pompeii-post-vesuvius"],
+        ["Agnes Allroggen-Bedel, «Der Hausherr der \"Casa dei Cervi\" in Herculaneum» (1975): el sello de Céler y el liberto del mismo nombre", "https://archiv.ub.uni-heidelberg.de/propylaeumdok/3010/1/Allroggen-Bedel_Der_Hausherr_der_Casa_1975.pdf"],
+        ["*Digesto* 48.19.28 y 48.19.38, en latín: castigos distintos según el rango", "https://www.thelatinlibrary.com/justinian/digest48.shtml"],
+        ["Reseña de Kyle Harper, *The Fate of Rome*, *Bryn Mawr Classical Review* (2019): cuánto varían los cálculos de la peste", "https://bmcr.brynmawr.edu/2019/2019.10.21/"],
         ["Parque de Pompeya, la tumba de Nevoleya Tyche", "https://pompeiisites.org/en/exhibitions-and-events/nevoleia-tyche-en/"],
         ["«New Thoughts on Pompeii's Last Day», *Archaeology* (2018): la inscripción en carbón", "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"],
         ["Chrys Caragounis, sobre la carta de Hilarión (*P. Oxy.* IV 744), con el texto griego", "https://www.chrys-caragounis.com/Inscriptions.and.Papyri/Hilarion%20Letter.pdf"],
@@ -278,7 +279,8 @@ WEEK = {
         ["Wikipedia, «Herculaneum loaf», «Julia Felix», «Antonine Plague», «Lyon Tablet» y «Constitutio Antoniniana», como orientación", "https://en.wikipedia.org/wiki/Herculaneum_loaf"],
     ],
     "dudas": [
-        "La cuenta de esclavizados en todo el Imperio, cerca de un 10 por ciento como mínimo, es una estimación de Scheidel: fuera de Egipto no quedan censos que los registren.",
+        "Que el Céler del pan y el liberto Quinto Granio Céler sean la misma persona es una posibilidad que propuso la arqueóloga Agnes Allroggen-Bedel; no hay prueba.",
+        "La cuenta de esclavizados en todo el Imperio, alrededor de un 10 por ciento, es una estimación de Scheidel, y William Harris propuso entre 17 y 20: fuera de Egipto no quedan censos que los registren.",
         "Las cifras de muertos de Tácito, Josefo y Dion Casio vienen de autores antiguos que no tenían cómo contarlos bien.",
         "Los libros de Temin y de Mattingly los conocemos por reseñas detalladas; no pudimos leerlos enteros.",
         "Que las Asellinas y Zmyrina trabajaran en el bar junto al que está el cartel es una suposición de los arqueólogos.",

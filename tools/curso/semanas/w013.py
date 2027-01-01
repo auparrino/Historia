@@ -38,13 +38,13 @@ WEEK = {
                     },
                     {
                         "h": "Tres meses de camino",
-                        "r": "Imaginá que tenés que ir de Sardes, cerca del Egeo, hasta Susa, en el sur de Irán. Heródoto midió ese viaje: ciento once paradas, con posada en cada una, y noventa días a pie.\nEl correo del rey iba mucho más rápido. Cada jinete cabalgaba un día y le pasaba el mensaje al siguiente, con caballo fresco. Ni la nieve, ni la lluvia, ni el calor, ni la noche los frenaban, dice Heródoto, que no solía regalarles elogios a sus vecinos.\nLos recibos persas confirman que el sistema existía. Un viajero con permiso sellado del rey o de un sátrapa paraba en un depósito, mostraba el documento y recibía harina, cerveza o vino. El empleado lo anotaba y mandaba la cuenta a Persépolis.",
+                        "r": "Imaginá que tenés que ir de Sardes, cerca del Egeo, hasta Susa, en el sur de Irán. Heródoto midió ese viaje: ciento once paradas, con posada en cada una, y noventa días a pie.\nEl correo del rey iba mucho más rápido. Cada jinete cabalgaba un día y le pasaba el mensaje al siguiente, con caballo fresco. Ni la nieve, ni la lluvia, ni el calor, ni la noche los frenaban, dice Heródoto.\nLos recibos persas confirman que el sistema existía. Un viajero con permiso sellado del rey o de un sátrapa paraba en un depósito, mostraba el documento y recibía harina, cerveza o vino. El empleado lo anotaba y mandaba la cuenta a Persépolis.",
                         "tip": "Una frase inspirada en ese pasaje está grabada en el correo central de Nueva York. Mucha gente cree que es el lema de los carteros estadounidenses; hablaba de los persas.",
                     },
                     {
                         "h": "Las que trabajaban en Persépolis",
-                        "r": "En 1933, unos arqueólogos de Chicago encontraron en Persépolis más de treinta mil tablillas y pedazos de tablilla. Casi todas eran comprobantes: tanto grano para tal grupo, tanto vino para tal viajero.\nEl archivo llama *kurtash* a los trabajadores. Había egipcios, babilonios, licios, griegos de Jonia. Todos cobraban en comida. En las tareas simples, una mujer recibía un tercio menos que un varón. En las calificadas, lo mismo. Algunas jefas de equipo ganaban más que nadie en su grupo: cincuenta litros de grano por mes, treinta de vino y un tercio de oveja.\nA las que parían se les daba una ración extra, el doble si era varón. Richard Hallock, que tradujo las tablillas, lo entendió como un premio: al Estado le interesaba tener más brazos.",
-                        "warn": "No sabemos si los *kurtash* podían irse. Algunos especialistas los ven como gente contratada y otros recuerdan que los persas deportaban pueblos enteros. Seguramente hubo de las dos cosas.",
+                        "r": "En 1933, unos arqueólogos de Chicago encontraron en Persépolis más de treinta mil tablillas y pedazos de tablilla. Casi todas eran comprobantes: tanto grano para tal grupo, tanto vino para tal viajero.\nEl archivo llama *kurtash* a los trabajadores. Había egipcios, babilonios, licios, griegos de Jonia. Todos cobraban en comida. En las tareas simples, una mujer recibía un tercio menos que un varón. En las calificadas, los dos cobraban igual. Algunas jefas de equipo ganaban más que nadie en su grupo: cincuenta litros de grano por mes, treinta de vino y un tercio de oveja.\nA las que parían se les daba una ración extra, el doble si era varón. Richard Hallock, que tradujo las tablillas, lo entendió como un premio: al Estado le interesaba tener más brazos.",
+                        "warn": "No sabemos si los *kurtash* podían irse. Algunos especialistas los ven como gente contratada y otros recuerdan que los persas deportaban pueblos enteros. Puede que hubiera de las dos cosas.",
                     },
                     {
                         "h": "Un dios para el rey, muchos para el resto",
@@ -77,7 +77,7 @@ WEEK = {
                     },
                     {
                         "h": "Cómo se fabricó «el bárbaro»",
-                        "r": "Para un griego, *bárbaros* era el que hablaba una lengua que sonaba a «bar-bar». La palabra podía usarse sin desprecio. Muchos griegos trabajaban para el rey persa, y Heródoto admiraba que los persas enseñaran a sus hijos a montar, a tirar con arco y a decir la verdad.\nLa guerra lo cambió. En 472 a. C., ocho años después de la batalla de Salamina, se estrenó en Atenas *Los persas*, de Esquilo. La obra pasa en la corte de Jerjes: lujo, llanto, súbditos que se arrodillan. Cuando la reina pregunta quién manda a los atenienses, le contestan que no son esclavos de nadie.\nLa historiadora **Edith Hall** mostró que ahí tomó forma una pareja duradera: griego libre contra asiático servil. En la sala había gente esclavizada, pero la obra no hablaba de eso.",
+                        "r": "Para un griego, *bárbaros* era el que hablaba una lengua que sonaba a «bar-bar». La palabra podía usarse sin desprecio. Muchos griegos trabajaban para el rey persa, y Heródoto admiraba que los persas enseñaran a sus hijos a montar, a tirar con arco y a decir la verdad.\nLa guerra lo cambió. En 472 a. C., ocho años después de la batalla de Salamina, se estrenó en Atenas *Los persas*, de Esquilo. La obra pasa en la corte de Jerjes: lujo, llanto, súbditos que se arrodillan. Cuando la reina pregunta quién manda a los atenienses, le contestan que no son esclavos de nadie.\nLa historiadora **Edith Hall** mostró que ahí tomó forma una pareja duradera: griego libre contra asiático servil. En la propia Atenas había miles de personas esclavizadas, y esa pareja las dejaba afuera.",
                         "ex": [["«Ante ningún hombre se inclinan como esclavos, ni reconocen la mano de un amo».", "Esquilo, *Los persas* (472 a. C.); traducido de la versión inglesa de E. D. A. Morshead"]],
                     },
                 ],
@@ -134,7 +134,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿El cilindro de Ciro es la primera declaración de derechos humanos?",
-        contexto="En octubre de 1971, el sha de Irán celebró 2.500 años de monarquía con una fiesta enorme en Persépolis, y su hermana Ashraf le regaló a la ONU una copia del cilindro. Todavía se exhibe en Nueva York. En noviembre de 2025, la conferencia general de la UNESCO aprobó una resolución, presentada por Irán y Tayikistán, que lo llama una carta temprana de derechos humanos. La mayoría de los especialistas en la Mesopotamia lo lee de otra manera.",
+        contexto="En octubre de 1971, el sha de Irán celebró 2.500 años de monarquía con una fiesta enorme en Persépolis, y su hermana Ashraf le regaló a la ONU una copia del cilindro. Todavía se exhibe en Nueva York. En noviembre de 2025, la conferencia general de la UNESCO aprobó una resolución, presentada por Irán y Tayikistán, que en el título lo llama una carta temprana de derechos humanos. El texto es más cauto: habla de principios que después se asociaron con esos derechos. La mayoría de los especialistas en la Mesopotamia lo lee de otra manera.",
         voces=[
             voz(
                 "El sha Mohammad Reza Pahlavi y U Thant", "*La revolución blanca* (1967) y el discurso de U Thant en la ONU (14 de octubre de 1971)",
@@ -146,8 +146,8 @@ WEEK = {
             voz(
                 "Hirad Abtahi", "«Reflections on the Ambiguous Universality of Human Rights» (2007)",
                 "Ciro no escribió una declaración moderna, pero varias de sus medidas anticipan principios de hoy: cuidar a los civiles, no imponer la religión del vencedor, limitar el trabajo forzado. Mirarlo así desmiente que los derechos humanos sean un invento solo europeo.",
-                "Abtahi es jurista y compara el texto, punto por punto, con la Declaración Universal. Destaca que un conquistador se jacte de no haber hecho daño, cuando otros reyes se jactaban de desollar. Y señala que la democracia de Atenas, siempre puesta como origen, excluía a mujeres y a esclavos.",
-                "Compara lo que un rey dice de sí mismo con lo que hace una ley. Un derecho se le puede exigir al que manda; el cilindro cuenta favores. Y toma como novedad gestos que otros reyes de la zona ya habían anunciado.",
+                "Abtahi es jurista y compara el texto, punto por punto, con la Declaración Universal. Muestra que, en los dos siglos anteriores, lo habitual era matar a una parte de los vencidos y desplazar a otra. Y señala que la democracia de Atenas, siempre puesta como origen, excluía a mujeres y a esclavos.",
+                "Compara lo que un rey dice de sí mismo con lo que hace una ley. Un derecho se le puede exigir al que manda; el cilindro cuenta favores. Deja abierta la posibilidad de que Ciro aboliera la esclavitud, y nada en el texto lo dice. Y toma como novedad gestos que otros reyes de la zona ya habían anunciado.",
                 postura="Un antecedente fuera de Europa",
             ),
             voz(
@@ -178,7 +178,7 @@ WEEK = {
                    "La flota está a mano y el rey está lejos. Si cada ciudad se gobierna sola, la gente va a pelear por algo suyo.",
                    "El que lo propone tiene deudas y miedo. Puede estar usando a la ciudad para salvar su cabeza."),
             opcion("No pelear contra el rey.", "Hecateo de Mileto, escritor y viajero",
-                   "Enumera uno por uno los pueblos que obedecen a Darío y las fuerzas que tiene. Ninguna ciudad, ni diez juntas, puede con eso.",
+                   "Enumera los pueblos que obedecen a Darío y las fuerzas que tiene. Es demasiado para unas ciudades sueltas.",
                    "Es seguir pagando y seguir con un tirano ajeno. Y si Aristágoras cae, los persas igual van a pedir cuentas."),
             opcion("Si van a pelear, sacar antes el tesoro del templo de Dídima y pagar con eso una flota.", "Hecateo, cuando vio que no lo escuchaban",
                    "La única posibilidad está en el mar, y los barcos cuestan. Ese oro, si no lo usan ustedes, lo va a robar el enemigo.",
@@ -205,7 +205,7 @@ WEEK = {
         ["Mago", "Sacerdote de los medos y los persas: cuidaba los rituales, interpretaba sueños y guardaba las oraciones de memoria.",
          "Gaumata, el supuesto impostor, era un mago según Darío.", "El que hace trucos: los griegos tomaron la palabra de estos sacerdotes y de ahí salió «magia»."],
         ["Bárbaro", "Para los griegos, el que no hablaba griego. Después de las guerras contra Persia, también el inferior, cruel o servil.",
-         "Heródoto dice al empezar su libro que va a contar las hazañas de griegos y de bárbaros, sin insultar a nadie.", "«Salvaje» o «primitivo»: los griegos llamaban así también a egipcios y babilonios, a los que sabían más antiguos que ellos."],
+         "Heródoto empieza su libro diciendo que no quiere que se olviden las hazañas de los griegos ni las de los bárbaros.", "«Salvaje» o «primitivo»: los griegos llamaban así también a egipcios y babilonios, a los que sabían más antiguos que ellos."],
         ["Tributo", "Lo que un pueblo sometido entrega cada año al que lo domina, en plata, productos o personas.",
          "Babilonia debía mil talentos de plata al año, según Heródoto.", "Un impuesto entre ciudadanos, que al menos en teoría vuelve en obras y servicios para los que pagan."],
     ],
@@ -276,10 +276,11 @@ WEEK = {
         ["Johannes Hackl, «On the rocks: the unfinished story of the Babylonian version of the Bisotun inscription» (2025): Rawlinson y las copias", "https://www.cambridge.org/core/product/9060DE36551D7123391F7267B616099F/core-reader"],
         ["Wikipedia, «United States Postal Service creed»: la frase del correo de Nueva York", "https://en.wikipedia.org/wiki/United_States_Postal_Service_creed"],
         ["«The Population of the Achaemenid Empire», *Book and Sword* (2014): de dónde salen las cifras de población", "https://www.bookandsword.com/2014/11/08/the-population-of-the-achemenid-empire/"],
+        ["*EJIL: Talk!*, «UNESCO's 2025 Cyrus Cylinder Resolution»: qué dicen el título y el texto de la resolución", "https://www.ejiltalk.org/unescos-2025-cyrus-cylinder-resolution-perpetuating-the-shortcomings-of-the-traditional-paradigm-of-international-legal-historiography/"],
     ],
     "dudas": [
         "El artículo de Amélie Kuhrt de 1983 está detrás de un muro de pago: contamos sus razones por las citas y los resúmenes de otros autores.",
-        "El texto de la resolución de la UNESCO de 2025 no lo pudimos abrir. La conocemos por la prensa, que no coincide en cómo se votó.",
+        "El texto de la resolución de la UNESCO de 2025 no lo pudimos abrir. Lo conocemos por un análisis jurídico y por la prensa, que no coincide en cómo se votó.",
         "No se sabe si el rey que mató Darío era el verdadero Bardiya. Las dos posiciones tienen defensores serios.",
         "La crónica babilónica de la batalla de Opis tiene un pasaje difícil. La mayoría lee una matanza de la población; el asiriólogo W. G. Lambert leyó una derrota de los soldados.",
         "Casi todo lo que sabemos de la reunión de Mileto viene de Heródoto, que escribió más de medio siglo después y no quería a Aristágoras.",

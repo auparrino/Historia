@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Jericó y Çatalhöyük: vivir todos juntos",
-                        "r": "En Jericó, junto a un manantial, los vecinos construyeron hacia 8000 a. C. una torre de piedra de ocho metros y medio, con escalera por dentro. Se discute para qué servía: defensa, ceremonia, mirar el sol.\nMil años más tarde, en la llanura de Konya, en Turquía, creció **Çatalhöyük**. En su mejor momento vivieron ahí entre 3.500 y 8.000 personas, según los cálculos. Casi no había calles. Las casas de barro estaban pegadas y se entraba por el techo, con una escalera.\nLa gente comía trigo, cebada, ovejas y cabras. Enterraba a muchos de sus muertos debajo del piso de la casa. Y los que compartían esa sepultura muchas veces no eran parientes cercanos, según los dientes.",
+                        "r": "En Jericó, junto a un manantial, los vecinos construyeron entre 8300 y 8000 a. C. una torre de piedra de ocho metros y medio, con escalera por dentro. Se discute para qué servía: defensa, ceremonia, mirar el sol.\nMil años más tarde, en la llanura de Konya, en Turquía, creció **Çatalhöyük**. En su mejor momento vivieron ahí entre 3.500 y 8.000 personas, según los cálculos. Casi no había calles. Las casas de barro estaban pegadas y se entraba por el techo, con una escalera.\nLa gente comía trigo, cebada, ovejas y cabras. Enterraba a muchos de sus muertos debajo del piso de la casa. En los primeros tiempos, los que compartían esa sepultura solían ser familia. Más adelante, muchas veces no lo eran. Se supo en 2025, con el ADN de 131 personas. Cuando había parentesco, venía casi siempre por el lado de las madres: parece que las hijas seguían ligadas a la casa donde habían nacido.",
                     },
                     {
                         "h": "Once veces, por lo menos",
@@ -96,7 +96,7 @@ WEEK = {
                     {
                         "h": "Cambió: el día de las mujeres y de los chicos",
                         "r": "Moler a mano el grano de una familia lleva horas de rodillas. En Abu Hureyra, una aldea de Siria, los huesos de los pies, las rodillas y la espalda guardaron el rastro de ese esfuerzo, y una investigadora del Museo de Historia Natural de Londres lo encontró sobre todo en mujeres.\nEn Europa central, otro equipo midió brazos de mujeres de los primeros 5.500 años de agricultura. Eran más fuertes que los de la mayoría de las mujeres de hoy, y en el brazo izquierdo superaban a remadoras entrenadas.\nLos chicos también sumaban manos: podían cuidar cabras, arrancar yuyos y espantar pájaros. Lo sabemos por comunidades campesinas más recientes, porque de estas aldeas no quedó ningún relato.",
-                        "warn": "Trabajo pesado no quiere decir siempre menos poder. En Çatalhöyük, mujeres y hombres comían parecido y tenían caries parecidas. Pero varias de las personas con más golpes curados en la cabeza eran mujeres, y los recibieron desde atrás.",
+                        "warn": "Trabajo pesado no quiere decir siempre menos poder. En Çatalhöyük, mujeres y hombres comían parecido y tenían caries parecidas. Pero de 93 cráneos estudiados, 25 tenían golpes ya curados, y 13 de esos eran de mujeres. La mayoría estaba arriba o atrás de la cabeza, como si no hubieran visto venir a quien pegaba.",
                     },
                     {
                         "h": "Cambió: vivir con animales",
@@ -157,7 +157,7 @@ WEEK = {
             ),
             voz(
                 "Jared Diamond", "«The Worst Mistake in the History of the Human Race», *Discover* (1987)",
-                "El título lo dice: el peor error de la historia humana. La agricultura trajo desigualdad, enfermedad y despotismo. Los pueblos no la eligieron porque fuera mejor. Cayeron en ella cuando fueron demasiados, y cambiaron calidad por cantidad.",
+                "El título lo dice: el peor error de la historia humana. La agricultura trajo desigualdad, enfermedad y despotismo. Los pueblos no la eligieron porque fuera mejor. Cayeron en ella cuando fueron demasiados, y cambiaron calidad por cantidad, como dice Mark Cohen, un antropólogo al que Diamond cita.",
                 "Usa esqueletos. En Grecia y Turquía, los hombres pasaron de un promedio de 1,75 metros a 1,60 hacia 3000 a. C. En Dickson Mounds, Illinois, al pasar al maíz intensivo hacia 1150 d. C., aumentaron la anemia, las infecciones y las marcas de desnutrición. Agrega que depender de pocas plantas expone al hambre, y que sin comida guardada no hay reyes que vivan de los demás.",
                 "Un caso fuerte no es una regla. George Milner señala que tamaño del pueblo, dieta y clima cambian mucho el resultado, y que en Çatalhöyük la salud empeoró y después mejoró. También pregunta cómo pudieron multiplicarse tanto esas poblaciones si vivían tan mal.",
                 postura="El peor error",
@@ -254,7 +254,7 @@ WEEK = {
         hito(-10900, "hace 12.900 a 11.700 años", "El Younger Dryas: vuelve el frío, y en el Levante llueve menos."),
         hito(-9500, "hacia 9500 a. C.", "Se levantan los grandes pilares de Göbekli Tepe, sin cereales domesticados.", clave=True),
         hito(-9300, "hacia 9300 a. C.", "En Dhra, junto al mar Muerto, hay graneros para cebada silvestre."),
-        hito(-8000, "hacia 8000 a. C.", "Los vecinos de Jericó construyen su torre. Se crían las primeras cabras en la región."),
+        hito(-8000, "hacia 8300-8000 a. C.", "Los vecinos de Jericó construyen su torre. Se crían las primeras cabras en la región."),
         hito(-7100, "hacia 7100 a. C.", "Empieza Çatalhöyük, que va a durar más de mil años."),
         hito(-6700, "hace unos 8.700 años", "Se muele maíz en Xihuatoxtla, en el sudoeste de México.", clave=True),
         hito(-4900, "hacia 4900-4600 a. C.", "El arroz se domestica poco a poco en Tianluoshan.", mientras="en el este de China"),
@@ -274,15 +274,15 @@ WEEK = {
     ],
     "fuentes": [
         ["Dolores Piperno y Kent Flannery, «The earliest archaeological maize…», *PNAS* 98 (2001)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC29388/"],
-        ["Bruce Benz, «Archaeological evidence of teosinte domestication from Guilá Naquitz», *PNAS* 98 (2001)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC29389/"],
         ["Anthony Ranere y otros, sobre Xihuatoxtla y el valle del Balsas, *PNAS* 106 (2009)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2664064/"],
         ["Greger Larson y otros, «Current perspectives and the future of domestication studies», *PNAS* 111 (2014): las once regiones", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035915/"],
         ["Amaia Arranz-Otaegui y otros, sobre el pan de Shubayqa, *PNAS* 115 (2018)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077754/"],
         ["Laura Dietrich y otros, «Cereal processing at Early Neolithic Göbekli Tepe», *PLOS ONE* (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493732/"],
         ["«Last Stand of the Hunter-Gatherers?», *Archaeology* (mayo-junio de 2021): las casas y las dudas sobre Göbekli Tepe", "https://archaeology.org/issues/may-june-2021/features/turkey-gobekli-tepe-hunter-gatherers/"],
         ["Ian Kuijt y Bill Finlayson, los graneros de Dhra (*PNAS*, 2009), resumen", "https://www.sciencedaily.com/releases/2009/06/090623150619.htm"],
-        ["Clark Larsen y otros, «Bioarchaeology of Neolithic Çatalhöyük…», *PNAS* 116 (2019), versión de los autores", "https://kar.kent.ac.uk/73900"],
-        ["Universidad Estatal de Ohio, resumen del mismo estudio, con las cifras", "https://news.osu.edu/9000-years-ago-a-community-with-modern-urban-problems/"],
+        ["Eren Yüncü y otros, «Female lineages and changing kinship patterns in Neolithic Çatalhöyük», *Science* (2025), resumen", "https://escholarship.org/uc/item/5rr9k7gg"],
+        ["Theya Molleson, «The Eloquent Bones of Abu Hureyra», *Scientific American* 271 (1994), presentación del artículo", "https://www.scientificamerican.com/article/the-eloquent-bones-of-abu-hureyra/"],
+        ["Universidad Estatal de Ohio, resumen con las cifras de Clark Larsen y otros, «Bioarchaeology of Neolithic Çatalhöyük…», *PNAS* 116 (2019)", "https://news.osu.edu/9000-years-ago-a-community-with-modern-urban-problems/"],
         ["George Milner, «Early agriculture's toll on human health», *PNAS* 116 (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6628670/"],
         ["Amy Bogaard y otros, «Private pantries and celebrated surplus», *Antiquity* (2009), resumen", "https://resolve.cambridge.org/core/journals/antiquity/article/private-pantries-and-celebrated-surplus-storing-and-sharing-food-at-neolithic-catalhoyuk-central-anatolia/3BAA8477B1B7E87B54D3D3EE79584327"],
         ["Amy Bogaard, Mattia Fochesato y Samuel Bowles, «The farming-inequality nexus», *Antiquity* 93 (2019)", "https://ora.ox.ac.uk/objects/uuid:c467bd96-9ff8-4e56-8d56-5c876a1dbd14"],
@@ -302,11 +302,11 @@ WEEK = {
         ["V. Gordon Childe, *Man Makes Himself* (1936), cap. V", "https://archive.org/details/in.ernet.dli.2015.536081"],
         ["Jared Diamond, «The Worst Mistake…» (1987), copia del artículo", "https://www.psychology.uga.edu/sites/default/files/CVs/Agriculture.pdf"],
         ["James C. Scott, *Contra el Estado*, adelanto de la editorial Trotta, y la reseña de Steven Mithen en la *London Review of Books* (2017)", "https://www.trotta.es/static/pdf/Avance_de_lectura_Scott.pdf"],
-        ["David Graeber y David Wengrow, *The Dawn of Everything* (2021), caps. 6 y 7, y la reseña de Walter Scheidel", "https://zenodo.org/records/5907061/files/Scheidel%20on%20Graeber%20and%20Wengrow.pdf"],
+        ["David Graeber y David Wengrow, *The Dawn of Everything* (2021), caps. 6 y 7, y la reseña de Walter Scheidel", "https://escholarship.org/uc/item/9jj9j6z7"],
     ],
     "dudas": [
         "El estudio de Theya Molleson sobre los huesos de Abu Hureyra (1994) lo conocemos por resúmenes: el artículo completo está detrás de un muro de pago, y no sabemos cuántos esqueletos de mujeres y de varones comparó.",
-        "La altura de la torre de Jericó y la fecha redonda de 8000 a. C. salen de una enciclopedia abierta; otras fuentes la ponen algunos siglos antes o después.",
+        "La altura y la fecha de la torre de Jericó salen de enciclopedias abiertas. Unas dicen hacia 8000 a. C., como calculó su excavadora, Kathleen Kenyon, y otras hacia 8300; no pudimos ver un estudio que feche la torre misma.",
         "La fecha del mijo de Cishan, hace unos 10.000 años, tiene críticos: viene de depósitos y no de granos fechados uno por uno.",
         "Del libro de Scott leímos el adelanto en castellano y dos reseñas; el argumento de los cereales que maduran a la vista lo tomamos de ahí.",
         "La postura de Gordon Hillman y la de Colledge y Conolly sobre Abu Hureyra las tomamos de un resumen y de un artículo de 2023 que las discute.",

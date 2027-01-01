@@ -6,9 +6,9 @@ WEEK = {
     "week": 14,
     "title": "La polis: libres, mujeres y esclavos",
     "tema": "Las ciudades griegas y sus colonias, quién votaba en Atenas y quién no, los esclavos de las minas, Neera, los ilotas, la peste y Sócrates",
-    "focus": "En el año 414 a. C. Atenas remata los bienes de un vecino del puerto. La lista está en una piedra: una mujer tracia, 165 dracmas; un hombre sirio, 301; un chico cario, chiquito, 72. Los que compran son, muchos de ellos, ciudadanos que votan en la asamblea. ¿Cómo convivían las dos cosas?",
+    "focus": "En el año 414 a. C. Atenas remata los bienes de un vecino del puerto. La lista está en una piedra: una mujer tracia, 165 dracmas; un hombre sirio, 301; un chico cario, chiquito, 72. La misma ciudad que los vende vota sus leyes en una asamblea abierta hasta al ciudadano más pobre. ¿Cómo convivían las dos cosas?",
     "keys": [
-        "El mundo griego eran unas **mil ciudades** independientes, las *poleis*, repartidas desde el sur de Francia hasta el mar Negro.",
+        "El mundo griego eran unas **mil ciudades** independientes, las *poleis*, repartidas desde la costa de España hasta el mar Negro.",
         "En Atenas la asamblea decidía todo, y la mayoría de los cargos se **sorteaba**. Podían votar los varones adultos hijos de padre y madre atenienses.",
         "Quedaban afuera las **mujeres**, los extranjeros residentes (**metecos**) y las personas **esclavizadas**: entre todos, la gran mayoría de la población.",
         "Esparta vivía del trabajo de los **ilotas**, un pueblo sometido entero, y se organizó para tenerlos a raya.",
@@ -46,7 +46,7 @@ WEEK = {
                     },
                     {
                         "h": "Aspasia y Neera",
-                        "r": "De las mujeres de buena familia se hablaba poco, y a propósito. En el discurso que le atribuye Tucídides, Pericles les dice a las viudas que su mayor gloria es que los hombres no hablen de ellas, ni bien ni mal. No manejaban grandes sumas ni iban solas a juicio. Sí dirigían la casa, tejían, vendían en el mercado si eran pobres y, como sacerdotisas, encabezaban cultos de toda la ciudad.\nCon Pericles vivía **Aspasia**, una extranjera de Mileto. Los cómicos la insultaban en el teatro. Platón y otros la recuerdan como maestra de oratoria.\nDe **Neera** sabemos más, porque alguien quiso hundirla. La compraron de chiquita y la prostituyeron en Corinto. Dos clientes pagaron por ella 3.000 dracmas; ella juntó 2.000 para comprar su libertad. Hacia 340 la llevaron a juicio por vivir en Atenas como esposa de un ciudadano. La pena era volver a ser vendida. No sabemos cómo terminó.",
+                        "r": "De las mujeres de buena familia se hablaba poco, y a propósito. En el discurso que le atribuye Tucídides, Pericles les dice a las viudas que su mayor gloria es que los hombres no hablen de ellas, ni bien ni mal. No manejaban grandes sumas ni iban solas a juicio. Sí dirigían la casa, tejían, vendían en el mercado si eran pobres y, como sacerdotisas, encabezaban cultos de toda la ciudad.\nCon Pericles vivía **Aspasia**, una extranjera de Mileto. Los cómicos la insultaban en el teatro. Platón y otros la recuerdan como maestra de oratoria.\nDe **Neera** sabemos más, porque alguien quiso hundirla. La compraron de chiquita y la prostituyeron en Corinto. Dos clientes la compraron por 3.000 dracmas. Cuando se iban a casar le ofrecieron la libertad por 2.000, y ella las juntó con sus ahorros y la ayuda de otros clientes; uno puso lo que faltaba. Hacia 340 la llevaron a juicio por vivir en Atenas como esposa de un ciudadano. La pena era volver a ser vendida. No sabemos cómo terminó.",
                         "warn": "Todo lo de Neera sale del discurso de su acusador. El dato de la ley y de los precios sirve; los retratos de su vida, con pinzas.",
                     },
                     {
@@ -133,13 +133,13 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿La democracia ateniense se apoyó en la esclavitud?",
-        contexto="Desde el siglo XVIII se repite una imagen: el ateniense discute en la plaza porque un esclavo trabaja por él. Sirvió para despreciar la democracia («gobierno de vagos») y también para denunciarla. Los historiadores tienen pocos datos, y de peso distinto: chistes de comedia, pleitos, una cifra suelta. La pelea es sobre cuánto sostenía a la ciudad el trabajo esclavo, y cuánto el de los propios ciudadanos.",
+        contexto="Desde el siglo XVIII se repite una imagen: el ateniense discute en la plaza porque un esclavo trabaja por él. Sirvió para despreciar la democracia, como si fuera el gobierno de unos vagos, y también para denunciarla. Los historiadores tienen pocos datos, y de peso distinto: chistes de comedia, pleitos, una cifra suelta. La pelea es sobre cuánto sostenía a la ciudad el trabajo esclavo, y cuánto el de los propios ciudadanos.",
         voces=[
             voz(
                 "Moses Finley", "«Was Greek Civilization Based on Slave Labour?» (1959) y *Esclavitud antigua e ideología moderna* (1980)",
                 "Atenas fue una verdadera sociedad esclavista, de las pocas que hubo. En la historia griega, dice, la libertad y la esclavitud avanzaron de la mano: cuanto más libre fue el ciudadano, más se usó a gente comprada afuera.",
-                "Mira el orden de los hechos. Solón libera a los atenienses endeudados y, después de eso, crece la compra de extranjeros. Las ciudades con más derechos para el ciudadano pobre, como Atenas o Quíos, son las que más esclavos tienen. Calcula que eran cerca de un tercio de la población, y señala que las grandes fortunas salían de su trabajo.",
-                "Que dos cosas crezcan juntas no prueba que una sostenga a la otra. El historiador Ernst Badian le contestó que el reemplazo de los campesinos liberados por esclavos comprados es una hipótesis aceptable, pero no un hecho probado.",
+                "Mira el orden de los hechos. Solón libera a los atenienses endeudados y, después de eso, crece la compra de extranjeros. Las ciudades con más derechos para el ciudadano pobre, como Atenas o Quíos, son las que más esclavos tienen. Calcula que eran alrededor del 30 % de la población, y señala que las grandes fortunas salían de su trabajo.",
+                "Que dos cosas crezcan juntas no prueba que una sostenga a la otra. El historiador Ernst Badian le contestó que el reemplazo de los campesinos liberados por esclavos comprados es una idea interesante, pero imposible de probar: también pudo haber arrendatarios y jornaleros libres.",
                 postura="Libertad y esclavitud, de la mano",
             ),
             voz(
@@ -237,7 +237,7 @@ WEEK = {
         hito(-322, "322 a. C.", "Los macedonios terminan con la democracia ateniense."),
     ],
     "seguir": [
-        obra("historia", "Moses Finley", "Esclavitud antigua e ideología moderna", 1980, "Corto y peleador. Muestra que cada época miró a los esclavos griegos con sus propias peleas en la cabeza. Hay traducción de 1982."),
+        obra("historia", "Moses Finley", "Esclavitud antigua e ideología moderna", 1980, "Corto y peleador. Muestra que cada época miró a los esclavos griegos con sus propias peleas en la cabeza. Está traducido al castellano."),
         obra("historia", "Claude Mossé", "Historia de una democracia: Atenas", 1971, "Una historia breve y clara, de Solón a los macedonios, por una de las grandes especialistas francesas. La tradujo Akal."),
         obra("historia", "Tucídides", "Historia de la guerra del Peloponeso", -400, "Un general desterrado cuenta la guerra que perdió su ciudad. Empezá por la peste (libro II), Mitilene (III) y Melos (V).", dp=True),
         obra("teatro", "Aristófanes", "Lisístrata", -411, "En plena guerra, las mujeres toman la Acrópolis y dejan a los maridos sin sexo hasta que firmen la paz. La actuaban varones, y todavía hace reír.", dp=True),
@@ -261,13 +261,14 @@ WEEK = {
         ["Reseña de Akrigg en *Bryn Mawr Classical Review* 2020.10.40: los ciudadanos hacia 431", "https://bmcr.brynmawr.edu/2020/2020.10.40/"],
         ["Ernst Badian, «The Bitter History of Slave History», *The New York Review of Books*, 1981: reseña de Finley", "https://www.nybooks.com/articles/1981/10/22/the-bitter-history-of-slave-history/"],
         ["Jon Elster, «Slaves and Citizens», *London Review of Books*, 1982: otra reseña de Finley", "https://www.lrb.co.uk/v04/n10/jon-elster/slaves-and-citizens"],
-        ["Ellen Meiksins Wood, *Peasant-Citizen and Slave*, presentación de la editorial Verso", "https://www.versobooks.com/books/645-peasant-citizen-and-slave"],
+        ["Ellen Meiksins Wood, *Peasant-Citizen and Slave*, presentación editorial", "https://penguinrandomhouse.com/books/232689/peasant-citizen-and-slave-by-ellen-meiksins-wood"],
+        ["Tucídides, III, 50, con la nota sobre la conjetura de Steup (Perseids)", "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng1/3.50.1-3.50.3"],
         ["Paul Demont, «L'esclave expert et le citoyen», *La Vie des idées*, 2015: reseña de Ismard", "https://laviedesidees.fr/L-esclave-expert-et-le-citoyen"],
         ["Reseña de la edición de Marr y Rhodes del «Viejo Oligarca», *BMCR* 2009.04.05: autor y fecha", "https://bmcr.brynmawr.edu/2009/2009.04.05/"],
     ],
     "dudas": [
         "Las cifras de población de Atenas son cálculos modernos muy discutidos. Dimos los rangos que recoge Ben Akrigg.",
-        "Los «poco más de mil» ejecutados de Mitilene salen de los manuscritos de Tucídides. Algunos estudiosos sospechan un error de copia y proponen una treintena; no pudimos consultar los comentarios donde se discute.",
+        "Los «poco más de mil» ejecutados de Mitilene salen de los manuscritos de Tucídides. El filólogo Julius Steup sospechó un error de copia y propuso leer «treinta»; no pudimos consultar los comentarios modernos donde se discute.",
         "A Finley y a Wood los seguimos por reseñas y por la discusión que hace Akrigg; no tuvimos los libros a la vista.",
         "La muerte de un cuarto de Atenas en la peste es una estimación. Tampoco se sabe qué enfermedad fue: se propuso la fiebre tifoidea y se discute.",
     ],

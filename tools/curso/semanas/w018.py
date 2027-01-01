@@ -37,8 +37,8 @@ WEEK = {
                     },
                     {
                         "h": "Los hermanos Graco",
-                        "r": "**Tiberio Graco** era nieto del general que venció a Aníbal. Su madre, **Cornelia**, había quedado viuda y dirigió la educación de sus hijos. En 133 a. C. lo eligieron tribuno de la plebe, el cargo que defendía a la gente común. Propuso hacer cumplir el tope y repartir el resto entre los pobres.\nSacó la ley adelante echando de su cargo a otro tribuno, que la frenaba. Cuando buscó que lo reeligieran, un grupo de senadores fue a buscarlo con palos y pedazos de bancos. Lo mataron junto con unas trescientas personas y tiraron los cuerpos al Tíber.\nDiez años después, su hermano **Cayo** volvió con un plan más amplio: tierra, colonias y trigo barato. En 121 a. C. también murió, perseguido por orden del cónsul. Plutarco habla de tres mil muertos.",
-                        "ex": [["«Se los llama dueños del mundo y no tienen ni un terrón propio».", "Plutarco, *Vida de Tiberio Graco*, 9 (escrita unos 230 años después); traducido de la versión inglesa de Dryden. Atribuye estas palabras a Tiberio, que hablaba de los soldados"]],
+                        "r": "**Tiberio Graco** era nieto del general que venció a Aníbal. Su madre, **Cornelia**, había quedado viuda y dirigió la educación de sus hijos. En 133 a. C. era tribuno de la plebe, el cargo que defendía a la gente común. Propuso hacer cumplir el tope y repartir el resto entre los pobres.\nSacó la ley adelante echando de su cargo a otro tribuno, que la frenaba. Cuando buscó que lo reeligieran, un grupo de senadores fue a buscarlo con palos y pedazos de bancos. Lo mataron junto con unas trescientas personas y tiraron los cuerpos al Tíber.\nDiez años después, su hermano **Cayo** volvió con un plan más amplio: tierra, colonias y trigo barato. En 121 a. C. también murió, perseguido por orden del cónsul. Plutarco habla de tres mil muertos.",
+                        "ex": [["«Los llamaban dueños del mundo, pero no tenían ni un pie de tierra que pudieran decir suyo».", "Plutarco, *Vida de Tiberio Graco*, 9 (escrita unos 230 años después); traducido de la versión inglesa de Dryden. Atribuye estas palabras a Tiberio, que hablaba de los soldados"]],
                     },
                     {
                         "h": "Los aliados y los esclavizados se levantan",
@@ -87,7 +87,7 @@ WEEK = {
                     {
                         "h": "Las mujeres que no quisieron pagar",
                         "r": "En 42 a. C. los tres socios necesitaban plata para la guerra. Ordenaron que 1.400 mujeres ricas declararan sus bienes para cobrarles. Ellas fueron juntas al foro, la plaza donde se hacía política. Habló **Hortensia**, hija de un orador famoso.\nSegún Apiano, preguntó por qué tenían que pagar si no participaban de los cargos ni del gobierno por los que ellos se peleaban. Recordó que las mujeres de otra época habían dado sus joyas contra Cartago, pero por propia voluntad. Para una guerra civil, nada.\nLos jefes las mandaron echar. La gente de afuera empezó a gritar y tuvieron que aflojar: la lista bajó a 400. Las mujeres siguieron sin votar, con república y sin ella.",
-                        "ex": [["«¿Por qué vamos a pagar impuestos, si no tenemos parte en los cargos, los mandos ni el gobierno?».", "Apiano, *Guerras civiles*, IV, 33; traducido de la versión inglesa de Horace White (1899). Es la versión de Apiano, escrita dos siglos después"]],
+                        "ex": [["«¿Por qué vamos a pagar impuestos, si no tenemos parte en los cargos, los mandos ni el gobierno […]?».", "Apiano, *Guerras civiles*, IV, 33; traducido de la versión inglesa de Horace White (1899). Es la versión de Apiano, escrita dos siglos después"]],
                     },
                     {
                         "h": "Lo que no se tocó",
@@ -102,7 +102,7 @@ WEEK = {
         titulo="Lo que hice, por Augusto",
         fecha="terminada hacia el año 14; el texto resume desde 44 a. C.",
         autor="Augusto, en primera persona",
-        donde="Las *Res Gestae Divi Augusti* («Hazañas del divino Augusto»). Las columnas de bronce de Roma se perdieron. El texto se conoce por la copia en piedra, en latín y en griego, del templo de Roma y Augusto en Ancira (hoy Ankara, Turquía), y por pedazos hallados en otras dos ciudades de la misma zona.",
+        donde="Las *Res Gestae Divi Augusti* («Hazañas del divino Augusto»). Las columnas de bronce de Roma se perdieron. El texto se conoce por la copia en piedra, en latín y en griego, del templo de Roma y Augusto en Ancira (hoy Ankara, Turquía), y por pedazos hallados en otras dos ciudades de esa provincia, Antioquía de Pisidia y Apolonia. En 2012 se reconoció uno más en Sardes, más al oeste.",
         derechos="dp",
         traduccion="propia",
         vista=[
@@ -265,6 +265,7 @@ WEEK = {
         ["Apiano, guerras contra Cartago, traducción de Horace White (1899)", "https://archive.org/details/romanhistoryofap01appi"],
         ["Polibio, *Historias*, libros III y siguientes, traducción de Shuckburgh", "https://www.gutenberg.org/ebooks/44125"],
         ["Tito Livio, libros XXI a XXVI", "https://www.gutenberg.org/ebooks/10907"],
+        ["Tito Livio, libro XXII, texto latino", "https://www.thelatinlibrary.com/livy/liv.22.shtml"],
         ["Resúmenes de Tito Livio (*Periochae*), libros 56 a 60", "https://www.livius.org/sources/content/livy/livy-periochae-56-60/"],
         ["Suetonio, *Vida de los doce césares*", "https://www.gutenberg.org/ebooks/6400"],
         ["Las cartas de Filipo V a Larisa, en el libro de fuentes de Roger Bagnall (fragmentos)", "https://columbia.edu/itc/classics/bagnall/3995/readings/b-d2-1d.htm"],
@@ -276,13 +277,15 @@ WEEK = {
         ["Walter Scheidel, «Human Mobility in Roman Italy, II: The Slave Population», *JRS* 95 (2005)", "https://www.gwern.net/doc/history/2005-scheidel.pdf"],
         ["Robert Morstein-Marx, *Julius Caesar and the Roman People* (2021), resumen de la conclusión", "https://www.cambridge.org/core/books/julius-caesar-and-the-roman-people/conclusion/FBA5C4EB249CBA938C96D0E2D5815C2B"],
         ["Wikipedia, «The Last Generation of the Roman Republic», sobre la tesis de Gruen", "https://en.wikipedia.org/wiki/The_Last_Generation_of_the_Roman_Republic"],
+        ["Diodoro de Sicilia, libro 37, sobre la capital y el senado de los aliados rebeldes", "https://www.attalus.org/translate/diodorus37.html"],
+        ["Peter Thonemann, «A Copy of Augustus' Res Gestae at Sardis», *Historia* 61 (2012), resumen", "https://ora.ox.ac.uk/objects/uuid:fbaef241-de17-42b2-a260-bb0fb39dff40"],
         ["Wikipedia, «Social War» y «Coinage of the Social War», como orientación", "https://en.wikipedia.org/wiki/Social_War_(91%E2%80%9387_BC)"],
         ["Wikipedia, «Marian reforms» y «Tiberius Gracchus», como orientación", "https://en.wikipedia.org/wiki/Marian_reforms"],
     ],
     "dudas": [
         "El libro de Gruen lo conocemos por resúmenes y por quienes lo continúan, no por el texto completo. Lo mismo pasa con los de Flower, Rosenstein y Cadiou, que seguimos por reseñas.",
         "Del artículo de Brunt solo pudimos leer la presentación y citas en otros trabajos.",
-        "Los muertos de Cannas no se pueden fijar: Polibio da 70.000, y las cifras de Livio cambian según la edición (cerca de 43.000 en la que leímos).",
+        "Los muertos de Cannas no se pueden fijar: Polibio da 70.000, y las cifras de Livio cambian según la edición (cerca de 43.000 en la traducción que leímos, unos 48.000 en el texto latino).",
         "La cantidad de muertos y de capturados en la Galia viene de autores antiguos que no dicen cómo contaron. No encontramos un cálculo moderno firme.",
         "La carta de Filipo V a Larisa la vimos en fragmentos. Se la fecha en 215 o 214 a. C., y el rey exagera: dice que los liberados llegaban a tener cargos, y no podían.",
         "El orden de los hechos entre el veto de Octavio y su expulsión no es igual en Plutarco y en Apiano. Seguimos a Plutarco.",
