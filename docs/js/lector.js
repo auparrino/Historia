@@ -69,6 +69,7 @@
     }).join("");
   }
   function anio(a) {
+    if (typeof a === "string") return a; // «siglo XIII», «1902-1903»
     if (a >= 0) return String(a);
     return a < -9999 ? "hace " + String(Math.round(-a / 1000)) + ".000 años" : -a + " a. C.";
   }
@@ -296,7 +297,7 @@
       return '<div class="tramo">' + (f.tramos.length > 1 ? '<h3><span class="sobre">Parte ' + (i + 1) + " de " + f.tramos.length + "</span></h3>" : "") + P.tramo(tr) + "</div>";
     }).join("") + P.fuentePreguntas(f)]);
     secs.push(["debate", "<h3>" + md(d.pregunta) + "</h3>" + parrafos(d.contexto) + d.voces.map(function (v) { return P.voz(v, "h3"); }).join("") + P.debateCierre(d)]);
-    secs.push(["decision", '<h3><span class="sobre">' + esc(de.cuando) + ", " + esc(de.lugar) + "</span></h3>" + parrafos(de.situacion) + P.sabian(de) +
+    secs.push(["decision", '<h3><span class="sobre">' + md(de.cuando) + ", " + md(de.lugar) + "</span></h3>" + parrafos(de.situacion) + P.sabian(de) +
       '<p class="muted">Lo que se podía hacer, quién lo defendía y qué tenía en contra:</p><div class="posiciones">' + de.opciones.map(function (o) {
         return '<article class="posicion"><h4>' + md(o.texto) + "</h4>" + '<p><span class="etq">Quién</span> ' + md(o.quien) + "</p>" +
           '<p><span class="etq">Por qué</span> ' + md(o.porque) + "</p>" + '<p><span class="etq">En contra</span> ' + md(o.objecion) + "</p></article>";

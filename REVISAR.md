@@ -7,37 +7,1861 @@ están enteros en `tools/curso/revision/`, con lo que se corrigió y sus fuentes
 
 ## Estación 1 · De dónde venimos
 
+### 1. ¿Cómo sabemos lo que pasó?
+
+- El libro de Natalie Zemon Davis, la respuesta de Finlay *Metahistoria* de White y su cruce con Ginzburg los conocemos por reseñas y resúmenes; no pudimos abrir los originales.
+- El relato minuto a minuto de la tarde del 20 de septiembre de 1991 sale de un solo libro, el de la periodista Brenda Fowler, hecho con entrevistas.
+- No todos cuentan igual quién bautizó a Ötzi: el museo nombra al periodista Karl Wendl.
+
+De la segunda lectura:
+
+- Los originales de Davis, Finlay y White: no se pudieron abrir (ya figura en `dudas`).
+- No se controlaron en esta lectura: la rotura del arco y del brazo el 23 de septiembre, la placa de Gostner, la infancia en Velturno, Cellarius, Thomsen, las coordenadas y los títulos en castellano de Bloch, Carr, Davis y Tey.
+
+### 2. Todos venimos de África
+
+De la segunda lectura:
+
+- No se pudieron abrir en esta lectura: Stringer y Andrews (1988), Scerri y otros (2018) y el 75 % de ahorro al caminar (Sockol y otros, 2007). Siguen con la referencia que dejó quien escribió.
+- No se volvieron a controlar el libro de Wolpoff y Caspari, los genes de la piel (Crawford, 2017), las fechas de Jebel Irhoud, Omo y Blombos, la chica de Denisova, ni *La especie elegida* y las dos películas.
+
+### 3. El gran viaje: poblar el mundo
+
+- La edad de Monte Verde está en plena discusión. Contamos lo publicado hasta agosto de 2026; del artículo de *Science* leímos el resumen y lo que citan sus críticos, no el texto entero.
+- Las descripciones de la huella de Monte Verde no coinciden en si era de un adulto, de un adolescente o de un chico.
+- Las papas de Monte Verde se identificaron como *Solanum maglia* en 1987; un equipo que incluye al propio Dillehay revisa esa identificación.
+- Del informe de la visita de 1997 leímos el resumen y las frases que citan otros. No vimos el artículo completo.
+- No encontramos una cifra segura de cuánta gente salió de África en la migración principal: los cálculos genéticos hablan de pocos miles y cambian según el método.
+- Del libro de Vine Deloria Jr. y del de Paulette Steeves tomamos las ideas de reseñas, no del texto completo.
+
+De la segunda lectura:
+
+- El artículo de *Science* de 2026 y el informe de la visita de 1997 no se leyeron completos (ya está en `dudas`).
+- No se volvieron a controlar Misliya, Yana, Anzick, las fechas del corredor sin hielo ni las películas y novelas recomendadas.
+
+### 4. Cazar, recolectar, pintar
+
+- El recuento de 829 manos izquierdas y 31 derechas se repite en muchos lados, pero no pudimos ver el estudio original. Además, una mano apoyada de dorso se confunde con la contraria.
+- Que las marcas de tres puntas de la foto sean pisadas de choique es nuestra lectura, apoyada en que el sitio tiene negativos de esas patas.
+- El descubrimiento de la cueva de Altamira por Modesto Cubillas figura en 1868 en muchos textos y hacia 1870-1872 en el estudio del museo. Por eso no damos la fecha.
+- Cartailhac no dice quién le escribió la carta de advertencia. Sabemos que Vilanova invitó a los asistentes al congreso de Lisboa, pero no encontramos una invitación personal a él. La visita a María en 1902 la leímos solo en Wikipedia.
+- Las edades de las flautas alemanas se discuten: van de unos 35.000 a unos 43.000 años según el método y la cueva.
+- El dato de que el chico mayor de Sunghir comía blando y vivía acostado es una deducción de sus huesos y dientes, y lo leímos en notas de divulgación sobre el estudio.
+
+De la segunda lectura:
+
+- El recuento de 829 manos izquierdas y 31 derechas: no apareció el estudio original (en `dudas`).
+- La visita de Cartailhac a María en 1902: solo en Wikipedia (en `dudas`).
+- No se volvieron a controlar las fechas de Muna, Sulawesi, Chauvet y Altamira, ni los títulos en castellano de las obras recomendadas.
+
+### 5. Sembrar: la revolución que fueron muchas
+
+- El estudio de Theya Molleson sobre los huesos de Abu Hureyra (1994) lo conocemos por resúmenes: el artículo completo está detrás de un muro de pago, y no sabemos cuántos esqueletos de mujeres y de varones comparó.
+- La altura y la fecha de la torre de Jericó salen de enciclopedias abiertas. Unas dicen hacia 8000 a. C., como calculó su excavadora, Kathleen Kenyon, y otras hacia 8300; no pudimos ver un estudio que feche la torre misma.
+- La fecha del mijo de Cishan, hace unos 10.000 años, tiene críticos: viene de depósitos y no de granos fechados uno por uno.
+- Del libro de Scott leímos el adelanto en castellano y dos reseñas; el argumento de los cereales que maduran a la vista lo tomamos de ahí.
+- La postura de Gordon Hillman y la de Colledge y Conolly sobre Abu Hureyra las tomamos de un resumen y de un artículo de 2023 que las discute.
+- Que los graneros de Dhra fueran de todos es una deducción por su lugar entre las casas: nadie puede probarlo.
+
+De la segunda lectura:
+
+- La altura y la fecha exacta de la torre de Jericó: solo en enciclopedias abiertas (está en `dudas`).
+- El artículo completo de Molleson: se vio solo la presentación y resúmenes ajenos (está en `dudas`).
+- No se volvieron a controlar: Abu Hureyra (Hillman, Colledge y Conolly), Cishan, los cereales en Gran Bretaña, el estudio de Oxford sobre desigualdad, los depósitos y cuernos de Çatalhöyük, la cebada de Dhra, las coordenadas y las ediciones en castellano de las obras recomendadas.
+
+### 6. Uruk: la ciudad, la deuda y la escritura
+
+- Que tres de cada cuatro piezas de cerámica sean cuencos de borde biselado es un dato de una obra de consulta general, y cambia de un sitio a otro.
+- Las fechas siguen la cronología media, la más usada. Otras las corren varias décadas: Ammi-saduqa puede haber empezado a reinar en 1646 o en 1638 a. C.
+- No pudimos confirmar en qué año de su reinado se publicó el edicto de Ammi-saduqa. Lo ubicamos al comienzo porque era la costumbre al asumir.
+- Las ideas de Service las tomamos de reseñas y de trabajos posteriores, porque no pudimos leer su libro. Lo mismo vale para la respuesta de Fried.
+- El edicto lo leímos en los artículos que tradujo Westbrook, no en la edición completa.
+- El tamaño y la población de Uruk son cálculos hechos sobre restos en la superficie, y cambian de un autor a otro. Los que damos vienen de obras de consulta generales; no los pudimos controlar en un estudio arqueológico.
+
+De la segunda lectura:
+
+- Service: no se pudo leer el libro. Un extracto de la reseña de Wright (1977) coincide con que no veía pruebas de un origen por represión; la página no abrió. Tampoco se controló a Fried. Está en `dudas`.
+- Las 250 hectáreas y los 25.000 a 50.000 habitantes de Uruk, y la proporción de tres cuencos de cada cuatro piezas: siguen en obras generales. Está en `dudas`.
+- El año exacto del edicto de Ammi-saduqa. Está en `dudas`.
+- No se volvieron a controlar la autoría de Enheduana, las reformas de Uruinimgina (la página de la CDLI no abrió) ni las coordenadas del mapa.
+
+### 7. El Nilo: Egipto y Nubia
+
+- Las fechas egipcias tan antiguas se mueven unos años según la cronología: la huelga puede ser de 1157 o de 1155 a. C., y los papiros de Merer, de cien años más o menos.
+- Las razones de Yurco las tomamos de resúmenes y de citas de otros, porque el artículo completo está detrás de un muro de pago.
+- La inscripción de Elkab que cuenta la invasión de Kush la conocemos por resúmenes del trabajo de Vivian Davies; no pudimos leer la traducción entera.
+- La cantidad de casas de Deir el-Medina, los cinco mil óstraca del pozo y los miles de cráneos de vaca de Kerma son las cifras que se repiten siempre; no las cotejamos con los informes de excavación.
+- El museo de Turín y la traducción de Frandsen no coinciden en el nombre del mes de la huelga. Seguimos a Erman y a Frandsen.
+
+De la segunda lectura:
+
+- El artículo de Yurco (pago) y la traducción de Davies de la inscripción de Elkab: solo resúmenes. Está en `dudas`.
+- El artículo de Wong se controló por la prensa, no por el texto completo.
+- Las sesenta y ocho casas, los cinco mil óstraca y los miles de cráneos de vaca: sin cotejar con los informes. Está en `dudas`.
+- No se volvieron a controlar el genoma de Nuwayrat, las coordenadas ni las demás obras recomendadas.
+
+### 8. El Indo y el río Amarillo
+
+- La historia de que Wang Yirong descubrió los huesos en un remedio para la malaria se contó años después y nadie la pudo probar. En el texto no la damos por cierta.
+- No leímos el libro de Michel Danino: su posición la tomamos de reseñas, casi todas favorables.
+- Erlitou se fechaba hacia 1900-1500 a. C.; los estudios de carbono posteriores a 2007 la acortan a 1750-1530, más o menos. Todavía se usan las dos fechas.
+- No pudimos ver el artículo original de Wheeler; la frase sobre Indra la citamos por Dales, que la transcribe.
+- Cuántos soldados mandó Fu Hao depende de cómo se lea una sola inscripción, que separa a «los 3.000 de Fu Hao» de otros 10.000. El museo de Taipéi le atribuye los 13.000.
+
+De la segunda lectura:
+
+- El libro de Danino y el artículo de Wheeler no se vieron; se conocen por reseñas y por Dales.
+- Las páginas de la UNESCO (Anyang, Liangzhu) y de Harappa.com (pesas) no abrieron: las fechas de Liangzhu y el peso de 13,7 gramos quedan como los dejó la primera lectura.
+- Las críticas de historiadores al manual de sexto se vieron solo en el resumen del buscador (*The Wire*), no en la nota entera.
+
+### 9. Caral y los olmecas: las primeras ciudades de América
+
+- La población de San Lorenzo va de unas 1.000 a más de 10.000 personas según el método. La cifra alta la conocemos por una conferencia de Ann Cyphers; no pudimos leer completo el estudio donde la explica.
+- Que los olmecas hablaran una lengua de la familia de las que hablan hoy los popolucas y los zoques es una hipótesis conocida. No volvimos a los trabajos de los lingüistas que la propusieron.
+- El joven de la Pirámide Mayor pudo ser sacrificado, pero el esqueleto estaba muy roto: los propios autores hablan de lo más probable, y lo de que fuera un cargador es una hipótesis.
+- El quipu de Caral se fechó por el lugar donde estaba. No encontramos un fechado directo de las cuerdas.
+- Las cabezas colosales son difíciles de fechar, porque casi todas se movieron. Las fechas salen de lo que se encontró cerca.
+- Del libro de Michael Moseley de 1975 y del debate de la cerámica olmeca leímos resúmenes y crónicas, no los textos completos.
+- La versión del acuerdo entre Shady, Haas y Creamer sale de dos reportajes que no coinciden del todo en las fechas: uno pone la entrega de muestras en 1999 y el otro, después de un viaje de 2000.
+
+De la segunda lectura:
+
+- Los más de 10.000 habitantes de San Lorenzo: el resumen del estudio de Arieta y Cyphers no da la cifra. Está en `dudas`.
+- El peso de 25 toneladas, las diez cabezas en dos filas y los dos tronos retallados: Wikipedia, que cita a Diehl y a Pool.
+- No abrieron las páginas de *Smithsonian* ni de la *Gaceta UNAM*: quedan sin releer el libro de Shady de 1997, la plata de su bolsillo, diciembre de 2000, las bolsas de 4.600 años y el ADN de las dos personas de la zona olmeca.
+- Chavín: la nota de Florida nombra el tabaco y la vilca, pero no vimos ahí la cuenta de «seis de veintitrés».
+- La lengua de los olmecas (está en `dudas`), el juego de pelota actual y «Chac Mool»: sin buscar.
+- La foto: Commons volvió a rechazar el pedido.
+
 ## Estación 2 · Imperios, dioses y ciudades
+
+### 11. 1177: el mundo del bronce se cae
+
+- La carta del rey de Ugarit la leímos en traducciones modernas al inglés; no pudimos ver la edición original en acadio de 1968.
+- La carta no tiene fecha ni nombra al rey que la escribe. Casi todos la atribuyen a Ammurapi, el último, pero no es seguro que sea de los días finales.
+- Los porcentajes de bronce y hierro vienen de una reseña del libro de Drews, que los da sin el número de piezas.
+- Qué decía exactamente Barbara Olsen sobre las trabajadoras de Pilos lo sabemos por una reseña de su libro.
+- Las cifras de Jesse Millek también las tomamos de una reseña, no del libro.
+- No sabemos qué fue del último rey de Ugarit: no encontramos ningún texto que lo cuente.
+
+De la segunda lectura:
+
+- La edición original en acadio de la carta (1968) y los libros de Drews, Millek y Olsen: se leyeron reseñas, no los libros.
+- La cantidad de hombres en siete barcos (Emanuel) y las cartas hititas de *The Ahhiyawa Texts*: no se reabrieron.
+- La cantidad de objetos de la tumba de Fu Hao y las fechas exactas de las cabezas olmecas.
+
+### 12. Israel entre los imperios
+
+- Se discute si la «Aserá» de las inscripciones es la diosa o un objeto de culto. Las traducciones de esos textos breves tampoco son todas iguales.
+- No se sabe bien cuántos israelitas fueron deportados en total ni de dónde venía toda la gente que los asirios llevaron a Samaria. Hay textos que hablan de tribus árabes, pero no dicen cuántas personas eran.
+- Algunas palabras del prisma son oscuras. Donde ponemos «rampas y arietes», el traductor de 1924 duda y deja signos de pregunta.
+- El cálculo de 4,4 millones de trasladados por los asirios proyecta los números de sus propias inscripciones, que pueden estar inflados. El margen que da es de casi un millón para cada lado.
+- No leímos completos los libros de Kitchen ni de Thompson: sus argumentos los tomamos de reseñas y de resúmenes.
+- La fecha de la destrucción de Jerusalén se discute entre 587 y 586 a. C. porque no se sabe con qué calendario contaban los escribas de Judá.
+- No pudimos confirmar si la novela de Stefan Heym se tradujo alguna vez al castellano.
+
+De la segunda lectura:
+
+- Traducción al castellano de la novela de Heym: no apareció ninguna editorial. Sigue en dudas.
+- Los libros de Kitchen, Thompson y Dever no se leyeron; los reparos que se les hacen quedaron como estaban.
+- Las fechas de muerte de Ezequías (697 o 687): la reseña de Kitchen da 687/686; la otra es de memoria.
+- No se controlaron las coordenadas de los mapas ni las fechas de Grecia, China y el Nilo.
+
+### 13. Persia: gobernar a muchos
+
+- El artículo de Amélie Kuhrt de 1983 está detrás de un muro de pago: contamos sus razones por las citas y los resúmenes de otros autores.
+- El texto de la resolución de la UNESCO de 2025 no lo pudimos abrir. Lo conocemos por un análisis jurídico y por la prensa, que no coincide en cómo se votó.
+- No se sabe si el rey que mató Darío era el verdadero Bardiya. Las dos posiciones tienen defensores serios.
+- La crónica babilónica de la batalla de Opis tiene un pasaje difícil. La mayoría lee una matanza de la población; el asiriólogo W. G. Lambert leyó una derrota de los soldados.
+- Casi todo lo que sabemos de la reunión de Mileto viene de Heródoto, que escribió más de medio siglo después y no quería a Aristágoras.
+
+De la segunda lectura:
+
+- El artículo de Kuhrt (1983): sigue por citas ajenas, como avisa la duda.
+- El texto oficial de la resolución de la UNESCO y cómo se votó.
+- El libro del sha (1967), solo por Wikipedia.
+- No se volvieron a buscar las fichas de Kuhrt en castellano, de *Creación* ni del documental de la BBC.
+
+### 14. La polis: libres, mujeres y esclavos
+
+- Las cifras de población de Atenas son cálculos modernos muy discutidos. Dimos los rangos que recoge Ben Akrigg.
+- Los «poco más de mil» ejecutados de Mitilene salen de los manuscritos de Tucídides. El filólogo Julius Steup sospechó un error de copia y propuso leer «treinta»; no pudimos consultar los comentarios modernos donde se discute.
+- A Finley y a Wood los seguimos por reseñas y por la discusión que hace Akrigg; no tuvimos los libros a la vista.
+- La muerte de un cuarto de Atenas en la peste es una estimación. Tampoco se sabe qué enfermedad fue: se propuso la fiebre tifoidea y se discute.
+
+De la segunda lectura:
+
+- El texto griego del «Viejo Oligarca» no se pudo abrir en esta lectura.
+- Finley, Wood e Ismard siguen leídos por reseñas, no por sus libros.
+- El año de la traducción castellana de Finley.
+
+### 15. Alejandro y el mundo griego en Asia y Egipto
+
+- Las cifras de muertos y vendidos de Tebas y de Tiro son de autores antiguos que escribieron siglos después. No hay cómo controlarlas.
+- No vimos la carta del camellero completa: la contamos por el resumen de su edición, y no pudimos controlar la palabra griega en el papiro. El verbo *hellenízein* se traduce como «hablar griego» o como «portarse como griego».
+- A Droysen, Tarn, Bosworth y Briant los seguimos por reseñas, resúmenes y un artículo sobre la discusión, no por los libros enteros.
+- El año de la *Anábasis* de Arriano es aproximado: se escribió en el siglo II d. C.
+
+De la segunda lectura:
+
+- La carta del camellero: el buscador confirma la fecha, el vino y el «bárbaro», pero papyri.info no abrió y no vimos la palabra *hellenízein*. Está en `dudas`.
+- No se volvieron a controlar en esta lectura: las frases de Badian contra Tarn, el detalle de las tesis de Briant, las causas de la revuelta macabea, Ai Janum, ni los títulos en castellano de Lane Fox y Renault.
+
+### 16. La India: de los Vedas a Ashoka
+
+- Las cifras de Kalinga son las del propio Ashoka. No hay otra fuente, y pueden ser números redondos para decir «muchísimos».
+- Las fechas de Ashoka y de la guerra se mueven unos años según cómo se cuente desde su coronación.
+- El libro de Romila Thapar, el de Patrick Olivelle y el de Vincent Smith no los pudimos leer completos: sus ideas salen de extractos, reseñas y entrevistas.
+- Por qué el edicto 13 falta en Kalinga es una conjetura. También falta en Sannati, según el estudio que seguimos (alguna lista menos cuidada dice otra cosa), así que quizás no fue un silencio pensado solo para los kalingas.
+- Sobre Vincent Smith: la frase que resumimos, la de la guerra que todavía deja huella en la conciencia del mundo, la vimos citada y no sabemos de qué edición sale. En la de 1901 ya sostiene que el remordimiento fue genuino.
+- La muerte del último Maurya durante un desfile la cuenta un autor del siglo VII, unos ochocientos años después.
+- El elefante de Dhauli puede representar al Buda o al rey: los especialistas no están de acuerdo.
+
+De la segunda lectura:
+
+- De qué edición sale la frase de Smith sobre la conciencia del vencedor: solo la vimos citada. Quedó en dudas.
+- Los libros completos de Thapar (1961) y Olivelle (2024), incluida la explicación de Thapar sobre la caída del imperio.
+- No se controlaron en esta lectura las fechas de Kanishka, Lokakshema y Pushyamitra, que descansan en Wikipedia, ni las coordenadas del mapa.
+- Sannati: la fuente académica dice que falta el 13; una lista de Wikipedia anota fragmentos. No vimos la publicación original de la piedra.
+
+### 17. China: el primer emperador y los Han
+
+- Los argumentos de Martin Kern sobre la matanza de letrados los leímos resumidos; no vimos la página de su libro.
+- Las leyes de Shuihudi no aclaran a quién se multaba por llegar tarde: a los trabajadores o al encargado de llevarlos. Los especialistas no están de acuerdo.
+- El número de soldados de barro (unos ocho mil) es un cálculo por el tamaño de las fosas: la mayoría sigue bajo tierra.
+- La carta de Heifu se fecha hacia 223 a. C. por el mes, el día y la batalla que nombra; no lleva el año escrito.
+- La población del imperio de Qin (entre 20 y 40 millones) es una estimación moderna: en la segunda lectura no pudimos volver a abrir el artículo que la trae.
+- Si el pedacito de Fangmatan es papel de verdad se discute; lo supimos por resúmenes, sin leer el estudio del material.
+
+De la segunda lectura:
+
+- Los 20 a 40 millones de habitantes de Qin: el artículo de Korolkov no abrió. Está en `dudas`.
+- Lo de Kern se vio solo resumido en Wikipedia; no su libro. Está en `dudas`.
+- Que los reyes Zhou admitían poder perder el trono y las inscripciones de Qin no (voz de Pines): no se ubicó el pasaje exacto.
+- No se releyeron los argumentos de cada bando en *Debate sobre la sal y el hierro*, ni los capítulos de Shang Yang, Jia Yi y el *heqin*.
+
+### 18. Roma: de república a imperio
+
+- El libro de Gruen lo conocemos por resúmenes y por quienes lo continúan, no por el texto completo. Lo mismo pasa con los de Flower, Rosenstein y Cadiou, que seguimos por reseñas.
+- Del artículo de Brunt solo pudimos leer la presentación y citas en otros trabajos.
+- Los muertos de Cannas no se pueden fijar: Polibio da 70.000, y las cifras de Livio cambian según la edición (cerca de 43.000 en la traducción que leímos, unos 48.000 en el texto latino).
+- La cantidad de muertos y de capturados en la Galia viene de autores antiguos que no dicen cómo contaron. No encontramos un cálculo moderno firme.
+- La carta de Filipo V a Larisa la vimos en fragmentos. Se la fecha en 215 o 214 a. C., y el rey exagera: dice que los liberados llegaban a tener cargos, y no podían.
+- El orden de los hechos entre el veto de Octavio y su expulsión no es igual en Plutarco y en Apiano. Seguimos a Plutarco.
+- La edad de Tiberio Graco en 133 a. C. es aproximada, porque no se sabe con seguridad en qué año nació.
+
+De la segunda lectura:
+
+- La carta de Filipo V a Larisa: la página de Columbia no abrió.
+- Gruen, Flower, Rosenstein y Cadiou no se leyeron en el libro. De Syme no se volvió a controlar el texto.
+
+### 19. Vivir en el Imperio romano
+
+- Que el Céler del pan y el liberto Quinto Granio Céler sean la misma persona es una posibilidad que propuso la arqueóloga Agnes Allroggen-Bedel; no hay prueba.
+- La cuenta de esclavizados en todo el Imperio, alrededor de un 10 por ciento, es una estimación de Scheidel, y William Harris propuso entre 17 y 20: fuera de Egipto no quedan censos que los registren.
+- Las cifras de muertos de Tácito, Josefo y Dion Casio vienen de autores antiguos que no tenían cómo contarlos bien.
+- Los libros de Temin y de Mattingly los conocemos por reseñas detalladas; no pudimos leerlos enteros.
+- Que las Asellinas y Zmyrina trabajaran en el bar junto al que está el cartel es una suposición de los arqueólogos.
+- La carta de Plinio no dice en qué ciudad estaba. Los estudiosos la ubican en el este de la provincia, sobre el mar Negro.
+- En la carta de Hilarión hay dos palabras griegas que nadie termina de entender, justo antes de la frase sobre el bebé. El pedido en sí se lee claro.
+
+De la segunda lectura:
+
+- El número exacto de panaderías excavadas.
+- Temin y Mattingly se conocen solo por reseñas.
+- El resto de las obras de «Para seguir» no se volvió a buscar.
 
 ## Estación 3 · Creer y comerciar
 
+### 21. África antes del año 1000
+
+- Que Usanas fuera el hermano mayor de Ezana es la lectura de Aaron Butts; George Hatke lo considera su padre.
+- Las fechas de Ezana son aproximadas. Lo único firme es que reinaba, junto con Sazana, cuando el emperador Constancio les escribió, hacia 356.
+- No hay acuerdo sobre dónde se inventó el hierro africano ni desde cuándo. Hay fechas muy antiguas, pero la curva del carbono 14 es casi plana entre 800 y 400 a. C. y no deja afinar.
+- Que los garamantes vendieran personas lo suponen varios investigadores. Sonja Magnavita advierte que, para antes de la llegada de los árabes, no hay una prueba directa.
+- Lo que Vansina sostenía lo tomamos del resumen y de las notas de su artículo; no pudimos leer el texto completo.
+- La frase de Trevor-Roper la vimos citada por otro autor, y las versiones cambian alguna palabra. No vimos la publicación original de 1963.
+- Que la cabeza de Augusto fuera un trofeo de la guerra de la kandake es lo más probable, pero ningún texto lo dice.
+- El acuerdo de 652 entre nubios y árabes se conoce por autores musulmanes posteriores, con versiones distintas de lo que se pactó.
+
+De la segunda lectura:
+
+- El artículo completo de Vansina y la publicación original de Trevor-Roper de 1963 (ya están en `dudas`).
+- El hallazgo de la cabeza de Augusto en diciembre de 1910 lo vimos solo en Wikipedia, que cita el informe de Garstang; la ficha del Museo Británico no abrió.
+- No controlamos en esta lectura las estelas de Aksum, la fecha de la primera moneda, el texto maniqueo, el acuerdo de Dongola ni las novelas de Hopkins y Rolin por dentro.
+
+### 22. El cristianismo y el fin de Roma en Occidente
+
+- El año de la muerte de Perpetua es el tradicional. El texto habla del cumpleaños de Geta, pero no dice el año, y algunos lo corren unos años.
+- No leímos enteros los libros de Brown, Heather, Ward-Perkins y Harper. Sus tesis salen de reseñas, resúmenes y, en el caso de Heather y Ward-Perkins, de un diálogo publicado por los dos.
+- La cantidad de godos que cruzó el Danubio no se sabe: un autor antiguo, Eunapio, habla de doscientos mil, y Peter Heather calcula unos diez mil guerreros tervingios y unas cincuenta mil personas en ese grupo.
+- La cuenta de Hopkins y Stark sobre el crecimiento de los cristianos la tomamos de resúmenes. Es un modelo, y otros historiadores lo critican.
+- Salviano, Sócrates y Jerónimo van traducidos desde versiones inglesas viejas, no desde el original.
+- Las críticas de Haldon y sus colegas a Harper las conocemos por resúmenes. No pudimos abrir los tres artículos.
+- Paladio dice, en la traducción que leímos, que Melania dejó a las personas esclavizadas a su hermano; suele entenderse que era un hermano de su marido.
+- Que Demandt haya reunido más de doscientas causas de la caída lo tomamos de referencias de otros, sin ver su libro.
+
+De la segunda lectura:
+
+- Los tres artículos de Haldon y colegas: las páginas no abrieron (en `dudas`).
+- Los libros de Brown, Heather, Ward-Perkins y Harper no se leyeron enteros (en `dudas`).
+- Las más de doscientas causas de Demandt (en `dudas`).
+- No se volvieron a controlar las fechas de Atila, las coordenadas, el título en castellano de Harper y el de Heather, ni las fechas de China y Tikal.
+
+### 23. Constantinopla y la primera peste
+
+- El artículo de Sarris de 2022, el de Meier de 2016 y el libro de Harper no los pudimos leer completos, y de la reseña de Bresson vimos solo el comienzo: sus argumentos salen de presentaciones, resúmenes y reseñas.
+- La fosa de Gerasa tiene fechas distintas según el estudio: el de 2025 dice entre 550 y 660, y otro de 2026 la pone hacia 640-659. Puede ser de una ola posterior a la de Justiniano.
+- La población de Constantinopla hacia 540 se calcula entre 300.000 y más de 500.000 personas, según el autor.
+- El volcán de 536 no está identificado con seguridad: se propusieron Islandia y América del Norte.
+- La fecha de la *Historia secreta* se discute; suele ponerse hacia 550, y algunos la corren unos años.
+- La idea de que el dicho de la mortaja acusa a Justiniano de tirano es una lectura moderna. El parecido con Isócrates lo comprobamos; la intención de Procopio, no se puede.
+- Que la fiesta se haya pasado al 2 de febrero por la peste lo tomamos de un resumen de Meier, sin ver la fuente antigua. Suele darse el año 542, pero no lo pudimos confirmar.
+
+De la segunda lectura:
+
+- Harper, Sarris y Meier no se leyeron completos; tampoco la reseña de Bresson.
+- El año 542 para la fiesta del 2 de febrero, en una fuente antigua.
+- La fecha exacta de la fosa de Gerasa: los estudios no coinciden (está en `dudas`).
+
+### 24. El nacimiento del islam
+
+- La parte griega del recibo la contamos a partir de una traducción inglesa: no pudimos abrir la edición del texto griego. La árabe la tradujimos de una transcripción publicada en Wikipedia, mirando la foto.
+- Del libro de al-Azami vimos en la obra misma su argumento sobre los maestros de tierras lejanas; no la leímos entera.
+- *Hagarism*, de Crone y Cook, lo contamos por un artículo posterior de Crone y por lo que dicen de él Hoyland y Donner.
+- De la tesis de Joshua Little sobre la edad de Aisha leímos el resumen oficial y un artículo de divulgación, no el texto completo.
+- El texto griego que habla de un profeta entre los árabes (la *Doctrina de Jacobo*) suele fecharse hacia 634, pero Sean Anthony propuso llevarlo al último cuarto del siglo VII.
+- La crónica de Juan de Nikiu no nos llegó en su lengua original: la leemos en una traducción antigua al etíope, y por la versión inglesa de Charles.
+- Para los muertos de la batalla del Camello solo encontramos cifras en obras de consulta generales; no pudimos ver de qué crónica sale cada una.
+- Crone avisa que la muerte de Mahoma podría ser dos o tres años posterior a 632; casi todos siguen usando la fecha tradicional.
+- Las fechas de la caída de Ctesifonte, Jerusalén y Alejandría se mueven un año o más según la crónica que se siga.
+- El ensayo de Crone figura con fecha de 2006 en la lista de sus obras y de 2008 en la página que lo publicó.
+
+De la segunda lectura:
+
+- Muertos de la batalla del Camello: no vimos de qué crónica sale cada cifra.
+- Cifra de los Qurayza en Ibn Ishaq (600 a 900): la vimos citada en Wikipedia, no en una edición.
+- *Hagarism* y *The Succession to Muhammad* (Madelung, 1997): no los abrimos; van por otros autores.
+- La parte griega del recibo sigue contada desde una traducción inglesa.
+
+### 25. Bagdad y el saber del mundo
+
+- La carta de Hunayn la tradujimos desde la versión alemana de Bergsträsser, no desde el árabe. El texto digitalizado tiene letras mal leídas, y conviene cotejarlo con la imagen.
+- El libro de Gutas lo conocemos por la Stanford Encyclopedia, por reseñas y por los autores que lo discuten; no pudimos leerlo entero. Lo mismo pasa con el de Saliba.
+- El artículo de Biran lo leímos en su resumen; que las bibliotecas reabrieron pronto lo tomamos de quienes la citan.
+- Para los muertos de 1258 dejamos afuera la cifra que habría dado el propio Hulegu en una carta al rey de Francia: unas obras citan 200.000 y otras, dos millones. No pudimos ver el original latino. Tampoco hay acuerdo sobre si la epidemia fue peste.
+- La vida de Arib viene de anécdotas reunidas después de su muerte. Su origen noble, que ella misma contaba, los historiadores lo ponen en duda. Su liberación y sus dos poemas de protesta los conocemos por un resumen del estudio de Matthew Gordon.
+- No está claro cuántos de los rebeldes de 869 eran africanos ni de dónde venían. Ghada Talhami discute que la mayoría fuera de la costa oriental de África.
+- De Lubna de Córdoba quedan muy pocas líneas antiguas. Casi todo lo que circula sobre sus viajes y sus obras de matemática no tiene fuente conocida.
+- Se cuenta que Ibn al-Haytham se fingió loco para escapar del califa de Egipto. Los relatos son tardíos y se contradicen, así que lo dejamos afuera de la lección.
+
+De la segunda lectura:
+
+- La carta de Hunayn contra el original árabe.
+- Gutas y Saliba, en sus propios libros: solo por reseñas y resúmenes.
+- Biran: no pudimos abrir su artículo; el resumen se vio en los resultados de búsqueda.
+- La conjetura de al-Masudi (500.000) la vimos citada en Wikipedia, no en su crónica.
+- La liberación de Arib y sus poemas de protesta, en el estudio de Gordon.
+
+### 26. Los Tang y los caminos de la seda
+
+- La fecha de las cartas sogdianas (313-314) es la que hoy convence más, pero hubo mucha discusión.
+- El origen de An Lushan es dudoso: las crónicas hablan de una madre turca y de un padrastro apellidado An; que fuera sogdiano es una hipótesis muy aceptada, no un dato seguro.
+- Los libros de Hansen y de la Vaissière no pudimos leerlos enteros: usamos artículos de ellos mismos y reseñas. De Rezakhani vimos solo el resumen del artículo.
+- La matanza de mercaderes en Cantón (878-879) la tomamos de resúmenes. Un autor árabe habla de 120.000 muertos y otro da más; las crónicas chinas cuentan la toma de la ciudad, pero no esa matanza, y no damos una cifra.
+- La cuenta de unos 6.500 graduados del examen más prestigioso la vimos solo en Wikipedia, y otras obras dan promedios por año algo más altos.
+- Los modelos de divorcio de Dunhuang son de entre los siglos VIII y XI, así que algunos pueden ser posteriores a los Tang. No pudimos ver una edición académica.
+- La escena de Mawei viene de una crónica de 1084 escrita para dar lecciones a los gobernantes; los diálogos no se pueden comprobar.
+
+De la segunda lectura:
+
+- El artículo de Rezakhani no se pudo leer entero (ya en `dudas`).
+- Los 6.500 graduados *jinshi*: solo en Wikipedia (se sumó a `dudas`).
+- La matanza de mercaderes en Cantón: solo por resúmenes de autores árabes (en `dudas`).
+- Los censos de 755 y 764 y el papel antes de Talas siguen apoyados en resúmenes de Wikipedia.
+- No se controlaron los demás títulos recomendados ni las coordenadas del mapa.
+
+### 27. Japón y Corea: copiar, elegir, inventar
+
+- El artículo de Walter Edwards (1983) y los de Egami y Suematsu los conocemos por lo que cuentan otros especialistas; no pudimos leerlos enteros.
+- El registro de las aldeas de Silla se fecha en 695, en 755 o en 815, según el investigador. Las sumas del documento tampoco cierran exactas.
+- La cantidad de muertos por la epidemia de 735-737 es un cálculo de Farris a partir de préstamos e impuestos. No hay un recuento de la época.
+- Las cifras del gran Buda (2,6 millones de colaboradores, quinientas toneladas de cobre) vienen de la tradición del templo y se repiten sin mucha discusión.
+- El nombre de Aterui, sus hechos y su muerte los conocemos solo por las crónicas de sus enemigos.
+- La orden de suspender la embajada de 894 aparece en una sola crónica, escrita bastante después, y se discute si la fecha es exacta.
+- Que los enviados de 838 volvieran en barcos alquilados a gente de Silla, y que se perdiera un barco, lo vimos en resúmenes y no en el diario del monje Ennin, que viajó con ellos.
+- La fecha del *Samguk yusa* es aproximada: se escribió a fines del siglo XIII, y se discute si Iryeon es el único autor.
+- Sobre la petición de Owari: el despido del gobernador en 989 y el detalle del impuesto en seda los tomamos de resúmenes; no vimos la crónica ni el documento completo.
+
+De la segunda lectura:
+
+- El artículo de Edwards (1983), los libros de Egami y Suematsu y el cálculo de Farris se conocen solo por otros autores.
+- El barco perdido y los barcos de Silla de 838-839, solo en resúmenes.
+- El despido del gobernador de Owari en 989 y el artículo sobre la seda, solo en resúmenes.
+- No se volvieron a controlar en esta lectura: Jang Bogo, Masakado, Goryeo, el *Shinsen shojiroku* ni las toneladas de cobre del Buda.
+
+### 28. Teotihuacan y los mayas
+
+- El ataque a Aguateca se fecha hacia 800, 810 u 830, según el trabajo. Las cerámicas no permiten afinar más.
+- Del capítulo de McAnany y Gallareta Negrón leímos lo que cuenta la introducción de su propio libro y reseñas, no el texto entero.
+- De los artículos de Haug (2003) y de Demarest (1997) leímos los resúmenes; la posición de Demarest se completa con su texto de 2013, que está abierto.
+- La traducción de los glifos del dintel 24 sale de la transcripción que publica Wikipedia, y algunas palabras siguen en discusión.
+- Algunos datos sobre la Señora Seis Cielo (su retrato sobre un prisionero, sus títulos), el altar L de Copán y la toma de Nojpetén los tomamos de Wikipedia, que cita a los especialistas; no vimos los libros originales.
+- La fecha del incendio de Teotihuacan se discute: hay estudios que ven fuegos anteriores y otros que ponen el final después de 600.
+
+De la segunda lectura:
+
+- El capítulo de McAnany y Gallareta Negrón: se confirmó que existe, no se pudo leer (en `dudas`).
+- La lectura de los glifos del dintel, incluida la firma de Mo' Chaak: solo la transcripción de Wikipedia (en `dudas`).
+- El altar L de Copán y la toma de Nojpetén: solo Wikipedia (en `dudas`).
+- No se volvieron a controlar los títulos en castellano de las obras recomendadas (salvo *Crónica de los reyes y reinas mayas*, que figura en una ficha de la UNAM), los censos de Guatemala y México, ni el cuarto sellado del palacio de Aguateca.
+
+### 29. Europa después de Roma: francos, vikingos y campesinos
+
+- Las cuentas de manuscritos conservados son aproximadas y cambian según qué fechas y qué fragmentos se incluyan.
+- Las fechas exactas del cambio que describe Duby no las pudimos ver en su libro: las reseñas hablan de la segunda mitad del siglo X o de los alrededores del año 1000.
+- Los libros de Duby, Bois, Barthélemy, West y Wickham los conocemos por reseñas y estados de la cuestión; no pudimos leerlos enteros.
+- Los mercaderes de Verdún los cuenta un solo autor, Liutprando, en una frase. No hay restos ni documentos que confirmen la escala del negocio.
+- El poema sobre la batalla de Maldon es literatura, y la respuesta de Byrhtnoth puede ser inventada. Leímos ese pasaje, no el poema entero.
+- El pago de 991 se discute: hay un tratado con los vikingos que unos fechan en ese año y otros en 994. Las cifras de los pagos más grandes también, porque algunos historiadores creen que el reino no podía juntar tanto.
+- El acuerdo de 911 con Rollón se conoce sobre todo por un cronista que escribió un siglo después para sus descendientes.
+
+De la segunda lectura:
+
+- Los libros de Duby, Bois, Barthélemy, West y Wickham no se leyeron enteros (ya está en dudas).
+- Los datos de Dhuoda, sin fuente académica abierta.
+- La edición de Eudeba de *Gente de la Edad Media* y las dos películas no se buscaron.
+
 ## Estación 4 · Un mundo de rutas
 
+### 31. El océano de los monzones
+
+- La expedición de Rajendra Chola suele fecharse en 1025, pero hay especialistas que prefieren 1026, y Tansen Sen cree que hubo un ataque anterior, en 1017.
+- Que Ashu fuera la esposa de Ben Yiju y la madre de sus hijos es una deducción de S. D. Goitein a partir de las cartas; ningún papel lo dice.
+- El libro de Briggs y la tesis de Vickery los conocemos por las citas de Buckley y de Penny; no pudimos leerlos. De Vickery sí consultamos un trabajo de 2004, que sostiene la misma idea.
+- Las ideas de Coedès y de Wolters las tomamos de estudios que los resumen y los citan.
+- La fecha y hasta el carácter de la primera mezquita de Shanga, del siglo VIII, tienen quien las discuta.
+
+De la segunda lectura:
+
+- El libro de Briggs, la tesis de Vickery de 1977 y las obras de Coedès y Wolters no se pudieron abrir: se conocen por quienes los citan.
+- La lápida de Malik al-Salih (1297) y los relieves del Bayon no se cotejaron en esta lectura.
+- La fecha de la liberación de Ashu (17 de octubre de 1132) se vio solo en Wikipedia, que cita a Goitein y Friedman.
+- La primera mezquita de Shanga, del siglo VIII, sigue discutida; está en `dudas`.
+
+### 32. Los Song: la China que casi fue moderna
+
+- No pudimos abrir completos los artículos de Hartwell ni los libros de Elvin y de Pomeranz: los contamos por sus presentaciones, una entrevista y otros historiadores que los discuten.
+- La cifra de más de catorce mil prisioneros de Kaifeng la leímos en una enciclopedia, no en un documento. Muchos detalles de ese viaje salen de las *Crónicas de Jingkang*, una colección que se conoció en China recién en el siglo XIX y de la que se discute quién la armó y cuándo.
+- El *Epílogo* de Li Qingzhao lleva una fecha que corresponde a 1132, pero ella da también su edad, y las dos cuentas no cierran. Por eso varios especialistas lo ponen en 1134 o 1135.
+- El vencimiento de los primeros billetes y el final de la batalla de Yamen los contamos por obras de divulgación y enciclopedias, no por los documentos.
+- No se sabe con seguridad si el rollo Qingming muestra Kaifeng ni si se pintó antes o después de 1127.
+- Sobre la edad exacta del último emperador Song las fuentes no coinciden: dicen seis, siete u ocho años, también por la forma china de contarlos.
+
+De la segunda lectura:
+
+- La cifra de catorce mil prisioneros y la batalla de Yamen: solo en enciclopedias.
+- Los quince años de Sima Guang en Luoyang: la página dio 429.
+- Las escenas del rollo: la página de Columbia no se pudo leer con estas herramientas.
+- Elvin y Pomeranz no se leyeron en sus libros.
+- No se controlaron las otras obras recomendadas ni las coordenadas.
+- La imagen del rollo: Commons volvió a dar error; falta agregarla.
+
+### 33. Señores, campesinos y ciudades
+
+- La redada de Montaillou se suele fechar en agosto de 1308, pero algunos especialistas, como Jean Duvernoy y Anne Brenon, creen que pudo ser en 1309.
+- No pudimos leer el artículo de Brown ni los libros de Moore, Ganshof, Bloch y Reynolds: contamos sus ideas a partir de reseñas y resúmenes.
+- Cuántos judíos fueron expulsados no está claro: para Inglaterra las cuentas van de unos 2.000 o 3.000 a 16.000, y para Francia no encontramos una estimación firme.
+- Cuántos siervos liberó Bolonia cambia según quién cuente: 5.791 o 5.855, con 379 a 406 dueños. No vimos el registro, solo a los historiadores que lo estudiaron.
+- El porcentaje de muertos en Ypres y en Brujas es un cálculo de Hans van Werveke sobre los entierros que pagaron las ciudades, y depende de cuánta gente se crea que vivía ahí.
+- Los 578 interrogatorios y los cinco condenados a la hoguera son cuentas de Le Roy Ladurie que tomamos de Wikipedia; no abrimos su libro.
+- La cantidad de habitantes de Montaillou es una estimación; no hubo censo.
+
+De la segunda lectura:
+
+- Los libros de Moore, Ganshof, Bloch y Reynolds y el artículo de Brown: no se pudieron abrir (en `dudas`).
+- Los 578 interrogatorios y los cinco condenados a la hoguera: solo en Wikipedia, que cita a Le Roy Ladurie (en `dudas`).
+- No se controlaron en esta lectura: Béziers, Marguerite Porete, las expulsiones de judíos, los molinos de 1086, el estudio sobre Dinamarca, Chartres, las coordenadas y las fechas «mientras tanto».
+
+### 34. Las cruzadas, desde los dos lados
+
+- Margarita de Beverley: su herida y su final los conocemos solo por el relato de su hermano, y hay quien sospecha que algún detalle es inventado. Tampoco está claro si la segunda vez se escapó o la soltaron.
+- El texto de Usama lo traducimos de la versión alemana de 1905, comparada con la inglesa de 1929; no pudimos leer el original árabe de esos pasajes.
+- La tesis de Hans Eberhard Mayer la contamos sin haber podido abrir su libro: conviene revisarla con el texto delante.
+- De los libros de Riley-Smith y de Paul Cobb leímos reseñas y resúmenes de otros historiadores, no las obras completas.
+- La cifra de tres mil muertos de Ibn al-Arabi la tomamos de trabajos modernos que la citan; no vimos su texto.
+- Los cinco mil presos musulmanes y los 16.000 cautivos de 1187 salen de Ibn al-Athir, que escribió décadas después. Otros relatos dan unos 15.000.
+- Se discute cuánto se habían olvidado las cruzadas y Saladino en el mundo árabe antes del siglo XIX. Lo seguro es que la expresión «guerras cruzadas» es de esa época.
+
+De la segunda lectura:
+
+- La tesis de Mayer: no apareció su libro ni una reseña que la resuma. Sigue avisado en `dudas`.
+- De Riley-Smith y Cobb no se leyeron los libros, solo resúmenes. Sigue en `dudas`.
+- Los tres mil muertos de Ibn al-Arabi, los once de Espira y las posiciones de Kedar y Hirschler no se volvieron a controlar en esta lectura.
+
+### 35. Los mongoles
+
+- La cifra de 53 millones de personas en el norte de China en 1207 la tomamos de una obra de consulta; no vimos el registro original de los Jin.
+- Del trabajo de Petrushevski leímos el resumen de la editorial y lo que cuenta la *Encyclopaedia Iranica*, no el capítulo completo.
+- La reseña de Timothy May sobre el libro de Weatherford la conocemos por resúmenes de otros. De Weatherford tampoco pudimos ver el libro entero.
+- La *Historia secreta* termina con «el año de la rata», que puede ser 1228, 1240 o 1252. Las palabras de Ögödei sobre sus faltas tienen que ser de un agregado posterior a 1228.
+- Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos y el pescado no es dorado, sino brillante.
+
+### 36. Malí, Kilwa y Gran Zimbabue
+
+- Lo que Musa contestó sobre las tierras del oro lo tomamos de un estudio moderno que resume a Ibn al-Dawadari; no pudimos leer la crónica.
+- El artículo de Warren Schultz sobre el precio del oro en El Cairo lo citamos por una revisión que lo leyó entero, no por el original.
+- Las razones de Huffman las tomamos del resumen de su artículo de 2010 y de cómo las presentan sus críticos; no pudimos leer su libro de 1996.
+- Cuántas personas fueron llevadas por el Sahara es una estimación con un margen enorme; damos la de Lovejoy porque explica cómo se reparte por siglos.
+- La fecha de 1235 para la victoria de Sundiata es una convención moderna: ni la epopeya ni Ibn Jaldún la dan.
+- El año exacto en que llevaron a Ahmed Baba a Marrakech (1593 o 1594) y el de su vuelta (1607 o 1608) cambian según la fuente.
+
+De la segunda lectura:
+
+- El libro de Huffman de 1996 y el texto completo de su artículo de 2010: no se leyeron. Está en `dudas`.
+- El artículo de Schultz (2006) y la crónica de Ibn al-Dawadari: solo a través de otros. Está en `dudas`.
+- Si hay edición en castellano de *Le rhinocéros d'or*, de Fauvelle: una búsqueda no la encontró, y se dejó el título en francés.
+- No se volvieron a controlar en esta lectura: las medidas de la muralla de Gran Zimbabue, las cifras de 350.000 y 700.000 manuscritos, las coordenadas de los mapas ni la fecha del golfo de Guinea (hacia 1470).
+
+### 37. La Peste Negra
+
+- Los «unos dos mil» judíos asesinados en Estrasburgo son el cálculo de un cronista de la ciudad. Otras obras hablan de varios cientos, y no encontramos una lista ni un registro que permita decidir.
+- Algunas obras dicen que también el obispo de Estrasburgo les debía plata a los judíos. No encontramos el documento, y por eso no lo contamos como un hecho.
+- La reunión de Benfeld figura en enero de 1349 en unas obras y el 8 de febrero en otras.
+- El argumento del papa a favor de los judíos lo leímos en una cita moderna y no en el texto latino de la bula.
+- No pudimos leer enteros los libros de Campbell y de Bailey ni los artículos de Postan, Hatcher y Wunder: los contamos por sus resúmenes, por reseñas y por lo que dice Brenner.
+- El estudio que lee a Ibn al-Wardi como literatura lo conocemos por su resumen y por notas de prensa.
+
+De la segunda lectura:
+
+- El número de judíos asesinados en Estrasburgo, la fecha de la reunión de Benfeld, la deuda del obispo y el texto latino de la bula de Clemente VI (están en `dudas`).
+- Postan, Hatcher, Wunder, Campbell y Bailey no se leyeron enteros. El artículo de Omar y Fancy, solo por su resumen y la prensa.
+- Lo de las mujeres de Wiltshire descansa en un blog de un historiador, no en la lista original.
+
+### 38. Los navegantes del Pacífico
+
+- Las fechas del poblamiento de la Polinesia dependen de qué muestras de carbono 14 se acepten. Usamos las de Wilmshurst (2011); otros especialistas proponen llegadas más tempranas.
+- La cantidad de rapanui secuestrados en 1862 y 1863 cambia según la fuente, entre unos 1.400 y 1.500. Como tampoco se sabe bien cuántos vivían en la isla, unos hablan de un tercio de la población y otros de la mitad. Para 1877 se lee 110 o 111 habitantes.
+- La forma de leer el mapa de Tupaia es una propuesta de 2019, con correcciones posteriores de los propios autores. No todos los especialistas la aceptan.
+- El libro *Colapso* lo resumimos a partir del artículo de Diamond de 1995 y de lo que citan otros. Los libros de Hunt y Lipo y de Kirch también los conocemos por reseñas y artículos, sin haberlos leído enteros.
+- No encontramos dónde se reunieron exactamente Nainoa Thompson y Mau Piailug en 1979: Thompson cuenta solo que voló a buscarlo.
+- El ojo de coral de Anakena figura en unas fuentes como hallado en 1978 y en otras en 1979.
+
+De la segunda lectura:
+
+- Las fechas de Wilmshurst (2011): la página no abrió en esta lectura.
+- El cálculo de unas 190 fundadoras de Aotearoa y los diez o doce muertos de 1722: no los volvimos a ver en su fuente.
+- *Colapso* y *The Statues That Walked*: siguen resumidos por artículos, como avisa `dudas`.
+- No apareció edición en castellano de *The Whale Rider* ni de «Our Sea of Islands».
+
+### 39. La América que eligió otra cosa
+
+- Cuántos wendat fueron adoptados por los haudenosaunee no está claro: las cuentas van de unos mil a más de tres mil.
+- No se puede saber a qué se refería Carvajal con los pueblos que «estaban blanqueando», ni dónde quedaban exactamente las tierras de Machiparo: en el mapa van en un lugar aproximado.
+- No pudimos abrir el libro de Betty Meggers de 1971 ni su respuesta a Heckenberger: las contamos por lo que otros dicen de ellas: un artículo periodístico y los trabajos que discuten con ella.
+- El relato de Hiawatha tiene muchas versiones, que cambian la nación del protagonista, el número de hijas y la causa de las muertes. Seguimos una sola, la de 1916.
+- Cuánta gente vivió en el valle del Upano no está calculado: en la prensa aparecen cifras de diez mil a cien mil, y sus propios descubridores dicen que todavía lo están estimando.
+
+De la segunda lectura:
+
+- El libro de Meggers de 1971 y su respuesta a Heckenberger siguen sin verse directamente (está en `dudas`).
+- El 31 de agosto de 1142 de Mann y Fields no se pudo volver a abrir en esta lectura: la página no cargó.
+- No se volvieron a controlar Wari, Clastres, las películas ni la novela.
+
 ## Estación 5 · Los mundos se chocan
+
+### 41. Tenochtitlan, la ciudad del lago
+
+- La cifra de chinampas (9.000 hectáreas, comida para 180.000 personas) viene de un cálculo de Pedro Armillas que leímos citado por otro autor.
+- El dique de 1449 y su largo los tomamos de resúmenes de libros de la UNAM: las fuentes dan entre quince y dieciséis kilómetros.
+- La quema de libros de Itzcóatl la cuenta una sola fuente, los informantes de Sahagún. Leímos el pasaje citado y traducido en un artículo de Clementina Battcock.
+- Los precios en cacao de 1545 salen de una muestra de la Universidad de Cornell que vimos resumida. Para el pavo, las fuentes no coinciden, y por eso no lo pusimos.
+- De Jansen y Pérez Jiménez leímos el resumen del capítulo. La respuesta de sus críticos la vimos solo resumida.
+- El relato de Ixtlilxóchitl sobre los sacerdotes y Nezahualcóyotl lo leímos citado por Isaac, y es la única fuente conocida de esa escena.
+- La guerra con Tlatelolco de 1473 y el censo de 2020 los comprobamos en obras de consulta y notas de prensa, no en el documento.
+- Cómo se elegía al tlatoani y cómo vivían los *pochteca* lo contamos según lo que repiten las obras generales, sin abrir el libro IX de Sahagún.
+
+De la segunda lectura:
+
+- Si hay traducción castellana del libro de Clendinnen: no apareció ninguna. El texto ya lo dice.
+- Los críticos de Jansen y Pérez Jiménez, la elección del tlatoani y los *pochteca*: no se volvieron a controlar. Siguen en `dudas`.
+
+### 42. Tawantinsuyu, el imperio sin plata
+
+- Las fechas de los reyes incas salen de crónicas tardías. El carbono 14 indica que la expansión empezó antes de 1438, aunque no todos los estudios coinciden en cuánto.
+- No se sabe en qué año llegó Túpac Yupanqui a Chincha, y Cieza y la relación de 1558 no cuentan igual la primera visita de un general inca.
+- El artículo de Hyland sobre los quipus de Collata y el de Medrano y Urton los conocemos por notas de prensa y resúmenes, no por el texto completo.
+- La trampa de la fiesta en el mar, en Guarco, la cuentan Acosta y Cobo; la leímos en Rostworowski. Cieza, que es anterior, cuenta otra trampa y no nombra a ninguna jefa. Puede ser una leyenda.
+- No pudimos confirmar si después de 2022 hubo una decisión sobre el pedido de restitución de los niños del Llullaillaco.
+- No leímos la relación de Chincha de 1558 directamente: la conocemos por Rostworowski.
+
+De la segunda lectura:
+
+- Si hubo decisión sobre la restitución de los chicos del Llullaillaco después de 2022: no encontramos ninguna. Está en `dudas`.
+- Los textos completos de Hyland y de Medrano y Urton, y la relación de Chincha de 1558: no se leyeron. Está en `dudas`.
+- No se volvieron a controlar la población total, el tercio de trasladados, los 30.000 km de caminos, las coordenadas ni las obras recomendadas que no son fuentes de la semana (Garcilaso, Arguedas y las películas).
+
+### 43. Zheng He: el viaje que se cortó
+
+- Cuánto perdió de valor el papel moneda de los Ming hacia 1425: hay cifras que circulan y no las pudimos confirmar en un estudio.
+- El largo de los barcos del tesoro no está resuelto. Tampoco se encontró ninguno.
+- No se sabe con seguridad si Zheng He murió en 1433, en el viaje, o en 1435, en Nanjing.
+- Que Liu Daxia escondió los papeles de los viajes lo cuenta un autor de un siglo después, que también copia otra versión: que eran papeles de la guerra de Vietnam.
+
+De la segunda lectura:
+
+- La muralla de 1474, el número de *jinshi*, Ricci y la losa de Galle siguen apoyados sobre todo en Wikipedia.
+- El recuento de 26.800 sobre unos 27.400 hombres y la palabra somalí *geri* no se volvieron a controlar.
+- Cuánto se devaluó el papel moneda (está en `dudas`).
+
+### 44. Otomanos, safávidas y mogoles
+
+- Cuándo quitó Akbar la yizia: Abu'l Fazl, el cronista oficial, dice 1564; Badauni, su crítico, la pone en 1579. Pudo haber un decreto que no se cumplió, o una fecha adelantada para que quedara mejor.
+- La cantidad de muertos y de esclavizados en Constantinopla en 1453 es una estimación. La cifra de 30.000 la tomamos de una obra de referencia general.
+- El censo de Estambul que citamos aparece fechado en 1477 o en 1478 según el autor.
+- Los 400.000 deportados de 1604 son la cifra de la *Encyclopaedia Iranica*; las fuentes de la época no permiten contarlos.
+- Del artículo de Bernard Lewis solo pudimos leer el resumen; sus razones están contadas a partir de ahí y de quienes lo discuten.
+- La edad de Ismaíl al tomar Tabriz, el origen exacto de Hürrem y la fecha de su boda se conocen de manera aproximada.
+- Cuántos templos se destruyeron bajo Aurangzeb se discute: Richard Eaton cuenta unos quince casos probados, la historiadora Audrey Truschke habla de unas pocas docenas como máximo y las crónicas dan cientos. La proporción de nobles hindúes viene de un recuento de Athar Ali que leímos citado por otros.
+
+De la segunda lectura:
+
+- *Encyclopaedia Iranica* no abrió (403): dos tercios de sunitas en Tabriz, matanzas de Shiraz y Yazd, 400.000 deportados y cafés de Isfahán en 1603 quedan como los leyó quien escribió la semana.
+- Lewis (1958): solo el resumen; está dicho en `dudas`.
+- Muertos y esclavizados en 1453: las cifras varían (30.000 a 50.000 esclavizados según la obra); el texto avisa que es una estimación.
+- Boda de Hürrem: 1533 o 1534 según la fuente; el texto dice «probablemente».
+- Títulos en castellano: el de Enard está en catálogo (Marcial Pons, Random House); los de Andrić y Pamuk se buscaron sin resultado útil y quedan como estaban.
+
+### 45. El Renacimiento y la imprenta
+
+- El catastro dice cuánta riqueza se declaró, no cuánta había: las familias tenían motivos para esconder una parte.
+- No pudimos abrir un estudio sobre cuántas personas esclavizadas vivían en Florencia, así que no damos un número.
+- A Artemisia Gentileschi se la suele presentar como la primera mujer de la academia florentina; encontramos una mención de que hubo otra antes, sin su nombre.
+- De los partidarios de los Médici en 1494 sabemos que querían su vuelta. Las razones que les damos en la decisión son nuestras: ellos no las decían en público.
+- De Peter Burke leímos un fragmento en una antología y no el libro entero. De Jerry Brotton, solo reseñas.
+- La edad a la que se casaban las florentinas la tomamos de una obra de consulta general, no del estudio original del catastro. Los que trabajaron con esos papeles avisan, además, que muchas familias no sabían bien las edades o las cambiaban.
+- El precio del cuadro de Gentile, las letras de sus halos, las 82 cartas de Laura Cereta y el tamaño de la *Última Cena* de Plautilla Nelli los tomamos de Wikipedia, que cita libros especializados que no pudimos abrir.
+- Los marfiles sapi los contamos por resúmenes del Museo Metropolitano y de otros museos: no pudimos abrir la página completa.
+
+De la segunda lectura:
+
+- Precio del cuadro de Gentile, letras seudoárabes, 82 cartas de Cereta y medida de la *Última Cena* de Nelli: solo Wikipedia. Está en `dudas`.
+- Edad de casamiento de las florentinas: no apareció la cifra en una fuente abierta. Está en `dudas`.
+- Marfiles sapi y de Benín: la página del Museo Metropolitano no abrió. Está en `dudas`.
+- No se volvieron a controlar la biografía de Christine de Pizan, la cifra de 38.000 habitantes ni las películas y novelas recomendadas.
+
+### 46. 1492: el Atlántico deja de ser un borde
+
+- El sermón de Montesinos se conoce por lo que Las Casas escribió décadas después. El sentido lo confirman las quejas que llegaron al rey; las palabras exactas, no.
+- No hay acuerdo sobre cuántos taínos vivían en La Española en 1492. Tampoco es seguro en qué isla desembarcó Colón.
+- No pudimos leer el artículo de León-Portilla de 1985: lo contamos por el resumen de Juan A. Ortega y Medina y por la crítica de O'Gorman, que discutían con él.
+- No leímos completo *La invención de América*: la resumimos por el artículo de O'Gorman de 1987, donde repite su tesis, y por reseñas.
+- Las crónicas y los historiadores no coinciden sobre cuántos castellanos pelearon en Acentejo ni cuántos murieron. Las estimaciones van de unos 800 muertos a cerca de 1.400.
+- No hay acuerdo sobre cuándo y quién propuso usar «Abya Yala» para todo el continente: unos dicen 1975 o 1977, otros los años ochenta.
+- Las cifras de Elmina, Madeira, Canarias, las Leyes de Burgos y los expulsados de 1492 las tomamos de obras de consulta generales, sin llegar a los documentos.
+
+De la segunda lectura:
+
+- El artículo original de León-Portilla: solo por Ortega y Medina y O'Gorman.
+- Las cifras de Livi Bacci, por el resumen de una reseña; las de Acentejo, sin abrir a Rumeu de Armas ni a Aznar Vallejo.
+- No se volvieron a controlar Elmina, Madeira, el número de expulsados de 1492 ni el resto de las obras recomendadas.
+
+### 47. La caída de Tenochtitlan
+
+- No pudimos abrir los libros de Todorov y de Restall: contamos sus ideas por el artículo de Townsend, por resúmenes y por un trabajo universitario.
+- El plan de Temilotécatl, en la decisión, lo conocemos por resúmenes de las crónicas de Herrera y de Cervantes de Salazar; no vimos los textos originales. Las razones que le damos a cada señor están resumidas con palabras nuestras.
+- Los totales de muertos del sitio, de 100.000 a 240.000, salen de obras de consulta. No encontramos un cálculo moderno que los respalde. Los más de 50.000 sí están en la tercera carta de Cortés, que también es una estimación.
+- Las medidas del *Lienzo de Tlaxcala* y el número de escenas salen de Wikipedia: no pudimos abrir un estudio que las confirme.
+
+De la segunda lectura:
+
+- Los libros de Todorov y de Restall no se abrieron (está en `dudas`).
+- El plan de Temilotécatl no se vio en las crónicas mismas (está en `dudas`).
+- El total de muertos del sitio no tiene detrás un cálculo moderno que hayamos visto (está en `dudas`).
+- Las medidas del *Lienzo de Tlaxcala* y el número de escenas siguen apoyados en Wikipedia: el artículo del INAH no abrió (pasado a `dudas`).
+
+### 48. Cajamarca y los incas que siguieron peleando
+
+- No pudimos abrir el libro de Gonzalo Lamana: lo contamos por la presentación de su editorial y por una historiadora que lo cita. La objeción que le hacemos es nuestra.
+- No leímos directamente las informaciones de los jefes huancas ni el libro de Espinoza Soriano: seguimos resúmenes y lo que Rostworowski toma de ellos. Él mismo contó que la primera edición trataba sobre todo de los huancas.
+- Que Gonzalo Pizarro se quedó con Cura Ocllo antes del sitio lo vimos contado en obras de consulta. En el relato de Titu Cusi, el que acepta el engaño de Manco se va con la otra mujer, Inguill.
+- Que Contarhuacho mandó gente a defender Lima sale de papeles que su propia familia presentó para pedir premios; el historiador Rafael Varón avisa que pueden exagerar.
+- La edad de Túpac Amaru al morir no es segura: Guaman Poma dice quince años, y otros cálculos le dan unos veintisiete.
+- La muerte de Cura Ocllo la cuentan Titu Cusi y los cronistas españoles con detalles distintos: él dice que fue porque se resistió; ellos, que fue una represalia contra Manco.
+- Las fuentes consultadas no coinciden en cuánto duró el cerco de Lima de 1536: entre ocho y doce días.
+
+De la segunda lectura:
+
+- Los libros de Lamana y de Espinoza Soriano no se leyeron: van por presentaciones, reseñas y resúmenes.
+- Los 840 pueblos de Toledo, los 190 españoles del sitio del Cusco y el día en que empezó siguen apoyados en Wikipedia, que cita a Mumford y a Hemming.
+- No se encontró otra ficha de la edición castellana de Shaffer; un artículo de la PUCP traduce el título como «La real cacería del sol».
+
+### 49. Las grandes mortandades y el intercambio
+
+- La fecha de llegada de la batata a China se discute: distintas obras dan años entre 1582 y 1594. La historia del gobernador de Fujian la tomamos de obras generales, no de un documento chino.
+- No pudimos abrir el libro de Stannard ni el de Borah y Cook: los contamos por sus presentaciones, por reseñas y por lo que citan otros historiadores que los discuten.
+- La cifra de 400.000 vacas en La Española y la historia de Hueyotlipan las tomamos de Livi Bacci, que cita documentos de la época. No vimos esos documentos.
+- Los viejos de Tepeaca ubican la segunda epidemia 38 años antes de 1580, o sea hacia 1542. Suponemos que hablan de la de 1545, pero el texto no lo dice.
+- No encontramos una fecha segura para la llegada de la mandioca a la costa de Angola. Las obras generales dicen «siglo XVI».
+
+De la segunda lectura:
+
+- Stannard: solo por resúmenes y reseñas; no se abrió el libro. El uso que hace de la definición de las Naciones Unidas queda sin ver.
+- El papel del gobernador de Fujian: sin fuente académica abierta. Está en `dudas`.
+- No se volvieron a controlar la cronología del Perú (Núñez Vela, La Gasca), la mandioca, los datos de las películas ni el poema de Neruda.
 
 ## Estación 6 · Plata, azúcar y fe
 
 ### 51. Potosí: el cerro que unió al mundo
 
-- Las cifras de Robins sobre muertos las tomamos de reseñas; no pudimos ver la página del libro.
-- No encontramos el origen de los «ocho millones». Suele señalarse un libro inglés del siglo XIX, sin que hayamos podido verlo.
+- No pudimos abrir el libro de Robins: lo contamos por un artículo y unas notas suyas y por reseñas. Circula que calcula cientos de miles de muertos, pero no encontramos la página.
+- Encontramos los «ocho millones» en un libro inglés de 1829, pero no de dónde los sacó su autor ni cómo llegaron a Galeano.
+
+De la segunda lectura:
+
+- El libro de Robins no se pudo abrir. Que habla de genocidio se sabe por reseñas que solo se vieron resumidas en un buscador.
+- De dónde sacó Miller los 8.285.000, y cómo llegó la cifra a Galeano.
+- Cuándo llegó a Potosí el último turno de mitayos, entre 1812 y 1825.
+- Los 5.000 africanos esclavizados: un solo artículo, que no dice de dónde sale el cálculo.
+- El texto del decreto de marzo de 1813: se vio en una nota de prensa, no en el documento.
+- La versión castellana de los *Relatos* de Arzáns: no se encontró la ficha de la edición.
+- Que en China la plata valiera más oro que en Europa se apoya en resúmenes de Flynn y Giráldez, sin abrir el artículo.
+
+### 52. Vivir en la colonia
+
+- No pudimos abrir los libros de Mörner, Cope y Rappaport: los contamos por el artículo de Laura Giraudo, por la presentación editorial del último y, el de Cope, también por el resumen de la editorial. Las objeciones que les hacemos son nuestras, salvo la que viene de Berta Ares.
+- Del juicio del pueblo de San Damián contra Francisco de Ávila, en 1607, vimos la referencia de un artículo de Antonio Acosta, no el expediente ni el artículo.
+- De las siete cartas guaraníes de julio de 1753 leímos resúmenes, no los textos. Por eso no las citamos entre comillas.
+- Los muertos de Caiboaté varían: un diario de la campaña da más de 1.200 bajas guaraníes y otros relatos, 1.511 muertos. Hay páginas que dicen que Nicolás Ñeenguirú murió ahí, y no pudimos confirmarlo.
+- El total de condenados a muerte por la Inquisición de Lima (unos treinta) lo tomamos de una obra de consulta, sin llegar al libro de donde sale.
+- Cuántos pueblos fundó el virrey Toledo varía según quién cuente: vimos 600 y 840. Por eso no damos un número.
+- La confesión de Catalina de Erauso se fecha en 1617, 1620 o 1623. La última no cierra: una lista de obispos da por muerto en 1618 al de Huamanga que la escuchó. Nadie ocupó el cargo hasta 1622.
+- Que en julio de 1753 ya había vencido la fecha para mudarse lo contamos sin haber visto el documento que la fijaba.
+
+De la segunda lectura:
+
+- Los libros de Mörner, Cope, Rappaport y Mumford, sin abrir.
+- Cuántos pueblos fundó Toledo; el año exacto de la confesión de Erauso.
+- El total de unas treinta condenas a muerte en Lima y la fecha vencida para mudarse en 1753.
+- No se revisaron en esta lectura: la serie de castas de Amat y las cien series (solo Wikipedia), las cifras de las misiones en 1732, la cronología de Guadalupe ni las obras de «seguir».
+
+### 53. La Reforma, las guerras y las brujas
+
+- La frase de Salazar la vimos citada en dos estudios, no en la edición de sus papeles.
+- De los libros de Levack y de Roper no pudimos abrir el texto: los contamos por un artículo que cita a Levack, por fichas y por reseñas.
+- Del ensayo de Trevor-Roper leímos el resumen que él mismo hace en un prólogo, no el texto entero.
+- No hay una cuenta segura de los muertos de la guerra de los campesinos: el cálculo de 70.000 a 75.000 y el de 100.000 se repiten sin una lista que los respalde.
+- El día exacto de la firma del Edicto de Nantes se discute (13 o 30 de abril de 1598).
+
+De la segunda lectura:
+
+- Los libros de Levack y Roper y el ensayo entero de Trevor-Roper no se abrieron (está en `dudas`).
+- Los muertos de 1525: 70.000 a 75.000 sale de Wikipedia en alemán; los 100.000 los repite Federici sin recuento (está en `dudas`).
+- Las ejecuciones en Cataluña y Viladrau, los ejecutados en Islandia y los cálculos de Bamberg descansan en Wikipedia.
+- De las obras recomendadas se confirmó el título en castellano de Roper (Taurus, 2017); el de Henningsen aparece así en otros estudios, sin controlar el año. Del resto no se buscó el título.
+
+### 54. La trata atlántica
+
+- De la segunda carta de Afonso, la de los tres hombres que debían revisar cada compra, leímos un fragmento en inglés. Suele fecharse el 18 de octubre de 1526, pero no pudimos confirmar el día.
+- Los 70.000 desembarcados en Buenos Aires y Montevideo entre 1777 y 1812 son la cuenta de Alex Borucki, que conocemos por otros textos. El censo de 1778 se transcribió de maneras distintas: para Catamarca y Tucumán los porcentajes cambian bastante según quién lo cite.
+- No leímos enteros los libros de Williams, Inikori, Drescher ni Berg y Hudson: los contamos por reseñas, resúmenes y artículos.
+- La proporción de cautivos que fue al Brasil cambia según la fuente: cerca del 40 % en un texto de David Eltis y alrededor de la mitad en otros.
+- El lugar de nacimiento de Equiano sigue en discusión.
+
+De la segunda lectura:
+
+- El día exacto de la segunda carta de Afonso (18 de octubre de 1526).
+- Los 410 cautivos de 1512 y el atentado de 1540 descansan en Wikipedia.
+- Las 54 mujeres y chicos del *Zong* y los 58.000 cautivos de Gregson descansan en Wikipedia; los 58.000 no se volvieron a controlar.
+- No se abrieron los libros de Williams, Drescher, Eltis y Engerman ni Berg y Hudson. Tampoco se controlaron las ediciones en castellano de Rediker, Williams y Gyasi, ni los datos de la *Amistad*.
+
+### 55. África frente a la trata
+
+- La escena de la silla la conocemos por Cavazzi, que llegó a Angola décadas después y la contó de dos maneras distintas. Que hubo embajada en 1622 es seguro. John Thornton, que editó el manuscrito, cree que la escena de la silla no hay que tomarla en serio, porque en esa región era común contar que un rey se sentaba sobre un súbdito. Y los términos del acuerdo los da solo Cavazzi.
+- No pudimos leer completas las cartas de Njinga de 1625 y de 1655, que se conservan en portugués: por eso no las citamos.
+- El número de personas entregadas por el rescate de Bárbara cambia según el texto: el manuscrito de Cavazzi dice 130 más 70, y el libro impreso habla de trescientas.
+- Las guerras de Njinga entre 1641 y 1648, las de Oyo contra Dahomey y el tamaño del cuerpo de las agojie los tomamos de artículos de Wikipedia que citan a Heywood, Alpern y Law; no pudimos abrir esos libros.
+- La fecha en que Dahomey empezó a pagarle tributo a Oyo cambia según el autor: 1730 o 1748.
+- No encontramos una edición en castellano de la novela *Ségou*, de Maryse Condé: la citamos por su título original.
+- No se sabe cuándo nacieron las agojie: unas tradiciones hablan de cazadoras de elefantes del siglo XVII y otras de la reina Hangbe, que algunos historiadores ponen en duda.
+- De Fage, Thornton y Lovejoy leímos los resúmenes y los comienzos de capítulo que están abiertos, no las obras enteras.
+
+De la segunda lectura:
+
+- El mercado de esclavos que habría fijado el tratado de 1656 y las campañas de 1644 a 1647 descansan en Wikipedia, que cita a Heywood.
+- El tamaño del cuerpo de las agojie (de mil a seis mil) viene de Wikipedia; Smithsonian confirma solo el máximo.
+- Los argumentos de Thornton y de Lovejoy se conocen por resúmenes y comienzos de capítulo.
+- La cifra de personas esclavizadas en Sokoto no se volvió a controlar.
+
+### 56. Azúcar, plantación y fuga
+
+- El acuerdo de 1678 lo empezó a negociar el gobernador Pedro de Almeida y lo cerró Aires de Sousa de Castro, su reemplazante. Las reseñas no coinciden en quién lo firmó, y no vimos el documento mismo.
+- Se cuenta que Zumbi fue criado por un cura que lo bautizó Francisco y le enseñó latín. Lo repiten muchos libros, pero no pudimos llegar al documento, así que no lo pusimos.
+- Cómo murió Gana Zumba no está claro: unas fuentes dicen que lo asesinaron, otras que lo envenenaron y otras acusan a Zumbi.
+- La muerte de Benkos Biohó suele fecharse en 1621. La historiadora María Cristina Navarrete, que trabajó con los papeles del gobernador, la cuenta entre 1618 y 1619. Por eso pusimos «hacia 1620».
+- Leímos a Mintz, a Schwartz, a Kent y *O quilombismo* de Abdias do Nascimento por reseñas, resúmenes y citas de otros, sin el libro completo delante.
+- La fecha del acuerdo con los cimarrones del este de Jamaica cambia según la fuente: junio de 1739, diciembre de 1739 o 1740. También se discute cuándo se reconoció el pueblo de Yanga, en México: 1618 es lo más aceptado.
+- La población de Barbados y las cifras de la trata a Saint-Domingue vienen de obras generales; otros autores dan números algo distintos.
+
+De la segunda lectura:
+
+- Barbados en 1680 (46.000 africanos): sale de un manual; está avisado en las dudas.
+- Saint-Domingue: las 800.000 personas desembarcadas y el 40 % del azúcar siguen apoyados en Wikipedia.
+- La estimación de Schwartz (11.000) y su argumento, vistos por Wikipedia y reseñas, no en el libro.
+- Los títulos en castellano de Mintz, Barnet y Carpentier no se volvieron a buscar.
+
+### 57. El Japón de los Tokugawa
+
+- No pudimos abrir los libros de Toby y de Laver: los contamos por la ficha de la editorial, por la presentación de la universidad de Laver y por el artículo de Arano, que sostiene algo cercano a Toby.
+- La cantidad de cautivos coreanos, los muertos del incendio de 1657 y los de la hambruna de Tenmei salen de obras de consulta y de resúmenes. Para Tenmei las cuentas van de 20.000, según un médico de la época, a más de 300.000, según un artículo japonés reciente. No llegamos a los estudios de donde vienen.
+- El día de la orden contra los portugueses cambia según el libro: el propio Boxer da el 5 de julio de 1639 en uno y el 3 de agosto en otro. Por eso decimos solo el año.
+- La versión inglesa de Kaempfer, de donde traducimos, la hizo Scheuchzer. No la pudimos comparar con el manuscrito en alemán.
+- El plan de plantar bosques desde 1666 y las cuentas de Hayami sobre animales y trabajo los tomamos de artículos de enciclopedia, sin ver los estudios originales.
+
+De la segunda lectura:
+
+- Los libros de Toby y de Laver, sin abrir: sus tesis van por fichas y presentaciones.
+- Los muertos del incendio de 1657, el plan de bosques de 1666 y las cuentas de Hayami siguen apoyados en enciclopedias.
+- Que el joven de Kaempfer sea Imamura: la página oficial lo nombra como su colaborador e intérprete; no abrimos el estudio que lo identifica.
+
+### 58. El siglo XVII: frío, guerra y hambre
+
+- Si a Wu Sangui lo movió la captura de Chen Yuanyuan no se puede saber. Lo dicen dos historias oficiales, escritas mucho después de los hechos.
+- No pudimos abrir los artículos de Hobsbawm y de Trevor-Roper ni el libro de Parker: los contamos por reseñas y resúmenes, sin citas textuales.
+- Los muertos del hambre japonesa de 1640-1643 (se habla de 50.000 a 100.000) salen de una página sin buena fuente. Por eso decimos «decenas de miles».
+- Los veinticinco millones de muertos en la caída de los Ming circulan mucho, pero no encontramos una cuenta que los respalde.
+- La historia oficial de los Ming la escribieron funcionarios de los Qing, la dinastía que los reemplazó. Las últimas palabras de Chongzhen pueden estar retocadas.
+- El pasaje de Hagendorf sobre Magdeburgo lo tradujimos de una versión en alemán modernizado, no del manuscrito.
+
+De la segunda lectura:
+
+- Los 18.000 a 20.000 judíos muertos en Ucrania son de Stampfer (2003), pero la cifra se vio solo citada en Wikipedia.
+- Irlanda: el quinto de la población se vio atribuido a Ó Siochrú en Wikipedia, no en su libro. El 40 % no se encontró en otra fuente.
+- Los muertos del hambre japonesa de 1640-1643 siguen sin fuente académica (está en `dudas`).
+- Hobsbawm, Trevor-Roper y Parker no se leyeron directamente (está en `dudas`).
+- No se buscaron los 22.000 kilómetros de Hagendorf, ni los títulos en castellano fuera del de Parker.
+
+### 59. La ciencia nueva, vista desde varios lugares
+
+- No pudimos abrir los libros de Koyré, Shapin, Raj y Cañizares-Esguerra: contamos sus tesis por reseñas, enciclopedias y las páginas de las editoriales.
+- No se sabe con certeza de qué pueblo era Onésimo. Mather escribió «Guramantese»: unos lo leen como coromantí, de la actual Ghana, y otros lo ubican en el sur de Libia.
+- El texto de Merian sobre la flor de pavo real lo leímos en la traducción inglesa que publica el Museo de Historia Natural de Londres, no en el original de 1705.
+- Quién les mostró la quina a los españoles, y si los andinos ya la usaban contra la fiebre, no se pudo documentar: los relatos son posteriores y se contradicen.
+- La granada contra la casa de Mather y la reacción de Anthony Gottlieb al libro de Shapin las tomamos de resúmenes; no vimos las páginas originales.
+- Que a los cinco astrónomos de Pekín los ejecutaron en 1665 está en lo que leímos; la forma exacta de la ejecución no la pudimos confirmar.
+
+De la segunda lectura:
+
+- El artículo de Jami sobre el caso del calendario y la ficha de la UNESCO sobre Jaipur no se dejaron abrir: los 27 metros del reloj quedan como los dejó quien escribió.
+- La reseña de Gottlieb sobre Shapin solo apareció citada por terceros.
+- La granada contra la casa de Mather y los 5.889 enfermos.
+- Las tesis de Raj no se volvieron a controlar.
 
 ## Estación 7 · La era de las revoluciones
 
+### 61. Imperios de tierra: los Qing, Rusia y Versalles
+
+- No pudimos abrir los libros de Perdue, Elliott y Beik ni los artículos completos de Rawski, Ho y Harrison: contamos sus ideas por resúmenes, reseñas y obras de consulta. Habría que cotejarlas con los originales.
+- Las cuentas de muertos en la construcción de San Petersburgo y el cálculo de Andréyeva los tomamos de una página en ruso que la cita; no vimos sus trabajos. Otro estudio, que sí leímos en parte, cree que la lista del camino de 1716 muestra un caso demasiado benigno. El total sigue sin saberse.
+- Macartney dice que apoyó una sola rodilla. Hay indicios de que los ingleses también agacharon la cabeza de alguna manera, y los historiadores no terminan de ponerse de acuerdo.
+- Los porcentajes sobre los zúngaros vienen de Wei Yuan, que escribió varias décadas después. No hay un censo de ese pueblo.
+
+De la segunda lectura:
+
+- Los libros de Perdue, Elliott y Beik y los artículos de Rawski, Ho y Harrison: no los vimos enteros.
+- El total de muertos en San Petersburgo: los estudios no coinciden.
+- Los números sobre kalmukos y los sucesos de Ush y Jiangyin descansan en Wikipedia.
+- No encontramos edición en castellano del libro de Spence sobre Kangxi; queda en inglés.
+
+### 62. La Ilustración y a quién dejó afuera
+
+- La escena de los papeles escondidos la cuenta solamente la hija de Diderot, muchos años después y sin fecha. La ponemos en 1759, pero otra fuente de la época dice que en 1752 también le habían secuestrado papeles.
+- No abrimos los libros de Israel, Muthu y Sala-Molins: los contamos por las presentaciones de sus editoriales y por reseñas. A Horkheimer, Adorno y Habermas los seguimos por una enciclopedia de filosofía.
+- Del Discurso de Villava sobre la mita no vimos el original: lo contamos por el estudio del historiador José M. Portillo Valdés, que lo cita.
+- Sobre Amo quedan pocos documentos: se discute si llegó a Europa esclavizado, hay fuentes que fechan su primer trabajo en 1728 y no en 1729, y el año de su vuelta a África y el de su muerte son aproximados.
+- La cuenta de muertos del terremoto de Lisboa es del economista Álvaro Pereira. La tomamos de una enciclopedia: no pudimos abrir su artículo.
+
+De la segunda lectura:
+
+- Los muertos de Lisboa: la cifra de Pereira está tomada de Wikipedia; su artículo no se pudo abrir.
+- La vida de Amo descansa en Wikipedia y BlackPast, que no coinciden en el año de su primer trabajo (1728 o 1729).
+- La reseña de Gene Ogle sobre Sala-Molins la vimos solo en resumen.
+- Los libros de Israel, Muthu, Sala-Molins, Horkheimer y Adorno no los vimos enteros.
+
+### 63. La máquina: por qué empezó en Inglaterra
+
+- La frase de los huesos de los tejedores, que Marx cita de un informe del gobernador general de la India, la vimos en *El capital*, pero no encontramos el informe original.
+- Los libros de Allen, Pomeranz, Mokyr y Parthasarathi los contamos por artículos, resúmenes y reseñas; de Hobsbawm (1957), Hartwell (1961) y el libro de Thompson (1963) comprobamos título y fecha, sin abrir el texto.
+- Los 200.000 habitantes de Dhaka en 1800 son un cálculo de la época, y los 68.000 de 1838, un censo: la caída fue grande, pero la proporción exacta no es segura.
+- El poco uso de la ley de 1812 y las cifras de consumo de algodón salen de Wikipedia, que cita estudios que no pudimos abrir.
+
+De la segunda lectura:
+
+- El consumo de algodón (2,5, 52 y 588 millones de libras) y que la ley de 1812 casi no se usara: solo en Wikipedia. Está en `dudas`.
+- El informe del gobernador general que cita Marx. Está en `dudas`.
+- Que *El imperio del algodón* esté editado con ese título: la búsqueda no lo mostró.
+- Los libros de Allen, Pomeranz, Mokyr y Parthasarathi, vistos solo por reseñas y resúmenes. Está en `dudas`.
+
+### 64. La independencia de los Estados Unidos
+
+- La cifra de 20.000 personas que ganaron la libertad del lado inglés es de Maya Jasanoff, y la tomamos de una nota sobre su libro. Otros cálculos dan números distintos, porque las listas son incompletas.
+- No pudimos abrir los libros de Bailyn, Wood, Nash y Taylor: contamos sus tesis por reseñas y artículos sobre ellos.
+- La carta de los cinco historiadores y la corrección del *New York Times* las leímos citadas en otro texto, no en el diario, que pide suscripción.
+- La vida de Harry Washington se reconstruye con papeles sueltos, y no todas las biografías coinciden. La fuga de 1776 y el destierro de 1800 están en varias; de su muerte no quedó registro.
+- La carta de Edward Rutledge sobre la proclama de Dunmore la contamos en resumen y sin haber visto el original. Los historiadores discuten cuánto prueba: Sean Wilentz cuestionó que se la use como muestra de la causa de la independencia.
+- Cuántos franceses pelearon en Yorktown cambia según la cuenta: un estudio del Servicio de Parques Nacionales dice unos 7.500 y otro folleto del mismo organismo, 9.000. Hay libros que dan casi 11.000.
+- No hay una cifra segura de los haudenosaunees que murieron en el invierno de 1779 a 1780 junto al fuerte Niágara. Un relato hecho con cartas militares británicas habla de cientos; algunos autores dan muchos más.
+- Lo que Elizabeth Freeman le dijo a su abogado lo escribió décadas después la hija de él, así que lo contamos sin comillas.
+
+De la segunda lectura:
+
+- La carta de Edward Rutledge: no se pudo abrir el original ni una transcripción.
+- Las tesis de Bailyn, Wood, Nash y Taylor, solo por reseñas y artículos.
+- El artículo de Leslie Harris en *Politico*, que no se pudo abrir.
+- Los porcentajes de leales y neutrales, las cifras del té y de la deuda y el juicio de Elizabeth Freeman (salvo el año, 1781) no se volvieron a controlar.
+- Dos retoques hechos con conocimiento general, sin abrir una fuente: la salida inglesa de Nueva York en noviembre de 1783 y el origen de los que pelearon en Oriskany.
+
+### 65. Túpac Amaru y Túpac Katari
+
+- No vimos el original ni la edición completa de la carta de Micaela: leímos los fragmentos que copian dos investigadoras. Entre una edición y otra cambian algunas palabras.
+- Las cifras de muertos de Sahuaraura, Haenke, Mörner, Flores Galindo y Stern las tomamos de Wikipedia, que da las páginas. No pudimos abrir esos libros. Solo vimos directamente el artículo de 1978 en que Flores Galindo da 100.000.
+- En Sangarará se repite que murieron 578 hombres, pero las fuentes no coinciden ni en cuántos eran: una relación de la época habla de 600 y los libros, de más de mil.
+- Los libros de Lewin, Walker, Thomson y O'Phelan los contamos por artículos de sus autores, reseñas y citas de otros historiadores, sin haberlos leído completos.
+- La fecha de la muerte de Túpac Katari aparece como 13, 14 o 15 de noviembre. Seguimos a Del Valle de Siles: la sentencia se dictó la noche del 13 y se confirmó el 14.
+- Sobre el bando de la coronación seguimos a Antonio Gutiérrez Escudero, que lo publica y desconfía de él. No revisamos el resto de esa discusión.
+- Los catorce caciques con Túpac Amaru y dieciocho en contra, del artículo de O'Phelan, no los pudimos volver a controlar: la página de la revista no abrió en la segunda lectura.
+- No encontramos quién fue el primero en atribuirle a Katari «Volveré y seré millones». Se suele señalar al escritor boliviano Fausto Reinaga, en la década de 1970.
+
+De la segunda lectura:
+
+- Las cifras de Sahuaraura, Haenke, Mörner y Stern, y los 50.000 de Flores Galindo, siguen apoyados en Wikipedia, que da las páginas (está en `dudas`).
+- Los catorce caciques a favor y dieciocho en contra: el artículo de O'Phelan no abrió (pasado a `dudas`).
+- Los muertos de Sangarará: las fuentes no coinciden (está en `dudas`).
+- Los libros de Lewin, Walker, Thomson y O'Phelan no se leyeron completos (está en `dudas`).
+- No se controlaron el año de la película de García Hurtado ni la ley boliviana de 2005.
+
+### 66. La Revolución francesa
+
+- No abrimos los libros de Soboul, Furet, Landes y Tackett: los contamos por reseñas y artículos que los citan. A Desan, Hesse y Cobban, también por lo que otros dicen de ellos.
+- Las cifras del Terror y de la Vendée salen de resúmenes que citan a los especialistas (Greer, Hussenet, Martin), no de sus libros. Lo más flojo son los ahogados de Nantes: esos números los vimos solo en Wikipedia.
+- Las actas de la votación sobre la consulta al pueblo dan números que cambian por uno: 423 contra 286 o 424 contra 287.
+- No leímos el discurso de Vergniaud sobre la consulta al pueblo: sus razones están contadas en resumen, sin su texto delante.
+- Cuántas mujeres marcharon a Versalles no se sabe. Los seis o siete mil son el cálculo de Maillard, que quería quedar bien.
+
+De la segunda lectura:
+
+- El discurso de Vergniaud no se encontró: sus razones siguen en resumen (está en `dudas`).
+- Los libros de Soboul, Furet, Landes y Tackett no se abrieron (está en `dudas`).
+- Los ahogados de Nantes: solo Wikipedia, que cita a Hussenet, Martin y otros (pasado a `dudas`).
+
+### 67. Haití: la revolución que nadie quiso ver
+
+- El artículo de John Thornton lo contamos por el resumen y la crítica que hace David Geggus: no pudimos abrir el original.
+- Los cálculos de muertos de la guerra, y los de la expedición francesa, salen de obras generales que no explican bien cómo cuentan.
+- El tope de 7.000 víctimas para la matanza de 1804 lo tomamos de un resumen general. La cifra de tres mil sí la leímos en Madiou.
+- Que Pétion le pidió a Bolívar la libertad de los esclavizados lo repiten todos los relatos. No llegamos a ver la carta original.
+- La historia de Catherine Flon, que habría cosido la bandera en Arcahaie, es una tradición: los rebeldes ya usaban banderas azules y rojas antes de esa fecha.
+- El programa de Moïse, con reparto de tierras, lo escribió Madiou unos cuarenta años después, y James avisa que su autenticidad se discute.
+
+De la segunda lectura:
+
+- El artículo de Thornton (1993) no se pudo abrir: su tesis va por Geggus.
+- El tope de 7.000 víctimas de 1804 y los totales de muertos de la guerra descansan en Wikipedia y obras generales.
+- El pedido de Pétion a Bolívar figura en artículos académicos, pero no se vio la carta.
+- La cuota equivalente a seis años de recaudación y el final de 1947 salen de *The New York Times* a través de Wikipedia.
+- La ayuda de Marie-Claire Heureuse a los perseguidos y la bandera de Catherine Flon: solo Wikipedia; la segunda va contada como tradición.
+
+### 68. Las independencias de la América española
+
+- Cuántos presos españoles hizo ejecutar Bolívar en febrero de 1814: él habla de cerca de mil detenidos y la cifra más repetida es 886, pero no vimos la lista original.
+- Los muertos de las guerras en México y en Venezuela salen de cálculos muy distintos entre sí, que tomamos de una recopilación y no de un estudio de población.
+- La carta de Leona Vicario la leímos copiada en tres sitios, con pequeñas diferencias entre sí y sin ver el diario donde salió. Casi todos la fechan en 1831; la Comisión de Derechos Humanos de México pone 1832.
+- Los libros de Lynch, Guerra, Halperin y Echeverri los contamos por artículos y reseñas de otros historiadores: no pudimos abrirlos enteros.
+- La vida familiar de Juana Azurduy viene sobre todo de biografías del siglo XX. Coinciden en que murieron cuatro hijos, pero unas hablan de enfermedad y otras de hambre.
+- Cuántos soldados del rey habían llegado de Europa: la décima parte, y los 500 a 900 de Ayacucho, los tomamos de Wikipedia, sin abrir los estudios militares.
+
+De la segunda lectura:
+
+- El diario de 1831 con la carta de Leona Vicario y la lista de ejecutados de 1814 (en `dudas`).
+- La proporción de europeos en los ejércitos del rey: solo Wikipedia (en `dudas`).
+- Las fechas del tributo en Bolivia: el artículo de Irurozqui no abrió esta vez.
+- Los libros de Lynch, Guerra, Halperin y Echeverri no se abrieron (en `dudas`).
+- Las fechas de abolición y el artículo 1 de Cádiz no se volvieron a controlar.
+
+### 69. La fábrica, el hambre y 1848
+
+- Los muertos de la Comuna que cuenta Michèle Audin los tomamos de otras páginas, no de su libro: unas dicen unos 15.000 y otra, entre 15.000 y 20.000.
+- No pudimos abrir los libros de Mary Daly, Donnelly y Ó Gráda. A Donnelly y a Ó Gráda los contamos por artículos suyos (lo que Ó Gráda dice del genocidio, por citas en otra página); a Daly, por un fragmento de su artículo de 1997 citado en otra página.
+- Los muertos y heridos de junio de 1848 en París varían según quién cuente, y no llegamos a comparar los registros: por eso no damos un número exacto.
+- El libro de Mitchel figura con fecha de 1860 o de 1861 según la fuente; antes había salido en un diario, en 1858.
+
+De la segunda lectura:
+
+- El libro de Audin y los de Daly, Donnelly y Ó Gráda no se abrieron.
+- Siguen apoyados casi solo en Wikipedia, sin control nuevo: Tolpuddle, Rochdale, los cartistas y Cuffay, las fosas de Skibbereen, las leyes de fábrica, Italia y Alemania.
+- De las obras recomendadas se confirmó la edición en castellano de Clark (Galaxia Gutenberg, 2024) y el título de Hobsbawm; las demás no se volvieron a controlar.
+
 ## Estación 8 · El mundo del vapor
+
+### 71. El fin de la esclavitud
+
+- La cantidad de mujeres que firmaron el gran petitorio de 1833 cambia según la fuente: 179.000, unas 187.000 o casi 300.000. No pudimos ver el documento.
+- No pudimos abrir los libros de Hilary Beckles: su idea de una «guerra de doscientos años» la contamos por trabajos de otros que lo citan.
+- Los muertos de la represión en Jamaica salen de una fuente de divulgación (unos 207 en los combates y entre 310 y 340 ejecutados). El misionero Bleby, que estuvo ahí, creía que los recuentos de la época se quedaban cortos.
+- No encontramos en una fuente académica abierta dos cifras: las setenta y tres asociaciones de mujeres y los más de setenta muertos de Salvador en 1835.
+- Cómo trabajaba la red de los caifazes lo tomamos de obras de referencia. Nos faltó un estudio especializado.
+
+De la segunda lectura:
+
+- Los muertos de Jamaica: 14 blancos, unos 200 en la represión y más de 300 ejecutados salen de Wikipedia, que cita a Mary Turner (1982) para los blancos. Queda en `dudas`.
+- Hilary Beckles: la idea de la guerra de doscientos años (1638-1838) aparece citada por otros; no se abrió su libro. Queda en `dudas`.
+- Las setenta y tres asociaciones de mujeres y los más de setenta muertos de 1835: no se encontró la cifra en las páginas abiertas.
+- Los caifazes: solo obras de referencia. Queda en `dudas`.
+
+### 72. Los Estados Unidos: expansión, guerra y Jim Crow
+
+- No pudimos abrir el libro de Du Bois (1935) ni el de Foner (1988): los contamos por un artículo de Foner de 1982 y por páginas de referencia, sin citarlos entre comillas.
+- La frase de Stephens sobre la «piedra angular» viene del resumen de un periodista, que avisó que no era una transcripción perfecta.
+- Lo que dijo cada ministro el 22 de julio de 1862 sale de lo que Lincoln le contó después a un pintor, Francis Carpenter, y él mismo no recordaba bien el día.
+- Los votantes negros de Luisiana y los ingresos de Alabama por alquilar presos los vimos solo en Wikipedia.
+
+De la segunda lectura:
+
+- Luisiana (130.334 y 5.320 votantes negros) y Alabama (73 % de los ingresos en 1898): solo Wikipedia. Está en `dudas`.
+- Colfax (62 a 153 muertos), las 19 medallas de Wounded Knee y el total de 8.000 cheroquis: solo Wikipedia.
+- Du Bois (1935) y Foner (1988): no se abrieron los libros. La huelga general y el salario psicológico no se volvieron a controlar.
+- Los títulos en castellano de Zinn, Whitehead, Morrison y la película no se controlaron.
+
+### 73. La India: de una compañía a un imperio
+
+- No se sabe con seguridad quién firmó la proclama de Azamgarh: se la atribuye a Firoz Shah, pero la copia del Archivo Nacional de la India lleva el sello de otro príncipe. La leímos en la traducción inglesa de 1857, sin ver el original.
+- No pudimos abrir el libro de Mike Davis: contamos sus argumentos por la reseña de Amartya Sen y por otros resúmenes. Del libro de Tirthankar Roy vimos la presentación; su artículo sobre las hambrunas sí lo leímos.
+- Varias cifras (los muertos de 1770 y de 1857, lo que cobró Clive, los casos de sati, los kilómetros de vías) las vimos en Wikipedia, que cita a los historiadores, y no en sus libros.
+- De Fatima Sheikh se sabe muy poco. La prueba principal es una carta de Savitribai Phule de 1856 que la nombra.
+- Las fuentes no coinciden en cuántas personas fueron al primer Congreso, en 1885: unas dicen 70 y otras 72.
+
+De la segunda lectura:
+
+- El 1,2 millones de Datta para 1770, los 800.000 indios muertos en 1857 (Peers), las 160.000 libras de Clive y los 839 casos de sati: vistos solo en Wikipedia.
+- El libro de Mike Davis no se pudo abrir.
+- El medio millón de toneladas de arroz de Bihar en 1874 y los kilómetros de vías no se volvieron a controlar.
+
+### 74. China: opio, Taiping y un imperio que tambalea
+
+- Qiu Jin nació en 1875 según la mayoría de las fuentes, pero otras dan 1877, 1878 o 1879. También se discute si viajó al Japón en 1903 o en 1904; seguimos a la Universidad China de Hong Kong, que da 1904.
+- El camino de la carta a la reina se cuenta con fechas que no encajan: un historiador dice que llegó a Londres en enero de 1840, demasiado pronto para un barco que estaba en Cantón a fines de 1839. Por eso no damos la fecha.
+- No pudimos abrir los libros de Fairbank y Teng, de Cohen ni de Lovell. Contamos sus ideas por la editorial y por reseñas, con palabras nuestras.
+- Los 30.000 o 40.000 manchúes muertos en Nankín en 1853 vienen de obras generales. No encontramos el registro original, y pueden ser cifras redondas.
+- Para los cristianos chinos muertos por los bóxers circula la cifra de 32.000. No hallamos de qué recuento sale, así que no la damos en la lección.
+- El libro de Man-houng Lin sobre la plata (*China Upside Down*, 2006) lo contamos por la presentación de Harvard y por reseñas: no pudimos abrirlo.
+- El verso «Viento de otoño, lluvia de otoño» se atribuye a Qiu Jin desde su muerte. No pudimos comprobar si lo compuso ella ni en qué momento.
+
+De la segunda lectura:
+
+- Los libros de Fairbank y Teng, Cohen, Lovell y Man-houng Lin no se abrieron.
+- Los 20 a 30 millones de muertos Taiping son el cálculo más citado; nadie tiene un recuento. Los 70 millones y los rebeldes de Guangxi a los que no se les aceptaba la rendición se vieron en Wikipedia.
+- Los 200 misioneros muertos por los bóxers y la matanza de Xi'an de 1911: solo en Wikipedia.
+- El último verso de Qiu Jin sigue como atribuido: no apareció una fuente que lo pruebe.
+- No se volvieron a controlar los memoriales de 1836 y 1838, el relato de los náufragos del *Sunda*, el estudio de Miron y Feige, el cargo de Fu Shanxiang ni los libros de Rodríguez Pastor y Lu Xun.
+
+### 75. Meiji: modernizarse para no ser colonia
+
+- Las cuentas de la matanza de Port Arthur van de unos 2.600 civiles a 20.000 personas, con soldados incluidos; un periodista de la época habló de 60.000. No hay acuerdo.
+- La carta de Tokugawa Nariaki lleva fecha 7 de agosto de 1853 en la traducción que leímos y 14 de agosto en Beasley. Por eso decimos solo «agosto».
+- Los números de muertes de las obreras son del médico Ishiwara Osamu, en 1913, y los tomamos de Hane. No pudimos leer el informe original.
+- El reparto de la cosecha entre Estado, dueño y arrendatario es un promedio calculado en 1937, y otros historiadores hacen la cuenta de otra manera.
+- No sabemos con seguridad cuántas muertes hubo en la resistencia coreana: las estadísticas japonesas contaron unas 16.700 entre 1907 y 1910, pero no pudimos ver el documento.
+- La matanza de la reina Myeongseong la organizó Miura Goro. Cuánto sabía antes el gobierno de Tokio sigue en discusión.
+
+De la segunda lectura:
+
+- El hambre entre los ainu por esas prohibiciones: no se vio en una fuente abierta y no se puso en el texto.
+- Port Arthur: las cuentas de muertos siguen apoyadas en Wikipedia; no se pudo abrir un estudio académico. Está en `dudas`.
+- Las fechas de Kusunose Kita (1878, 1880 y 1884) salen de obras de consulta, no de un estudio.
+- No se controlaron en otra fuente los muertos de la guerra Boshin ni los de la guerra con Rusia, ni los títulos en castellano de las películas y de *Kokoro*.
+
+### 76. El reparto de África
+
+- No pudimos abrir los libros de Robinson y Gallagher (1961) y de Boahen (1987): a los primeros los contamos por el resumen crítico de Uzoigwe, y a Boahen por su capítulo en la obra de la Unesco.
+- Los cálculos de Sanderson, Ndaywel y Hochschild sobre el Congo los leímos citados por Wikipedia, no en sus libros.
+- El día exacto de la foto de Nsala no cierra: suele darse el 14 de mayo de 1904, que fue sábado, pero la carta que publicó Morel cuenta que Nsala llegó un domingo.
+- Los 88 muertos de Hoornkrans y el rango de 75.000 a 300.000 de la guerra maji maji vienen de Wikipedia, que cita libros que no pudimos abrir.
+- La respuesta de Taytu a Antonelli la tradujimos del inglés, como la cita la obra de la Unesco: no vimos el original.
+- Que Italia le prestó a Menelik cuatro millones de liras lo vimos solo en resúmenes de divulgación.
+- La fecha en que capturaron a Yaa Asantewaa varía: la obra de la Unesco dice noviembre de 1900. En el texto no damos ninguna.
+
+De la segunda lectura:
+
+- Los cálculos de Sanderson y Ndaywel sobre el Congo: solo citados por Wikipedia (en `dudas`).
+- Los 88 muertos de Hoornkrans y el rango de la guerra maji maji: solo Wikipedia (en `dudas`).
+- El préstamo de cuatro millones de liras: solo divulgación (en `dudas`).
+- Robinson y Gallagher (1961) y Boahen (1987): no se abrieron los libros (en `dudas`).
+- El documental de Gerima: la búsqueda no devolvió ficha.
+
+### 77. Oceanía: tierra de nadie que tenía gente
+
+- No pudimos abrir los libros de Reynolds, Windschuttle y Ryan: contamos sus posiciones por el sitio del mapa de matanzas y por resúmenes de la polémica.
+- Las cifras de muertos de las guerras de Nueva Zelanda y de los isleños en Queensland salen de artículos de Wikipedia: no las confirmamos en un archivo ni en un libro de historia.
+- Los discursos de Waitangi los conocemos por las notas en inglés de William Colenso y por los informes de Hobson, leídos en un libro de 1914. No hay un registro de la época en maorí que permita controlarlos.
+- No hay acuerdo sobre cuánta gente se llevaron de Rapa Nui ni sobre cuánta vivía ahí en 1862: por eso la proporción va de un tercio a la mitad.
+- Las 188 muertes que contó H. A. Willis en Tasmania las conocemos por un resumen de la crítica de Robert Manne, no por su artículo.
+- No se sabe si la epidemia de 1789 fue viruela o varicela, ni cómo llegó a Sídney.
+
+De la segunda lectura:
+
+- Los 15.000 isleños muertos en Queensland y las bajas de las guerras de Nueva Zelanda: solo Wikipedia.
+- Las cifras de Willis en su propio artículo; los libros de Reynolds, Windschuttle y Ryan no se abrieron.
+- Museo Nacional de Australia y NZHistory no dejaron abrir sus páginas.
+- No se controlaron en esta lectura las cifras de las generaciones robadas, del censo de 1896 ni de la población aborigen.
+
+### 78. Cólera, microbios y ciudades
+
+- El artículo de Szreter de 1988 y los libros de McKeown no están abiertos: los contamos por el estudio de James Colgrove, que los resume, y por otros trabajos que los discuten.
+- La mortalidad infantil inglesa tuvo su pico en 1899, pero no damos el número: la tesis que consultamos dice 183 por mil y otras series dan una cifra más baja. La de 1914 la calculamos con los nacimientos y las muertes que se informaron al Parlamento.
+- Que la manija de Broad Street se volvió a poner después de la epidemia lo encontramos en Wikipedia y no en un documento de la parroquia.
+- Los presos de Río deportados al Acre son 461 en la cuenta más repetida y 1.400 en informes oficiales que cita Francisco Bento da Silva. No sabemos cuál está completa.
+- En 1904, cuántos de los deportados al Acre tuvieron juicio no lo pudimos comprobar en los archivos; seguimos a los historiadores de la revuelta.
+- Las cifras de Hamburgo, de las salas de parto de Viena y del cólera en París salen de Wikipedia; no pudimos abrir los estudios de donde las toma.
+
+De la segunda lectura:
+
+- Viena (11,4 % y 2,8 % en 1846; 18,3 % y 2,2 % en 1847) y Hamburgo (8.605): coinciden con Wikipedia; Hamburgo también con un resumen del buscador (8.600), sin abrir el estudio original.
+- Río: la cronología y los 30 muertos, 945 presos y 461 deportados están en Wikipedia; el artículo de Bento da Silva (1.400) no abrió, se vio en el buscador. No se comprobó que casi ninguno tuviera juicio.
+- La vuelta de la manija a la bomba: solo en Wikipedia.
+- No se revisaron los números de Cutler y Miller, los de Anderson y otros, ni los de la mortalidad infantil de 1914.
+
+### 79. Un voto, un pasaje, un jornal
+
+- No pudimos abrir el artículo de Adam McKeown sobre las migraciones mundiales (2004): contamos su tesis y su cifra de europeos por resúmenes, y no damos sus cifras para Asia.
+- Los libros de Pugh, Purvis y Teele los contamos por la presentación de las editoriales, por otros resúmenes y por un artículo de Purvis. El de Bearman (2005), por lo que otros citan.
+- Algunos recuentos les atribuyen a las suffragettes varias muertes en incendios de 1913. No pudimos comprobar quién provocó esos fuegos, así que mencionamos solo a los carteros heridos.
+- Varias cifras salen de Wikipedia y faltaría verlas en la obra original: los viajes a Manchuria, los 1,6 millones de contratados de la India, las muertes en los barcos a Cuba y las esterilizaciones forzadas.
+- Que el 8 de marzo no recuerda una huelga de 1857 lo mostraron Liliane Kandel y Françoise Picq en 1982. Lo contamos por una nota del centro científico francés (CNRS), no por su artículo.
+- El día de noviembre de 1911 en que votó Julieta Lanteri cambia según la fuente: el gobierno de la ciudad dice el 26 y otras, el 23.
+
+De la segunda lectura:
+
+- Los libros de McKeown, Pugh, Purvis y Teele no se abrieron (está en `dudas`). El ejemplo de los laboristas que acompaña a Teele sale de Fawcett; no se vio en su libro.
+- Las cifras que siguen solo en Wikipedia: Manchuria, India, Cuba y las esterilizaciones (está en `dudas`); también los 50.000 de Hyde Park y el dictado.
+- No se buscaron los demás títulos en castellano de «Para seguir», ni las cifras del petitorio neozelandés, ni el reparto de 123 mujeres y 23 hombres en la Triangle.
 
 ## Estación 9 · Del Río de la Plata a la Argentina
 
+### 81. Antes de que esto fuera la Argentina
+
+- La cifra de trescientas mujeres guaraníes sale de la lectura que Guillaume Candela hizo del papel de Irala de 1541. No pudimos compararla con el manuscrito ni con otra edición.
+- En las sierras de Córdoba se discute cuánto pesaba el maíz en la comida y si las casas medio enterradas eran comunes o excepcionales.
+- No se sabe cuánta gente vivía en el actual territorio argentino hacia 1500. Encontramos cálculos que van de unas 300.000 personas a más de un millón y medio, sin poder revisar cómo se hicieron, y por eso no van en el texto.
+- El sitio de la primera Buenos Aires no apareció. También se discute si la fecha fue el 2 o el 3 de febrero de 1536.
+- No encontramos si la princesa le contestó a Isabel de Guevara ni si alguna vez le dieron lo que pedía.
+- A Salvador Canals Frau lo contamos por lo que dicen de él otros investigadores: no pudimos abrir sus libros.
+- La vida de huarpes, serranos de Córdoba y selk'nam está resumida en parte con enciclopedias. Conviene confirmarla con estudios de cada pueblo.
+
+De la segunda lectura:
+
+- La cifra de trescientas mujeres, solo por la transcripción de Candela.
+- Canals Frau, sin abrir sus libros.
+- Huarpes y detalles de la vida selk'nam: no se volvieron a controlar.
+
+### 82. Contrabando, vacas y misiones
+
+- No se sabe cuántos quilmes llegaron a Buenos Aires: los historiadores calculan entre 750 y 1.000, ya sumados los acalianes.
+- La carta de San Luis de 1768 está en guaraní. La contamos desde una versión inglesa de 1901, que la recorta; no pudimos ver el original ni una traducción directa.
+- Andrews, Edwards, Geler y Frigerio están contados por reseñas y artículos, algunos de los propios autores. No pudimos abrir los libros enteros.
+- Las cifras de los censos de 1887 y 2022 las vimos citadas en otros textos, entre ellos Wikipedia, y no en la publicación oficial.
+
+De la segunda lectura:
+
+- Los números de la lista de habitantes, renglón por renglón: el texto digital de 1908 no los trae legibles; solo se controló la suma.
+- El 1,8 % de 1887 y los 302.936 de 2022 coinciden en varias fuentes, pero no se vio la publicación oficial.
+- «Trigueño» en Andrews: no se pudo abrir el libro ni una reseña que lo detalle.
+- Virreinato, Colonia y Juan Calchaquí siguen apoyados en Wikipedia.
+
+### 83. Mayo y la guerra de la independencia
+
+- En qué términos exactos nombraba al congreso la versión quechua del acta de 1816: en la revisión no pudimos volver a abrir el artículo de César Itier que lo estudia.
+- Cuántos soldados negros cruzaron los Andes y cuántos volvieron: las cifras de Lynch y de Andrews las tomamos de Wikipedia, que los cita, y los «143 que volvieron» no los pudimos rastrear hasta un documento.
+- El bando de Belgrano de 1812 y las memorias de Saavedra los leímos transcriptos en Wikipedia, no en una edición de sus papeles.
+- No encontramos cuántas personas recibieron tierras con el reglamento de Artigas. Los libros de Sala, De la Torre, Rodríguez y Vázquez Franco los conocemos por otros historiadores.
+- La fecha exacta del decreto de libertad de vientres varía según la fuente, entre el 31 de enero y los primeros días de febrero de 1813.
+- El libro de Mitre y el de Chiaramonte de 1997 los contamos por artículos, del propio Chiaramonte y de otros, que los citan y discuten.
+
+De la segunda lectura:
+
+- Las cifras de Lynch (1.554) y Andrews (2.000 a 3.000), el bando de Belgrano, la memoria y la carta de Saavedra, y el agregado del 19 de julio de 1816 aparecen así en Wikipedia; no se llegó a la obra ni al documento.
+- Las cifras del éxodo oriental (4.435 en el padrón, unas 16.000 según los historiadores) coinciden con Wikipedia, sin otra fuente.
+- En Open Library figuran el *Castelli* de Wasserman (2011) y el *San Martín* de Bragoni (2010). Los demás libros y películas recomendados no se comprobaron.
+
+### 84. Rosas, los federales y los unitarios
+
+- No pudimos abrir los libros de Lynch, Salvatore y Gelman: los contamos por reseñas, por la presentación de la editorial y por citas de otros. La cifra de unas 2.000 muertes de Lynch la vimos citada, sin poder leer cómo la calculó.
+- La reapertura de la trata en 1831, los carteles del juicio de 1833, el papel de Petrona Simonino en Obligado y las medidas de los peinetones los tomamos de enciclopedias y obras generales, sin ver el documento.
+- La carta de la hacienda de Figueroa la leímos en los extractos que copia Saldías, no en el original.
+- El resultado exacto del voto de 1835 no coincide: Sarmiento habla de tres votos en contra, Saldías nombra a ocho personas y otros cuentan siete.
+- Los muertos y heridos de Obligado cambian según quién cuente; damos los de Saldías, que admiraba a los defensores.
+- El embarazo de Camila O’Gorman y el aviso a Rosas los conocemos por el comandante de la prisión y por Saldías, que lo publicaron décadas después. No vimos el oficio original ni una prueba de los meses que llevaba.
+
+De la segunda lectura:
+
+- Las 2.000 muertes que da Lynch: solo citadas por Wikipedia en inglés (*Argentine Caudillo*, 2001, p. 118). No se abrió el libro.
+- La reapertura de la trata en 1831, por la misma vía.
+- Los carteles del juicio al diario en 1833: el juicio aparece en un manual; los carteles no se vieron en una fuente académica.
+- Petrona Simonino: su valor figura en extractos del buscador que citan el parte; la página de Educ.ar no abrió, así que el agua y las vendas siguen apoyados en Wikipedia.
+- El peinetón de más de un metro: solo Wikipedia en castellano.
+- Salvatore se cuenta por la reseña de Fasano, sin abrir el libro.
+
+### 85. Repúblicas en construcción
+
+- No pudimos abrir los libros de Lynch, Sabato, Halperin, y Cardoso y Faletto: contamos sus ideas por las presentaciones de sus editoriales y por enciclopedias.
+- La carta de Jacinto Pat a un inglés de Belice la conocemos por una cita traducida al inglés. Por eso va en resumen.
+- No hay una cuenta firme de los muertos de la guerra de castas. Se calcula que Yucatán perdió entre un tercio y la mitad de su gente, pero ahí se mezclan muertos, enfermos y personas que huyeron.
+- Que los mayas dejaron el sitio de Mérida para ir a sembrar se repite en casi todos los libros. No encontramos un documento de los rebeldes que lo diga.
+- El voto de las mujeres en Vélez figura en la ley de 1853; la historiadora Nathalie Goldwaser, que encontró el documento en el archivo, no halló pruebas de que alguna haya llegado a votar. Tampoco es segura la fecha exacta de la anulación.
+
+De la segunda lectura:
+
+- Luciano Willka y las ventas de Melgarejo: solo Wikipedia, que cita a Klein y Grieshaber y a Casimiro Corral. Los artículos académicos no se dejaron abrir.
+- Los libros de Lynch, Sabato, Halperin, y Cardoso y Faletto no se abrieron: sus tesis van por reseñas y presentaciones (ya está en `dudas`).
+- No se volvieron a controlar las coordenadas de los mapas ni las fichas de Reed, *Canek*, *Yo el Supremo* y *Walker*.
+
+### 86. La guerra del Paraguay
+
+- La proclama de Varela aparece fechada el 6 de diciembre de 1866 en unas ediciones y el 10 en otras. La leímos en una transcripción que no dice de qué impreso sale.
+- Las cartas de Basualdo, el grito de los soldados y el aullido de los zorros los leímos en transcripciones modernas, no en los archivos.
+- No pudimos abrir una fuente de la época sobre la quema del hospital de Piribebuy: unos la atribuyen a una orden y otros a los cañonazos. Tampoco encontramos el origen del relato de los bigotes pintados en Acosta Ñu.
+- Los libros de Pomer y de Doratioto no los pudimos leer enteros: contamos sus ideas por dos artículos firmados por ellos.
+- Que Urquiza le vendió miles de caballos al Brasil se repite en muchos libros, pero no encontramos el documento de la venta ni una cifra segura.
+- La carta de López Jordán a Urquiza la leímos citada por autores posteriores, sin ver el original ni su fecha.
+- Las cifras de muertos argentinos y brasileños salen de una obra de síntesis; Vera Blinn Reber cree que las aliadas también se exageraron.
+
+De la segunda lectura:
+
+- Basualdo: el aullido, los gritos, los 3.000 y los fusilamientos siguen apoyados en Wikipedia y divulgación; el estudio de Mónica Alabart no se pudo abrir.
+- Fecha de la proclama: el 6 o el 10 de diciembre de 1866, según la edición.
+- Documento de la venta de caballos de Urquiza; fecha y original de la carta de López Jordán.
+- Cifras de muertos brasileños y argentinos, y títulos de «seguir»: no se volvieron a controlar.
+
+### 87. Un país en el papel: la Constitución, Sarmiento y las escuelas
+
+- No hay un solo relato de la muerte del Chacho. La versión más repetida dice que Irrazábal lo mató ya rendido; Hernández escribió que lo apuñalaron dormido. Lo de su mujer barriendo la plaza encadenada lo encontramos contado, sin un documento de la época.
+- A Sarmiento se le atribuye una carta que aconseja no ahorrar sangre de gauchos. Circula con fechas distintas y no vimos el original, así que no la citamos.
+- No pudimos abrir el libro de Ariel de la Fuente ni los de Fermín Chávez: los contamos por la presentación de la editorial, por reseñas y por artículos de otros.
+- El ancho de las tierras que recibió el Central Argentino cambia según el autor: media legua o una legua a cada lado de la vía. No lo confirmamos con el contrato.
+- El primer viaje de *La Porteña*, la ganancia del 7 % del Central Argentino, las piedras contra la escuela de Juana Manso y los muertos de 1880 los tomamos de Wikipedia y de los libros que cita. Para 1880 las cifras van de mil a tres mil y no encontramos un recuento de la época.
+
+De la segunda lectura:
+
+- Los muertos de 1880: las cifras salen de libros citados por Wikipedia. No se pudo abrir a Hilda Sabato.
+- La ganancia del 7 % del Central Argentino y los descarrilamientos de 1857: solo Wikipedia. Un intento de abrir un artículo de Regalsky falló.
+- Las piedras contra la escuela de Manso (Lewkowicz, citada por Wikipedia) y Victoria Romero barriendo la plaza encadenada.
+- Las dos cifras de la fiebre amarilla y la cronología militar de 1863: coinciden con Wikipedia, sin otra fuente.
+- Los libros de Chávez y De la Fuente no se pudieron leer directamente. *La maestra normal* y *Su mejor alumno* no se volvieron a comprobar.
+
+### 88. La «Conquista del Desierto»
+
+- No pudimos abrir el original del informe científico de 1881. Las palabras «limpiarlas de indios» y los «más de 14.000» los leímos en la transcripción larga que trae Wikipedia.
+- Las cifras de la memoria de Guerra de 1879 las leímos citadas en Wikipedia; no vimos el documento. Otras obras dan 10.539 mujeres y chicos en vez de 10.513. Sumadas a los muertos, coinciden con los «más de 14.000» del informe de 1881.
+- Circula una crónica de diario sobre madres a las que les quitan los hijos («La desesperación, el llanto no cesa»). Unos la atribuyen a *El Nacional* y otros a *La Nación* del 21 de enero de 1879. No encontramos la página y por eso no la usamos.
+- El juramento de los caciques de pelear hasta el final, en el Chubut, viene de un libro de Curruhuinca y Roux de 1984; no vimos un documento de la época.
+- El fusilamiento de unos sesenta indígenas en 1878 y la denuncia de *La Nación* los conocemos por Diana Lenton; no leímos el diario. También el discurso de Aristóbulo del Valle lo leímos citado por ella.
+- Del artículo de Quijada leímos lo que cita y discute Vezub, y del de Delrio, Lenton y otros, el resumen y trabajos posteriores de los mismos autores.
+
+De la segunda lectura:
+
+- El original de la memoria de Guerra de 1879 y el del informe científico de 1881.
+- Los 300 muertos de 1872, el largo de la zanja y las cifras selk'nam de 1880 y 1905: solo Wikipedia.
+- El artículo de Quijada de 1999, conocido por Vezub.
+
+### 89. Los barcos: inmigración, trigo y conventillos
+
+- El día en que mataron a Miguel Pepe cambia según la fuente: entre el 22 y el 24 de octubre de 1907, y una nota periodística lo pone el 1. Seguimos el trabajo de Poy y Belkin, que lleva al 22. Tampoco hay acuerdo sobre la edad: las notas dicen 15, 17 o 18 años.
+- El nombre «El Cuatro Diques» y la dirección salen de la prensa actual. Esa nota habla de 132 familias; un trabajo académico, de unos 130 inquilinos.
+- No pudimos abrir los libros de Germani y Suriano ni los artículos de Szuchman y Baily: los contamos por trabajos que los resumen.
+- El resumen de la Revolución del Parque se apoya en notas de divulgación, no en un libro de historia.
+- Bialet Massé decía haber nacido en Mataró. Un historiador argentino, Norberto Huber, sostiene que nació en Argentona, cerca de ahí, y con otro nombre.
+
+De la segunda lectura:
+
+- Germani, Suriano, Szuchman y Baily siguen contados por trabajos que los resumen.
+- Johns (tango): solo el resumen.
+- El año del servicio militar (1901), la infancia de Gerchunoff en las colonias y las fichas de las películas y novelas no se buscaron.
+
 ## Estación 10 · Las catástrofes
+
+### 91. La Gran Guerra
+
+- Las cifras de Verdún, del ataque con cloro y de los muertos serbios las tomamos de Wikipedia; son estimaciones y cambian según el autor.
+- No abrimos los libros de Fischer, Clark y MacMillan: los contamos por un artículo académico de Annika Mombauer y por resúmenes.
+- Las cartas indias las leímos en los fragmentos que publica David Omissi; no vimos los informes del censor completos.
+- Las cifras de obreros chinos, tiradores senegaleses, obreras británicas y muertos por el bloqueo salen de artículos de Wikipedia que citan a especialistas. Falta confirmarlas en sus libros.
+- Algunos historiadores chinos calculan hasta 20.000 obreros chinos muertos; los registros británicos y franceses dan unos 2.000. No pudimos comprobar en qué se apoya cada cuenta.
+
+De la segunda lectura:
+
+- Verdún, los muertos del cloro, los de Serbia, los tiradores senegaleses y el bloqueo: solo Wikipedia. 1914-1918-online no respondió.
+- Los libros de Fischer, Clark y MacMillan no se abrieron.
+- Coordenadas y fechas «mientras tanto»: no se controlaron en esta pasada.
+
+### 92. El fin de los imperios y el genocidio armenio
+
+- La historia de las dos mujeres y el libro de Mush la leímos en relatos armenios recientes, que no coinciden en la fecha (1915 o 1917) ni en cómo se salvó la segunda mitad.
+- No pudimos abrir los libros de Kévorkian y Suny ni el artículo completo de Akçam: los contamos por un texto largo del propio Kévorkian, por el resumen de Akçam y por una charla de Suny.
+- Las palabras de Mehmed Celal las leímos traducidas al inglés, no en el diario turco de 1918.
+- Las cifras de la rebelión de Irak, de los griegos otomanos y los 800.000 muertos que reconoció el gobierno otomano en 1919 descansan en Wikipedia, que cita estudios que no pudimos abrir.
+
+De la segunda lectura:
+
+- Quién anunció los 800.000 muertos en 1919, y en qué términos.
+- Las cifras de Irak y de los griegos otomanos siguen apoyadas en Wikipedia.
+- Los libros de Kévorkian y Suny y el artículo completo de Akçam no se pudieron abrir.
+- La fecha del hallazgo del libro de Mush: 1915 o 1917.
+
+### 93. La Revolución rusa
+
+- Las cifras de muertos de la guerra civil, de la Checa y de los pogromos las tomamos sobre todo de Wikipedia, que cita a los especialistas. No pudimos abrir esos libros enteros.
+- A Pipes, Rabinowitch y Figes los contamos por reseñas, por un artículo del propio Rabinowitch y por citas de sus libros, sin haber leído los libros enteros en esta investigación.
+- Los puntos de Kronstadt están traducidos del inglés: no conseguimos el original ruso. Las dos versiones inglesas que miramos difieren en algún detalle, como la fecha de la conferencia que pedían.
+- Cuántos rebeldes de Kronstadt fueron fusilados no lo sabemos: las fuentes que vimos dicen que fueron muchos y no dan una cuenta firme.
+
+De la segunda lectura:
+
+- Los totales de fusilados por la Checa y el rango de muertos de los pogromos: no se pudieron abrir los libros de Leggett, Budnitskii ni Veidlinger, y la enciclopedia YIVO rechazó la conexión.
+- Las tesis de Pipes, Rabinowitch y Figes siguen vistas por reseñas y citas, no en los libros enteros.
+- El texto ruso de la resolución de Kronstadt.
+- Los demás títulos en castellano de las obras recomendadas no se buscaron uno por uno.
+
+### 94. Stalin: el hambre, los planes y el terror
+
+- Los 250.000 habitantes de Magnitogorsk en 1932 no los pudimos confirmar en otra fuente; tomalos como una idea del tamaño.
+- No pudimos abrir los libros de Applebaum, Cameron, Getty y Davies y Wheatcroft: los contamos por artículos, entrevistas y presentaciones de sus autores, y por reseñas.
+- La carta de Shólojov y la respuesta de Stalin las leímos en la transcripción rusa de Wikipedia, que copia una revista de historia de 1994; no vimos la revista.
+- Las cifras del ALZhIR y de la operación polaca, y los camiones con el cartel de «Pan» en Butovo, salen de Wikipedia, que cita estudios que no revisamos.
+- Los 681.692 fusilados son los que anotó la policía política. Hubo muertes que no se registraron, así que el número real es más alto, y nadie sabe cuánto.
+
+De la segunda lectura:
+
+- Los 250.000 habitantes de Magnitogorsk en 1932 (quedó en `dudas`).
+- El cartel de «Pan» o «Carne» en los camiones de Butovo, las cifras del ALZhIR y los 111.091 de la operación polaca: solo Wikipedia (quedó en `dudas`).
+- Los libros de Applebaum, Cameron, Getty y Davies y Wheatcroft no se abrieron.
+
+### 95. El crack de 1929 y los años treinta
+
+- No abrimos los libros de Friedman y Schwartz, Kindleberger y Eichengreen: los contamos por reseñas, por lo que otros resumen de ellos o por trabajos de los mismos autores. Lo de Kindleberger sale de Wikipedia y de una reseña.
+- No sabemos con certeza por qué Hoover no firmó solo. Sus cartas muestran que quería el respaldo de Roosevelt; si además dudaba de tener autoridad legal, no lo pudimos confirmar.
+- Lange dijo que sacó cinco fotos; otros cuentan seis o siete. La Biblioteca del Congreso no puede establecer el orden.
+- Buena parte de lo que se cuenta de la familia Thompson (las cubiertas, la promesa de no publicar, la fecha de llegada a California) sale de recuerdos dichos décadas después.
+- Sabemos poco, en esta semana, de las mujeres: los despidos de empleadas casadas y las vecinas que frenaban desalojos en Nueva York no están en el texto porque no pudimos abrir una fuente que confirmara los detalles.
+- Los precios del trigo argentino salen de un cuadro que no aclara la unidad; es probable que sean pesos por cien kilos.
+
+De la segunda lectura:
+
+- Los despidos de mujeres casadas y las vecinas contra los desalojos. Conviene reponerlos con fuente: la semana quedó con pocas mujeres.
+- Los libros de Friedman y Schwartz, Kindleberger y Eichengreen no se abrieron.
+- Por qué Hoover no firmó solo.
+- La unidad de los precios del trigo argentino.
+- Si hay edición en castellano de *Hard Times*, de Studs Terkel: no apareció ninguna; queda en inglés.
+- El título en castellano de Galbraith y los datos del cuadro de Berni no se llegaron a ver en una fuente.
+
+### 96. Fascismo, nazismo y la guerra de España
+
+- No pudimos abrir los libros de Gentile y de Paxton: los contamos por resúmenes y por las definiciones que citan otros.
+- Lo que pasó a puertas cerradas en el bloque del Centro se sabe por recuerdos escritos años después por los propios diputados, que tenían motivos para justificarse. Hablan de catorce o quince votos en contra y no coinciden en todos los nombres.
+- Algunas publicaciones dan 441 votos a favor de la ley habilitante en vez de 444.
+- Cuántos republicanos españoles llegaron en el *Massilia* no está claro: la prensa contó 147 y una fuente policial, 119.
+- Los argumentos de Campoamor y de Kent van contados, sin comillas, porque no pudimos abrir el Diario de Sesiones de 1931.
+- Las cifras del gas en Etiopía y de la matanza de Adís Abeba cambian mucho según el autor, y las tomamos de resúmenes.
+- El cálculo de los seis votos que habrían faltado es nuestro: supone los mismos 538 votantes y a los 91 diputados católicos en contra.
+
+De la segunda lectura:
+
+- La frase de Matteotti sobre su discurso fúnebre y lo que pedía Mola sobre la violencia: van contadas, sin comillas, y no vimos el documento.
+- Gentile y Paxton, sin abrir sus libros (ya está en `dudas`).
+- No se volvieron a controlar los títulos en castellano de las demás obras recomendadas.
+- Los argumentos de Campoamor y de Kent, sin el Diario de Sesiones (ya está en `dudas`).
+
+### 97. China y Japón: la guerra que empezó antes
+
+- Los muertos por la inundación de 1938 no tienen una cifra segura. El informe de posguerra da 893.303, pero varios investigadores desconfían de cómo se contó, sobre todo en Anhui.
+- No encontramos a nadie del mando chino que se haya opuesto por escrito a romper los diques. La segunda opción de la decisión es lo que el ejército venía haciendo, sin un defensor con nombre.
+- Los relatos de Kim Hak-sun cambian en algunos detalles: la edad que tenía cuando se la llevaron (16 o 17), cómo la separaron de su padre adoptivo y si estuvo tres o cuatro meses. No vimos la grabación de 1991; la contamos por otros.
+- Las cifras de la Larga Marcha, el paso de Luding y el cálculo de los dos ingleses los leímos solo en Wikipedia. Falta confirmarlos con una obra académica.
+- A Barbara Tuchman y a Rana Mitter los contamos por reseñas y por lo que otros citan de ellos: no pudimos abrir sus libros. Del de Tuchman circulan dos años de edición, 1970 y 1971; pusimos el que dan casi todos.
+- La posición actual del gobierno japonés sobre Nankín la leímos citada en Wikipedia, porque la página del ministerio no nos abrió.
+
+De la segunda lectura:
+
+- Las cifras de la Larga Marcha, la medición de 2003 y Luding: solo Wikipedia y prensa.
+- Los libros de Mitter y Tuchman no se abrieron: sus tesis van por reseñas.
+- Wakabayashi y Hata, el caso de Xia Shuqin, el libro de Tanaka y el fallo de 2002 sobre la guerra bacteriológica: solo Wikipedia.
+- No se encontró edición en castellano del libro de Mitter; no quiere decir que no exista.
+
+### 98. La Segunda Guerra Mundial
+
+- El total de muertos de la guerra cambia según el recuento: el que pudimos abrir da entre 60 y 75 millones. Circulan cálculos de hasta 85, que no llegamos a comprobar.
+- Las cifras de Bengala, Stalingrado, Vietnam e Indonesia las leímos en Wikipedia, que cita a los historiadores; falta mirarlas en sus libros.
+- No abrimos los libros de Alperovitz, Frank ni Hasegawa: los contamos por artículos, cartas y debates de ellos mismos y por reseñas.
+- Se suele decir que la libreta de Tania Sávicheva se usó como prueba en Núremberg, y es dudoso.
+- De los brasileños muertos circulan dos números: 467 en combate en Italia, según la agencia de noticias del Estado, y 948, que parece sumar las tres fuerzas armadas. No pudimos ver el recuento oficial.
+
+De la segunda lectura:
+
+- Bengala (2,1 millones, Ó Gráda), Indonesia y Vietnam: leídos en Wikipedia, no en los libros. Stalingrado no se volvió a controlar.
+- El total de la guerra, 60 a 75 millones, sigue apoyado en Wikipedia.
+- El recuento oficial de brasileños muertos.
+- El libro de Frank no se abrió ni se volvió a controlar su voz.
+
+### 99. El Holocausto
+
+- No pudimos abrir los libros de Dawidowicz, Mommsen y Kershaw: sus ideas van contadas por resúmenes. A Browning y a Goldhagen los leímos en un debate público de 1996, y a Browning también en un artículo sobre Józefów.
+- Cuántos judíos entraron a la Argentina en esos años es un cálculo, sobre todo por los que cruzaron sin papeles. El Museo de Washington suma unos 44.000 entre 1933 y 1943.
+- La investigadora Marcia Ras sostiene que la circular 11 no apuntaba en especial a los judíos, porque no los nombra. La mayoría de los historiadores no lo acepta. No pudimos leer su trabajo.
+- Las palabras exactas del mayor Trapp en Józefów vienen de policías interrogados unos veinte años después, que tenían motivos para cuidarse.
+- Las cinco condenas de Hamburgo son las de 1968. Hubo apelaciones y parece que algunas penas bajaron, pero no vimos el fallo final.
+
+De la segunda lectura:
+
+- Las penas finales de Hamburgo después de las apelaciones.
+- Los libros de Dawidowicz, Mommsen y Kershaw, sin abrir.
+- Que el acta tuvo treinta copias y que la hallada era la número 16: no se volvió a controlar.
 
 ## Estación 11 · El mundo partido
 
+### 101. La Guerra Fría
+
+- Lo que pasó en el B-59 se sabe por recuerdos contados más de treinta años después, que no coinciden entre sí. No vimos un documento de 1962 que nombre la orden sobre el torpedo.
+- Los libros de Williams, Gaddis y Westad los contamos por reseñas: no pudimos abrirlos. Del artículo de Schlesinger vimos solo las primeras páginas.
+- El polvo de *Bravo* llegó a Rongelap entre tres y cinco horas después de la explosión, según la fuente.
+- Las cifras de bombas y de muertos en Corea las tomamos de una enciclopedia que cita a historiadores; falta verlas en sus libros. La destrucción de las ciudades sí la vimos en un artículo de Bruce Cumings.
+
+### 102. India y Pakistán: nacer partidos
+
+- El hambre de Bengala, el plan de 1946, el trabajo de Radcliffe, la devolución de las mujeres y la primera elección los seguimos por Wikipedia, que cita obras académicas. Falta confirmarlos en esas obras.
+- No pudimos leer el libro de Stanley Wolpert: su postura y la crítica que recibió salen de resúmenes.
+- Las cifras de mujeres secuestradas son muy inseguras. Butalia habla de unas 75.000; un estudio sobre el Punyab da entre 40.000 y 45.000 y otros llegan a 100.000.
+- Las cifras de muertos y de mujeres violadas en Bangladesh en 1971 siguen en discusión; damos los rangos más citados.
+- No encontramos ediciones en castellano de los libros de Butalia y Jalal.
+
+De la segunda lectura:
+
+- El libro de Wolpert no se leyó: descansa en reseñas. De Jalal se vio la tesis general en reseñas, no el texto.
+- Bengala, el plan de 1946, Radcliffe y la devolución de mujeres siguen apoyados sobre todo en Wikipedia.
+- No apareció edición en castellano de Butalia ni de Jalal.
+
+### 103. La China de Mao
+
+- No pudimos abrir los libros de Yang y de Dikötter ni los dos artículos de Ó Gráda: los contamos por reseñas y por citas de otros.
+- Las cifras de la reforma agraria, de la matanza de Dao y del Tíbet en 1959 descansan en Wikipedia, que cita estudios que no vimos.
+- Según varias fuentes, el hombre que Yang Jisheng llama padre era un tío que lo había criado.
+- No coinciden las fuentes sobre las cartas retenidas en Xinyang: unas dicen 1.200 y otras más de 12.000.
+- Tampoco coinciden sobre los jóvenes enviados al campo: unos 12 millones entre 1968 y 1975, o 17 millones si se cuenta hasta 1979.
+
+De la segunda lectura:
+
+- No se abrieron los libros de Yang y Dikötter ni los dos artículos de Ó Gráda.
+- Descansan solo en Wikipedia: las cifras de la reforma agraria, las del Tíbet y los tres millones de castigados después de Lushan.
+- Que la mayoría de las muertes de la Revolución Cultural fueran de autoridades, milicias y ejército se vio en una reseña de Walder para Guangxi, no en su cálculo nacional.
+
+### 104. Israel y Palestina
+
+- Yigal Allon, que había mandado la operación en Lydda y Ramle, dijo en 1979 que el relato de Rabin era falso y negó haber dado una orden de expulsión.
+- Cuántos árabes quedaron en Jaffa varía según el autor: de unos 3.000 a unos 4.000.
+- No pudimos abrir los libros de Morris, Walid Khalidi y Pappé. A Morris lo contamos por un artículo suyo; a los otros dos, por resúmenes, reseñas y las citas que recogen otros autores.
+- El número de muertos palestinos de la guerra de 1948 no lo encontramos en una fuente segura, y por eso no lo damos.
+- En Lydda los muertos de julio de 1948 van de unos 250 a más de 400, según el historiador. No hay acuerdo sobre cuántos murieron en la marcha.
+- Las cifras de Gaza son las del Ministerio de Salud local al 28 de diciembre de 2026. Varios estudios creen que el total real es mayor.
+
+De la segunda lectura:
+
+- El artículo de Karsh en *Commentary* no se pudo abrir (sitio bloqueado): su tesis se controló solo con citas de otros.
+- Los dos artículos de Walid Khalidi y el libro de Pappé, no vistos directamente.
+- El éxodo judío de los países árabes (44.000 de Yemen, 900.000 y 650.000 en total) se controló solo en Wikipedia.
+
+### 105. África se independiza
+
+- De la edición en castellano de *Un grano de trigo* y de la obra de Césaire no pudimos ver la ficha: los títulos en castellano pueden variar.
+- Los libros de Rodney, Mamdani, Cooper y Bayart los contamos por reseñas, artículos y presentaciones: no pudimos abrir los textos completos.
+- Las cifras de muertos de Argelia, de Biafra y de los harkis salen de obras generales que repiten estimaciones ajenas. Tomalas como órdenes de magnitud.
+- Del discurso de Lumumba hay versiones distintas. Usamos una transcripción en francés que parece completa, pero no la comparamos con la grabación entera.
+
+### 106. Vietnam y Camboya
+
+- La novela de Bao Ninh aparece fechada en 1990 o en 1991, según la fuente. Pusimos 1991, el año que da la edición inglesa.
+- Las citas de la Declaración de 1945 están traducidas de la versión inglesa publicada en Hanói: no pudimos cotejarlas con el texto vietnamita.
+- Los libros de Logevall, Moyar, Nguyen, Chandler y Robinson los contamos por reseñas, presentaciones y respuestas de los autores, no por el libro entero.
+- Las 21.000 bicicletas y los 261.500 trabajadores de Dien Bien Phu son cifras oficiales vietnamitas, sin una cuenta independiente que hayamos visto.
+- Quién sacó la foto de Kim Phuc se discute desde 2025: la firmaba Nick Ut, y World Press Photo suspendió esa atribución, sin dársela a otro.
+
+### 107. Derechos civiles y un país que se mira
+
+- No pudimos abrir los libros de Sitkoff, Gilmore y Payne: los contamos por reseñas y por un ensayo del National Humanities Center. Las razones y las objeciones de Sitkoff y de Gilmore están armadas, en parte, por nosotros.
+- Del artículo de Jacquelyn Dowd Hall (2005) leímos un extracto, no el texto entero.
+- Que Malcolm X, Robert Kennedy y el director del *Birmingham World* criticaron las marchas de Birmingham lo vimos en Wikipedia, que cita libros y diarios de la época.
+- El porcentaje de votantes negros de Misisipi (6 % y 59 %) viene de un sitio de divulgación, que habla de votantes; otras cuentas miden inscriptos y dan cifras parecidas pero no iguales.
+- Sobre cuándo le borraron la condena a Claudette Colvin, la *Encyclopedia of Alabama* dice 2022. Seguimos a la prensa de ese momento, que dio la noticia el 16 de diciembre de 2021.
+
+De la segunda lectura:
+
+- Los libros de Sitkoff, Gilmore y Payne no se abrieron (en `dudas`).
+- Las críticas de Malcolm X, de Robert Kennedy y del *Birmingham World* descansan en Wikipedia, que cita libros y diarios (en `dudas`).
+
+### 108. La píldora, la tele y el Estado de bienestar
+
+- No encontramos un cálculo independiente de cuántos abortos clandestinos había en Francia en 1971: el millón del manifiesto es una cifra de sus autoras.
+- El 90 % de Islandia lo repiten las organizadoras y la prensa, pero no dimos con el recuento. Para la plaza, unas fuentes dicen 25.000 y las organizadoras, 30.000.
+- Las cifras del mayo francés las tomamos de Wikipedia y falta confirmarlas con un estudio.
+- El libro de Laura Briggs lo contamos por su presentación y por comentarios ajenos.
+
+### 109. 1989: cae el Muro, se va la Unión Soviética
+
+- La hora exacta en que se abrió la barrera de Bornholmer no es segura: los relatos dicen entre las 23.20 y las 23.30. El gobierno alemán pone las 21.20, que parece ser cuando salieron los primeros, con el documento sellado.
+- A Kotkin, Zubok y Plokhy los leímos a través de reseñas largas, no en sus libros.
+- Las cifras de la inflación rusa de 1992, los 202 nombres de las Madres de Tiananmén, los casi diez millones de afiliados de Solidaridad y los catorce muertos de Vilna los tomamos de Wikipedia: falta confirmarlos en otra fuente.
+
 ## Estación 12 · América Latina en el siglo XX
+
+### 111. La Revolución mexicana
+
+- No pudimos abrir los libros de Ruiz, Knight, Tannenbaum ni Jean Meyer: los contamos por artículos académicos que los discuten.
+- El Plan de Ayala lleva la fecha del 28 de noviembre de 1911 y dice «Ayala», pero se terminó de escribir el 25 en Jumiltepec y se proclamó el 28 en Ayoxustla. Hay varias versiones sobre quiénes ayudaron a redactarlo.
+- Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron.
+- No hay un total firme de muertos de la guerra cristera. Los 250.000 son la cifra oficial, y los conocemos por notas de prensa que citan a Jean Meyer. Una revista le atribuye a él unas 90.000 víctimas, un número parecido al de los combatientes muertos.
+
+De la segunda lectura:
+
+- Los libros de Ruiz, Knight, Tannenbaum y Meyer no se abrieron: se cuentan por artículos ajenos (está en `dudas`).
+- El total de muertos cristeros sale de notas de prensa que citan a Meyer, no de su libro (está en `dudas`).
+- Si Hermila Galindo ganó la votación de 1917: las fuentes se contradicen (está en `dudas`).
+- No se volvieron a controlar los murales de Rivera, el nombre del PRI, la represión de 1968, los datos de vida de Azuela ni las coordenadas del mapa.
+
+### 112. Yrigoyen, las huelgas y el golpe de 1930
+
+- No hay una cuenta segura de los fusilados en Santa Cruz: la de Bayer va de 1.000 a 1.500, los partes militares dan muchos menos, y aparecieron muy pocos restos. También circula la cifra de 400, pero no encontramos de dónde sale.
+- El porcentaje de Yrigoyen en 1928 cambia según la fuente: 57 % en una, 61 % en otra.
+- Julieta Lanteri habría sacado 1.730 votos en 1919. Lo vimos citado, pero no pudimos abrir el documento de la Cámara de Diputados que lo dice.
+- Lo que contamos de la asamblea de La Anita viene del libro de Bayer, que habló con testigos cincuenta años después. Lo leímos en su traducción al inglés.
+- A Potash, Rouquié y Persello los contamos por reseñas y citas de otros, no por sus libros. Lo que decimos de Rouquié sobre los ascensos no lo pudimos volver a encontrar.
+- El punto de La Anita en el mapa es aproximado.
+- Una fuente pone la prisión de Yrigoyen en Martín García en 1933 y a la vez muestra una foto de su regreso de la isla en 1932: pudo haber más de una.
+
+De la segunda lectura:
+
+- Potash y Rouquié: sus tesis siguen contadas por reseñas y citas; no se abrieron sus libros. Lo de Rouquié sobre los ascensos (que Yrigoyen no favoreció a sus amigos más que otros presidentes) no se encontró en lo que se leyó.
+- El peso del petróleo en el golpe y la denuncia del senador en 1930: no se volvieron a controlar.
+- Los votos de 1916, el cargo de Moreau en 1918, el seudónimo de Storni en *La Nación* y la primera transmisión de radio: no se controlaron con una fuente académica.
+- La ubicación exacta de La Anita.
+
+### 113. Populismos: Vargas, Cárdenas y los otros
+
+- Cuánto escribió Vargas y cuánto Maciel Filho en la carta testamento no está resuelto. Hay además una nota manuscrita distinta, que no pudimos ver.
+- La cantidad de fusilados en Trujillo (Perú) en 1932 cambia mucho según quién la cuente, y no encontramos un recuento confiable.
+- El asesinato de los militares presos en Trujillo y el resultado exacto de la elección boliviana de 1951 salen de Wikipedia: falta confirmarlos en una obra académica.
+- A Weffort y a Laclau los leímos a través de artículos que los discuten, no en sus libros.
+- Los horarios de la última noche de Vargas varían: el CPDOC pone el comienzo de la reunión a las tres, y otros relatos, a las dos.
+
+De la segunda lectura:
+
+- Militares presos asesinados en Trujillo en 1932 y cantidad de fusilados: sin recuento académico.
+- Resultado exacto de la elección boliviana de 1951: solo Wikipedia.
+- Weffort y Laclau no se leyeron en sus libros. Tampoco se volvieron a controlar Germani ni Novaes Marques.
+- No se vio la nota manuscrita de Vargas.
+
+### 114. El peronismo
+
+- Los 297 días de cárcel de Ricardo Balbín salen de una nota periodística. No encontramos un documento que los confirme.
+- No encontramos un conteo confiable de cuánta gente hubo el 17 de octubre. El medio millón sale de la versión oficial del discurso.
+- Las tesis de Germani, Murmis y Portantiero, Torre y James las contamos por un artículo que las compara, sin abrir los libros.
+- Los muertos del atentado del 15 de abril de 1953 no coinciden: Juan Carlos Torre cuenta siete, y una lista con nombres publicada por la prensa trae seis.
+- Las dos transcripciones del discurso del 17 de octubre no coinciden, y no escuchamos la grabación para saber cuál es más fiel.
+
+De la segunda lectura:
+
+- Los 297 días de Balbín, en una segunda fuente.
+- Las tesis de Germani, Murmis y Portantiero, Torre y James se controlaron en un artículo que las compara, no en los libros.
+- No se pudo bajar el artículo de Ajmechet.
+
+### 115. Guatemala, Cuba y la Guerra Fría en casa
+
+- No pudimos abrir los libros de Schlesinger y Kinzer ni el de Gleijeses, y del de Cullather vimos solo una parte: contamos sus tesis por reseñas y por artículos que los citan.
+- No encontramos un conteo académico de los fusilados en Cuba en 1959: los «casi doscientos» son de cables de prensa de mediados de enero, y los 972, de un medio opositor.
+- La cifra de 35.000 internados en las UMAP viene de dos exagentes y un exinternado, no de registros oficiales.
+- El número de 707.000 alfabetizados es el que dio el gobierno cubano; no vimos una medición independiente.
+- Las cifras del reclamo de la United Fruit (594.000 dólares ofrecidos, 11,5 millones pedidos) las da la revista *Time* y varían en otros relatos.
+
+De la segunda lectura:
+
+- Los fusilados de 1959: las cifras que aparecen (954, 972) son de organizaciones y medios del exilio. Está en `dudas`.
+- Las cifras de *Time* sobre el reclamo de la United Fruit. Está en `dudas`.
+- Las tesis de Schlesinger y Kinzer y de Gleijeses se controlaron por reseñas, no en los libros.
+- No se controlaron las coordenadas de los mapas ni las fichas de las películas y novelas de «Para seguir».
+
+### 116. 1955-1976: un país que no encuentra la salida
+
+- Los libros de Calveiro, Vezzetti, O'Donnell (1982) y Portantiero los contamos por artículos y reseñas: no pudimos abrirlos enteros.
+- El número de muertos del Cordobazo cambia según la fuente: doce, treinta y tres o hasta sesenta.
+- En Ezeiza se identificaron trece muertos y nunca hubo una cuenta oficial completa: un manual universitario habla de decenas, quizás centenares. Algunos historiadores hablan de enfrentamiento armado y no de masacre.
+- El porcentaje de Illia en 1963 es 23 % en el manual que usamos y algo mayor en otros, según qué votos se cuenten.
+- La fecha de las elecciones que el golpe de 1976 impidió cambia según la fuente: unas dicen octubre y otras diciembre de ese año.
+- La edad de Juan Carlos Livraga en 2026 no coincide: el gobierno bonaerense dice 96 años y *Tiempo Argentino*, 95.
+- La crítica de Esteban Campos a Vezzetti la conocemos por un resumen, sin haber leído su trabajo.
+- No encontramos un recuento académico, aceptado por todos, de las personas que mataron las organizaciones guerrilleras ni de las que mató la Triple A.
+
+De la segunda lectura:
+
+- Los libros de Calveiro, Vezzetti, O'Donnell (1982) y Portantiero no se abrieron: van por artículos y reseñas.
+- La crítica de Campos a Vezzetti: solo por el resumen del buscador, que coincide con lo escrito.
+- La fecha exacta de las elecciones previstas en 1976 y la edad de Livraga: pasaron a dudas.
+- No se controlaron en esta lectura las coordenadas ni los años de las otras obras recomendadas.
+
+### 117. La dictadura argentina y el terrorismo de Estado
+
+- De los libros de Novaro y Palermo, Feierstein, Vezzetti y Canelo no abrimos el texto completo: los contamos por artículos de los mismos autores y por reseñas.
+- La quema de libros de Sarandí aparece fechada el 26 de junio de 1980 en unas fuentes y el 30 de agosto en otras.
+- Sabemos que el salario real cayó de golpe en 1976, pero las cuentas del porcentaje varían y no encontramos una que pudiéramos dar por segura.
+- La noche del golpe y los resultados de la elección de 1983 los tomamos de Wikipedia, sin otra fuente que los confirme.
+- La carta de Walsh lleva fecha del 24 de marzo; algunas fuentes dicen que la repartió el 25, el mismo día en que lo emboscaron.
+
+De la segunda lectura:
+
+- Los libros de Novaro y Palermo, Feierstein, Vezzetti y Canelo siguen contados por reseñas y artículos.
+- La noche del golpe y el resultado electoral de 1983 descansan en Wikipedia (avisado en dudas).
+- Fecha exacta de la quema de Sarandí.
+- No se controlaron en esta lectura: las obras recomendadas, las coordenadas, los porcentajes por ocupación de la CONADEP ni los 323 muertos del *Belgrano*.
+
+### 118. Dictaduras, guerras y mujeres que preguntan: el resto del continente
+
+- La fecha en que se llevaron a Arquímedes Ascarza aparece como 2 de julio y como 12 de julio de 1983, según la fuente; por eso ponemos solo el mes.
+- El total de muertos del Perú se discute: el economista Silvio Rendón calculó en 2019 unos 48.000, con más peso del Estado, y los autores de la cuenta original le contestaron que su método deja afuera muertes ya documentadas. De Rendón vimos el resumen de otros, no su artículo.
+- Algunos médicos forenses cuestionaron la autopsia de Allende de 1973. La pericia de 2011 concluyó suicidio; la conocemos por la prensa, sin haber visto el informe técnico.
+- El libro de Arturo Valenzuela sobre la caída de la democracia chilena lo conocemos por una reseña; no pudimos abrir el libro.
+- No encontramos el día exacto de 1988 en que el Partido Comunista chileno pasó a llamar a votar No.
+- La fecha del 8 de marzo de 1978 para el estreno de la cueca sola la da la prensa; no pudimos abrir un estudio académico que la confirme, y por eso escribimos solo el año.
+
+De la segunda lectura:
+
+- La tesis de Valenzuela en su propio libro: la página de la reseña abre sin el texto completo.
+- El día en que el Partido Comunista chileno pasó a llamar a votar No.
+- La caída de alrededor del 13% en 1975: no apareció en lo que se leyó.
+- No se volvieron a controlar la ley de caducidad uruguaya, la cita de Almeyda, la pericia de 2011 ni las demás obras de «seguir».
+- Para no pasar del tope de fuentes salieron cuatro: la página de la UCL sobre Lessa (no abrió), las conclusiones de la CEH en inglés (se puso la versión en castellano), Memoria Chilena sobre la Concertación y la ficha de *Conflict Textiles*. Por eso los talleres de arpilleras y los partidos de la Concertación de 1988 quedan con menos respaldo.
+
+### 119. Democracia, deuda y 2001: la Argentina y la región hasta hoy
+
+- No hay acuerdo sobre qué se prometió en Campo de Mayo: Alfonsín dijo que no hubo concesiones, y otros relatos hablan de garantías a los rebeldes. Contamos lo que pasó después.
+- El número de muertos de diciembre de 2001 cambia según la lista: unos treinta, 37 o 39.
+- Los datos de pobreza de 2002 y de 2024 a 2026 salen de encuestas que cambiaron de método: sirven para ver el tamaño del problema, no para compararlos punto por punto.
+- No pudimos abrir los estudios de Crenzel sobre los dos prólogos del *Nunca Más*: los contamos por sus resúmenes.
+- Cuántas personas declararon en el juicio de 1985 cambia según la fuente: 833 u 839.
+- La situación de Maduro y del gobierno de Venezuela la controlamos con notas de 2026, pero ninguna de la que estemos seguros que sea de diciembre.
+- Varias fechas de los países vecinos y de los gobiernos argentinos recientes las vimos solo en Wikipedia o en diarios.
+
+De la segunda lectura:
+
+- Si en diciembre de 2026 sigue igual la situación de Maduro y de Delcy Rodríguez: lo fechado que se vio es de enero y julio.
+- Los catorce muertos de 1989, la frase de Alfonsín y buena parte de la región siguen apoyados en Wikipedia.
+- Los seis golpes entre 1930 y 1976 no se buscaron en una obra.
+- El estudio de Crenzel sobre los dos prólogos no se pudo abrir, ni la evaluación del FMI de 2021.
+- El año y el premio de *La noche de la Usina* y el año de *Las viudas de los jueves*: no se buscaron en una fuente.
 
 ## Estación 13 · Nuestro tiempo
 
+### 121. Irán, 1979: la política vuelve a rezar
+
+- Los libros de Keddie, Abrahamian y Kurzman los contamos por reseñas, por la ficha de la editorial y por un artículo de Keddie de 1983. No pudimos abrirlos enteros.
+- Las fuentes no coinciden sobre qué pidió cada partido en el referéndum de marzo de 1979. El Frente Nacional figura en una lista por el sí y en otra entre los que boicotearon.
+- Las citas de Foucault, de Atoussa H. y de las manifestantes están traducidas desde versiones en inglés. No vimos los originales en francés, italiano y persa.
+- La situación de Irán cambia rápido. Lo que contamos de la guerra de 2026 y del velo sale de notas de prensa y llega hasta septiembre de ese año.
+
+De la segunda lectura:
+
+- Los libros de Keddie, Abrahamian y Kurzman siguen contados por reseñas; varias objeciones del debate son nuestras y no salen de un historiador citado.
+- El voto del Frente Nacional en marzo de 1979: las fuentes no coinciden (avisado en dudas).
+- No se controlaron las coordenadas del mapa, los años de las dos *Persépolis* ni la fecha de Jorramchar.
+
+### 122. Sudáfrica: del apartheid a Mandela
+
+- De los trabajos de Levy, de Crawford y Klotz y del ensayo de Mamdani leímos resúmenes y presentaciones, no el texto completo.
+- No hay una cifra única de muertos por la violencia política entre 1990 y 1994. Usamos la que cita el informe de la Comisión de la Verdad, unos catorce mil desde mediados de 1990 hasta la elección; otras cuentas cambian las fechas y el total.
+- La cuenta de al menos 91 muertos en Sharpeville es de 2023 y todavía convive con la oficial, de 69.
+- La investigación del caso Biko estaba suspendida en septiembre de 2026. No sabemos si siguió después.
+- La comisión que investiga por qué no se juzgaron los crímenes del apartheid no había publicado su informe en diciembre de 2026.
+
+De la segunda lectura:
+
+- Boipatong (45 muertos) y el referendo de 1992 se vieron solo en Wikipedia.
+- No se leyeron completos los trabajos de Wood, Levy, Crawford y Klotz ni Mamdani.
+- No se controlaron las coordenadas ni el título en castellano del libro de Trevor Noah.
+
+### 123. Ruanda y Yugoslavia: los genocidios que se vieron por televisión
+
+- Un estudio académico en francés sostiene que bajo el dominio belga hubo libretas de identidad y que los carnés propiamente dichos llegaron después de la independencia. Lo vimos solo citado.
+- Los libros de Kaplan, Straus y Gagnon los contamos por reseñas, presentaciones y notas: no pudimos abrirlos enteros.
+- La fecha exacta en que empezó a transmitir la RTLM varía: una encuesta de la época citada por el tribunal para Ruanda dice julio de 1993, y Alison Des Forges, agosto.
+
+De la segunda lectura:
+
+- Los libros de Kaplan, Straus y Gagnon, por dentro: se cuentan por reseñas y presentaciones.
+- El día exacto en que empezó la RTLM.
+- La ubicación de Taba, marcada en el mapa como aproximada.
+
+### 124. China se vuelve la fábrica del mundo
+
+- Los 300.000 habitantes del condado donde nació Shenzhen los vimos citados en resúmenes, sin poder abrir la fuente.
+- No se pudo fijar el día en que se firmó el papel de Xiaogang, ni confirmar si el que se exhibe es el original.
+- Las cifras de muertos de 1989 no se pueden cerrar mientras China no abra sus archivos. Varias las tomamos de Wikipedia, que cita el origen.
+- No pudimos abrir los libros de Coase y Wang, de Ang ni de Bramall: los contamos por resúmenes de las editoriales y por reseñas.
+- El número de personas encerradas en Xinjiang es una estimación. La ONU dijo que no podía confirmarlo.
+
+De la segunda lectura:
+
+- Los 300.000 habitantes del condado de Shenzhen antes de 1980: las páginas que los dan no abrieron. Está en `dudas`.
+- Los libros de Coase y Wang, Ang y Bramall no se abrieron. Está en `dudas`.
+- Salvo la de Amnistía, las cifras de muertos de 1989 se leyeron en Wikipedia, no en su origen. Está en `dudas`.
+- La reseña de Ang, los cálculos de Lin y la ficha de Mo Yan no se volvieron a controlar.
+- Si las memorias de Zhao Ziyang tienen edición en castellano: no apareció ninguna.
+
+### 125. La globalización y sus crisis
+
+- El número de muertos de Rana Plaza varía un poco según la fuente: 1.132, 1.134, 1.135 o 1.138. Por eso escribimos «más de 1.100».
+- El costo de 5,83 dólares contra menos de 16 centavos por tonelada es una cuenta de la época que se atribuye a McLean. No mide el viaje entero, solo la carga del barco.
+- No pudimos abrir los libros de Wolf, Stiglitz, Rodrik y Milanović: los contamos por reseñas y por otros trabajos de los autores.
+- El texto de la carta de intención lo leímos en una transcripción de 1984 con errores de tipeo, no en el original.
+- La historia oficial del FMI dice que López Portillo culpó también al Fondo en su informe del 1 de septiembre de 1982. En el texto publicado del informe no encontramos esa acusación.
+
+De la segunda lectura:
+
+- Los libros de Wolf, Stiglitz, Rodrik y Milanović no se abrieron: siguen contados por reseñas. La reseña de Lastra, solo en extractos.
+- No se volvieron a controlar las cifras de internet (UIT), de migrantes (ONU) ni de inteligencia artificial (OIT), las coordenadas del mapa, ni las fichas de *La frontera de cristal*, *The Forgotten Space* e *Inside Job*.
+
+### 126. Del 11 de septiembre a las primaveras árabes
+
+- Las cifras de la OIM sobre el Mediterráneo en 2015, la de retornos a Siria de la ONU (diciembre de 2026) y las 151.000 muertes de la encuesta IFHS coinciden con los comunicados de esos organismos, que vimos en resúmenes de búsqueda y no enteros.
+- Los libros de Leffler, Draper, Bayat, Brownlee, y Mearsheimer y Walt los contamos por reseñas, entrevistas y presentaciones, no por el libro mismo.
+- Varias fechas de Túnez, Egipto, Libia y los primeros días de Siria salen de Wikipedia y falta confirmarlas con una obra académica. Lo mismo los 338 muertos de Túnez y los 846 de Egipto.
+- La presión sobre los seis países indecisos está contada sobre todo por Heraldo Muñoz, que trabajaba para el gobierno chileno. No vimos la versión estadounidense.
+
+De la segunda lectura:
+
+- Los 338 muertos de Túnez y los 846 de Egipto.
+- La declaración de Mazloum Abdi: *L'Orient Today* no se dejó abrir; solo se ve el título en la dirección. Hay titulares de noviembre de 2026 sobre disputas por la integración.
+- Los libros del debate, que no se vieron directamente, y los títulos en castellano, que no se buscaron.
+- Las fechas que descansan en Wikipedia, las coordenadas y las rutas del mapa.
+
+### 127. Rusia y Ucrania
+
+- La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de mediados de noviembre.
+- No abrimos el libro de Plokhy: contamos su tesis por entrevistas y por la presentación de la editorial.
+- Nadie publica una cifra completa de soldados ucranianos muertos. La de «hasta 140.000» es de un centro de estudios de Washington, de enero de 2026.
+- Cuántos judíos murieron en las matanzas de 1648 se discute: las crónicas de la época dan números mucho más altos que los cálculos de los historiadores.
+- La autoría del gallo de Borodianka no está confirmada.
+
+### 128. Pestes del siglo XX y del XXI
+
+- Las fuentes no coinciden en la edad de Rahima Banu: unas dicen dos años y otras, tres.
+- No pudimos abrir el libro de Chan y Ridley: contamos su postura y sus argumentos por reseñas.
+- No leímos entera la sentencia sudafricana de 2002 ni el estudio sobre Pakistán: los contamos por resúmenes.
+- La lista de advertencias a Krusen antes del desfile viene de libros y artículos posteriores; no vimos un documento de 1918.
+
+De la segunda lectura:
+
+- Los argumentos de Chan y Ridley, en el libro mismo: solo por reseñas.
+- Las advertencias a Krusen: vienen de John Barry, citado por *History*; no vimos documentos de 1918.
+- La edad exacta de Rahima Banu.
+- El informe de inteligencia de 2021, el fallo de 2002 y la renuncia en SAGO se vieron en resultados del buscador, sin abrir el documento.
+- Spinney, Lemebel, Campillo y France no se volvieron a controlar.
+
+### 129. El clima y nosotros
+
+- No pudimos leer entero el artículo de Malm y Hornborg ni el de Crutzen de 2002: los contamos por sus resúmenes, por la presentación de *Capital fósil* y por lo que citan otros autores.
+- No encontramos la carta con que la Comisión Interamericana contestó el reclamo inuit, así que no sabemos con qué razones lo dejó afuera.
+- Los datos de emisiones y de energía de 2025 son recientes y se corrigen cada año. Pueden cambiar un poco.
+
 ## Estación 14 · El oficio de historiar
+
+### 131. Leer una fuente
+
+- No pudimos abrir la edición de las actas que hizo Del Col. Tradujimos los pasajes desde las citas que reproduce la Wikipedia italiana y los comparamos con el libro de Ginzburg.
+- En la versión del vecino, las citas que vimos en italiano y en castellano dicen que los gusanos se volvieron hombres; una reseña de la edición inglesa dice ángeles.
+- No se conserva un registro de la ejecución. Una historiadora la ubica en la plaza de Portogruaro; otro estudio dice que el lugar exacto no se conoce.
+- Si Menocchio leyó el Corán se discute: Ginzburg lo da como posible y Del Col, como seguro.
+
+### 132. Objetos, fotos, mapas y huesos
+
+- No pudimos abrir los libros de Cuno y de Hicks ni el informe de Sarr y Savoy: los contamos por reseñas, por un artículo que los discute y por una enciclopedia.
+- Ninguna fuente dice quién movió las balas de Fenton ni para qué. El orden de las fotos sale de las piedras, según la comparación de Dennis Purcell.
+- La muerte de Inacayal se fecha en septiembre de 1888 o en septiembre de 1887, según qué documento se siga.
+- La cantidad de restos humanos en el Museo de La Plata sale de una nota de diario de hace unos diez años; no encontramos un número oficial más nuevo.
+
+### 133. Cuando la fuente habla: historia oral y memoria
+
+- Que Jessie Butler era blanca y Augustus Ladson afroamericano se deduce de cómo les habla Susan Hamlin y de los comentarios de la Universidad George Mason; no encontramos una ficha que lo diga.
+- No leímos el libro de Nora ni el de Sarlo enteros: los contamos por reseñas y artículos académicos que los citan.
+- Las cifras del proyecto de relatos (2.300 entrevistas, un 2 % de los sobrevivientes, 140 empleados negros) las tomamos de una tesis de grado; no pudimos abrir la página de la Biblioteca del Congreso.
+
+### 134. Comparar versiones
+
+- No abrimos *Metahistoria*, de White, ni el libro de Evans ni «Unus testis» completo: los contamos por un estudio académico, una reseña, un artículo del propio Evans y su respuesta a los críticos.
+- La versión del Inca Garcilaso y el informe de Hernando Pizarro los conocemos por el artículo de Patricia Seed, que los cita y los resume.
+- No vimos la tapa original de *Crítica* del 17 de octubre de 1945: el título lo tomamos de un estudio sobre las fotos de ese día.
+- Las notas periodísticas no coinciden en la fecha exacta en que el ministerio israelí prohibió el libro de las dos versiones: una lo ubica en 2010 y otras lo dan por prohibido desde antes.
+- El año de «En el bosque» aparece como 1921 o 1922 según quién lo cite.
+
+### 135. Detectar falsificaciones
+
+- El primer origen del Plan Andinia, atribuido a un grupo nazi de los años sesenta, lo tomamos de la Liga Antidifamación; no vimos el documento original.
+- El lugar de la foto de Stalin y Yezhov figura casi siempre como el canal Moscú-Volga; alguna publicación nombra otro canal.
+- No pudimos confirmar el año de la edición castellana del libro de Grafton.
+
+### 136. Los números: cuántos eran, cuántos murieron
+
+- No pudimos abrir los libros de Fogel y Engerman, de Gutman ni de Henige: los contamos por reseñas y por otros historiadores. Los críticos dan distintas cifras corregidas de azotes por persona (alrededor de 1 por año).
+- Los totales del censo de 1869 los tomamos de un trabajo que copia sus cuadros, no del libro original de 1872. La copia tiene algún error de suma: el total de extranjeros de las provincias, sumado por nosotros, da 210.185.
+- Leímos los resúmenes, y no el texto completo, del artículo de Rendón de 2019 y de la respuesta de Manrique-Vallier y Ball. La respuesta de Hobsbawm a Stone también la conocemos por un resumen.
+
+### 137. Por qué pasó: causas y lo que pudo ser
+
+- La escena del 1 de agosto de 1914 en Berlín sale sobre todo del relato del propio Moltke, que se estaba defendiendo de las críticas. Otros presentes pudieron recordarla distinto.
+- Se discute si el malentendido de Londres fue culpa de Lichnowsky, que entendió mal, o de Grey, que fue poco claro. No pudimos leer enteros los artículos que lo estudian.
+- Después de la guerra, un jefe alemán de ferrocarriles, el general von Staab, habría escrito que sí se podía girar el ejército hacia el este. Solo lo vimos citado de segunda mano, así que quedó fuera del texto.
+- No pudimos abrir el libro de Carr, el de Ferguson ni el de Evans. Los contamos por citas con página, por entrevistas y por un artículo del propio Evans.
+- El experimento de Fischhoff lo leímos en un resumen y en extractos del artículo de 1975, no entero.
+- El texto de Marc Bloch lo leímos en una traducción digital; otras ediciones en castellano lo dicen con otras palabras.
+
+De la segunda lectura:
+
+- Las frases de Braudel de 1958 (el humo del acontecimiento, el hombre prisionero del clima): la página de la revista no dejó entrar. En el texto van como paráfrasis.
+- El artículo de Fischhoff y los libros de Carr, Ferguson, Evans y Clark no se leyeron enteros.
+
+### 138. Quién escribió la historia: escuelas y modas
+
+- Se discute si la carta de Sima Qian la escribió él o si es una obra posterior puesta en su boca.
+- La carta de Sima Qian se fecha en 96 o en 91 a. C., según el autor: en la línea de tiempo la pusimos en el medio.
+- El ingreso de Beatriz Bosch a la Academia figura en 1964 en el estudio que seguimos y en 1965 en un boletín de la propia Academia.
+- Traducimos a Ibn Jaldún desde una versión francesa de 1863. Una traducción directa del árabe puede cambiar matices.
+- Los libros de Chakrabarty y de Chibber, el ensayo de Halperin y las críticas de Gordon y de Hoff a Scott los contamos por reseñas y apuntes: no pudimos abrir los originales.
+
+De la segunda lectura:
+
+- Año de ingreso de Beatriz Bosch a la Academia: 1964 (Sansón Corbo) o 1965 (boletín de la Academia, visto solo en el buscador). En `dudas`.
+- Chakrabarty, Chibber, Halperin, Gordon y Hoff siguen contados por reseñas y apuntes. En `dudas`.
+- No se controlaron: los títulos en castellano de las obras recomendadas, el fusilamiento de Bloch (solo Wikipedia) ni las coordenadas.
+
+### 139. Tu investigación: de la pregunta al texto
+
+- No encontramos si los colonos recibieron los animales y las herramientas que prometía el aviso, ni cuánta tierra le tocó a cada uno.
+- La hoja con el aviso parece una reimpresión suelta. No pudimos abrir el diario original para ver si el aviso también salió ahí.
+- Las fuentes no coinciden en cuántas personas viajaron en el *Mimosa* (de unas 150 a unas 165) ni en cuántos chicos murieron (cuatro o cinco).
+- No es segura la fecha de la carta del cacique Antonio. Lucy Taylor la ubica unos nueve meses después del desembarco; otra versión publicada lleva la fecha del 8 de diciembre de 1865, a poco más de cuatro. Tampoco pudimos confirmar cuándo la recibieron los colonos, ni si les llegó.
+- El tonelaje del *Mimosa* lo vimos solo en Wikipedia, que remite a un libro que no abrimos.
+- La carta de John Evans la leímos en una página que la cita con cortes, y no en el original.
+
+De la segunda lectura:
+
+- Fecha exacta de la carta del cacique Antonio y si llegó a los colonos (en `dudas`).
+- Tonelaje del *Mimosa*: sin una fuente abierta aparte de Wikipedia (en `dudas`).
+- La carta original de Evans: se leyó citada, no el manuscrito (en `dudas`).
+- No se controlaron aparte *Dora Bruder*, el libro de Eco, el de Wilkinson ni las coordenadas de los mapas.
+- La traducción del galés conviene que la mire alguien que lo hable.
 
 ## Semanas sin segunda lectura
 
-51.
+35, 101, 105, 106, 108, 109, 127, 129, 131, 132, 133, 134, 135, 136.

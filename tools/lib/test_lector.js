@@ -87,7 +87,7 @@ ix.weeks.forEach(function (x) {
   ok(w.debate.voces.length >= 2 && w.debate.voces.every(function (v) { return v.tesis && v.razones && v.objecion && v.obra; }), t + ": el debate");
   ok(w.decision.opciones.length >= 2 && w.decision.que_paso, t + ": la decisión");
   ok(w.vocab.length >= 8 && w.vocab.every(function (v) { return v.length === 4; }), t + ": los conceptos");
-  ok(w.mapas.length && w.mapas.every(function (m) { return m.tierra.length > 50 && m.alto > 100 && !/NaN/.test(JSON.stringify(m)); }), t + ": el mapa");
+  ok(w.mapas.length && w.mapas.every(function (m) { return m.tierra.length > 30 && m.alto > 100 && !/NaN/.test(JSON.stringify(m)); }), t + ": el mapa"); // tierra adentro, el mapa es un rectángulo entero
   ok(w.linea.every(function (h, i) { return !i || w.linea[i - 1].a <= h.a; }), t + ": la línea de tiempo, en orden");
   ok(w.seguir.length >= 4 && w.fuentes.length >= 5, t + ": para seguir y de dónde sale");
   ok(w.min >= 10 && w.min <= 50, t + ": los minutos (" + w.min + ")");

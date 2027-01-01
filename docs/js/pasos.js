@@ -56,7 +56,7 @@ window.Pasos = function (L) {
       return '<p class="sobre">Voz ' + (i + 1) + " de " + d.voces.length + "</p>" + P.voz(v, "h1");
     }), [{ html: cab("El debate", "Dónde quedamos") + P.debateCierre(d) + elegirVoz(d), on: function (box) { conectarPostura(box, w.week + "-deb"); } }]), false, md(d.pregunta));
     paso("decision", "caso", "La decisión", "pantalla", "pantallas", [
-      cab("La decisión · " + esc(de.cuando) + ", " + esc(de.lugar), "Nadie sabe cómo termina") + L.parrafos(de.situacion) + P.sabian(de),
+      cab("La decisión · " + md(de.cuando) + ", " + md(de.lugar), "Nadie sabe cómo termina") + L.parrafos(de.situacion) + P.sabian(de),
       { html: decisionHTML(de), on: function (box) { conectarPostura(box, w.week + "-dec"); } },
       cab("La decisión", "Lo que pasó") + L.parrafos(de.que_paso) + '<p class="muted">Que haya pasado así no quiere decir que fuera lo único que podía pasar.</p>']);
     paso("conceptos", "conceptos", "Los conceptos", "ficha", "fichas", w.vocab.map(function (v) {
@@ -126,11 +126,11 @@ window.Pasos = function (L) {
     var e = h.episodios[k], ult = k === h.episodios.length - 1;
     return cab(esc(h.titulo.replace(/\*/g, "")) + " · episodio " + (k + 1) + " de " + h.episodios.length, e.t) + '<div class="relato">' + L.parrafos(e.r) + "</div>" +
       '<aside class="dato"><p><strong>Para pensar.</strong> ' + md(e.idea) + "</p></aside>" +
-      (ult ? '<p class="muted"><strong>De dónde sale.</strong> ' + h.fuentes.map(md).join("; ") + ".</p>" : "");
+      (ult ? '<p class="muted"><strong>De dónde sale.</strong> ' + h.fuentes.map(function (f) { return Array.isArray(f) ? '<a href="' + esc(f[1]) + '" target="_blank" rel="noopener">' + md(f[0]) + "</a>" : md(f); }).join("; ") + ".</p>" : "");
   }
   function verHistorias(r, t) {
     return Promise.all([L.cargarIndice(), historias()]).then(function (d) {
-      var out = '<h1 tabindex="-1">Historias por entregas</h1><p class="lead">Una por estación, en seis episodios de tres minutos. Son verdaderas; lo que es leyenda, lo dice.</p>' +
+      var out = '<h1 tabindex="-1">Historias por entregas</h1><p class="lead">Una por estación, en episodios de tres minutos. Son verdaderas; lo que es leyenda, lo dice.</p>' +
         '<ul class="recorridos">' + d[1].map(function (h) {
           var n = (S().episodios[h.id] || 0);
           return '<li><a class="card puerta" href="#historia/' + esc(h.id) + '"><span class="sobre">Estación ' + h.estacion + "</span><strong>" + md(h.titulo) + "</strong><span>" + md(h.bajada) +
