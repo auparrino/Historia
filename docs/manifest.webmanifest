@@ -1,0 +1,71 @@
+{
+  "name": "Clío — historia",
+  "short_name": "Clío",
+  "description": "La historia de todo el mundo para leer desde el celular: del origen humano a hoy, semana por semana, con sus fuentes, sus debates, sus mapas y un repaso para releer lo leído. Funciona sin internet.",
+  "lang": "es",
+  "id": "./?app=clio-lector",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4ede1",
+  "theme_color": "#b5532f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Seguir leyendo",
+      "short_name": "Leer",
+      "url": "./#inicio",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Para repasar hoy",
+      "short_name": "Repaso",
+      "url": "./#repaso",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Glosario",
+      "short_name": "Glosario",
+      "url": "./#glosario",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

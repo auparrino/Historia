@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es" data-era="1" data-letra="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clío — historia</title>
+<meta name="description" content="La historia de todo el mundo para leer desde el celular: del origen humano a hoy, semana por semana, con sus fuentes, sus debates, sus mapas y un repaso para releer lo leído. Funciona sin internet.">
+<meta name="theme-color" content="#efe6d6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Clío">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/atkinson-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="lang/es/data/course.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="lang/es/theme.css">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/arranque.js"></script>
+</head>
+<body>
+<a class="saltar" href="#app">Saltar al contenido</a>
+<header class="top">
+  <div class="barra">
+    <a class="marca" href="#inicio"><img src="icons/icon.svg" alt="" width="30" height="30"><span>Clío</span></a>
+    <span class="donde" id="donde"></span>
+    <a class="engranaje" href="#ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></a>
+  </div>
+</header>
+<main class="wrap" id="app" tabindex="-1">
+  <p class="muted">Cargando…</p>
+</main>
+<nav class="nav" id="nav" aria-label="Pantallas de la app"></nav>
+<noscript><p class="wrap">Clío necesita JavaScript para mostrar las lecturas.</p></noscript>
+<script src="js/nucleo.js"></script>
+<script src="js/iconos.js"></script>
+<script src="js/camino.js"></script>
+<script src="js/partes.js"></script>
+<script src="js/pasos.js"></script>
+<script src="js/explorar.js"></script>
+<script src="js/lector.js"></script>
+</body>
+</html>

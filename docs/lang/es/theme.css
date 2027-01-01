@@ -1,0 +1,2067 @@
+/* Clío — los colores y la letra de cada paisaje.  GENERADO por
+   tools/tema/hacer_tema.py: no se edita a mano.  <html data-era="N"> lo pone
+   la app según la semana; ?era=N en la URL lo fija para mirarlo.  El modo
+   oscuro sigue al teléfono, salvo que en Ajustes se elija otro. */
+
+:root {
+  --raio: 14px;
+  --sans: "Atkinson", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 1 · La mesa del archivo */
+:root, html[data-era="1"] {
+  --serif: "EB Garamond", "Garamond", "Hoefler Text", "Georgia", serif;
+  --coral: #8a4b2a;
+  --coral-escuro: #713e22;
+  --coral-claro: #af856e;
+  --boton: #834728;
+  --boton-hover: #6b3a21;
+  --boton-tinta: #fff;
+  --mata: #55703c;
+  --mata-claro: #7e926b;
+  --mata-escuro: #445a30;
+  --sol: #c49a3a;
+  --sol-escuro: #896c29;
+  --mar: #2c5a78;
+  --mar-escuro: #204156;
+  --mar-claro: #7492a6;
+  --ceu: #e9dfcd;
+  --ceu-claro: #f0e8d9;
+  --areia: #f6f0e4;
+  --papel: #fcf9f5;
+  --pedra: #e7e1d5;
+  --tinta: #221914;
+  --cinza: #6c645d;
+  --cinza-claro: #dad4c9;
+  --placa: #452615;
+  --calcadao: repeating-linear-gradient(90deg, #8a4b2a 0 14px, #f6f0e4 14px 17px, #c49a3a 17px 21px, #f6f0e4 21px 24px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cfd4d1;
+  --m-tierra: #eee2c8;
+  --m-borde: #908980;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="1"]:not([data-theme="light"]) {
+    --coral: #d79a7a;
+    --coral-escuro: #b58166;
+    --coral-claro: #e2b69f;
+    --boton: #d79a7a;
+    --boton-hover: #e0b097;
+    --boton-tinta: #1d1510;
+    --mata: #a7c38e;
+    --mata-claro: #b9cfa5;
+    --mata-escuro: #7d926a;
+    --sol: #d7bb79;
+    --sol-escuro: #968355;
+    --mar: #80b1d0;
+    --mar-escuro: #a6c8de;
+    --mar-claro: #a6c8de;
+    --ceu: #261a13;
+    --ceu-claro: #1f1612;
+    --areia: #181310;
+    --papel: #26211e;
+    --pedra: #312d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3b39;
+    --placa: #5a311b;
+    --calcadao: repeating-linear-gradient(90deg, #8a4b2a 0 14px, #f6f0e4 14px 17px, #c49a3a 17px 21px, #f6f0e4 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f2b33;
+    --m-tierra: #504229;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="1"] {
+    --coral: #d79a7a;
+    --coral-escuro: #b58166;
+    --coral-claro: #e2b69f;
+    --boton: #d79a7a;
+    --boton-hover: #e0b097;
+    --boton-tinta: #1d1510;
+    --mata: #a7c38e;
+    --mata-claro: #b9cfa5;
+    --mata-escuro: #7d926a;
+    --sol: #d7bb79;
+    --sol-escuro: #968355;
+    --mar: #80b1d0;
+    --mar-escuro: #a6c8de;
+    --mar-claro: #a6c8de;
+    --ceu: #261a13;
+    --ceu-claro: #1f1612;
+    --areia: #181310;
+    --papel: #26211e;
+    --pedra: #312d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3b39;
+    --placa: #5a311b;
+    --calcadao: repeating-linear-gradient(90deg, #8a4b2a 0 14px, #f6f0e4 14px 17px, #c49a3a 17px 21px, #f6f0e4 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f2b33;
+    --m-tierra: #504229;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 2 · La sabana */
+html[data-era="2"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", sans-serif;
+  --coral: #b4562a;
+  --coral-escuro: #944722;
+  --coral-claro: #cc8c6e;
+  --boton: #ab5228;
+  --boton-hover: #8c4321;
+  --boton-tinta: #fff;
+  --mata: #6a7a35;
+  --mata-claro: #8e9a65;
+  --mata-escuro: #55622a;
+  --sol: #d9a032;
+  --sol-escuro: #987023;
+  --mar: #3b6672;
+  --mar-escuro: #2a4952;
+  --mar-claro: #7e9aa2;
+  --ceu: #f5dfb8;
+  --ceu-claro: #f6e8cc;
+  --areia: #f8f0e0;
+  --papel: #fcf9f3;
+  --pedra: #e9e1d2;
+  --tinta: #251a14;
+  --cinza: #6f655b;
+  --cinza-claro: #ddd4c5;
+  --placa: #5a2b15;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%23b4562a'/%3E%3Cpath d='M0 12L8 0 16 12z' fill='%233a2418'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #d3d6ce;
+  --m-tierra: #f3e3c3;
+  --m-borde: #93897e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="2"]:not([data-theme="light"]) {
+    --coral: #de9572;
+    --coral-escuro: #ba7d60;
+    --coral-claro: #e7b399;
+    --boton: #de9572;
+    --boton-hover: #e5ac91;
+    --boton-tinta: #211610;
+    --mata: #bbca86;
+    --mata-claro: #c9d59e;
+    --mata-escuro: #8c9865;
+    --sol: #e4bb6d;
+    --sol-escuro: #a0834c;
+    --mar: #8db8c4;
+    --mar-escuro: #afcdd6;
+    --mar-claro: #afcdd6;
+    --ceu: #2c1c13;
+    --ceu-claro: #231812;
+    --areia: #1a1410;
+    --papel: #28221e;
+    --pedra: #332e2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413c39;
+    --placa: #75381b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%23b4562a'/%3E%3Cpath d='M0 12L8 0 16 12z' fill='%233a2418'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #253031;
+    --m-tierra: #574427;
+    --m-borde: #817e7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="2"] {
+    --coral: #de9572;
+    --coral-escuro: #ba7d60;
+    --coral-claro: #e7b399;
+    --boton: #de9572;
+    --boton-hover: #e5ac91;
+    --boton-tinta: #211610;
+    --mata: #bbca86;
+    --mata-claro: #c9d59e;
+    --mata-escuro: #8c9865;
+    --sol: #e4bb6d;
+    --sol-escuro: #a0834c;
+    --mar: #8db8c4;
+    --mar-escuro: #afcdd6;
+    --mar-claro: #afcdd6;
+    --ceu: #2c1c13;
+    --ceu-claro: #231812;
+    --areia: #1a1410;
+    --papel: #28221e;
+    --pedra: #332e2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413c39;
+    --placa: #75381b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%23b4562a'/%3E%3Cpath d='M0 12L8 0 16 12z' fill='%233a2418'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #253031;
+    --m-tierra: #574427;
+    --m-borde: #817e7c;
+    color-scheme: dark;
+}
+
+/* 3 · Los grandes ríos */
+html[data-era="3"] {
+  --serif: "Georgia", "Times New Roman", serif;
+  --coral: #a8632b;
+  --coral-escuro: #8a5123;
+  --coral-claro: #c4956f;
+  --boton: #9c5c28;
+  --boton-hover: #804b21;
+  --boton-tinta: #fff;
+  --mata: #4f7a4a;
+  --mata-claro: #799a75;
+  --mata-escuro: #3f623b;
+  --sol: #d2a23c;
+  --sol-escuro: #93712a;
+  --mar: #1f6378;
+  --mar-escuro: #164756;
+  --mar-claro: #6b98a6;
+  --ceu: #e8dcbc;
+  --ceu-claro: #efe6ce;
+  --areia: #f6efdf;
+  --papel: #fcf9f3;
+  --pedra: #e7e0d1;
+  --tinta: #241b14;
+  --cinza: #6c6359;
+  --cinza-claro: #dbd3c5;
+  --placa: #543216;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='12' viewBox='0 0 22 12'%3E%3Crect width='22' height='12' fill='%23a8632b'/%3E%3Cpath d='M2 2h6l-3 4zM5 5v6M12 3l6 3-6 3zM17 6h4' fill='%234a2f18' stroke='%234a2f18' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x 0 0 / 22px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cdd5ce;
+  --m-tierra: #f1e3c5;
+  --m-borde: #91897e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="3"]:not([data-theme="light"]) {
+    --coral: #dca375;
+    --coral-escuro: #b98962;
+    --coral-claro: #e6bd9c;
+    --boton: #dca375;
+    --boton-hover: #e4b793;
+    --boton-tinta: #201710;
+    --mata: #97be93;
+    --mata-claro: #accba9;
+    --mata-escuro: #718e6e;
+    --sol: #debc72;
+    --sol-escuro: #9b8450;
+    --mar: #75c3db;
+    --mar-escuro: #9ed5e6;
+    --mar-claro: #9ed5e6;
+    --ceu: #2b1d13;
+    --ceu-claro: #231912;
+    --areia: #1a1410;
+    --papel: #28221e;
+    --pedra: #332e2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413c39;
+    --placa: #6d401c;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='12' viewBox='0 0 22 12'%3E%3Crect width='22' height='12' fill='%23a8632b'/%3E%3Cpath d='M2 2h6l-3 4zM5 5v6M12 3l6 3-6 3zM17 6h4' fill='%234a2f18' stroke='%234a2f18' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x 0 0 / 22px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2f33;
+    --m-tierra: #554529;
+    --m-borde: #817e7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="3"] {
+    --coral: #dca375;
+    --coral-escuro: #b98962;
+    --coral-claro: #e6bd9c;
+    --boton: #dca375;
+    --boton-hover: #e4b793;
+    --boton-tinta: #201710;
+    --mata: #97be93;
+    --mata-claro: #accba9;
+    --mata-escuro: #718e6e;
+    --sol: #debc72;
+    --sol-escuro: #9b8450;
+    --mar: #75c3db;
+    --mar-escuro: #9ed5e6;
+    --mar-claro: #9ed5e6;
+    --ceu: #2b1d13;
+    --ceu-claro: #231912;
+    --areia: #1a1410;
+    --papel: #28221e;
+    --pedra: #332e2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413c39;
+    --placa: #6d401c;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='12' viewBox='0 0 22 12'%3E%3Crect width='22' height='12' fill='%23a8632b'/%3E%3Cpath d='M2 2h6l-3 4zM5 5v6M12 3l6 3-6 3zM17 6h4' fill='%234a2f18' stroke='%234a2f18' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x 0 0 / 22px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2f33;
+    --m-tierra: #554529;
+    --m-borde: #817e7c;
+    color-scheme: dark;
+}
+
+/* 4 · Los volcanes y la selva */
+html[data-era="4"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", sans-serif;
+  --coral: #b3372c;
+  --coral-escuro: #932d24;
+  --coral-claro: #cb7770;
+  --boton: #aa342a;
+  --boton-hover: #8b2b22;
+  --boton-tinta: #fff;
+  --mata: #2f7a5a;
+  --mata-claro: #619a82;
+  --mata-escuro: #266248;
+  --sol: #dca12e;
+  --sol-escuro: #9a7120;
+  --mar: #1c6b78;
+  --mar-escuro: #144d56;
+  --mar-claro: #699da6;
+  --ceu: #dfe6cf;
+  --ceu-claro: #eaecda;
+  --areia: #f4f1e4;
+  --papel: #fbfaf5;
+  --pedra: #e6e2d5;
+  --tinta: #251814;
+  --cinza: #6e645d;
+  --cinza-claro: #d9d5c9;
+  --placa: #5a1c16;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b3372c'/%3E%3Cpath d='M0 12V8h4V4h4V0h8v4h4v4h4v4z' fill='%232f7a5a'/%3E%3Crect x='10' y='6' width='4' height='6' fill='%23dca12e'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cad8d1;
+  --m-tierra: #f1e4c5;
+  --m-borde: #918980;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="4"]:not([data-theme="light"]) {
+    --coral: #dd7c74;
+    --coral-escuro: #ba6861;
+    --coral-claro: #e7a19b;
+    --boton: #dd7c74;
+    --boton-hover: #e49993;
+    --boton-tinta: #211310;
+    --mata: #82cfae;
+    --mata-claro: #9bd9be;
+    --mata-escuro: #629b82;
+    --sol: #e6bc6a;
+    --sol-escuro: #a1844a;
+    --mar: #72cfde;
+    --mar-escuro: #9cdde8;
+    --mar-claro: #9cdde8;
+    --ceu: #2c1613;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #74241d;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b3372c'/%3E%3Cpath d='M0 12V8h4V4h4V0h8v4h4v4h4v4z' fill='%232f7a5a'/%3E%3Crect x='10' y='6' width='4' height='6' fill='%23dca12e'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b3033;
+    --m-tierra: #574326;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="4"] {
+    --coral: #dd7c74;
+    --coral-escuro: #ba6861;
+    --coral-claro: #e7a19b;
+    --boton: #dd7c74;
+    --boton-hover: #e49993;
+    --boton-tinta: #211310;
+    --mata: #82cfae;
+    --mata-claro: #9bd9be;
+    --mata-escuro: #629b82;
+    --sol: #e6bc6a;
+    --sol-escuro: #a1844a;
+    --mar: #72cfde;
+    --mar-escuro: #9cdde8;
+    --mar-claro: #9cdde8;
+    --ceu: #2c1613;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #74241d;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b3372c'/%3E%3Cpath d='M0 12V8h4V4h4V0h8v4h4v4h4v4z' fill='%232f7a5a'/%3E%3Crect x='10' y='6' width='4' height='6' fill='%23dca12e'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b3033;
+    --m-tierra: #574326;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 5 · El mar del medio */
+html[data-era="5"] {
+  --serif: "Georgia", "Times New Roman", serif;
+  --coral: #a8502e;
+  --coral-escuro: #8a4226;
+  --coral-claro: #c48871;
+  --boton: #a04c2c;
+  --boton-hover: #833e24;
+  --boton-tinta: #fff;
+  --mata: #62783a;
+  --mata-claro: #889869;
+  --mata-escuro: #4e602e;
+  --sol: #c8962e;
+  --sol-escuro: #8c6920;
+  --mar: #1d5a86;
+  --mar-escuro: #154160;
+  --mar-claro: #6a92af;
+  --ceu: #d6e6ea;
+  --ceu-claro: #e5ece9;
+  --areia: #f4f1e8;
+  --papel: #fbfaf6;
+  --pedra: #e5e2d9;
+  --tinta: #241a14;
+  --cinza: #6d655e;
+  --cinza-claro: #d9d5cc;
+  --placa: #542817;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%231d5a86'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f4f1e8' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cbd5d6;
+  --m-tierra: #eee2c8;
+  --m-borde: #908a82;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="5"]:not([data-theme="light"]) {
+    --coral: #da9277;
+    --coral-escuro: #b77b64;
+    --coral-claro: #e4b19d;
+    --boton: #da9277;
+    --boton-hover: #e2aa95;
+    --boton-tinta: #201511;
+    --mata: #b1c68a;
+    --mata-claro: #c1d1a1;
+    --mata-escuro: #859468;
+    --sol: #dfbb72;
+    --sol-escuro: #9c8350;
+    --mar: #70b1e0;
+    --mar-escuro: #9bc8e9;
+    --mar-claro: #9bc8e9;
+    --ceu: #2b1a14;
+    --ceu-claro: #231713;
+    --areia: #1a1311;
+    --papel: #28211f;
+    --pedra: #332d2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #6d341e;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%231d5a86'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f4f1e8' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2b39;
+    --m-tierra: #524127;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="5"] {
+    --coral: #da9277;
+    --coral-escuro: #b77b64;
+    --coral-claro: #e4b19d;
+    --boton: #da9277;
+    --boton-hover: #e2aa95;
+    --boton-tinta: #201511;
+    --mata: #b1c68a;
+    --mata-claro: #c1d1a1;
+    --mata-escuro: #859468;
+    --sol: #dfbb72;
+    --sol-escuro: #9c8350;
+    --mar: #70b1e0;
+    --mar-escuro: #9bc8e9;
+    --mar-claro: #9bc8e9;
+    --ceu: #2b1a14;
+    --ceu-claro: #231713;
+    --areia: #1a1311;
+    --papel: #28211f;
+    --pedra: #332d2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #6d341e;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%231d5a86'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f4f1e8' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2b39;
+    --m-tierra: #524127;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 6 · El foro */
+html[data-era="6"] {
+  --serif: "Optima", "Candara", "Palatino Linotype", "Georgia", serif;
+  --coral: #8c2f3a;
+  --coral-escuro: #732730;
+  --coral-claro: #b17279;
+  --boton: #852d37;
+  --boton-hover: #6d252d;
+  --boton-tinta: #fff;
+  --mata: #5e7344;
+  --mata-claro: #859571;
+  --mata-escuro: #4b5c36;
+  --sol: #b88a34;
+  --sol-escuro: #816124;
+  --mar: #3a5a78;
+  --mar-escuro: #2a4156;
+  --mar-claro: #7d92a6;
+  --ceu: #eee0cc;
+  --ceu-claro: #f2e8d9;
+  --areia: #f7f0e6;
+  --papel: #fcf9f6;
+  --pedra: #e8e1d7;
+  --tinta: #221715;
+  --cinza: #6f6560;
+  --cinza-claro: #dbd4cb;
+  --placa: #46181d;
+  --calcadao: repeating-linear-gradient(90deg, #8c2f3a 0 14px, #f7f0e6 14px 17px, #b88a34 17px 21px, #f7f0e6 21px 24px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #d2d4d3;
+  --m-tierra: #ecdec8;
+  --m-borde: #918882;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="6"]:not([data-theme="light"]) {
+    --coral: #d37d87;
+    --coral-escuro: #b16971;
+    --coral-claro: #dfa1a9;
+    --boton: #d37d87;
+    --boton-hover: #dd9aa1;
+    --boton-tinta: #1e1212;
+    --mata: #abbf92;
+    --mata-claro: #bccca8;
+    --mata-escuro: #808f6e;
+    --sol: #d9b778;
+    --sol-escuro: #988054;
+    --mar: #8aa9c6;
+    --mar-escuro: #adc3d7;
+    --mar-claro: #adc3d7;
+    --ceu: #261516;
+    --ceu-claro: #1f1413;
+    --areia: #181211;
+    --papel: #26201f;
+    --pedra: #312c2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5b1f26;
+    --calcadao: repeating-linear-gradient(90deg, #8c2f3a 0 14px, #f7f0e6 14px 17px, #b88a34 17px 21px, #f7f0e6 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #242a34;
+    --m-tierra: #4d3d28;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="6"] {
+    --coral: #d37d87;
+    --coral-escuro: #b16971;
+    --coral-claro: #dfa1a9;
+    --boton: #d37d87;
+    --boton-hover: #dd9aa1;
+    --boton-tinta: #1e1212;
+    --mata: #abbf92;
+    --mata-claro: #bccca8;
+    --mata-escuro: #808f6e;
+    --sol: #d9b778;
+    --sol-escuro: #988054;
+    --mar: #8aa9c6;
+    --mar-escuro: #adc3d7;
+    --mar-claro: #adc3d7;
+    --ceu: #261516;
+    --ceu-claro: #1f1413;
+    --areia: #181211;
+    --papel: #26201f;
+    --pedra: #312c2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5b1f26;
+    --calcadao: repeating-linear-gradient(90deg, #8c2f3a 0 14px, #f7f0e6 14px 17px, #b88a34 17px 21px, #f7f0e6 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #242a34;
+    --m-tierra: #4d3d28;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 7 · El monzón */
+html[data-era="7"] {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Georgia", serif;
+  --coral: #b8481f;
+  --coral-escuro: #973b19;
+  --coral-claro: #cf8367;
+  --boton: #af441d;
+  --boton-hover: #903818;
+  --boton-tinta: #fff;
+  --mata: #2f7a52;
+  --mata-claro: #619a7c;
+  --mata-escuro: #266242;
+  --sol: #e0a02a;
+  --sol-escuro: #9d701d;
+  --mar: #1d5f86;
+  --mar-escuro: #154460;
+  --mar-claro: #6a95af;
+  --ceu: #f6e2bf;
+  --ceu-claro: #f8ead0;
+  --areia: #faf1e0;
+  --papel: #fdfaf3;
+  --pedra: #ebe2d2;
+  --tinta: #261913;
+  --cinza: #70655b;
+  --cinza-claro: #ded5c5;
+  --placa: #5c2410;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23b8481f'/%3E%3Cpath d='M10 1q5 5 0 10-5-5 0-10zM0 1q5 5 0 10M20 1q-5 5 0 10' fill='%23e0a02a'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced6d1;
+  --m-tierra: #f6e4c2;
+  --m-borde: #94897e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="7"]:not([data-theme="light"]) {
+    --coral: #e68c6b;
+    --coral-escuro: #c1765a;
+    --coral-claro: #edac94;
+    --boton: #e68c6b;
+    --boton-hover: #eca58c;
+    --boton-tinta: #21140f;
+    --mata: #82cfa6;
+    --mata-claro: #9bd9b8;
+    --mata-escuro: #629b7d;
+    --sol: #e7bb6a;
+    --sol-escuro: #a2834a;
+    --mar: #70b7e0;
+    --mar-escuro: #9bcde9;
+    --mar-claro: #9bcde9;
+    --ceu: #2d1912;
+    --ceu-claro: #231611;
+    --areia: #1a1310;
+    --papel: #28211e;
+    --pedra: #332d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #782f14;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23b8481f'/%3E%3Cpath d='M10 1q5 5 0 10-5-5 0-10zM0 1q5 5 0 10M20 1q-5 5 0 10' fill='%23e0a02a'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2d38;
+    --m-tierra: #584425;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="7"] {
+    --coral: #e68c6b;
+    --coral-escuro: #c1765a;
+    --coral-claro: #edac94;
+    --boton: #e68c6b;
+    --boton-hover: #eca58c;
+    --boton-tinta: #21140f;
+    --mata: #82cfa6;
+    --mata-claro: #9bd9b8;
+    --mata-escuro: #629b7d;
+    --sol: #e7bb6a;
+    --sol-escuro: #a2834a;
+    --mar: #70b7e0;
+    --mar-escuro: #9bcde9;
+    --mar-claro: #9bcde9;
+    --ceu: #2d1912;
+    --ceu-claro: #231611;
+    --areia: #1a1310;
+    --papel: #28211e;
+    --pedra: #332d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #782f14;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23b8481f'/%3E%3Cpath d='M10 1q5 5 0 10-5-5 0-10zM0 1q5 5 0 10M20 1q-5 5 0 10' fill='%23e0a02a'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2d38;
+    --m-tierra: #584425;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 8 · Las murallas y la seda */
+html[data-era="8"] {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Georgia", serif;
+  --coral: #ab2f2a;
+  --coral-escuro: #8c2722;
+  --coral-claro: #c6726e;
+  --boton: #a22d28;
+  --boton-hover: #852521;
+  --boton-tinta: #fff;
+  --mata: #4b7560;
+  --mata-claro: #769686;
+  --mata-escuro: #3c5e4d;
+  --sol: #c2973f;
+  --sol-escuro: #886a2c;
+  --mar: #2d5570;
+  --mar-escuro: #203d51;
+  --mar-claro: #748fa1;
+  --ceu: #e5e8de;
+  --ceu-claro: #eeeee5;
+  --areia: #f6f4ec;
+  --papel: #fcfbf8;
+  --pedra: #e7e5dd;
+  --tinta: #251714;
+  --cinza: #706762;
+  --cinza-claro: #dbd7d0;
+  --placa: #561815;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Crect width='28' height='12' fill='%23ab2f2a'/%3E%3Cpath d='M2 9h9a4 4 0 1 0-4-4M16 9h9a4 4 0 1 0-4-4' fill='none' stroke='%23f6f4ec' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x 0 0 / 28px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cfd6d6;
+  --m-tierra: #ede4ce;
+  --m-borde: #928a84;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="8"]:not([data-theme="light"]) {
+    --coral: #dd7874;
+    --coral-escuro: #ba6561;
+    --coral-claro: #e79e9b;
+    --boton: #dd7874;
+    --boton-hover: #e49693;
+    --boton-tinta: #201210;
+    --mata: #95bba8;
+    --mata-claro: #aac9b9;
+    --mata-escuro: #708c7e;
+    --sol: #d5b87b;
+    --sol-escuro: #958156;
+    --mar: #83afcd;
+    --mar-escuro: #a8c7dc;
+    --mar-claro: #a8c7dc;
+    --ceu: #2b1513;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #6f1f1b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Crect width='28' height='12' fill='%23ab2f2a'/%3E%3Cpath d='M2 9h9a4 4 0 1 0-4-4M16 9h9a4 4 0 1 0-4-4' fill='none' stroke='%23f6f4ec' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x 0 0 / 28px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #202931;
+    --m-tierra: #51412a;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="8"] {
+    --coral: #dd7874;
+    --coral-escuro: #ba6561;
+    --coral-claro: #e79e9b;
+    --boton: #dd7874;
+    --boton-hover: #e49693;
+    --boton-tinta: #201210;
+    --mata: #95bba8;
+    --mata-claro: #aac9b9;
+    --mata-escuro: #708c7e;
+    --sol: #d5b87b;
+    --sol-escuro: #958156;
+    --mar: #83afcd;
+    --mar-escuro: #a8c7dc;
+    --mar-claro: #a8c7dc;
+    --ceu: #2b1513;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #6f1f1b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Crect width='28' height='12' fill='%23ab2f2a'/%3E%3Cpath d='M2 9h9a4 4 0 1 0-4-4M16 9h9a4 4 0 1 0-4-4' fill='none' stroke='%23f6f4ec' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x 0 0 / 28px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #202931;
+    --m-tierra: #51412a;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 9 · Las cúpulas */
+html[data-era="9"] {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Georgia", serif;
+  --coral: #146a78;
+  --coral-escuro: #105762;
+  --coral-claro: #5f9aa3;
+  --boton: #136572;
+  --boton-hover: #10535d;
+  --boton-tinta: #fff;
+  --mata: #4a7a4a;
+  --mata-claro: #759a75;
+  --mata-escuro: #3b623b;
+  --sol: #d0a038;
+  --sol-escuro: #927027;
+  --mar: #24528c;
+  --mar-escuro: #1a3b65;
+  --mar-claro: #6e8db3;
+  --ceu: #dcebe6;
+  --ceu-claro: #e8efe8;
+  --areia: #f3f3e9;
+  --papel: #fafaf7;
+  --pedra: #e4e4db;
+  --tinta: #191c1a;
+  --cinza: #656763;
+  --cinza-claro: #d7d7ce;
+  --placa: #0a353c;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12' viewBox='0 0 18 12'%3E%3Crect width='18' height='12' fill='%23146a78'/%3E%3Cpath d='M9 0l6 6-6 6-6-6z' fill='%23d0a038'/%3E%3Ccircle cx='0' cy='6' r='2' fill='%23d0a038'/%3E%3Ccircle cx='18' cy='6' r='2' fill='%23d0a038'/%3E%3C/svg%3E") repeat-x 0 0 / 18px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cbd5d9;
+  --m-tierra: #eee5ca;
+  --m-borde: #8a8c86;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="9"]:not([data-theme="light"]) {
+    --coral: #6ad5e6;
+    --coral-escuro: #59b3c1;
+    --coral-claro: #94e1ed;
+    --boton: #6ad5e6;
+    --boton-hover: #8bdeec;
+    --boton-tinta: #141716;
+    --mata: #93be93;
+    --mata-claro: #a9cba9;
+    --mata-escuro: #6e8e6e;
+    --sol: #debc73;
+    --sol-escuro: #9b8450;
+    --mar: #75a2dc;
+    --mar-escuro: #9ebee6;
+    --mar-claro: #9ebee6;
+    --ceu: #121e20;
+    --ceu-claro: #12191a;
+    --areia: #121414;
+    --papel: #202222;
+    --pedra: #2c2e2e;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3a3c3c;
+    --placa: #0d454e;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12' viewBox='0 0 18 12'%3E%3Crect width='18' height='12' fill='%23146a78'/%3E%3Cpath d='M9 0l6 6-6 6-6-6z' fill='%23d0a038'/%3E%3Ccircle cx='0' cy='6' r='2' fill='%23d0a038'/%3E%3Ccircle cx='18' cy='6' r='2' fill='%23d0a038'/%3E%3C/svg%3E") repeat-x 0 0 / 18px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #18293d;
+    --m-tierra: #4e442b;
+    --m-borde: #7d7e7e;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="9"] {
+    --coral: #6ad5e6;
+    --coral-escuro: #59b3c1;
+    --coral-claro: #94e1ed;
+    --boton: #6ad5e6;
+    --boton-hover: #8bdeec;
+    --boton-tinta: #141716;
+    --mata: #93be93;
+    --mata-claro: #a9cba9;
+    --mata-escuro: #6e8e6e;
+    --sol: #debc73;
+    --sol-escuro: #9b8450;
+    --mar: #75a2dc;
+    --mar-escuro: #9ebee6;
+    --mar-claro: #9ebee6;
+    --ceu: #121e20;
+    --ceu-claro: #12191a;
+    --areia: #121414;
+    --papel: #202222;
+    --pedra: #2c2e2e;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3a3c3c;
+    --placa: #0d454e;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12' viewBox='0 0 18 12'%3E%3Crect width='18' height='12' fill='%23146a78'/%3E%3Cpath d='M9 0l6 6-6 6-6-6z' fill='%23d0a038'/%3E%3Ccircle cx='0' cy='6' r='2' fill='%23d0a038'/%3E%3Ccircle cx='18' cy='6' r='2' fill='%23d0a038'/%3E%3C/svg%3E") repeat-x 0 0 / 18px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #18293d;
+    --m-tierra: #4e442b;
+    --m-borde: #7d7e7e;
+    color-scheme: dark;
+}
+
+/* 10 · El castillo y la aldea */
+html[data-era="10"] {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Georgia", serif;
+  --coral: #8f3327;
+  --coral-escuro: #752a20;
+  --coral-claro: #b3746c;
+  --boton: #883025;
+  --boton-hover: #70271e;
+  --boton-tinta: #fff;
+  --mata: #4e7040;
+  --mata-claro: #78926e;
+  --mata-escuro: #3e5a33;
+  --sol: #c19a3c;
+  --sol-escuro: #876c2a;
+  --mar: #34558a;
+  --mar-escuro: #253d63;
+  --mar-claro: #798fb2;
+  --ceu: #e6e2cf;
+  --ceu-claro: #eee9d8;
+  --areia: #f5f0e2;
+  --papel: #fbf9f4;
+  --pedra: #e6e1d4;
+  --tinta: #221714;
+  --cinza: #6e655e;
+  --cinza-claro: #dad4c7;
+  --placa: #481a14;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23f5f0e2'/%3E%3Cpath d='M0 12V2h10v5h10v5z' fill='%234c5560'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #d0d3d4;
+  --m-tierra: #ece2c7;
+  --m-borde: #90887f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="10"]:not([data-theme="light"]) {
+    --coral: #da8277;
+    --coral-escuro: #b76d64;
+    --coral-claro: #e4a59d;
+    --boton: #da8277;
+    --boton-hover: #e29e95;
+    --boton-tinta: #1e1310;
+    --mata: #9ec091;
+    --mata-claro: #b1cda7;
+    --mata-escuro: #76906d;
+    --sol: #d6bb7b;
+    --sol-escuro: #968356;
+    --mar: #84a1d1;
+    --mar-escuro: #a7bcde;
+    --mar-claro: #a7bcde;
+    --ceu: #261613;
+    --ceu-claro: #1f1411;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5d2119;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23f5f0e2'/%3E%3Cpath d='M0 12V2h10v5h10v5z' fill='%234c5560'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #222939;
+    --m-tierra: #4f4129;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="10"] {
+    --coral: #da8277;
+    --coral-escuro: #b76d64;
+    --coral-claro: #e4a59d;
+    --boton: #da8277;
+    --boton-hover: #e29e95;
+    --boton-tinta: #1e1310;
+    --mata: #9ec091;
+    --mata-claro: #b1cda7;
+    --mata-escuro: #76906d;
+    --sol: #d6bb7b;
+    --sol-escuro: #968356;
+    --mar: #84a1d1;
+    --mar-escuro: #a7bcde;
+    --mar-claro: #a7bcde;
+    --ceu: #261613;
+    --ceu-claro: #1f1411;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5d2119;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Crect width='20' height='12' fill='%23f5f0e2'/%3E%3Cpath d='M0 12V2h10v5h10v5z' fill='%234c5560'/%3E%3C/svg%3E") repeat-x 0 0 / 20px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #222939;
+    --m-tierra: #4f4129;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 11 · El borde del desierto */
+html[data-era="11"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", sans-serif;
+  --coral: #a4451f;
+  --coral-escuro: #863919;
+  --coral-claro: #c18167;
+  --boton: #9c421d;
+  --boton-hover: #803618;
+  --boton-tinta: #fff;
+  --mata: #5d7a35;
+  --mata-claro: #849a65;
+  --mata-escuro: #4a622a;
+  --sol: #dca233;
+  --sol-escuro: #9a7124;
+  --mar: #27507c;
+  --mar-escuro: #1c3a59;
+  --mar-claro: #708ca9;
+  --ceu: #f6e0ba;
+  --ceu-claro: #f8e8cc;
+  --areia: #f9f0df;
+  --papel: #fdf9f3;
+  --pedra: #eae1d1;
+  --tinta: #241913;
+  --cinza: #6f645a;
+  --cinza-claro: #ddd4c4;
+  --placa: #522210;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='12' viewBox='0 0 30 12'%3E%3Crect width='30' height='12' fill='%233a2417'/%3E%3Cpath d='M3 10L9 2l6 8M20 2v8M24 2v8M28 2v8' fill='none' stroke='%23f0d9ad' stroke-width='2'/%3E%3C/svg%3E") repeat-x 0 0 / 30px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #d0d2ce;
+  --m-tierra: #f5e3c3;
+  --m-borde: #93897d;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="11"]:not([data-theme="light"]) {
+    --coral: #e38f6d;
+    --coral-escuro: #bf785c;
+    --coral-claro: #ebae96;
+    --boton: #e38f6d;
+    --boton-hover: #e9a88d;
+    --boton-tinta: #20140f;
+    --mata: #aeca86;
+    --mata-claro: #bed59e;
+    --mata-escuro: #829865;
+    --sol: #e6bc6b;
+    --sol-escuro: #a1844b;
+    --mar: #7ba7d6;
+    --mar-escuro: #a3c1e2;
+    --mar-claro: #a3c1e2;
+    --ceu: #2a1912;
+    --ceu-claro: #211611;
+    --areia: #191310;
+    --papel: #27211e;
+    --pedra: #322d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403b39;
+    --placa: #6b2d14;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='12' viewBox='0 0 30 12'%3E%3Crect width='30' height='12' fill='%233a2417'/%3E%3Cpath d='M3 10L9 2l6 8M20 2v8M24 2v8M28 2v8' fill='none' stroke='%23f0d9ad' stroke-width='2'/%3E%3C/svg%3E") repeat-x 0 0 / 30px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1e2835;
+    --m-tierra: #574427;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="11"] {
+    --coral: #e38f6d;
+    --coral-escuro: #bf785c;
+    --coral-claro: #ebae96;
+    --boton: #e38f6d;
+    --boton-hover: #e9a88d;
+    --boton-tinta: #20140f;
+    --mata: #aeca86;
+    --mata-claro: #bed59e;
+    --mata-escuro: #829865;
+    --sol: #e6bc6b;
+    --sol-escuro: #a1844b;
+    --mar: #7ba7d6;
+    --mar-escuro: #a3c1e2;
+    --mar-claro: #a3c1e2;
+    --ceu: #2a1912;
+    --ceu-claro: #211611;
+    --areia: #191310;
+    --papel: #27211e;
+    --pedra: #322d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403b39;
+    --placa: #6b2d14;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='12' viewBox='0 0 30 12'%3E%3Crect width='30' height='12' fill='%233a2417'/%3E%3Cpath d='M3 10L9 2l6 8M20 2v8M24 2v8M28 2v8' fill='none' stroke='%23f0d9ad' stroke-width='2'/%3E%3C/svg%3E") repeat-x 0 0 / 30px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1e2835;
+    --m-tierra: #574427;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 12 · Los Andes */
+html[data-era="12"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", sans-serif;
+  --coral: #a32a4c;
+  --coral-escuro: #86223e;
+  --coral-claro: #c06e85;
+  --boton: #9b2848;
+  --boton-hover: #7f213b;
+  --boton-tinta: #fff;
+  --mata: #4f7a38;
+  --mata-claro: #799a68;
+  --mata-escuro: #3f622d;
+  --sol: #d99a24;
+  --sol-escuro: #986c19;
+  --mar: #23677c;
+  --mar-escuro: #194a59;
+  --mar-claro: #6e9ba9;
+  --ceu: #dfe6ea;
+  --ceu-claro: #ebebe8;
+  --areia: #f6f0e6;
+  --papel: #fcf9f6;
+  --pedra: #e7e1d8;
+  --tinta: #241717;
+  --cinza: #6e6360;
+  --cinza-claro: #dbd4cb;
+  --placa: #521526;
+  --calcadao: repeating-linear-gradient(135deg, #a32a4c 0 8px, #d99a24 8px 12px, #23677c 12px 20px, #f6f0e6 20px 23px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced6d4;
+  --m-tierra: #f2e2c5;
+  --m-borde: #918883;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="12"]:not([data-theme="light"]) {
+    --coral: #db7592;
+    --coral-escuro: #b8627b;
+    --coral-claro: #e59cb1;
+    --boton: #db7592;
+    --boton-hover: #e393aa;
+    --boton-tinta: #1f1213;
+    --mata: #9fc888;
+    --mata-claro: #b2d3a0;
+    --mata-escuro: #779666;
+    --sol: #e6bb6a;
+    --sol-escuro: #a1834a;
+    --mar: #78c2d9;
+    --mar-escuro: #a0d4e4;
+    --mar-claro: #a0d4e4;
+    --ceu: #2a1419;
+    --ceu-claro: #211215;
+    --areia: #191112;
+    --papel: #271f20;
+    --pedra: #322b2c;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #40393a;
+    --placa: #6a1b31;
+    --calcadao: repeating-linear-gradient(135deg, #a32a4c 0 8px, #d99a24 8px 12px, #23677c 12px 20px, #f6f0e6 20px 23px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2e36;
+    --m-tierra: #564125;
+    --m-borde: #807c7d;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="12"] {
+    --coral: #db7592;
+    --coral-escuro: #b8627b;
+    --coral-claro: #e59cb1;
+    --boton: #db7592;
+    --boton-hover: #e393aa;
+    --boton-tinta: #1f1213;
+    --mata: #9fc888;
+    --mata-claro: #b2d3a0;
+    --mata-escuro: #779666;
+    --sol: #e6bb6a;
+    --sol-escuro: #a1834a;
+    --mar: #78c2d9;
+    --mar-escuro: #a0d4e4;
+    --mar-claro: #a0d4e4;
+    --ceu: #2a1419;
+    --ceu-claro: #211215;
+    --areia: #191112;
+    --papel: #271f20;
+    --pedra: #322b2c;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #40393a;
+    --placa: #6a1b31;
+    --calcadao: repeating-linear-gradient(135deg, #a32a4c 0 8px, #d99a24 8px 12px, #23677c 12px 20px, #f6f0e6 20px 23px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2e36;
+    --m-tierra: #564125;
+    --m-borde: #807c7d;
+    color-scheme: dark;
+}
+
+/* 13 · Las canoas */
+html[data-era="13"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", sans-serif;
+  --coral: #b0503a;
+  --coral-escuro: #904230;
+  --coral-claro: #c98879;
+  --boton: #a74c37;
+  --boton-hover: #893e2d;
+  --boton-tinta: #fff;
+  --mata: #2e7a62;
+  --mata-claro: #609a88;
+  --mata-escuro: #25624e;
+  --sol: #dda53a;
+  --sol-escuro: #9b7429;
+  --mar: #0f6482;
+  --mar-escuro: #0b485e;
+  --mar-claro: #6199ac;
+  --ceu: #d3ebec;
+  --ceu-claro: #e2f0eb;
+  --areia: #f2f4ea;
+  --papel: #fafbf7;
+  --pedra: #e4e5db;
+  --tinta: #251a15;
+  --cinza: #6d6660;
+  --cinza-claro: #d7d8ce;
+  --placa: #58281d;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%230f6482'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f2f4ea' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #c6d8d7;
+  --m-tierra: #f0e7cc;
+  --m-borde: #908b84;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="13"]:not([data-theme="light"]) {
+    --coral: #d48d7d;
+    --coral-escuro: #b27669;
+    --coral-claro: #e0ada1;
+    --boton: #d48d7d;
+    --boton-hover: #dda69a;
+    --boton-tinta: #201512;
+    --mata: #81d0b7;
+    --mata-claro: #9ad9c5;
+    --mata-escuro: #619c89;
+    --sol: #e5bb6b;
+    --sol-escuro: #a0834b;
+    --mar: #6ac6e7;
+    --mar-escuro: #97d7ee;
+    --mar-claro: #97d7ee;
+    --ceu: #2c1a16;
+    --ceu-claro: #231713;
+    --areia: #1a1311;
+    --papel: #28211f;
+    --pedra: #332d2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #723426;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%230f6482'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f2f4ea' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #162f37;
+    --m-tierra: #58452a;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="13"] {
+    --coral: #d48d7d;
+    --coral-escuro: #b27669;
+    --coral-claro: #e0ada1;
+    --boton: #d48d7d;
+    --boton-hover: #dda69a;
+    --boton-tinta: #201512;
+    --mata: #81d0b7;
+    --mata-claro: #9ad9c5;
+    --mata-escuro: #619c89;
+    --sol: #e5bb6b;
+    --sol-escuro: #a0834b;
+    --mar: #6ac6e7;
+    --mar-escuro: #97d7ee;
+    --mar-claro: #97d7ee;
+    --ceu: #2c1a16;
+    --ceu-claro: #231713;
+    --areia: #1a1311;
+    --papel: #28211f;
+    --pedra: #332d2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #723426;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%230f6482'/%3E%3Cpath d='M0 8q6-8 12 0t12 0' fill='none' stroke='%23f2f4ea' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #162f37;
+    --m-tierra: #58452a;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 14 · El galeón */
+html[data-era="14"] {
+  --serif: "EB Garamond", "Garamond", "Hoefler Text", "Georgia", serif;
+  --coral: #8f3a28;
+  --coral-escuro: #753021;
+  --coral-claro: #b3796d;
+  --boton: #883726;
+  --boton-hover: #702d1f;
+  --boton-tinta: #fff;
+  --mata: #4f7348;
+  --mata-claro: #799574;
+  --mata-escuro: #3f5c3a;
+  --sol: #c79634;
+  --sol-escuro: #8b6924;
+  --mar: #1f4f76;
+  --mar-escuro: #163955;
+  --mar-claro: #6b8ba5;
+  --ceu: #dde6e6;
+  --ceu-claro: #e9ebe5;
+  --areia: #f5f0e4;
+  --papel: #fbf9f5;
+  --pedra: #e6e1d5;
+  --tinta: #221814;
+  --cinza: #6c645d;
+  --cinza-claro: #dad4c9;
+  --placa: #481d14;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12' viewBox='0 0 14 12'%3E%3Crect width='14' height='12' fill='%237a5230'/%3E%3Cpath d='M-4 12Q2 0 10 0M3 12Q9 0 17 0' fill='none' stroke='%23e6d0a2' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 14px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ccd2d1;
+  --m-tierra: #eee1c7;
+  --m-borde: #908880;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="14"]:not([data-theme="light"]) {
+    --coral: #d98978;
+    --coral-escuro: #b67365;
+    --coral-claro: #e4aa9e;
+    --boton: #d98978;
+    --boton-hover: #e1a396;
+    --boton-tinta: #1e1310;
+    --mata: #9bbc94;
+    --mata-claro: #afc9a9;
+    --mata-escuro: #748d6f;
+    --sol: #dbb976;
+    --sol-escuro: #998253;
+    --mar: #76aedb;
+    --mar-escuro: #9fc6e6;
+    --mar-claro: #9fc6e6;
+    --ceu: #261713;
+    --ceu-claro: #1f1411;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5d261a;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12' viewBox='0 0 14 12'%3E%3Crect width='14' height='12' fill='%237a5230'/%3E%3Cpath d='M-4 12Q2 0 10 0M3 12Q9 0 17 0' fill='none' stroke='%23e6d0a2' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 14px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1a2733;
+    --m-tierra: #514027;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="14"] {
+    --coral: #d98978;
+    --coral-escuro: #b67365;
+    --coral-claro: #e4aa9e;
+    --boton: #d98978;
+    --boton-hover: #e1a396;
+    --boton-tinta: #1e1310;
+    --mata: #9bbc94;
+    --mata-claro: #afc9a9;
+    --mata-escuro: #748d6f;
+    --sol: #dbb976;
+    --sol-escuro: #998253;
+    --mar: #76aedb;
+    --mar-escuro: #9fc6e6;
+    --mar-claro: #9fc6e6;
+    --ceu: #261713;
+    --ceu-claro: #1f1411;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #5d261a;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12' viewBox='0 0 14 12'%3E%3Crect width='14' height='12' fill='%237a5230'/%3E%3Cpath d='M-4 12Q2 0 10 0M3 12Q9 0 17 0' fill='none' stroke='%23e6d0a2' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 14px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1a2733;
+    --m-tierra: #514027;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 15 · La plaza de las ideas */
+html[data-era="15"] {
+  --serif: "Didot", "Bodoni MT", "Hoefler Text", "Georgia", serif;
+  --coral: #7d2440;
+  --coral-escuro: #661e34;
+  --coral-claro: #a76a7d;
+  --boton: #77223d;
+  --boton-hover: #621c32;
+  --boton-tinta: #fff;
+  --mata: #4c7258;
+  --mata-claro: #779480;
+  --mata-escuro: #3d5b46;
+  --sol: #c09a44;
+  --sol-escuro: #866c30;
+  --mar: #244f7c;
+  --mar-escuro: #1a3959;
+  --mar-claro: #6e8ba9;
+  --ceu: #ebe6ec;
+  --ceu-claro: #f1eced;
+  --areia: #f7f3ee;
+  --papel: #fcfaf9;
+  --pedra: #e8e4df;
+  --tinta: #211616;
+  --cinza: #6e6664;
+  --cinza-claro: #dbd6d2;
+  --placa: #3e1220;
+  --calcadao: repeating-linear-gradient(90deg, #244f7c 0 14px, #a8323a 14px 17px, #f7f3ee 17px 21px, #a8323a 21px 24px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced4d9;
+  --m-tierra: #eee4d0;
+  --m-borde: #908986;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="15"]:not([data-theme="light"]) {
+    --coral: #d87897;
+    --coral-escuro: #b5657f;
+    --coral-claro: #e39eb4;
+    --boton: #d87897;
+    --boton-hover: #e196ae;
+    --boton-tinta: #1c1212;
+    --mata: #97baa2;
+    --mata-claro: #acc8b5;
+    --mata-escuro: #718b7a;
+    --sol: #d3b97d;
+    --sol-escuro: #948258;
+    --mar: #79a7d8;
+    --mar-escuro: #a1c1e4;
+    --mar-claro: #a1c1e4;
+    --ceu: #231317;
+    --ceu-claro: #1d1214;
+    --areia: #171111;
+    --papel: #251f1f;
+    --pedra: #312b2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3e3939;
+    --placa: #51172a;
+    --calcadao: repeating-linear-gradient(90deg, #244f7c 0 14px, #a8323a 14px 17px, #f7f3ee 17px 21px, #a8323a 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2635;
+    --m-tierra: #4e412c;
+    --m-borde: #7f7c7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="15"] {
+    --coral: #d87897;
+    --coral-escuro: #b5657f;
+    --coral-claro: #e39eb4;
+    --boton: #d87897;
+    --boton-hover: #e196ae;
+    --boton-tinta: #1c1212;
+    --mata: #97baa2;
+    --mata-claro: #acc8b5;
+    --mata-escuro: #718b7a;
+    --sol: #d3b97d;
+    --sol-escuro: #948258;
+    --mar: #79a7d8;
+    --mar-escuro: #a1c1e4;
+    --mar-claro: #a1c1e4;
+    --ceu: #231317;
+    --ceu-claro: #1d1214;
+    --areia: #171111;
+    --papel: #251f1f;
+    --pedra: #312b2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3e3939;
+    --placa: #51172a;
+    --calcadao: repeating-linear-gradient(90deg, #244f7c 0 14px, #a8323a 14px 17px, #f7f3ee 17px 21px, #a8323a 21px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1b2635;
+    --m-tierra: #4e412c;
+    --m-borde: #7f7c7c;
+    color-scheme: dark;
+}
+
+/* 16 · El vapor */
+html[data-era="16"] {
+  --serif: "Rockwell", "Century Schoolbook", "Georgia", serif;
+  --coral: #86412a;
+  --coral-escuro: #6e3522;
+  --coral-claro: #ad7e6e;
+  --boton: #7f3e28;
+  --boton-hover: #683321;
+  --boton-tinta: #fff;
+  --mata: #4a6b55;
+  --mata-claro: #758f7e;
+  --mata-escuro: #3b5644;
+  --sol: #b98c34;
+  --sol-escuro: #826224;
+  --mar: #2e5468;
+  --mar-escuro: #213c4b;
+  --mar-claro: #758e9b;
+  --ceu: #dfdcd4;
+  --ceu-claro: #e8e5dd;
+  --areia: #f1eee6;
+  --papel: #faf9f6;
+  --pedra: #e3dfd7;
+  --tinta: #221914;
+  --cinza: #6b645e;
+  --cinza-claro: #d6d2cb;
+  --placa: #432015;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%233a3632'/%3E%3Cpath d='M4 0v12' stroke='%238a6a48' stroke-width='4'/%3E%3Cpath d='M0 3h16M0 9h16' stroke='%23b98c34' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ccd1cf;
+  --m-tierra: #e8dec8;
+  --m-borde: #8e8881;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="16"]:not([data-theme="light"]) {
+    --coral: #d6927b;
+    --coral-escuro: #b47b67;
+    --coral-claro: #e1b1a0;
+    --boton: #d6927b;
+    --boton-hover: #dfaa98;
+    --boton-tinta: #1d1410;
+    --mata: #98b8a3;
+    --mata-claro: #adc6b5;
+    --mata-escuro: #728a7a;
+    --sol: #d9b878;
+    --sol-escuro: #988154;
+    --mar: #87b3ca;
+    --mar-escuro: #abcada;
+    --mar-claro: #abcada;
+    --ceu: #251813;
+    --ceu-claro: #1f1512;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #572a1b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%233a3632'/%3E%3Cpath d='M4 0v12' stroke='%238a6a48' stroke-width='4'/%3E%3Cpath d='M0 3h16M0 9h16' stroke='%23b98c34' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f282e;
+    --m-tierra: #4d3e27;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="16"] {
+    --coral: #d6927b;
+    --coral-escuro: #b47b67;
+    --coral-claro: #e1b1a0;
+    --boton: #d6927b;
+    --boton-hover: #dfaa98;
+    --boton-tinta: #1d1410;
+    --mata: #98b8a3;
+    --mata-claro: #adc6b5;
+    --mata-escuro: #728a7a;
+    --sol: #d9b878;
+    --sol-escuro: #988154;
+    --mar: #87b3ca;
+    --mar-escuro: #abcada;
+    --mar-claro: #abcada;
+    --ceu: #251813;
+    --ceu-claro: #1f1512;
+    --areia: #181210;
+    --papel: #26201e;
+    --pedra: #312c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3f3a39;
+    --placa: #572a1b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Crect width='16' height='12' fill='%233a3632'/%3E%3Cpath d='M4 0v12' stroke='%238a6a48' stroke-width='4'/%3E%3Cpath d='M0 3h16M0 9h16' stroke='%23b98c34' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f282e;
+    --m-tierra: #4d3e27;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 17 · El río y la pampa */
+html[data-era="17"] {
+  --serif: "Georgia", "Times New Roman", serif;
+  --coral: #9a4a22;
+  --coral-escuro: #7e3d1c;
+  --coral-claro: #ba8469;
+  --boton: #924620;
+  --boton-hover: #78391a;
+  --boton-tinta: #fff;
+  --mata: #5a7832;
+  --mata-claro: #829863;
+  --mata-escuro: #486028;
+  --sol: #d8a83a;
+  --sol-escuro: #977629;
+  --mar: #2b6a92;
+  --mar-escuro: #1f4c69;
+  --mar-claro: #739db7;
+  --ceu: #dbe9ef;
+  --ceu-claro: #e8eeea;
+  --areia: #f6f2e4;
+  --papel: #fcfaf5;
+  --pedra: #e7e3d5;
+  --tinta: #231913;
+  --cinza: #6d655c;
+  --cinza-claro: #dbd6c9;
+  --placa: #4d2511;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%239a4a22'/%3E%3Cpath d='M0 6h4V2h6v4h4v4h6V6h4' fill='none' stroke='%23f6f2e4' stroke-width='2.2'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced8d6;
+  --m-tierra: #f2e6c8;
+  --m-borde: #918a80;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="17"]:not([data-theme="light"]) {
+    --coral: #e09671;
+    --coral-escuro: #bc7e5f;
+    --coral-claro: #e9b399;
+    --boton: #e09671;
+    --boton-hover: #e7ad90;
+    --boton-tinta: #1f1510;
+    --mata: #adcc85;
+    --mata-claro: #bdd69d;
+    --mata-escuro: #829964;
+    --sol: #e2bf6e;
+    --sol-escuro: #9e864d;
+    --mar: #79b3d8;
+    --mar-escuro: #a1cae4;
+    --mar-claro: #a1cae4;
+    --ceu: #281a12;
+    --ceu-claro: #211611;
+    --areia: #191310;
+    --papel: #27211e;
+    --pedra: #322d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403b39;
+    --placa: #643016;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%239a4a22'/%3E%3Cpath d='M0 6h4V2h6v4h4v4h6V6h4' fill='none' stroke='%23f6f2e4' stroke-width='2.2'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f313c;
+    --m-tierra: #564629;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="17"] {
+    --coral: #e09671;
+    --coral-escuro: #bc7e5f;
+    --coral-claro: #e9b399;
+    --boton: #e09671;
+    --boton-hover: #e7ad90;
+    --boton-tinta: #1f1510;
+    --mata: #adcc85;
+    --mata-claro: #bdd69d;
+    --mata-escuro: #829964;
+    --sol: #e2bf6e;
+    --sol-escuro: #9e864d;
+    --mar: #79b3d8;
+    --mar-escuro: #a1cae4;
+    --mar-claro: #a1cae4;
+    --ceu: #281a12;
+    --ceu-claro: #211611;
+    --areia: #191310;
+    --papel: #27211e;
+    --pedra: #322d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403b39;
+    --placa: #643016;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%239a4a22'/%3E%3Cpath d='M0 6h4V2h6v4h4v4h6V6h4' fill='none' stroke='%23f6f2e4' stroke-width='2.2'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f313c;
+    --m-tierra: #564629;
+    --m-borde: #807d7c;
+    color-scheme: dark;
+}
+
+/* 18 · El alambre */
+html[data-era="18"] {
+  --serif: "Helvetica Neue", "Arial", system-ui, sans-serif;
+  --coral: #7a3b34;
+  --coral-escuro: #64302b;
+  --coral-claro: #a57a75;
+  --boton: #743831;
+  --boton-hover: #5f2e28;
+  --boton-tinta: #fff;
+  --mata: #56684e;
+  --mata-claro: #7f8c78;
+  --mata-escuro: #45533e;
+  --sol: #a88a48;
+  --sol-escuro: #766132;
+  --mar: #3e5668;
+  --mar-escuro: #2d3e4b;
+  --mar-claro: #808f9b;
+  --ceu: #dddbd6;
+  --ceu-claro: #e6e4e0;
+  --areia: #f0eeea;
+  --papel: #f9f9f7;
+  --pedra: #e2dfdb;
+  --tinta: #211815;
+  --cinza: #6a6360;
+  --cinza-claro: #d5d2ce;
+  --placa: #3d1e1a;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12'%3E%3Crect width='36' height='12' fill='%23f0eeea'/%3E%3Cpath d='M0 6h36M10 2l6 8M16 2l-6 8' stroke='%234a4a48' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 36px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced2d2;
+  --m-tierra: #e5dece;
+  --m-borde: #8d8784;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="18"]:not([data-theme="light"]) {
+    --coral: #cb8c85;
+    --coral-escuro: #ab7670;
+    --coral-claro: #daaca7;
+    --boton: #cb8c85;
+    --boton-hover: #d6a5a0;
+    --boton-tinta: #1c1311;
+    --mata: #a4b59c;
+    --mata-claro: #b6c4b0;
+    --mata-escuro: #7b8875;
+    --sol: #cbb586;
+    --sol-escuro: #8e7f5e;
+    --mar: #92abbe;
+    --mar-escuro: #b3c4d2;
+    --mar-claro: #b3c4d2;
+    --ceu: #231715;
+    --ceu-claro: #1d1413;
+    --areia: #171211;
+    --papel: #25201f;
+    --pedra: #312c2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3e3a39;
+    --placa: #4f2622;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12'%3E%3Crect width='36' height='12' fill='%23f0eeea'/%3E%3Cpath d='M0 6h36M10 2l6 8M16 2l-6 8' stroke='%234a4a48' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 36px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #24292f;
+    --m-tierra: #493d2c;
+    --m-borde: #7f7d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="18"] {
+    --coral: #cb8c85;
+    --coral-escuro: #ab7670;
+    --coral-claro: #daaca7;
+    --boton: #cb8c85;
+    --boton-hover: #d6a5a0;
+    --boton-tinta: #1c1311;
+    --mata: #a4b59c;
+    --mata-claro: #b6c4b0;
+    --mata-escuro: #7b8875;
+    --sol: #cbb586;
+    --sol-escuro: #8e7f5e;
+    --mar: #92abbe;
+    --mar-escuro: #b3c4d2;
+    --mar-claro: #b3c4d2;
+    --ceu: #231715;
+    --ceu-claro: #1d1413;
+    --areia: #171211;
+    --papel: #25201f;
+    --pedra: #312c2b;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #3e3a39;
+    --placa: #4f2622;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12'%3E%3Crect width='36' height='12' fill='%23f0eeea'/%3E%3Cpath d='M0 6h36M10 2l6 8M16 2l-6 8' stroke='%234a4a48' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 36px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #24292f;
+    --m-tierra: #493d2c;
+    --m-borde: #7f7d7c;
+    color-scheme: dark;
+}
+
+/* 19 · La ciudad partida */
+html[data-era="19"] {
+  --serif: "Helvetica Neue", "Arial", system-ui, sans-serif;
+  --coral: #b2352a;
+  --coral-escuro: #922b22;
+  --coral-claro: #cb766e;
+  --boton: #a93228;
+  --boton-hover: #8b2921;
+  --boton-tinta: #fff;
+  --mata: #3c7056;
+  --mata-claro: #6b927f;
+  --mata-escuro: #305a45;
+  --sol: #d3a02c;
+  --sol-escuro: #94701f;
+  --mar: #1f5688;
+  --mar-escuro: #163e62;
+  --mar-claro: #6b8fb0;
+  --ceu: #dfe5e8;
+  --ceu-claro: #e9eceb;
+  --areia: #f3f2ee;
+  --papel: #fafaf9;
+  --pedra: #e5e3df;
+  --tinta: #251814;
+  --cinza: #6d6460;
+  --cinza-claro: #d8d6d2;
+  --placa: #591a15;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b2352a'/%3E%3Cpath d='M0 6h24M6 0v6M18 6v6' stroke='%23f3f2ee' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cad5dc;
+  --m-tierra: #efe4cb;
+  --m-borde: #908985;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="19"]:not([data-theme="light"]) {
+    --coral: #de7b73;
+    --coral-escuro: #ba6761;
+    --coral-claro: #e7a09a;
+    --boton: #de7b73;
+    --boton-hover: #e59892;
+    --boton-tinta: #211310;
+    --mata: #8ec3a8;
+    --mata-claro: #a5cfb9;
+    --mata-escuro: #6a927e;
+    --sol: #e1be70;
+    --sol-escuro: #9e854e;
+    --mar: #72abdf;
+    --mar-escuro: #9cc4e9;
+    --mar-claro: #9cc4e9;
+    --ceu: #2c1613;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #74221b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b2352a'/%3E%3Cpath d='M0 6h24M6 0v6M18 6v6' stroke='%23f3f2ee' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2939;
+    --m-tierra: #554325;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="19"] {
+    --coral: #de7b73;
+    --coral-escuro: #ba6761;
+    --coral-claro: #e7a09a;
+    --boton: #de7b73;
+    --boton-hover: #e59892;
+    --boton-tinta: #211310;
+    --mata: #8ec3a8;
+    --mata-claro: #a5cfb9;
+    --mata-escuro: #6a927e;
+    --sol: #e1be70;
+    --sol-escuro: #9e854e;
+    --mar: #72abdf;
+    --mar-escuro: #9cc4e9;
+    --mar-claro: #9cc4e9;
+    --ceu: #2c1613;
+    --ceu-claro: #231412;
+    --areia: #1a1210;
+    --papel: #28201e;
+    --pedra: #332c2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413a39;
+    --placa: #74221b;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Crect width='24' height='12' fill='%23b2352a'/%3E%3Cpath d='M0 6h24M6 0v6M18 6v6' stroke='%23f3f2ee' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2939;
+    --m-tierra: #554325;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}
+
+/* 20 · La avenida y la plaza */
+html[data-era="20"] {
+  --serif: "Rockwell", "Century Schoolbook", "Georgia", serif;
+  --coral: #a13c5c;
+  --coral-escuro: #84314b;
+  --coral-claro: #bf7a90;
+  --boton: #993957;
+  --boton-hover: #7d2f47;
+  --boton-tinta: #fff;
+  --mata: #3f7350;
+  --mata-claro: #6d957a;
+  --mata-escuro: #325c40;
+  --sol: #d6a034;
+  --sol-escuro: #967024;
+  --mar: #2a6aa0;
+  --mar-escuro: #1e4c73;
+  --mar-claro: #729dc0;
+  --ceu: #e6e4f0;
+  --ceu-claro: #eeecef;
+  --areia: #f6f3ee;
+  --papel: #fcfaf9;
+  --pedra: #e7e4df;
+  --tinta: #241818;
+  --cinza: #6e6563;
+  --cinza-claro: #dbd7d2;
+  --placa: #501e2e;
+  --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%232a6aa0'/%3E%3Cpath d='M0 0h6v6H0zM6 6h6v6H6z' fill='%23f6f3ee'/%3E%3C/svg%3E") repeat-x 0 0 / 12px 100%;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #ced9e0;
+  --m-tierra: #f2e5cd;
+  --m-borde: #918a87;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="20"]:not([data-theme="light"]) {
+    --coral: #d0819a;
+    --coral-escuro: #af6c81;
+    --coral-claro: #dda4b6;
+    --boton: #d0819a;
+    --boton-hover: #da9db0;
+    --boton-tinta: #1f1414;
+    --mata: #8fc2a0;
+    --mata-claro: #a5ceb3;
+    --mata-escuro: #6b9278;
+    --sol: #e2bb6f;
+    --sol-escuro: #9e834e;
+    --mar: #76addb;
+    --mar-escuro: #9fc6e6;
+    --mar-claro: #9fc6e6;
+    --ceu: #29171c;
+    --ceu-claro: #211517;
+    --areia: #191213;
+    --papel: #272021;
+    --pedra: #322c2d;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403a3b;
+    --placa: #69273c;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%232a6aa0'/%3E%3Cpath d='M0 0h6v6H0zM6 6h6v6H6z' fill='%23f6f3ee'/%3E%3C/svg%3E") repeat-x 0 0 / 12px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f3043;
+    --m-tierra: #55432a;
+    --m-borde: #807d7d;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="20"] {
+    --coral: #d0819a;
+    --coral-escuro: #af6c81;
+    --coral-claro: #dda4b6;
+    --boton: #d0819a;
+    --boton-hover: #da9db0;
+    --boton-tinta: #1f1414;
+    --mata: #8fc2a0;
+    --mata-claro: #a5ceb3;
+    --mata-escuro: #6b9278;
+    --sol: #e2bb6f;
+    --sol-escuro: #9e834e;
+    --mar: #76addb;
+    --mar-escuro: #9fc6e6;
+    --mar-claro: #9fc6e6;
+    --ceu: #29171c;
+    --ceu-claro: #211517;
+    --areia: #191213;
+    --papel: #272021;
+    --pedra: #322c2d;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #403a3b;
+    --placa: #69273c;
+    --calcadao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%232a6aa0'/%3E%3Cpath d='M0 0h6v6H0zM6 6h6v6H6z' fill='%23f6f3ee'/%3E%3C/svg%3E") repeat-x 0 0 / 12px 100%;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1f3043;
+    --m-tierra: #55432a;
+    --m-borde: #807d7d;
+    color-scheme: dark;
+}
+
+/* 21 · El puerto de contenedores */
+html[data-era="21"] {
+  --serif: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --coral: #b04a1c;
+  --coral-escuro: #903d17;
+  --coral-claro: #c98465;
+  --boton: #a7461b;
+  --boton-hover: #893916;
+  --boton-tinta: #fff;
+  --mata: #2c7564;
+  --mata-claro: #5f9689;
+  --mata-escuro: #235e50;
+  --sol: #d79c2a;
+  --sol-escuro: #966d1d;
+  --mar: #1f5fa0;
+  --mar-escuro: #164473;
+  --mar-claro: #6b95c0;
+  --ceu: #d9e8ee;
+  --ceu-claro: #e5eef0;
+  --areia: #f2f5f3;
+  --papel: #fafbfa;
+  --pedra: #e4e6e3;
+  --tinta: #251913;
+  --cinza: #6d6662;
+  --cinza-claro: #d7d8d6;
+  --placa: #58250e;
+  --calcadao: repeating-linear-gradient(90deg, #b04a1c 0 22px, #16222c 22px 24px, #1f5fa0 24px 46px, #16222c 46px 48px, #d79c2a 48px 70px, #16222c 70px 72px, #2c7564 72px 94px, #16222c 94px 96px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  --m-mar: #cad8e4;
+  --m-tierra: #efe5ce;
+  --m-borde: #908b87;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-era="21"]:not([data-theme="light"]) {
+    --coral: #e7916a;
+    --coral-escuro: #c27a59;
+    --coral-claro: #eeb094;
+    --boton: #e7916a;
+    --boton-hover: #eca98b;
+    --boton-tinta: #20150f;
+    --mata: #81d0bd;
+    --mata-claro: #9ad9ca;
+    --mata-escuro: #619c8e;
+    --sol: #e4bb6d;
+    --sol-escuro: #a0834c;
+    --mar: #6ea8e3;
+    --mar-escuro: #9ac2eb;
+    --mar-claro: #9ac2eb;
+    --ceu: #2c1a11;
+    --ceu-claro: #231611;
+    --areia: #1a1310;
+    --papel: #28211e;
+    --pedra: #332d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #723012;
+    --calcadao: repeating-linear-gradient(90deg, #b04a1c 0 22px, #16222c 22px 24px, #1f5fa0 24px 46px, #16222c 46px 48px, #d79c2a 48px 70px, #16222c 70px 72px, #2c7564 72px 94px, #16222c 94px 96px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2d41;
+    --m-tierra: #564325;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="21"] {
+    --coral: #e7916a;
+    --coral-escuro: #c27a59;
+    --coral-claro: #eeb094;
+    --boton: #e7916a;
+    --boton-hover: #eca98b;
+    --boton-tinta: #20150f;
+    --mata: #81d0bd;
+    --mata-claro: #9ad9ca;
+    --mata-escuro: #619c8e;
+    --sol: #e4bb6d;
+    --sol-escuro: #a0834c;
+    --mar: #6ea8e3;
+    --mar-escuro: #9ac2eb;
+    --mar-claro: #9ac2eb;
+    --ceu: #2c1a11;
+    --ceu-claro: #231611;
+    --areia: #1a1310;
+    --papel: #28211e;
+    --pedra: #332d2a;
+    --tinta: #f2eae0;
+    --cinza: #b3a99d;
+    --cinza-claro: #413b39;
+    --placa: #723012;
+    --calcadao: repeating-linear-gradient(90deg, #b04a1c 0 22px, #16222c 22px 24px, #1f5fa0 24px 46px, #16222c 46px 48px, #d79c2a 48px 70px, #16222c 70px 72px, #2c7564 72px 94px, #16222c 94px 96px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    --m-mar: #1c2d41;
+    --m-tierra: #564325;
+    --m-borde: #817d7c;
+    color-scheme: dark;
+}

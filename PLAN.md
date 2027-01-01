@@ -1,0 +1,35 @@
+# Plan de Clío
+
+Para retomar: leé este archivo, `CONTENIDO.md` y `ARQUITECTURA.md`, y seguí por
+el primer paso pendiente. Lo que falta escribir lo dice
+`python3 tools/curso/build_course.py`; lo que no tuvo segunda lectura,
+`python3 tools/curso/hacer_revisar.py`.
+
+## Estado
+
+| Paso | Qué | Estado |
+|---|---|---|
+| 1 | Comparar planes de estudio y cursos, y armar el temario (`TEMARIO.md`, `tools/curso/temario.py`) | hecho |
+| 2 | El motor, tomado de Ágora y adaptado: fuente, debate, decisión, mapa, línea de tiempo, voces | hecho |
+| 3 | La semana modelo (51, Potosí) con su paisaje y su lámina, mirada en el celular | hecho |
+| 4 | Escribir las otras 125 semanas y leerlas de nuevo con otro agente | **en curso** |
+| 5 | Los 21 paisajes y las 126 láminas | en curso |
+| 6 | Los hilos, las 14 historias por entregas y los recorridos | pendiente |
+| 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | pendiente |
+
+## Decisiones
+
+- **Nombre:** Clío, la musa de la historia. Todo lo que se guarda empieza con
+  `clio` (`clio.lector.v1`, cachés `clio-…`), así no se mezcla con Ágora ni
+  con La Via, que viven en el mismo dominio.
+- **140 semanas en 14 estaciones.** El número de una semana es su nombre y no
+  cambia. Una semana nueva lleva el número que sigue al más alto, se pone en
+  su lugar de la lista de `temario.py` y se muestra con su rótulo («27 bis»).
+- **Sin ejercicios:** se sacó el «duelo de ideas» de Ágora. Quedan las fichas
+  del repaso, que son de relectura, y elegir una posición en la decisión y en
+  el debate, que no tiene respuesta correcta.
+- **Los mapas** se dibujan acá, sobre las costas de Natural Earth (dominio
+  público). Las imágenes de fuentes, solo de dominio público o CC0, con su
+  crédito en `docs/img/creditos.json`.
+- **La publicación** quedó en la rama de trabajo: el encargo decía «main / una
+  rama» sin elegir. Pasarla a `main` y prender GitHub Pages lo decide el dueño.

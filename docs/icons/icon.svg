@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Clío: un rollo abierto con un camino que pasa por tres épocas</title>
+  <defs>
+    <clipPath id="r"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24566c"/><stop offset="1" stop-color="#163a4d"/></linearGradient>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9d5a6"/><stop offset=".14" stop-color="#fbf1d8"/><stop offset=".86" stop-color="#fbf1d8"/><stop offset="1" stop-color="#e9d5a6"/></linearGradient>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="512" height="512" fill="url(#f)"/>
+    <circle cx="256" cy="256" r="206" fill="#2f6a82" opacity=".45"/>
+    <rect x="112" y="128" width="288" height="270" fill="url(#h)"/>
+    <path d="M168 352C168 300 330 318 330 262S182 236 182 186" fill="none" stroke="#a8432f" stroke-width="22" stroke-linecap="round" stroke-dasharray="1 36"/>
+    <path d="M168 372l-28-40h56z" fill="#c9962b"/>
+    <path d="M140 372h56v8h-56z" fill="#8a5b1f"/>
+    <path d="M306 268v-34h8v-16h12v-14h12v14h12v16h8v34z" fill="#24566c"/>
+    <path d="M164 192v-32h-8l26-22 26 22h-8v32z" fill="#a8432f"/>
+    <path d="M178 192v-16a5 5 0 0 1 10 0v16z" fill="#fbf1d8"/>
+    <g fill="#c9962b"><rect x="84" y="96" width="344" height="42" rx="21"/><rect x="84" y="380" width="344" height="42" rx="21"/></g>
+    <g fill="#e6b84e"><rect x="84" y="96" width="344" height="16" rx="8"/><rect x="84" y="380" width="344" height="16" rx="8"/></g>
+    <g fill="#8a5b1f"><rect x="62" y="104" width="30" height="26" rx="10"/><rect x="420" y="104" width="30" height="26" rx="10"/><rect x="62" y="388" width="30" height="26" rx="10"/><rect x="420" y="388" width="30" height="26" rx="10"/></g>
+  </g>
+</svg>
