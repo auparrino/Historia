@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "La gente de Samarcanda",
-                        "r": "Los **sogdianos** venían de las ciudades que rodean a Samarcanda, en el actual Uzbekistán. Hablaban una lengua emparentada con el persa y nunca tuvieron un gran imperio. Tuvieron, eso sí, parientes y socios en cada oasis.\nDe un registro de impuestos del mercado de Turfan quedan 35 operaciones. En 29 participaba algún sogdiano. Se vendían plata, especias, medicinas, azúcar y latón.\nTambién vendían personas. Un contrato del año 639, escrito en sogdiano, registra la venta de una muchacha de Samarcanda a un hombre de apellido Zhang, quizás un monje, por 120 monedas de plata. El papel aclara que el dueño puede pegarle, atarla, regalarla o venderla.",
+                        "r": "Los **sogdianos** venían de las ciudades que rodean a Samarcanda, en el actual Uzbekistán. Hablaban una lengua emparentada con el persa y nunca tuvieron un gran imperio. Tuvieron, eso sí, parientes y socios en cada oasis.\nYa eran los grandes comerciantes de Turfan antes de que llegaran los Tang. De un registro de impuestos de los años 620 quedan 35 operaciones, y en 29 participaba algún sogdiano. Se vendían oro, plata, especias, medicinas, azúcar y latón.\nTambién vendían personas. Un contrato del año 639, escrito en sogdiano, registra la venta de una muchacha de Samarcanda a un hombre de apellido Zhang, quizás un monje, por 120 monedas de plata. El papel aclara que el dueño puede pegarle, atarla, regalarla o venderla.",
                         "tip": "El papel era caro y se reusaba. En Turfan vestían a los muertos con zapatos y sombreros hechos de documentos viejos. Gracias a esa costumbre se salvaron contratos y juicios.",
                     },
                     {
@@ -69,7 +69,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Quién nos contó a Wu Zetian?",
-                        "r": "Las historias oficiales las escribían funcionarios formados en Confucio. Para ellos una mujer en el trono era un desorden del mundo.\nLa *Historia antigua de los Tang*, del siglo X, la acusa de haber estrangulado a su propia beba para culpar a una rival. Pero en el mismo párrafo admite que escuchaba buenos consejos y que respetaba a los hombres rectos. Otra crónica, del siglo XI, cuenta el crimen con detalles de novela: la manta, la sonrisa fingida, el llanto. Nadie explica cómo se supo lo que pasó a solas.\nHarry Rothschild, que escribió su biografía, cree que el asesinato es posible y no se puede probar. El terror contra los nobles está mucho mejor documentado.",
+                        "r": "Las historias oficiales las escribían funcionarios formados en Confucio. Para ellos una mujer en el trono era un desorden del mundo.\nLa *Historia antigua de los Tang*, del siglo X, la acusa de haber estrangulado a su propia beba para culpar a una rival. Pero en el mismo párrafo admite que escuchaba buenos consejos y que respetaba a los hombres rectos. Otra crónica, del siglo XI, cuenta el crimen con detalles de novela: la manta, la sonrisa fingida, el llanto. Nadie explica cómo se supo lo que pasó a solas.\nEl historiador Mike Dash duda de que fuera culpable de los crímenes más monstruosos que le cargan. Que mandó matar a ministros y a nobles, en cambio, casi nadie lo discute.",
                         "ex": [["«Al principio la gallina cantó al amanecer, pero al final supo devolverle el gobierno a su hijo.»", "*Historia antigua de los Tang* (945), capítulo 6, juicio final de los historiadores; traducción propia. La gallina que canta en lugar del gallo era una imagen vieja para la mujer que manda"]],
                     },
                     {
@@ -87,7 +87,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: ser extranjero daba miedo",
-                        "r": "Un general con nombre sogdiano había roto el imperio. Muchas familias sogdianas que vivían en China empezaron a esconder su origen. En 760, tropas del gobierno mataron a miles de comerciantes árabes y persas en la ciudad de Yangzhou.\nEn 845 el emperador Wuzong atacó a los monasterios budistas, que no pagaban impuestos y tenían mucha tierra. Se cerraron miles y unas 260.000 personas, entre monjes y monjas, tuvieron que volver a la vida común. De paso prohibió las religiones llegadas de Persia y a los cristianos.\nEl budismo se recuperó, porque hacía siglos que era chino. Las otras casi desaparecieron.",
+                        "r": "Un general con nombre sogdiano había roto el imperio. Muchos sogdianos habían peleado del lado de los Tang, pero igual empezaron a esconder su origen. Un ministro de Guerra, An Chongzhang, pidió cambiar de apellido: le daba vergüenza llevar el mismo que An Lushan. En 760, tropas del gobierno saquearon la ciudad de Yangzhou y mataron a miles de comerciantes árabes y persas.\nEn 845 el emperador Wuzong atacó a los monasterios budistas, que no pagaban impuestos y tenían mucha tierra. Se cerraron miles y unas 260.000 personas, entre monjes y monjas, tuvieron que volver a la vida común. De paso prohibió las religiones llegadas de Persia y a los cristianos.\nEl budismo se recuperó, porque hacía siglos que era chino. Las otras casi desaparecieron.",
                         "warn": "La «China abierta» y la «China cerrada» conviven. Los Tang que le dieron la razón a Cao Lushan también controlaban cada viaje con pasaportes.",
                     },
                     {
@@ -152,7 +152,7 @@ WEEK = {
             voz(
                 "Étienne de la Vaissière", "*Histoire des marchands sogdiens* (2002; en inglés, *Sogdian Traders*)",
                 "Existió una red de verdad, con gente, idioma y crédito propios. Durante siglos los sogdianos manejaron la principal vía terrestre de productos de lujo entre China, las estepas e Irán.",
-                "Sigue a los sogdianos en cartas, tumbas, inscripciones en las rocas y crónicas de varios pueblos. Aparecen en 29 de las 35 operaciones del registro de Turfan. En el siglo VIII, el precio de la seda se duplicaba entre Dunhuang y Samarcanda: llevarla tan lejos dejaba ganancia.",
+                "Sigue a los sogdianos en cartas, tumbas, inscripciones en las rocas y crónicas de varios pueblos. Aparecen en 29 de las 35 operaciones de un registro de Turfan de los años 620. En el siglo VIII, el precio de la seda se duplicaba entre Dunhuang y Samarcanda: llevarla tan lejos dejaba ganancia.",
                 "Él mismo reconoce que no tenemos idea del volumen de ese comercio. Una red larga puede mover poca cosa. Y también acepta que su mejor momento dependió de la seda con que los Tang pagaban a sus tropas.",
                 postura="Una red real de mercaderes",
             ),
@@ -163,7 +163,7 @@ WEEK = {
     "decision": decision(
         cuando="15 de julio de 756",
         lugar="La posta de Mawei, al oeste de Chang'an",
-        situacion="Sos Xuanzong, el emperador. Ayer al amanecer te escapaste de Chang'an por una puerta lateral, con tu familia, unos pocos ministros y la guardia. Ni siquiera avisaste a los parientes que vivían fuera del palacio. El rebelde está cerca.\nAl mediodía de ayer no habías comido. Unos campesinos te trajeron arroz basto con porotos, y tus nietos lo comieron con las manos. Hoy los soldados, con hambre y furiosos, mataron a tu ministro Yang Guozhong y pusieron su cabeza en una lanza. Ahora rodean la posta.\nSaliste a calmarlos y no se movieron. Su comandante, Chen Xuanli, manda a decir que el ministro era un traidor y que su prima, Yang Guifei, no puede seguir a tu lado. Quieren que muera. Hace más de diez años que vive con vos.",
+        situacion="Sos Xuanzong, el emperador. Ayer al amanecer te escapaste de Chang'an por una puerta lateral, con tu familia, unos pocos ministros y la guardia. Ni siquiera avisaste a los parientes que vivían fuera del palacio. El rebelde está cerca.\nAl mediodía de ayer no habías comido. Unos campesinos te trajeron grano basto mezclado con trigo y porotos, y tus nietos lo comieron con las manos. Hoy los soldados, con hambre y furiosos, mataron a tu ministro Yang Guozhong y pusieron su cabeza en una lanza. Ahora rodean la posta.\nSaliste a calmarlos y no se movieron. Su comandante, Chen Xuanli, manda a decir que el ministro era un traidor y que su prima, Yang Guifei, no puede seguir a tu lado. Quieren que muera. Hace más de diez años que vive con vos.",
         sabian="Que la guardia era la única protección que quedaba y que ya había matado al primer ministro. Que entre los muertos estaban también dos hermanas de ella. Que ella vivía encerrada en el palacio y no mandaba tropas ni firmaba órdenes.",
         no_sabian="Si los soldados se conformarían con una muerte más o seguirían con el emperador. Si el ministro había traicionado a alguien: lo acusaron a los gritos y no hubo juicio. Si los Tang iban a sobrevivir al verano.",
         opciones=[
@@ -177,7 +177,7 @@ WEEK = {
                    "Los hombres estaban cansados y hambrientos. Una paga, un juicio más adelante o la oferta de volver a sus casas podía bajar la furia.",
                    "La guardia había cobrado un buen premio antes de salir, y eso no la frenó. Cada minuto de duda ponía más nerviosos a los que ya habían matado a un ministro."),
         ],
-        que_paso="El emperador se quedó parado en la puerta, apoyado en su bastón, con la cabeza baja. Al final cedió. Gao Lishi llevó a Yang Guifei a la capilla budista de la posta y la hizo estrangular. Tenía 37 años. Mostraron el cuerpo a los oficiales, que se sacaron los cascos y pidieron perdón.\nAl día siguiente unos pobladores le rogaron al príncipe heredero que se quedara a pelear. Se quedó, y un mes después se proclamó emperador sin consultar al padre. Xuanzong siguió viaje al sur. A mitad de camino los soldados volvieron a protestar; les repartió seda y les ofreció irse a sus casas, y se quedaron.\nLos Tang recuperaron la capital en 757. Lo que leíste lo cuenta una crónica terminada en 1084, tres siglos después. Ella no dice una palabra en todo el relato.",
+        que_paso="El emperador se quedó parado en la puerta, apoyado en su bastón, con la cabeza baja. Al final cedió. Gao Lishi llevó a Yang Guifei a la capilla budista de la posta y la hizo estrangular. Tenía 37 años. Mostraron el cuerpo a los oficiales, que se sacaron los cascos y pidieron perdón.\nAl día siguiente unos pobladores le rogaron al príncipe heredero que se quedara a pelear. Se quedó, y un mes después se proclamó emperador sin consultar al padre. Xuanzong siguió viaje al sur. A los pocos días los soldados volvieron a protestar. Les ofreció repartirse un cargamento de seda y volver a sus casas; lloraron, y las quejas se terminaron.\nLos Tang recuperaron la capital en 757. Lo que leíste lo cuenta una crónica terminada en 1084, tres siglos después. Ella no dice una palabra en todo el relato.",
     ),
     "vocab": [
         ["Ruta de la Seda", "nombre moderno para los muchos caminos que unían China con el Asia central, la India e Irán", "De Dunhuang a Samarcanda se iba de oasis en oasis, y casi nadie hacía todo el trayecto.", "con una sola carretera entre China y Roma, ni con un nombre de la época"],
@@ -240,6 +240,7 @@ WEEK = {
     "fuentes": [
         ["The Sogdian Ancient Letters, trad. de N. Sims-Williams, Universidad de Washington", "https://depts.washington.edu/silkroad/texts/sogdlet.html"],
         ["É. de la Vaissière, «Sogdian Trade», Encyclopaedia Iranica", "https://www.iranicaonline.org/articles/sogdian-trade"],
+        ["«Chinese-Iranian Relations xiii», Encyclopaedia Iranica: los sogdianos en China, el registro de Turfan y An Chongzhang", "https://iranicaonline.org/articles/chinese-iranian-xiii"],
         ["V. Hansen, «The Impact of the Silk Road Trade on a Local Community: The Turfan Oasis, 500-800»", "https://history.yale.edu/sites/default/files/files/hansen-silk-road-trade.pdf"],
         ["V. Hansen, «The Legacy of the Silk Road», YaleGlobal (2013)", "https://archive-yaleglobal.yale.edu/node/25606"],
         ["Reseña de Hansen, The Silk Road, Journal of Chinese History", "https://resolve.cambridge.org/core/product/8C15AC7D44A4620240F2E591EEF38B24/core-reader"],
@@ -252,9 +253,11 @@ WEEK = {
         ["Zizhi tongjian, libro 218: la huida y Mawei (en chino)", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7218"],
         ["Zizhi tongjian, libro 199: la muerte de la hija de Wu (en chino)", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7199"],
         ["Jiu Tang shu (945), libro 6: Wu Zetian (en chino)", "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B76"],
+        ["Jiu Tang shu, libro 110: la matanza de Yangzhou (en chino)", "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7110"],
+        ["Jiu Tang shu, libro 18A: el edicto de 845 contra los monasterios (en chino)", "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A"],
+        ["Zizhi tongjian, libro 253: Huang Chao toma Cantón (en chino)", "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7253"],
         ["«Wu Zhao: Ruler of Tang Dynasty China», Education About Asia", "https://www.asianstudies.org/?p=3018"],
         ["M. Dash, «The Demonization of Empress Wu», Smithsonian Magazine", "https://www.smithsonianmag.com/history/the-demonization-of-empress-wu-20743091/"],
-        ["Reseña de H. Rothschild, Wu Zhao: China's Only Woman Emperor", "https://www.worldhistory.org/review/113/wu-zhao-chinas-only-woman-emperor"],
         ["Chang'an, Silk Road Seattle, Universidad de Washington", "https://depts.washington.edu/silkroad/cities/china/xian/xian.html"],
         ["Reseña de N. Tackett, The Destruction of the Medieval Chinese Aristocracy (2014)", "https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/issue-2-may-2015/15.pdf"],
         ["Hao Chunwen sobre las asociaciones de Dunhuang", "https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag639986.pdf"],
@@ -270,7 +273,8 @@ WEEK = {
         "La fecha de las cartas sogdianas (313-314) es la que hoy convence más, pero hubo mucha discusión.",
         "El origen de An Lushan es dudoso: las crónicas hablan de una madre turca y de un padrastro apellidado An; que fuera sogdiano es una hipótesis muy aceptada, no un dato seguro.",
         "Los libros de Hansen y de la Vaissière no pudimos leerlos enteros: usamos artículos de ellos mismos y reseñas. De Rezakhani vimos solo el resumen del artículo.",
-        "La matanza de Yangzhou (760) y la de Cantón (878-879) las tomamos de resúmenes. Para Cantón, un autor árabe habla de 120.000 muertos y otro da más; las crónicas chinas no la cuentan, y no damos una cifra.",
+        "La matanza de mercaderes en Cantón (878-879) la tomamos de resúmenes. Un autor árabe habla de 120.000 muertos y otro da más; las crónicas chinas cuentan la toma de la ciudad, pero no esa matanza, y no damos una cifra.",
+        "La cuenta de unos 6.500 graduados del examen más prestigioso la vimos solo en Wikipedia, y otras obras dan promedios por año algo más altos.",
         "Los modelos de divorcio de Dunhuang son de entre los siglos VIII y XI, así que algunos pueden ser posteriores a los Tang. No pudimos ver una edición académica.",
         "La escena de Mawei viene de una crónica de 1084 escrita para dar lecciones a los gobernantes; los diálogos no se pueden comprobar.",
     ],

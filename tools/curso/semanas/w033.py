@@ -5,7 +5,7 @@ from ej import debate, decision, fuente, hito, mapa, obra, opcion, punto, ruta, 
 WEEK = {
     "week": 33,
     "title": "Señores, campesinos y ciudades",
-    "tema": "Una criada de Montaillou, un molinero que trabajaba gratis para el abad, un siervo que llegó a concejal de Londres y una palabra en discusión: feudalismo",
+    "tema": "Una criada de Montaillou, un molinero que trabajaba gratis para el abad, un comerciante de Londres al que reclamaban como siervo y una palabra en discusión: feudalismo",
     "focus": "Hacia 1308, en los Pirineos, unos hombres cierran los caminos de la aldea de Montaillou. Vienen de parte de la Inquisición. Una vecina, Mersende, se pone un pan en la cabeza, agarra una hoz y camina hacia ellos: dice que es forastera y que va a la cosecha. La dejan pasar. ¿De qué escapaba?",
     "keys": [
         "Entre los años 1000 y 1300 Europa occidental tuvo **más gente, más campos y más ciudades**. Aun así, casi todos seguían viviendo de la tierra.",
@@ -48,7 +48,7 @@ WEEK = {
                     },
                     {
                         "h": "Oficios, maestros y catedrales",
-                        "r": "En París, hacia 1268, el preboste Étienne Boileau hizo poner por escrito las reglas de más de cien oficios. Cada **gremio** fijaba cuántos aprendices podía tener un maestro y por cuántos años. Los jornaleros se juntaban al alba en una plaza a esperar que los contrataran: unas catorce horas en verano, ocho en invierno.\nHabía gremios de mujeres, como los de hilanderas de seda. En el de bordado, en 1292, figuraban 81 mujeres y 12 hombres.\nLos profesores y estudiantes se organizaron igual. *Universitas* quería decir «gremio». Las reglas de París de 1215 pedían veinte años de edad para enseñar artes y treinta y cinco para teología. Las mujeres quedaban afuera.\nY en Chartres, quemada en 1194, se levantó otra catedral en unos veinticinco años.",
+                        "r": "En París, hacia 1268, el preboste Étienne Boileau hizo poner por escrito las reglas de más de cien oficios. Cada **gremio** fijaba cuántos aprendices podía tener un maestro y por cuántos años. Los jornaleros se juntaban temprano en una plaza a esperar que los contrataran: unas catorce horas en verano, ocho en invierno.\nHabía gremios de mujeres, como los de hilanderas de seda. En el de bordado, en 1292, figuraban 81 mujeres y 12 hombres.\nLos profesores y estudiantes se organizaron igual. *Universitas* quería decir «gremio». Las reglas de París de 1215 pedían veinte años de edad para enseñar artes y treinta y cinco para teología. Las mujeres quedaban afuera.\nY en Chartres, quemada en 1194, se levantó otra catedral en unos veinticinco años.",
                         "tip": "En un vitral de Chartres, el de los meses, un hombre corta el trigo con una hoz. Abajo, otros cavan una viña. Los que pagaban la iglesia con su trabajo quedaron adentro, en vidrio.",
                     },
                     {
@@ -67,11 +67,11 @@ WEEK = {
                     },
                     {
                         "h": "Por qué una ciudad liberaba siervos",
-                        "r": "En agosto de 1256 sonó la campana en la plaza de Bolonia y se anunció la liberación de los siervos del territorio. El registro, conocido como *Liber Paradisus*, anota 5.855 nombres y 379 dueños. Empieza recordando que Dios creó al hombre en perfecta libertad.\nLa ciudad les pagó a los amos: diez liras por adulto y ocho por chico. Había ideas, y había cuentas. Un siervo no pagaba impuestos a la comuna; un hombre libre, sí. De paso, los señores del campo perdían fuerza. A los liberados se les prohibió mudarse fuera de la diócesis.\nLas dos cosas pueden ser ciertas a la vez. En muchos lugares, la libertad avanzó cuando a alguien con poder le convenía.",
+                        "r": "En 1256 la ciudad de Bolonia, en el norte de Italia, decidió liberar a los siervos de su territorio. El registro, conocido como *Liber Paradisus* y terminado en 1257, anota unos 5.800 nombres y cerca de 400 dueños; la cuenta exacta cambia según el historiador. Empieza recordando que Dios creó al hombre en perfecta libertad.\nLa ciudad les pagó a los amos: diez liras por cada mayor de catorce años y ocho por cada menor. Había ideas, y había cuentas. Un siervo no pagaba impuestos a la comuna; un hombre libre, sí. De paso, los señores del campo perdían fuerza. Y a los liberados les ordenaron quedarse donde vivían: hacían falta brazos en el campo.\nLas dos cosas pueden ser ciertas a la vez. En muchos lugares, la libertad avanzó cuando a alguien con poder le convenía.",
                     },
                     {
                         "h": "Perseguir también era gobernar",
-                        "r": "Durante mucho tiempo se explicó cada persecución por su víctima: los herejes eran muchos, los judíos prestaban plata, los leprosos contagiaban. En 1987 el historiador **R. I. Moore** dio vuelta la pregunta. ¿Por qué todas crecieron juntas, entre 950 y 1250?\nSu respuesta mira a los que mandaban. Reyes y obispos armaban tribunales, archivos y cuerpos de funcionarios, y marcar enemigos servía para hacer valer esa autoridad. Se le puede contestar que la hostilidad popular también pesó; él mismo admitió que la multitud no era inocente.\nEl dinero contaba. Cuando Felipe IV echó a los judíos, las deudas que la gente tenía con ellos no desaparecieron: el rey se declaró acreedor. Su hijo los dejó volver en 1315, pagando, y pocos años después los echaron otra vez.",
+                        "r": "Durante mucho tiempo se explicó cada persecución por su víctima: los herejes eran muchos, los judíos prestaban plata, los leprosos contagiaban. En 1987 el historiador **R. I. Moore** dio vuelta la pregunta. ¿Por qué todas crecieron juntas, entre 950 y 1250?\nSu respuesta mira a los que mandaban. Reyes y obispos armaban tribunales, archivos y cuerpos de funcionarios, y marcar enemigos servía para hacer valer esa autoridad. Se le puede contestar que la hostilidad popular también pesó.\nEl dinero contaba. Cuando Felipe IV echó a los judíos, las deudas que la gente tenía con ellos no desaparecieron: el rey se declaró acreedor. Su hijo los dejó volver en 1315, pagando, y pocos años después los echaron otra vez.",
                     },
                 ],
             },
@@ -163,8 +163,8 @@ WEEK = {
     ),
     "decision": decision(
         cuando="domingo 14 de agosto de 1306, hacia las nueve de la mañana", lugar="Necton, Norfolk, en el este de Inglaterra",
-        situacion="Sos Simon de París, comerciante de telas finas en Londres. Hace unos diez años que sos ciudadano. Fuiste *sheriff* de la ciudad, rendiste cuentas ante el rey y sos concejal.\nHoy estás en Necton, el pueblo donde naciste. Tus hermanos siguen ahí. En el camino te frena Walter Page, administrador del señor del lugar, Robert de Tony, con varios hombres. Te trata como a un siervo que volvió a su nido y te ofrece un cargo: *reeve*, el que organiza el trabajo de los demás para el señor.\nParece un honor. Pero ese puesto lo ocupa un villano, y los dos saben lo que significa aceptarlo.",
-        sabian="Que tus abuelos, según el señor, le debían trabajo y pagos. Que en Londres nadie te reclamó en diez años. Que aceptar el cargo, aunque fuera por un día, podía usarse como prueba de que eras siervo.",
+        situacion="Sos Simon de París, comerciante de telas finas en Londres. Hace unos ocho años que sos ciudadano. Fuiste *sheriff* de la ciudad, un cargo del rey, y rendiste cuentas ante sus funcionarios.\nHoy estás en Necton, el pueblo donde naciste. Tus hermanos siguen ahí. En el camino te frena Walter Page, administrador del señor del lugar, Robert de Tony, con varios hombres. Te trata como a un siervo que volvió a su nido y te ofrece un cargo: *reeve*, el que organiza el trabajo de los demás para el señor.\nParece un honor. Pero ese puesto lo ocupa un villano, y los dos saben lo que significa aceptarlo.",
+        sabian="Que tus abuelos, según el señor, le debían trabajo y pagos. Que llevabas años en Londres como ciudadano. Que aceptar el cargo, aunque fuera por un día, podía usarse como prueba de que eras siervo.",
         no_sabian="Si la libertad ganada en la ciudad valía en el pueblo. Qué iba a decir un jurado de gente de la zona. Cuánto iba a tardar un juicio, ni qué les podía pasar a tus hermanos.",
         opciones=[
             opcion("Negarte: decir que sos un hombre libre y aguantar lo que venga.", "Simon de París, ese día",
@@ -216,7 +216,7 @@ WEEK = {
          punto("Laon", 3.62, 49.56, "la comuna y la revuelta de 1112"),
          punto("París", 2.35, 48.86, "los gremios, la universidad y la hoguera de Marguerite Porete", "fuerte"),
          punto("Chartres", 1.49, 48.45, "la catedral con el vitral de los meses"),
-         punto("Bolonia", 11.34, 44.49, "la ciudad que pagó por liberar a 5.855 siervos")],
+         punto("Bolonia", 11.34, 44.49, "la ciudad que pagó por liberar a unos 5.800 siervos")],
         zonas=[zona("Flandes", [[2.4, 51.1], [3.3, 51.4], [4.2, 51.2], [3.9, 50.7], [3, 50.4], [2.3, 50.7]], "la región de tejidos y ciudades más densa del norte; los límites son aproximados", centro=[3.3, 50.95])],
         rutas=[ruta("De Londres a Necton", [[-0.12, 51.51], [0.2, 52.1], [0.77, 52.65]], "el viaje de Simon en 1306; el camino es aproximado")],
     ),
@@ -236,7 +236,7 @@ WEEK = {
         hito(1324, "1324", "Mansa Musa, rey de Malí, pasa por la ciudad camino a La Meca.", mientras="en El Cairo"),
     ],
     "seguir": [
-        obra("historia", "Emmanuel Le Roy Ladurie", "Montaillou, aldea occitana de 1294 a 1324", 1975, "La aldea entera reconstruida desde el registro: la casa, los pastores, los amores, los piojos. Taurus lo publicó en castellano en 1981."),
+        obra("historia", "Emmanuel Le Roy Ladurie", "Montaillou, aldea occitana de 1294 a 1324", 1975, "La aldea entera reconstruida desde el registro: la casa, los pastores, los amores, los piojos. Taurus lo publicó en castellano."),
         obra("historia", "Marc Bloch", "La sociedad feudal", 1939, "Un clásico que todavía se lee con gusto. Su autor peleó en la Resistencia francesa y los nazis lo fusilaron en 1944."),
         obra("historia", "Eileen Power", "Gente de la Edad Media", 1924, "Seis vidas comunes contadas de cerca, entre ellas la de un campesino y la de una priora. Corto y amable; lo editó Eudeba."),
         obra("historia", "Susan Reynolds", "Fiefs and Vassals", 1994, "Para quien quiera ver cómo se desarma una idea documento por documento. Exigente y en inglés."),
@@ -265,6 +265,8 @@ WEEK = {
         ["Andersen, Jensen y Skovsgaard, «The heavy plow and the agricultural revolution in Medieval Europe», *Journal of Development Economics* 118 (2016), resumen", "https://econpapers.repec.org/RePEc:eee:deveco:v:118:y:2016:i:c:p:133-149"],
         ["Speecke y Lambrecht, sobre la Gran Hambruna en Brujas e Ypres (Firenze University Press, acceso abierto)", "https://library.oapen.org/bitstream/handle/20.500.12657/104771/44817.pdf?sequence=1"],
         ["Armando Antonelli, «Il Liber Paradisus»", "https://www.filodiritto.com/armando-antonelli-il-liber-paradisus"],
+        ["François Menant, sobre los nombres de los siervos en el *Liber Paradisus* (2002)", "https://www.histoire.ens.psl.eu/IMG/file/Menant/Menant,%20Anthroponymie%20servile,%20le%20Liber%20Paradisus,%202002.pdf"],
+        ["Jean Duvernoy, introducción al registro del inquisidor Geoffroy d'Ablis: la redada de Montaillou", "https://www.cathar.info/pdfs/ablis_intro.pdf"],
         ["Reseña de *Fiefs and Vassals* en *The Medieval Review*", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/14365"],
         ["Otras reseñas de *Fiefs and Vassals*, con la de Fredric Cheyette", "https://sourcebooks.fordham.edu/source/reynolds-2%20reviews.asp"],
         ["Sobre el artículo de Elizabeth Brown, en *Modern Medieval*", "https://buttondown.com/ModernMedieval/archive/questions-not-constructs-how-to-replace-bad-ideas/"],
@@ -272,11 +274,12 @@ WEEK = {
         ["Wikipedia, «Fournier Register», «Liber Paradisus», «Great Famine of 1315-1317», «Marguerite Porete» y «Feudalism», como orientación", "https://en.wikipedia.org/wiki/Feudalism"],
     ],
     "dudas": [
-        "La redada de Montaillou se suele fechar en 1308; las declaraciones que leímos no dan el año exacto.",
-        "No pudimos leer el artículo de Brown ni los libros de Ganshof, Bloch y Reynolds: contamos sus ideas a partir de reseñas y resúmenes.",
+        "La redada de Montaillou se suele fechar en agosto de 1308, pero algunos especialistas, como Jean Duvernoy y Anne Brenon, creen que pudo ser en 1309.",
+        "No pudimos leer el artículo de Brown ni los libros de Moore, Ganshof, Bloch y Reynolds: contamos sus ideas a partir de reseñas y resúmenes.",
         "Cuántos judíos fueron expulsados no está claro: para Inglaterra las cuentas van de unos 2.000 o 3.000 a 16.000, y para Francia no encontramos una estimación firme.",
-        "El precio que pagó Bolonia por cada siervo lo tomamos de Wikipedia, que cita a historiadores italianos; no vimos el registro.",
+        "Cuántos siervos liberó Bolonia cambia según quién cuente: 5.791 o 5.855, con 379 a 406 dueños. No vimos el registro, solo a los historiadores que lo estudiaron.",
         "El porcentaje de muertos en Ypres y en Brujas es un cálculo de Hans van Werveke sobre los entierros que pagaron las ciudades, y depende de cuánta gente se crea que vivía ahí.",
+        "Los 578 interrogatorios y los cinco condenados a la hoguera son cuentas de Le Roy Ladurie que tomamos de Wikipedia; no abrimos su libro.",
         "La cantidad de habitantes de Montaillou es una estimación; no hubo censo.",
     ],
 }

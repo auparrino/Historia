@@ -23,11 +23,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El país de la tierra dormida",
-                        "r": "Hasta 1944 Guatemala vivía bajo Jorge Ubico, un general que garantizaba mano de obra a las fincas con leyes contra los «vagos»: el campesino sin trabajo fijo podía ser obligado a trabajar. Protestaron estudiantes, empleados y oficiales jóvenes. Ubico cayó en julio, y en octubre un alzamiento de militares y civiles echó a su sucesor.\nVinieron dos presidentes votados. El primero fue Juan José Arévalo, que sacó leyes laborales. El segundo, desde 1951, fue **Jacobo Árbenz**, un coronel callado que había participado en el alzamiento. Ganó con unos 259.000 votos sobre 405.000.\nEl problema más grande seguía ahí. El 2 % de la población controlaba más del 72 % de la tierra cultivable, y de la tierra en manos privadas se trabajaba menos de una octava parte.",
+                        "r": "Hasta 1944 Guatemala vivía bajo Jorge Ubico, un general que garantizaba mano de obra a las fincas con leyes contra los «vagos»: el campesino sin trabajo fijo podía ser obligado a trabajar. Protestaron estudiantes, empleados y oficiales jóvenes. Ubico cayó en julio, y en octubre un alzamiento de militares y civiles echó a su sucesor.\nVinieron dos presidentes votados. El primero fue Juan José Arévalo, que sacó leyes laborales. La constitución nueva, de 1945, les dio el voto también a las mujeres, pero solo a las que sabían leer. El segundo, desde 1951, fue **Jacobo Árbenz**, un coronel callado que había participado en el alzamiento. Ganó con unos 259.000 votos sobre 405.000.\nEl problema más grande seguía ahí. Según el censo de 1950, poco más del 2 % de las fincas ocupaba el 72 % de la tierra agrícola. Y de la tierra en manos privadas se sembraba menos de una octava parte.",
                     },
                     {
                         "h": "El decreto 900",
-                        "r": "El 17 de junio de 1952 salió la ley de reforma agraria. Tomaba tierra **ociosa**, es decir, sin cultivar, de las fincas grandes. Las de menos de 90 hectáreas no se tocaban. El Estado pagaba con bonos a 25 años, según el valor que el propio dueño había declarado para los impuestos.\nEn cada lugar un comité, con peso de los sindicatos, denunciaba las tierras vacías. Hasta junio de 1954 hubo 1.002 expropiaciones y recibieron tierra unas 100.000 familias: cerca de medio millón de personas, en un país de algo menos de tres millones y medio.\nNo fue prolijo. Hubo ocupaciones por adelantado, venganzas y peleas entre comunidades por los mismos terrenos. El historiador Jim Handy cuenta que los conflictos del campo casi nunca coincidían con la división sencilla entre ricos y pobres que imaginaba la ley.",
+                        "r": "El 17 de junio de 1952 salió la ley de reforma agraria. Tomaba tierra **ociosa**, es decir, sin cultivar, de las fincas grandes. Las de menos de 90 hectáreas no se tocaban. El Estado pagaba con bonos a 25 años, según el valor que el propio dueño había declarado para los impuestos.\nEn cada lugar un comité, con peso de los sindicatos, denunciaba las tierras vacías. Hasta junio de 1954 hubo 1.002 expropiaciones y recibieron tierra unas 100.000 familias: cerca de medio millón de personas, en un país de alrededor de tres millones.\nNo fue prolijo. Hubo ocupaciones por adelantado, venganzas y peleas entre comunidades por los mismos terrenos. El historiador Jim Handy cuenta que no todo era finqueros contra campesinos: también pesaba a qué comunidad pertenecía cada uno, y eso complicó la tarea de los organizadores.",
                         "tip": "El Partido Guatemalteco del Trabajo, comunista, ayudó a redactar la ley. Árbenz se reunió en secreto con sus dirigentes a fines de 1951. El texto que salió habla de desarrollar el capitalismo en el campo.",
                     },
                     {
@@ -61,7 +61,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Washington veía Corea en todas partes",
-                        "r": "En Guatemala los comunistas eran pocos: como mucho cuatro mil afiliados en un país de tres millones. Pero ayudaban a Árbenz, dirigían sindicatos y hablaban con el presidente. Para la CIA alcanzaba.\nNick Cullather, el historiador que leyó los archivos de la operación, encontró que la agencia no tenía informantes en el ejército, los sindicatos ni el gobierno guatemalteco. Llenaba el hueco comparando con Rusia, China y Corea. En 1954 llegó a Guatemala un cargamento de armas checoslovacas y la sospecha pareció confirmada.\nHabía además una razón que no dependía de Moscú. Un funcionario de la embajada escribió en 1953 que la reforma era un arma de propaganda poderosa para los campesinos de Honduras y El Salvador. El ejemplo preocupaba porque funcionaba.",
+                        "r": "En Guatemala los comunistas eran pocos: como mucho cuatro mil afiliados en un país de tres millones. Pero ayudaban a Árbenz, dirigían sindicatos y hablaban con el presidente. Para la CIA alcanzaba.\nNick Cullather, el historiador que leyó los archivos de la operación, encontró que la agencia no tenía informantes en el ejército, los sindicatos ni el gobierno guatemalteco. Llenaba el hueco comparando con Rusia, China y Corea. En 1954 llegó a Guatemala un cargamento de armas checoslovacas y la sospecha pareció confirmada.\nHabía además una razón que no dependía de Moscú. Un funcionario del Departamento de Estado escribió a fines de 1953 que la reforma era un arma de propaganda poderosa en los países vecinos, y que amenazaba la estabilidad de Honduras y El Salvador. El ejemplo preocupaba porque funcionaba.",
                     },
                     {
                         "h": "Los de adentro también querían el golpe",
@@ -76,7 +76,7 @@ WEEK = {
                     },
                     {
                         "h": "Curas que leían el Evangelio desde abajo",
-                        "r": "**Camilo Torres** era cura, sociólogo y profesor en Bogotá, hijo de una familia acomodada. Trabajó en proyectos de reforma agraria, chocó con sus obispos, dejó el sacerdocio y entró en una guerrilla, el ELN. Murió el 15 de febrero de 1966, en el primer combate en que participó.\nFue un caso extremo. Mucho más ancha fue la corriente que llevó a curas, monjas y catequistas a vivir en barrios y aldeas. En 1968 los obispos latinoamericanos se reunieron en Medellín y denunciaron la pobreza como una injusticia. En 1971 el peruano Gustavo Gutiérrez le puso nombre en un libro: ***Teología de la liberación***.\nLa idea es que la fe obliga a cambiar las condiciones que hacen pobre al pobre. Sus críticos la acusaban de ser comunismo con palabras religiosas. Gutiérrez lo rechazaba.",
+                        "r": "**Camilo Torres** era cura, sociólogo y profesor en Bogotá, hijo de una familia acomodada. Trabajó en proyectos de reforma agraria, chocó con sus obispos, dejó el sacerdocio y entró en una guerrilla, el ELN. Murió en combate el 15 de febrero de 1966.\nFue un caso extremo. Mucho más ancha fue la corriente que llevó a curas, monjas y catequistas a vivir en barrios y aldeas. En 1968 los obispos latinoamericanos se reunieron en Medellín y denunciaron la pobreza como una injusticia. En 1971 el peruano Gustavo Gutiérrez le puso nombre en un libro: ***Teología de la liberación***.\nLa idea es que la fe obliga a cambiar las condiciones que hacen pobre al pobre. Sus críticos la acusaban de ser comunismo con palabras religiosas. Gutiérrez lo rechazaba.",
                     },
                 ],
             },
@@ -89,12 +89,12 @@ WEEK = {
                     },
                     {
                         "h": "El genocidio ixil",
-                        "r": "En 1962 empezó en Guatemala una guerra entre el Estado y grupos guerrilleros. La comisión de la verdad, que presentó su informe en 1999, calculó más de 200.000 muertos y desaparecidos. Atribuyó a agentes del Estado el 93 % de las violaciones que documentó, y a la guerrilla el 3 %. De las víctimas identificadas, el 83 % eran mayas.\nEntre 1981 y 1983 el ejército trató a comunidades mayas enteras como enemigas. En la región **ixil**, en las montañas del Quiché, arrasó entre el 70 % y el 90 % de las aldeas, y bombardeó a los que escapaban. La comisión concluyó que hubo actos de genocidio.\nEn 2013 un tribunal condenó a 80 años al general Efraín Ríos Montt, que gobernó en 1982 y 1983, por la muerte de 1.771 ixiles. La Corte de Constitucionalidad anuló la sentencia diez días después, por el procedimiento. Él murió en 2018, sin nueva condena. Ese año otro tribunal declaró por unanimidad que el ejército había cometido genocidio, y absolvió por mayoría a su jefe de inteligencia.",
+                        "r": "En 1962 empezó en Guatemala una guerra entre el Estado y grupos guerrilleros. La comisión de la verdad, que presentó su informe en 1999, calculó más de 200.000 muertos y desaparecidos. Atribuyó a agentes del Estado el 93 % de las violaciones que documentó, y a la guerrilla el 3 %. De las víctimas identificadas, el 83 % eran mayas.\nEntre 1981 y 1983 el ejército trató a comunidades mayas enteras como enemigas. En la región **ixil**, en las montañas del Quiché, arrasó entre el 70 % y el 90 % de las aldeas, y bombardeó a los que escapaban. Los soldados violaron a mujeres y chicas de manera sistemática. La comisión concluyó que hubo actos de genocidio.\nEn 2013 un tribunal presidido por la jueza Yassmin Barrios escuchó a más de noventa testigos, entre ellos mujeres ixiles que contaron en público esas violaciones. Condenó a 80 años al general Efraín Ríos Montt, que gobernó en 1982 y 1983, por la muerte de 1.771 ixiles. La Corte de Constitucionalidad anuló la sentencia diez días después, por el procedimiento. Él murió en 2018, sin nueva condena. Ese año otro tribunal declaró por unanimidad que el ejército había cometido genocidio, y absolvió por mayoría a su jefe de inteligencia.",
                         "warn": "La anulación de 2013 fue por cómo se llevó el juicio. No dijo que los hechos fueran falsos. Los sobrevivientes ixiles que habían declarado tuvieron que pasar por todo otra vez.",
                     },
                     {
                         "h": "Cambió: todos aprendieron la palabra «intervención»",
-                        "r": "Una operación que la CIA presentó como triunfo limpio fue, según sus papeles, un desastre con suerte. Le dijeron a Eisenhower que había muerto un solo rebelde; los registros internos contaban por lo menos cuatro docenas. Ese cuento sirvió de modelo para otras.\nDel otro lado, Cuba se volvió un faro para miles de jóvenes, que fueron a entrenarse o copiaron el método. Casi todas esas guerrillas fueron aplastadas, y los ejércitos no se detuvieron en los combatientes. Vas a ver cómo sigue eso en la Argentina en las semanas 116 y 117, y en el resto del continente en la 118.\nEn Cuba, la campaña que enseñó a leer y los campos de Camagüey salieron del mismo gobierno, con cuatro años de diferencia. Conviene recordar las dos cosas juntas.",
+                        "r": "Una operación que la CIA presentó como triunfo limpio fue, según sus papeles, un desastre con suerte. Le dijeron a Eisenhower que había muerto un solo rebelde; los registros internos contaban más de cuarenta. Ese cuento sirvió de modelo para otras.\nDel otro lado, Cuba se volvió un faro para miles de jóvenes, que fueron a entrenarse o copiaron el método. Casi todas esas guerrillas fueron aplastadas, y los ejércitos no se detuvieron en los combatientes. Vas a ver cómo sigue eso en la Argentina en las semanas 116 y 117, y en el resto del continente en la 118.\nEn Cuba, la campaña que enseñó a leer y los campos de Camagüey salieron del mismo gobierno, con cuatro años de diferencia. Conviene recordar las dos cosas juntas.",
                     },
                 ],
             },
@@ -155,9 +155,9 @@ WEEK = {
                 postura="Anticomunismo a ciegas",
             ),
             voz(
-                "Jim Handy", "*Revolution in the Countryside* (1994)",
+                "Jim Handy", "*Revolution in the Countryside* (1994), en castellano *Revolución en el área rural*",
                 "Hay que mirar el campo. La reforma les dio poder a los campesinos y desató conflictos de clase, de comunidad y entre indígenas y ladinos. Esos conflictos le fueron sacando apoyos al gobierno y pusieron nerviosos a los militares.",
-                "Estudió cómo se aplicó la ley pueblo por pueblo. Calcula que benefició a más del 15 % de la población en menos de dos años. Y contesta una acusación vieja, que los pobres no defendieron la revolución: dice que la confianza de Árbenz en el ejército frenó esa defensa.",
+                "Estudió cómo se aplicó la ley pueblo por pueblo. Calcula que unas 100.000 familias campesinas recibieron tierra. Y contesta una acusación vieja, que los pobres no defendieron la revolución: muchos estaban listos para pelear, pero sus organizaciones les dijeron que se pusieran a disposición del ejército y esperaran órdenes. Las órdenes nunca llegaron.",
                 "Ayuda a entender por qué el gobierno quedó solo. Pero sin aviones, radio y amenaza de la potencia vecina, es difícil que esos conflictos bastaran para voltearlo en nueve días.",
                 postura="La clave estaba en el campo",
             ),
@@ -187,9 +187,9 @@ WEEK = {
         ["Usufructo vitalicio", "El derecho a usar una tierra y quedarse con lo que da mientras uno vive, sin ser su dueño.",
          "Con el decreto 900, muchos campesinos recibían la parcela así, para que el finquero no se la pudiera comprar enseguida.", "La propiedad, que se puede vender y dejar en herencia sin pedir permiso."],
         ["Tierra ociosa", "Tierra que se puede sembrar y que el dueño deja sin trabajar.",
-         "En Guatemala, menos de una octava parte de la tierra privada estaba cultivada hacia 1950.", "El barbecho: dejar descansar un campo un tiempo para que recupere fuerza."],
+         "En Guatemala, un relevamiento de 1947 encontró sembrada menos de una octava parte de la tierra privada.", "El barbecho: dejar descansar un campo un tiempo para que recupere fuerza."],
         ["República bananera", "Apodo despectivo para un país cuya política depende de una empresa extranjera y de un solo cultivo.",
-         "Papeles de la CIA hablaban del «complejo de inferioridad» de la república bananera al referirse a Guatemala.", "Una descripción neutra: la frase carga la culpa sobre el país y se olvida de la empresa."],
+         "Así se hablaba, con desprecio, de la Guatemala donde la United Fruit tenía el puerto y el ferrocarril.", "Una descripción neutra: la frase carga la culpa sobre el país y se olvida de la empresa."],
         ["Operación encubierta", "Una acción de un gobierno en otro país, hecha de modo que pueda negar que fue él.",
          "PBSUCCESS tenía aviones, una radio falsa y un coronel guatemalteco al frente.", "El espionaje, que busca información. Acá se busca cambiar lo que pasa."],
         ["Guerra psicológica", "Usar rumores, miedo y noticias falsas para que el enemigo se rinda antes de pelear.",
@@ -261,9 +261,12 @@ WEEK = {
         ["*FRUS 1952-1954*, vol. IV, doc. 488: el embajador Peurifoy cuenta su reunión con Díaz, 27 de junio de 1954", "https://history.state.gov/historicaldocuments/frus1952-54v04/d488"],
         ["*FRUS 1952-1954, Guatemala*, doc. 184: el informe de la CIA sobre lo que Árbenz dijo el 11 de junio", "https://history.state.gov/historicaldocuments/frus1952-54Guat/d184"],
         ["Archivo de Seguridad Nacional, «CIA and Assassinations: The Guatemala 1954 Documents»", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB4/"],
+        ["Nicholas Cullather, *Operation PBSUCCESS* (CIA, 1994), capítulo final y apéndices: los muertos, Eisenhower y los libros prohibidos", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB4/docs/doc05.pdf"],
         ["Yvon Grenier, reseña de *Secret History*, de Nick Cullather, *Journal of Conflict Studies* XXII, 2 (2002)", "https://journals.lib.unb.ca/index.php/JCS/article/download/406/656?inline=1"],
         ["Rachel Nolan, «No Bananas Today», *London Review of Books* (2021): Bernays, la radio, *Bitter Fruit* y Gleijeses", "https://lrb.co.uk/the-paper/v43/n23/rachel-nolan/no-bananas-today"],
-        ["Reseña de *Revolution in the Countryside*, de Jim Handy, en *Latin American Research Review*", "https://doi.org/10.1017/S002387910003795X"],
+        ["Jim Handy, *Revolución en el área rural. Conflicto rural y reforma agraria en Guatemala, 1944-1954*, traducción de Roxana Peláez, Universidad de San Carlos: el censo de 1950, las familias beneficiadas, la defensa que no fue", ""],
+        ["FIDH, *Genocidio en Guatemala: Ríos Montt culpable* (2013): el juicio, la jueza Barrios y el testimonio de las mujeres ixiles", "https://www.fidh.org/IMG/pdf/informe_guatemala613esp2013.pdf"],
+        ["Operation Pedro Pan Group, historia del programa: los 14.048 chicos", "https://pedropan.org/history"],
         ["Reseña de *Bitter Fruit*, *Christian Science Monitor*, 8 de septiembre de 1982", "https://csmonitor.com/1982/0908/090805.html"],
         ["Óscar Peláez Almengor, «Jacobo Arbenz Guzmán, la fuerza de un mito», *ReVista* (Harvard, 2005)", "https://revista.drclas.harvard.edu/?p=33220"],
         ["*The Foreign Service Journal*, junio de 2004: los últimos días de Árbenz y la orden de armar a los campesinos", "https://afsa.org/sites/default/files/flipping_book/0604/54/"],
@@ -282,7 +285,7 @@ WEEK = {
         ["«La Revolución Nicaragüense a través de testimonios orales», *Trocadero* (Universidad de Cádiz): la cifra de la CEPAL", "https://revistas.uca.es/index.php/trocadero/article/download/1963/1806/7228"],
     ],
     "dudas": [
-        "No pudimos abrir los libros de Schlesinger y Kinzer, Gleijeses, Cullather y Handy: contamos sus tesis por reseñas y por artículos que los citan.",
+        "No pudimos abrir los libros de Schlesinger y Kinzer ni el de Gleijeses, y del de Cullather vimos solo una parte: contamos sus tesis por reseñas y por artículos que los citan.",
         "No encontramos un conteo académico de los fusilados en Cuba en 1959: los «casi doscientos» son de cables de prensa de mediados de enero, y los 972, de un medio opositor.",
         "La cifra de 35.000 internados en las UMAP viene de dos exagentes y un exinternado, no de registros oficiales.",
         "El número de 707.000 alfabetizados es el que dio el gobierno cubano; no vimos una medición independiente.",

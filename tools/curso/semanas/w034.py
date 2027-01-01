@@ -17,7 +17,7 @@ WEEK = {
         "Los musulmanes de la época hablaban de «los francos». La expresión árabe para «guerras cruzadas» aparece recién en el siglo **XIX**.",
     ],
     "lesson": {
-        "intro": "El 4 de julio de 1095 nació en el castillo de Shayzar, en Siria, un chico llamado Usama ibn Munqidh. Cuatro meses después, en el centro de Francia, el papa dio un discurso al aire libre. Usama iba a pasar casi toda su larga vida cerca de la gente que se puso en camino por ese discurso: peleó contra ellos, negoció con ellos, comió con ellos y se rio de ellos.\nLos llamaba *ifranj*, «francos», vinieran de Francia, de Alemania o de Italia. Ellos llamaban «sarracenos» a los musulmanes. En el medio, y muchas veces olvidados, vivían los cristianos y los judíos de la región, que llevaban siglos ahí.\nEsta semana vas a mirar la misma historia desde varios lugares: un palacio de Maguncia, una muralla de Jerusalén, una finca del Líbano y una iglesia de Constantinopla.",
+        "intro": "El 4 de julio de 1095 nació en el castillo de Shayzar, en Siria, un chico llamado Usama ibn Munqidh. Casi cinco meses después, en el centro de Francia, el papa dio un discurso al aire libre. Usama iba a pasar casi toda su larga vida cerca de la gente que se puso en camino por ese discurso: peleó contra ellos, negoció con ellos, comió con ellos y se rio de ellos.\nLos llamaba *ifranj*, «francos», vinieran de Francia, de Alemania o de Italia. Ellos llamaban «sarracenos» a los musulmanes. En el medio, y muchas veces olvidados, vivían los cristianos y los judíos de la región, que llevaban siglos ahí.\nEsta semana vas a mirar la misma historia desde varios lugares: un palacio de Maguncia, una muralla de Jerusalén, una finca del Líbano y una iglesia de Constantinopla.",
         "parts": [
             {
                 "h": "De Clermont a Acre, 1095-1291",
@@ -35,7 +35,7 @@ WEEK = {
                     },
                     {
                         "h": "Jerusalén, 15 de julio de 1099",
-                        "r": "En 1097, frente a Nicea, había unas 50.000 o 60.000 personas, contando a mujeres, chicos y curas. Dos años de hambre, peste y batallas después, a Jerusalén llegaron unos 12.000 hombres de a pie y menos de 1.500 caballeros. En el camino, en Maarra, los propios jefes admitieron por carta que su gente hambrienta había comido cadáveres de musulmanes.\nEl 15 de julio entraron por el norte. Mataron en las calles y en la mezquita de Al-Aqsa, donde se había refugiado una multitud. Hubo mujeres y chicos entre las víctimas. Parte de la gente salvó la vida: la guarnición pactó su salida y a otros los tomaron cautivos.\n¿Cuántos murieron? Un jurista andaluz de la época, Ibn al-Arabi, habló de tres mil. Un cronista cruzado, de diez mil solo en el templo. Ibn al-Athir, que escribió un siglo después, de más de setenta mil, más del doble de los habitantes que se calculan para la ciudad. Los historiadores suelen moverse entre tres mil y diez mil.",
+                        "r": "En 1097, frente a Nicea, había unas 50.000 o 60.000 personas, contando a mujeres, chicos y curas. Dos años de hambre, peste y batallas después, a Jerusalén llegaron unos 12.000 hombres de a pie y menos de 1.500 caballeros. En el camino, en Maarra, los propios jefes admitieron por carta que su gente hambrienta había comido cadáveres de musulmanes.\nEl 15 de julio entraron por el norte. Mataron en las calles y en la mezquita de Al-Aqsa, donde se había refugiado una multitud. Hubo mujeres y chicos entre las víctimas. Parte de la gente salvó la vida: la guarnición pactó su salida y a otros los tomaron cautivos.\n¿Cuántos murieron? Un jurista andaluz de la época, Ibn al-Arabi, habló de tres mil. Un cronista cruzado, de diez mil solo en el templo. Ibn al-Athir, que escribió un siglo después, de más de setenta mil solo en Al-Aqsa: más del doble de los habitantes que se calculan para la ciudad. Los historiadores suelen moverse entre tres mil y diez mil.",
                         "warn": "«Cabalgaban con la sangre hasta las rodillas y las riendas», escribió el cronista Raimundo de Aguilers. Es un eco de una profecía del Apocalipsis. Él festejaba la matanza y la contaba como castigo divino; no estaba midiendo.",
                     },
                     {
@@ -50,12 +50,12 @@ WEEK = {
                     },
                     {
                         "h": "Constantinopla, abril de 1204",
-                        "r": "La cuarta cruzada iba a Egipto. Encargó a Venecia barcos para 33.500 hombres, a 85.000 marcos de plata. Llegó mucha menos gente y no pudo pagar. Los venecianos ofrecieron esperar la deuda si los ayudaban a tomar Zara, una ciudad cristiana. La tomaron, aunque el papa lo había prohibido.\nDespués apareció un príncipe bizantino exiliado: prometía una fortuna si lo ponían en el trono. Lo pusieron, no pudo cumplir y lo mataron en una revuelta. En abril de 1204 los cruzados asaltaron la ciudad y la saquearon.\nNicetas Coniates, un alto funcionario, vio meter mulas en Santa Sofía para cargar la plata. Algunas resbalaban en el mármol y las acuchillaban ahí mismo. El Imperio bizantino volvió a Constantinopla en 1261, pero nunca recuperó su tamaño.",
+                        "r": "La cuarta cruzada iba a Egipto. Encargó a Venecia barcos para 33.500 hombres, a 85.000 marcos de plata. Llegó mucha menos gente y no pudo pagar. Los venecianos ofrecieron esperar la deuda si los ayudaban a tomar Zara, una ciudad cristiana. La tomaron, aunque el papa lo había prohibido.\nDespués apareció un príncipe bizantino exiliado: prometía una fortuna si lo ponían en el trono. Lo pusieron y no pudo cumplir. Un rival de la corte se quedó con el trono y lo hizo matar. En abril de 1204 los cruzados asaltaron la ciudad y la saquearon.\nNicetas Coniates, un alto funcionario, vio meter mulas en Santa Sofía para cargar la plata. Algunas resbalaban en el mármol y las acuchillaban ahí mismo. El Imperio bizantino volvió a Constantinopla en 1261, pero nunca recuperó su tamaño.",
                         "ex": [["«En las callejuelas, en las calles, en los templos: quejas, llanto, lamentos.»", "Nicetas Coniates sobre el saqueo; traducido de la versión inglesa de D. C. Munro"]],
                     },
                     {
                         "h": "Tratados, un rey preso y el final",
-                        "r": "Después de Hattin vino la tercera cruzada. Ricardo Corazón de León recuperó Acre y en agosto de 1191 mandó decapitar a unos 2.700 prisioneros musulmanes porque se demoraba el acuerdo por su rescate. Al año siguiente firmó una tregua con Saladino: la costa quedaba para los francos, y los peregrinos podían visitar Jerusalén.\nEn 1229 el emperador Federico II consiguió la ciudad sin pelear, por un tratado con el sultán de Egipto. Le llovieron insultos de los devotos de los dos lados. Se perdió para siempre en 1244. En 1250 cayó preso en Egipto el rey de Francia, Luis IX, y hubo que pagar por él.\nDe esa guerra salieron al poder los **mamelucos**, soldados de origen esclavo. El 18 de mayo de 1291 entraron en Acre, el último gran puerto franco. Mataron o esclavizaron a la población latina.",
+                        "r": "Después de Hattin vino la tercera cruzada. Ricardo Corazón de León recuperó Acre y en agosto de 1191 mandó decapitar a unos 2.700 prisioneros musulmanes porque se demoraba el acuerdo por su rescate. Al año siguiente firmó una tregua con Saladino: la costa quedaba para los francos, y los peregrinos podían visitar Jerusalén.\nEn 1229 el emperador Federico II consiguió la ciudad sin pelear, por un tratado con el sultán de Egipto. Le llovieron insultos de los devotos de los dos lados. Se perdió para siempre en 1244. En 1250 cayó preso en Egipto el rey de Francia, Luis IX, y hubo que pagar por él.\nDe esa guerra salieron al poder los **mamelucos**, soldados de origen esclavo. El 18 de mayo de 1291 entraron en Acre, el último gran puerto franco. Algunos escaparon en barco; a muchos de los que quedaron los mataron o los esclavizaron.",
                     },
                 ],
             },
@@ -65,7 +65,7 @@ WEEK = {
                     {
                         "h": "Qué podía buscar el que se iba",
                         "r": "Pensá en un caballero de Borgoña. Cree en el infierno, y vive de un oficio, matar, que la Iglesia condena. De golpe el papa le dice que puede salvarse haciendo lo que sabe hacer. También están sus primos, que ya se cosieron la cruz, y la fama que se trae de vuelta.\nEn contra pesaba la plata. Equiparse le costaba unos dos años de ingresos; el viaje, bastante más. Muchos hipotecaron tierras a los monasterios, y por esos contratos sabemos quiénes fueron.\nA los pobres el papa no los había convocado. Los movieron predicadores como Pedro el Ermitaño, las malas cosechas y la idea de que en Jerusalén iba a empezar el fin del mundo. Con ellos iban mujeres, viejos y familias enteras. Un grupo siguió a una gansa que creía inspirada por el Espíritu Santo.",
-                        "more": ["Algunas pelearon. A la inglesa **Margarita de Beverley**, peregrina, la hirieron en 1187 mientras defendía Jerusalén. La tomaron cautiva más de una vez y se escapó. Conocemos su historia porque la escribió su hermano, que era monje: también ella nos llega contada por un varón."],
+                        "more": ["Algunas pelearon. A la inglesa **Margarita de Beverley**, peregrina, la hirió un pedazo de piedra en 1187, cuando les llevaba agua a los defensores de Jerusalén. Cayó cautiva dos veces; la primera, un cristiano de Tiro pagó su rescate. Conocemos su historia porque la escribió su hermano, que era monje: también ella nos llega contada por un varón."],
                     },
                     {
                         "h": "Un mundo musulmán peleado consigo mismo",
@@ -95,7 +95,7 @@ WEEK = {
                     },
                     {
                         "h": "Cómo se usó después la palabra",
-                        "r": "En el mundo árabe el gran trauma medieval fue otro: los mongoles, que arrasaron Bagdad en 1258 (semana 35). A las cruzadas nadie les había puesto un nombre aparte: eran peleas con los francos. Hacia 1865 cristianos árabes de Siria tradujeron historias francesas y armaron la expresión *al-hurub al-salibiyya*, «las guerras de la cruz».\nEran años de colonias europeas, y el recuerdo sirvió para pensarlas. Francia se decía heredera de sus cruzados; en El Cairo y Estambul se hablaba de una cruzada nueva. En 1898 el káiser alemán homenajeó la tumba de Saladino en Damasco, y en el siglo XX varios gobernantes árabes se compararon con él.\nEl 16 de septiembre de 2001, cinco días después de los atentados, el presidente George W. Bush dijo «esta cruzada, esta guerra contra el terrorismo». Muchos musulmanes oyeron la palabra entera. Osama bin Laden también llamaba «cruzados» a sus enemigos.",
+                        "r": "En el mundo árabe el gran trauma medieval fue otro: los mongoles, que arrasaron Bagdad en 1258 (semana 35). A las cruzadas nadie les había puesto un nombre aparte: eran peleas con los francos. A mediados del siglo XIX, cristianos árabes de Siria tradujeron historias francesas y empezaron a usar la expresión *al-hurub al-salibiyya*, «las guerras de la cruz». Una de esas traducciones, de 1865, la apoyó un patriarca católico de rito griego.\nEran años de colonias europeas, y el recuerdo sirvió para pensarlas. Francia se decía heredera de sus cruzados; en El Cairo y Estambul se hablaba de una cruzada nueva. En 1898 el káiser alemán homenajeó la tumba de Saladino en Damasco, y en el siglo XX varios gobernantes árabes se compararon con él.\nEl 16 de septiembre de 2001, cinco días después de los atentados, el presidente George W. Bush dijo «esta cruzada, esta guerra contra el terrorismo». Muchos musulmanes oyeron la palabra entera. Osama bin Laden también llamaba «cruzados» a sus enemigos.",
                         "warn": "Ni el que dice «fue una defensa» ni el que dice «fue el primer colonialismo» está describiendo el siglo XII tal como se veía entonces. Usan un pasado para hablar de un presente.",
                     },
                 ],
@@ -145,7 +145,7 @@ WEEK = {
                 postura="Fueron por fe, y les costó caro",
             ),
             voz(
-                "Hans Eberhard Mayer", "*Geschichte der Kreuzzüge* (Historia de las cruzadas, 1965)",
+                "Hans Eberhard Mayer", "*Historia de las cruzadas* (1965, en alemán)",
                 "La fe sola no explica por qué la respuesta fue tan grande en ese momento. Había una clase de caballeros cada vez más numerosa, con herencias que no alcanzaban. La cruzada le abrió una válvula de escape, y la promesa de perdón hizo el resto.",
                 "La población crecía y las familias nobles buscaban no partir sus tierras: heredaba uno solo, o los hermanos vivían juntos y pocos se casaban. Urbano pedía terminar con las guerras entre vecinos. En la versión de Roberto el Monje, el papa mismo dice que la tierra es demasiado angosta y que por eso se matan. Y hubo jefes sin gran herencia, como Bohemundo, que se quedaron con principados.",
                 "El trabajo de archivo de Riley-Smith golpeó fuerte esta idea: ir era carísimo, no iban sobre todo los hijos menores y la mayoría regresó. Además, Roberto escribió después de la conquista, sabiendo que había tierras para repartir.",
@@ -178,7 +178,7 @@ WEEK = {
                    "No conviene empujarlos a una locura que nadie puede prever. Hagamos cuenta de que ya son nuestros prisioneros y vendámosles la vida a precio fijo.",
                    "Diez monedas de oro por hombre son una fortuna para un campesino. Los ricos van a salir, y los pobres, a la esclavitud."),
             opcion("Aceptar una suma global de cien mil monedas y que se vayan todos.",
-                   "Lo ofrecieron los enviados de la ciudad, según el cronista latino que estaba adentro",
+                   "Los enviados de la ciudad ofrecieron esa suma, según el cronista latino que estaba adentro; no aclara qué pedían a cambio",
                    "Se cobra rápido, no queda nadie cautivo y se evita perder semanas contando gente en las puertas. Con la fama de generoso, las demás plazas se rendirían antes.",
                    "El ejército se queda sin botín y los emires, sin su parte. Y todos esos hombres salen a pelear mañana desde Tiro."),
         ],
@@ -240,7 +240,7 @@ WEEK = {
         hito(1096.4, "mayo de 1096", "Bandas de cruzados y vecinos matan a los judíos de Worms y de Maguncia."),
         hito(1099.5, "15 de julio de 1099", "Los cruzados toman Jerusalén y matan a gran parte de la población.", clave=True),
         hito(1127, "1127", "Los Jin toman la capital de los Song y la corte escapa al sur.", mientras="en China"),
-        hito(1144, "1144", "Zengi recupera Edesa, el primer Estado cruzado en caer."),
+        hito(1144, "1144", "Zengi toma Edesa, el primer Estado cruzado en caer."),
         hito(1185, "1185", "Los Minamoto vencen a los Taira y los guerreros pasan a mandar.", mientras="en el Japón"),
         hito(1187.75, "2 de octubre de 1187", "Saladino entra en Jerusalén después de negociar un rescate.", clave=True),
         hito(1192.7, "septiembre de 1192", "Ricardo y Saladino firman una tregua: los peregrinos podrán visitar Jerusalén."),
@@ -285,9 +285,13 @@ WEEK = {
         ["«Have Muslims in the Middle East Really Remembered the Pain of the Crusades…?», *History News Network*: la expresión árabe y su historia", "https://historynewsnetwork.org/article/1398"],
         ["George W. Bush, declaraciones del 16 de septiembre de 2001, archivo de la Casa Blanca", "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010916-2.html"],
         ["Juan Pablo II al arzobispo de Atenas, 4 de mayo de 2001", "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/may/documents/hf_jp-ii_spe_20010504_archbishop-athens.html"],
+        ["Edward Peters, «The Firanj Are Coming – Again», Foreign Policy Research Institute (2004): la expresión árabe y la traducción de 1865", "https://www.fpri.org/article/2004/12/the-firanj-are-coming-again/"],
+        ["Leu Numismatik, dírham cristiano de Acre de 1251: las inscripciones árabes traducidas", "https://leunumismatik.com/en/lot/7/1335/%5B7%5D"],
+        ["Wikipedia, «Margaret of Beverley», como orientación", "https://en.wikipedia.org/wiki/Margaret_of_Beverley"],
         ["Wikipedia, «Rhineland massacres», «Siege of Jerusalem (1099)» y «Siege of Acre (1291)», como orientación", "https://en.wikipedia.org/wiki/Rhineland_massacres"],
     ],
     "dudas": [
+        "Margarita de Beverley: su herida y su final los conocemos solo por el relato de su hermano, y hay quien sospecha que algún detalle es inventado. Tampoco está claro si la segunda vez se escapó o la soltaron.",
         "El texto de Usama lo traducimos de la versión alemana de 1905, comparada con la inglesa de 1929; no pudimos leer el original árabe de esos pasajes.",
         "La tesis de Hans Eberhard Mayer la contamos sin haber podido abrir su libro: conviene revisarla con el texto delante.",
         "De los libros de Riley-Smith y de Paul Cobb leímos reseñas y resúmenes de otros historiadores, no las obras completas.",

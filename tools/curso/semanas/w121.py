@@ -52,7 +52,7 @@ WEEK = {
                     },
                     {
                         "h": "Uno por uno, afuera",
-                        "r": "El 30 y 31 de marzo ganó el sí a la república islámica, con alrededor del 98 o 99 por ciento según la cuenta oficial. En diciembre se votó una constitución con una figura nueva: el jurista religioso como guía por encima del gobierno, la ***velayat-e faqih***. Ese guía fue Jomeini.\nEl 4 de noviembre, un grupo de estudiantes había tomado la embajada de Estados Unidos. Los rehenes pasaron 444 días presos. El primer ministro Mehdi **Bazargan**, un religioso moderado, no logró liberarlos y renunció. Con la embajada tomada, criticar a los clérigos sonaba a traición.\nEn junio de 1981 cayó también el primer presidente, Bani Sadr. Los aliados de 1978 iban quedando presos, exiliados o muertos.",
+                        "r": "El 30 y 31 de marzo ganó el sí a la república islámica, con alrededor del 98 o 99 por ciento según la cuenta oficial. En diciembre se votó una constitución con una figura nueva: el jurista religioso como guía por encima del gobierno, la ***velayat-e faqih***. Ese guía fue Jomeini.\nEl 4 de noviembre, un grupo de estudiantes había tomado la embajada de Estados Unidos. Cincuenta y dos de los rehenes pasaron 444 días presos. El primer ministro Mehdi **Bazargan**, un ingeniero creyente y moderado, que no era clérigo, no logró liberarlos y renunció. Con la embajada tomada, criticar a los clérigos sonaba a traición.\nEn junio de 1981 cayó también el primer presidente, Bani Sadr. Los aliados de 1978 iban quedando presos, exiliados o muertos.",
                     },
                     {
                         "h": "Dos guerras al lado",
@@ -77,7 +77,7 @@ WEEK = {
                     },
                     {
                         "h": "El recuerdo de 1953",
-                        "r": "Cuando los estudiantes entraron a la embajada, muchos iraníes tenían una fecha en la cabeza. El sha ya se había escapado una vez y los estadounidenses lo habían devuelto al trono. ¿Por qué no iban a hacerlo de nuevo?\nEse miedo tenía un motivo, y también resultó útil. A las mujeres de marzo sus atacantes les gritaban agentes de la CIA y de la SAVAK. Con el enemigo afuera, cualquier crítica de adentro se volvía sospechosa. La invasión iraquí reforzó lo mismo un año después.",
+                        "r": "Cuando los estudiantes entraron a la embajada, muchos iraníes tenían una fecha en la cabeza. El sha ya se había escapado una vez y los estadounidenses lo habían devuelto al trono. ¿Por qué no iban a hacerlo de nuevo?\nEse miedo tenía un motivo, y también resultó útil. En marzo, a las mujeres que marchaban y a los hombres que las protegían les gritaban que eran agentes de la SAVAK y de la CIA. Con el enemigo afuera, cualquier crítica de adentro se volvía sospechosa. La invasión iraquí reforzó lo mismo un año después.",
                         "tip": "Una injusticia comprobada puede servir de excusa para otra. Reconocer la primera no obliga a aceptar la segunda.",
                     },
                 ],
@@ -87,7 +87,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió quién manda",
-                        "r": "Irán tiene presidente, parlamento y elecciones. Por encima está el líder religioso, que elige a los jefes militares y a la mitad del consejo que decide quién puede ser candidato. El rey se fue y el poder que nadie vota quedó.\nA las mujeres les sacaron derechos enseguida: cayó la ley de familia de 1967, dejaron de poder ser juezas y el velo pasó a ser obligatorio. Ellas no volvieron a casa. Durante la guerra mantuvieron a sus familias mientras los hombres estaban en el frente, y después pelearon por entrar a la universidad y al trabajo.",
+                        "r": "Irán tiene presidente, parlamento y elecciones. Por encima está el líder religioso, que elige a los jefes militares y a la mitad del consejo que decide quién puede ser candidato. El rey se fue y el poder que nadie vota quedó.\nA las mujeres les sacaron derechos enseguida: el nuevo gobierno suspendió la ley de familia de 1967, dejaron de poder ser juezas y el velo pasó a ser obligatorio. Ellas no volvieron a casa. Durante la guerra mantuvieron a sus familias mientras los hombres estaban en el frente, y después pelearon por entrar a la universidad y al trabajo.",
                     },
                     {
                         "h": "El islam político, que es muchos",
@@ -124,7 +124,7 @@ WEEK = {
         para_quien="Para otros agentes y jefes de la CIA. Estas historias se guardaban para aprender de ellas en operaciones futuras. Nadie pensaba que las fuera a leer un iraní, ni vos.",
         tramos=[
             tramo(
-                "OBJETIVO: El primer ministro Mosaddeq y su gobierno.\nPROPÓSITOS: Por métodos legales, o casi legales, provocar la caída del gobierno de Mosaddeq; y reemplazarlo por un gobierno prooccidental bajo el liderazgo del sha, con Zahedi como primer ministro.\nACCIÓN DE LA CIA: El plan se llevó a cabo en cuatro fases: 1. [tachado] fortalecer la voluntad del sha para que ejerciera su poder constitucional y firmara los decretos necesarios para la destitución legal de Mosaddeq.",
+                "OBJETIVO: El primer ministro Mosaddeq y su gobierno.\nPROPÓSITOS: Por métodos legales, o casi legales, provocar la caída del gobierno de Mosaddeq; y reemplazarlo por un gobierno prooccidental bajo el liderazgo del sha, con Zahedi como primer ministro.\nACCIÓN DE LA CIA: El plan se llevó a cabo en cuatro fases: 1. [tachado] fortalecer la voluntad del sha para que ejerciera su poder constitucional y firmara los decretos necesarios para la destitución legal de Mosaddeq como primer ministro.",
                 [["casi legales", "en inglés, *quasi-legal*. Una palabra que confiesa bastante"], ["Zahedi", "el general Fazlollah Zahedi, que quedó como primer ministro"], ["sha", "el rey de Irán"]],
             ),
             tramo(
@@ -174,7 +174,7 @@ WEEK = {
         sabian="Que el sí iba a ganar por mucho. Que Jomeini era el hombre más querido del país. Que en las regiones kurdas y turcomanas había tensión y reclamos de autonomía. Que el sha tenía amigos afuera, y que en 1953 ya lo habían traído de vuelta.",
         no_sabian="Cómo iba a ser la constitución, que todavía no estaba escrita. Que en noviembre la toma de la embajada iba a hundir a los moderados. Que al año siguiente habría una guerra, ni que casi todos los partidos iban a terminar prohibidos.",
         opciones=[
-            opcion("Votar que sí y pelear los detalles en la constitución.", "según un recuento, el partido comunista Tudeh y el Movimiento de Liberación de Bazargan",
+            opcion("Votar que sí y pelear los detalles en la constitución.", "según recuentos posteriores, el partido comunista Tudeh y el Movimiento de Liberación de Bazargan",
                    "El enemigo es el sha y el que lo sostuvo. Dividirse ahora le abre la puerta a otro golpe. Con un pie adentro se puede discutir qué quiere decir «islámica».",
                    "Estás firmando un cheque en blanco. Cuando quieras discutir, te van a mostrar tu propio voto."),
             opcion("Llamar a no votar.", "el Frente Nacional Democrático, los fedayines de izquierda y varios partidos kurdos",
@@ -198,7 +198,7 @@ WEEK = {
         ["Islamismo", "Nombre que se les da a los movimientos que quieren que el islam organice las leyes y el Estado.",
          "El partido de Jomeini, el Partido de la República Islámica, era islamista.", "El islam, que es la religión. Casi todos los islamistas son musulmanes; la mayoría de los musulmanes no es islamista."],
         ["SAVAK", "La policía política del sha, conocida por sus detenciones arbitrarias y por la tortura.",
-         "Los obreros del petróleo de Abadán pedían, entre otras cosas, que la disolvieran.", "La policía de la moral de la República Islámica, que vigila la ropa y la conducta. Son de regímenes distintos."],
+         "En la huelga de 1978, algunos obreros del petróleo de Abadán pedían que la disolvieran.", "La policía de la moral de la República Islámica, que vigila la ropa y la conducta. Son de regímenes distintos."],
         ["Hiyab", "El pañuelo que cubre el pelo y el cuello. Por extensión, la vestimenta modesta que se pide a las mujeres musulmanas.",
          "En 1979 algunas mujeres con velo marcharon a favor de la medida, y otras lo usaban por respeto a la revolución, creyendo que era pasajero.", "El *burka* afgano, que tapa todo el cuerpo y la cara con una rejilla en los ojos."],
         ["Muyahidín", "«El que hace la *yihad*», un esfuerzo o lucha por la fe. Así se llamó a los guerrilleros que pelearon contra los soviéticos en Afganistán.",
@@ -227,14 +227,14 @@ WEEK = {
         hito(1979.09, "1 de febrero de 1979", "Jomeini vuelve a Irán. Diez días después cae el último gobierno del sha.", clave=True),
         hito(1979.18, "8 de marzo de 1979", "Miles de mujeres marchan en Teherán contra el velo obligatorio."),
         hito(1979.54, "julio de 1979", "Los sandinistas toman el poder y termina la dictadura de los Somoza.", mientras="en Nicaragua"),
-        hito(1979.84, "4 de noviembre de 1979", "Estudiantes toman la embajada de Estados Unidos en Teherán. Los rehenes pasan 444 días presos."),
+        hito(1979.84, "4 de noviembre de 1979", "Estudiantes toman la embajada de Estados Unidos en Teherán. Cincuenta y dos rehenes pasan 444 días presos."),
         hito(1979.98, "diciembre de 1979", "La Unión Soviética invade Afganistán.", clave=True),
         hito(1980.73, "22 de septiembre de 1980", "Irak invade Irán. La guerra dura casi ocho años.", clave=True),
         hito(1996.74, "septiembre de 1996", "Los talibanes toman Kabul, la capital afgana."),
         hito(2022.71, "septiembre de 2022", "Muere Mahsa Yina Amini bajo custodia policial. Empiezan las protestas de «Mujer, vida, libertad»."),
     ],
     "seguir": [
-        obra("historia", "Nikki Keddie", "El Irán moderno", 2006, "Del siglo XIX al XXI, por una de las voces del debate. Es la versión revisada de *Las raíces del Irán moderno*; está agotada, así que buscala en bibliotecas o usados."),
+        obra("historia", "Nikki Keddie", "El Irán moderno", 2006, "Del siglo XIX al XXI, por una de las voces del debate. Es la versión revisada de *Las raíces del Irán moderno*; en castellano salió en 2007 y está agotada, así que buscala en bibliotecas o usados."),
         obra("crónica", "Ryszard Kapuściński", "El Sha o la desmesura del poder", 1982, "Un periodista polaco en un hotel de Teherán, con fotos, cintas y notas sobre la mesa, arma la caída del sha. Leelo como literatura: los datos conviene cruzarlos."),
         obra("historieta", "Marjane Satrapi", "Persépolis", 2000, "La revolución vista por una nena de Teherán que quería ser profeta y terminó discutiendo con las maestras por el velo. Se lee en dos tardes."),
         obra("película", "Marjane Satrapi y Vincent Paronnaud", "Persépolis", 2007, "La misma historia en dibujos animados, casi toda en blanco y negro. Compartió el Premio del Jurado en Cannes."),
@@ -258,6 +258,9 @@ WEEK = {
         ["Haleh Esfandiari, «What Went Wrong? For Women, Everything», Wilson Center (2023)", "https://www.wilsoncenter.org/article/what-went-wrong-women-everything"],
         ["*The Economist*, 7 de abril de 1979, sobre el referéndum, en Encyclopedia.com", "https://www.encyclopedia.com/politics/legal-and-political-magazines/iranian-people-vote-islamic-republic"],
         ["*Al Jazeera*, «Iran's referendum and the transformation to the Islamic Republic» (2019)", "https://www.aljazeera.com/amp/features/2019/3/30/irans-referendum-and-the-transformation-to-the-islamic-republic"],
+        ["*Iran International*, sobre el referéndum de 1979 (2024): qué votó cada partido", "https://www.iranintl.com/en/202404018218"],
+        ["The Iran Primer, «The Women's Movement»: la ley de familia suspendida y las juezas apartadas", "https://iranprimer.usip.org/node/24"],
+        ["Marcial Pons, ficha de *El Irán moderno*, de Nikki Keddie", "https://www.marcialpons.es/libros/el-iran-moderno/9788496694774/"],
         ["Sharif Arani, en *Dissent* (1980): el nombre que Jomeini exigió para la república", "https://www.dissentmagazine.org/article/iran-from-the-shahs-dictatorship-to-khomeinis-demagogic-theocracy/"],
         ["«Iraq vii. Iran-Iraq War», *Encyclopædia Iranica* (2006)", "https://www.iranicaonline.org/articles/iraq-vii-iran-iraq-war"],
         ["Charles Kurzman, «Death Tolls of the Iran-Iraq War» (2013)", "https://kurzman.unc.edu/death-tolls-of-the-iran-iraq-war"],

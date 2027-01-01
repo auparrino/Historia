@@ -6,7 +6,7 @@ WEEK = {
     "week": 16,
     "title": "La India: de los Vedas a Ashoka",
     "tema": "Poemas que nadie escribía, gente que dejaba su casa para pensar y un rey que grabó en piedra cuántos muertos costó su victoria",
-    "focus": "Hacia 260 a. C. el rey más poderoso de la India conquistó un país llamado Kalinga. Pocos años después mandó grabar en rocas, en varios puntos de su imperio, cuánta gente había muerto y que le pesaba. En Kalinga, en cambio, ese texto no lo puso. ¿Qué hacemos con un arrepentimiento así?",
+    "focus": "Hacia 260 a. C. el rey más poderoso de la India conquistó un país llamado Kalinga. Pocos años después mandó grabar en rocas, en varios puntos de su imperio, cuánta gente había muerto y que le pesaba. En las rocas de Kalinga que conocemos, en cambio, ese texto no está. ¿Qué hacemos con un arrepentimiento así?",
     "keys": [
         "Los **Vedas** son himnos y fórmulas rituales en sánscrito. Se aprendieron de memoria, de maestro a alumno, durante siglos antes de pasar a la escritura.",
         "***Varna*** es un esquema de cuatro rangos pensado por sacerdotes. ***Jati*** es el grupo de nacimiento en el que la gente se casa. Las dos cosas cambiaron con el tiempo.",
@@ -48,12 +48,12 @@ WEEK = {
                     },
                     {
                         "h": "Los Maurya y la ciudad de madera",
-                        "r": "Hacia 321 a. C., poco después del paso de Alejandro, **Chandragupta Maurya** tomó Magadha y siguió avanzando. Negoció con Seleuco, uno de los generales que se repartieron el imperio de Alejandro: Seleuco le cedió tierras y recibió, según los autores griegos, 500 elefantes.\nUn enviado de Seleuco, **Megástenes**, vivió en la India y escribió un libro. Se perdió, pero otros lo copiaron en parte. Describe la capital, Pataliputra, con una muralla de 570 torres y 64 puertas, y la guardia del rey, formada por mujeres.\nTambién cuenta quién pagaba todo: los campesinos, que eran la mayoría y entregaban al tesoro un cuarto de la cosecha.",
+                        "r": "Hacia 321 a. C., poco después del paso de Alejandro, **Chandragupta Maurya** tomó Magadha y siguió avanzando. Negoció con Seleuco, uno de los generales que se repartieron el imperio de Alejandro: Seleuco le cedió tierras y recibió, según los autores griegos, 500 elefantes.\nUn enviado de Seleuco, **Megástenes**, vivió en la India y escribió un libro. Se perdió, pero otros lo copiaron en parte. Describe la capital, Pataliputra, con una muralla de 570 torres y 64 puertas. Cuenta que a la persona del rey la cuidaban mujeres, compradas a sus padres, y que los soldados quedaban afuera.\nTambién cuenta quién pagaba todo: los campesinos, que eran la mayoría y entregaban al tesoro un cuarto de la cosecha.",
                         "warn": "Megástenes dice que en la India no había esclavos. El propio Ashoka lo desmiente: en sus edictos pide que se trate bien a «esclavos y sirvientes». Un viajero puede no ver lo que no espera.",
                     },
                     {
                         "h": "Kalinga, y un rey que habla desde las piedras",
-                        "r": "**Ashoka**, nieto de Chandragupta, reinó más o menos entre 268 y 232 a. C. A los ocho años de coronado conquistó **Kalinga**, en la costa del este, la actual Odisha. Después se acercó al budismo.\nEntonces hizo algo que ningún rey indio había hecho, que sepamos. Mandó grabar mensajes en rocas junto a los caminos y, más tarde, en columnas pulidas. Hablan de respetar a los padres, no matar animales porque sí, cavar pozos, plantar árboles y no insultar la religión ajena. A todo eso lo llamaba ***dhamma***.\nEl edicto 13 habla de la guerra. En **Dhauli**, en plena Kalinga, no está. Ahí un elefante asoma de la roca, tallado solo hasta la mitad, y al lado hay otros textos.",
+                        "r": "**Ashoka**, nieto de Chandragupta, reinó más o menos entre 268 y 232 a. C. A los ocho años de coronado conquistó **Kalinga**, en la costa del este, la actual Odisha. Después se acercó al budismo.\nEntonces hizo algo que ningún rey indio había hecho, que sepamos. Mandó grabar mensajes en rocas junto a los caminos y, más tarde, en columnas pulidas. Hablan de respetar a los padres, no matar animales porque sí, cavar pozos, plantar árboles y no insultar la religión ajena. A todo eso lo llamaba ***dhamma***.\nEl edicto 13 habla de la guerra. En **Dhauli**, en plena Kalinga, no está. Ahí un elefante asoma de la roca, tallado solo hasta la mitad, y en su lugar hay otros textos. Tampoco está en Sannati, muy lejos de Kalinga, así que el motivo no es tan claro como parece.",
                     },
                 ],
             },
@@ -108,8 +108,8 @@ WEEK = {
         para_quien="Para sus hijos y bisnietos, dice el final: que no quieran conquistar más. Además, para sus funcionarios, que lo leían en voz alta, y para los pueblos de la frontera. Los de Kalinga quedaron afuera: en Dhauli y Jaugada, en su tierra, este edicto falta.",
         tramos=[
             tramo(
-                "Cuando el rey Devanampriya Priyadarshin llevaba ocho años de coronado, conquistó (el país de) los kalingas. Ciento cincuenta mil fueron los hombres deportados de ahí, cien mil los que mataron ahí, y muchas veces otros tantos los que murieron.\nDespués de eso, ahora que se tomó (el país de) los kalingas, Devanampriya (se dedica) a un estudio empeñoso de la moral, al amor por la moral y a enseñarle moral (a la gente). Este es el arrepentimiento de Devanampriya por su conquista de (el país de) los kalingas.",
-                [["moral", "así traduce Hultzsch *dhamma*, que también se vierte como «ley», «deber» o «piedad»"], ["muchas veces otros tantos", "los que murieron sin que los mataran en combate: por hambre, heridas o enfermedades, se supone"], ["deportados", "llevados a otro lado a la fuerza; el texto no dice adónde ni para qué"]],
+                "Cuando el rey Devanampriya Priyadarshin llevaba ocho años de coronado, conquistó (el país de) los kalingas. Ciento cincuenta mil fueron los hombres deportados de ahí, cien mil los que mataron ahí, y muchas veces esa cantidad los que murieron.\nDespués de eso, ahora que se tomó (el país de) los kalingas, Devanampriya (se dedica) a un estudio empeñoso de la moral, al amor por la moral y a enseñarle moral (a la gente). Este es el arrepentimiento de Devanampriya por su conquista de (el país de) los kalingas.",
+                [["moral", "así traduce Hultzsch *dhamma*, que también se vierte como «ley», «deber» o «piedad»"], ["muchas veces esa cantidad", "los que murieron sin que los mataran en combate: por hambre, heridas o enfermedades, se supone"], ["deportados", "llevados a otro lado a la fuerza; el texto no dice adónde ni para qué"]],
             ),
             tramo(
                 "(A) los brahmanes o shramanas, o a otras sectas o jefes de familia que viven ahí, y entre quienes se practica la obediencia a los que cobran buena paga, la obediencia a la madre y al padre, la obediencia a los mayores, la cortesía con amigos, conocidos, compañeros y parientes, con esclavos y sirvientes, y la devoción firme, a ellos les toca entonces el daño, o la matanza, o la deportación de sus seres queridos. […]\nPor eso, aun la centésima o la milésima parte de toda esa gente que fue muerta, que murió y que fue deportada entonces en Kalinga le parecería hoy muy lamentable a Devanampriya.",
@@ -125,11 +125,11 @@ WEEK = {
             ),
         ],
         no_dice="No dice por qué atacó Kalinga, ni que vaya a devolverla, ni que los deportados puedan volver. No nombra a ningún jefe vencido. Tampoco cuenta qué pensaban los kalingas. Las cifras son redondas y las da el vencedor: no hay con qué controlarlas. Y el arrepentimiento viene con una advertencia para los del bosque.",
-        compara="Con los dos edictos especiales que Ashoka puso en Kalinga en lugar de este. Ahí no menciona la guerra: dice que todos los hombres son sus hijos y reta a sus jueces por los presos sin motivo. Y con la inscripción de Samudragupta, seis siglos posterior, que enumera reyes derrotados con orgullo. La diferencia ayuda a ver qué tiene de raro Ashoka.",
+        compara="Con los dos edictos especiales que en Kalinga ocupan el lugar de este. Ahí no menciona la guerra: dice que todos los hombres son sus hijos y reta a sus jueces por los presos sin motivo. Y con la inscripción de Samudragupta, seis siglos posterior, que enumera reyes derrotados con orgullo. La diferencia ayuda a ver qué tiene de raro Ashoka.",
     ),
     "debate": debate(
         pregunta="¿Ashoka se arrepintió de verdad?",
-        contexto="Casi todo lo que sabemos sale de sus propios edictos y de leyendas budistas escritas siglos más tarde, que lo pintan como un asesino convertido en santo. En el siglo XX la India lo volvió un símbolo nacional, así que la pregunta también es sobre qué clase de Estado se quiere. Un detalle pesa mucho: en Kalinga, el edicto 13 no está.",
+        contexto="Casi todo lo que sabemos sale de sus propios edictos y de leyendas budistas escritas siglos más tarde, que lo pintan como un asesino convertido en santo. En el siglo XX la India lo volvió un símbolo nacional, así que la pregunta también es sobre qué clase de Estado se quiere. Un detalle pesa mucho: en Dhauli y Jaugada, las dos rocas de Kalinga, el edicto 13 no está.",
         voces=[
             voz(
                 "Vincent A. Smith", "*Asoka, the Buddhist Emperor of India* (1901; 3.ª ed., 1920)",
@@ -142,7 +142,7 @@ WEEK = {
                 "Romila Thapar", "*Aśoka and the Decline of the Mauryas* (1961)",
                 "No hubo conversión repentina. Ashoka se acercó al budismo de a poco, y el *dhamma* fue una política propia: una ética común para mantener unido un imperio de pueblos y religiones distintos.",
                 "Lee los edictos en orden y separa al creyente del gobernante. Cuando Ashoka habla como budista se dirige a los monjes; cuando habla a sus súbditos, pide convivencia y buena conducta. Señala también que no renunció a la fuerza: avisa a los pueblos del bosque que puede castigarlos.",
-                "Que una idea le sirva a un rey no prueba que no la crea. Si todo era cálculo, cuesta explicar por qué contó cien mil muertos propios, cuando a los reyes de su tiempo les alcanzaba con anunciar la victoria.",
+                "Que una idea le sirva a un rey no prueba que no la crea. Si todo era cálculo, cuesta explicar por qué publicó que había causado cien mil muertes, cuando a los reyes de su tiempo les alcanzaba con anunciar la victoria.",
                 postura="Una política para unir el imperio",
             ),
             voz(
@@ -155,19 +155,19 @@ WEEK = {
             voz(
                 "Patrick Olivelle", "*Ashoka: Portrait of a Philosopher King* (2024)",
                 "Ashoka fue un gobernante capaz de decir «lo siento», algo rarísimo en la historia del poder. Creía en lo que predicaba y a la vez quería formar un pueblo con una moral compartida.",
-                "Deja afuera las leyendas y arma el retrato solo con las inscripciones, como si fueran los escritos de un autor. Ahí ve a alguien que cambia, que insiste y que se corrige. La moral que propone toma elementos de todas las religiones de su reino, y él la distingue de su budismo personal.",
-                "Un retrato hecho con las palabras del retratado hereda sus silencios. La disculpa no está donde vivían los que la merecían, y la historiadora Nayanjot Lahiri, que también cree en su angustia, señala que ahí mismo amenaza a los pueblos del bosque.",
+                "No se guía por las leyendas: arma el retrato sobre todo con las inscripciones, leídas como los escritos de un autor. Ahí ve a alguien que cambia, que insiste y que se corrige. La moral que propone toma elementos de todas las religiones de su reino, y él la distingue de su budismo personal.",
+                "Un retrato hecho con las palabras del retratado hereda sus silencios. La disculpa falta en las rocas de Kalinga, donde vivían los que la merecían, y la historiadora Nayanjot Lahiri, que también cree en su angustia, señala que ahí mismo amenaza a los pueblos del bosque.",
                 postura="Un rey que supo pedir perdón",
             ),
         ],
         acuerdo="Hubo guerra, Kalinga quedó dentro del imperio y Ashoka publicó que lo lamentaba. Era budista y ayudó a los monjes. Nunca dijo que devolvería lo conquistado, y mantuvo la pena de muerte, con tres días de plazo para los condenados. En Dhauli y Jaugada, el edicto 13 no se grabó.",
-        abierto="Por qué no lo puso ahí. Hultzsch pensaba que simplemente no correspondía: esa gente necesitaba otras órdenes. Puede haber sido vergüenza, prudencia o miedo a una revuelta. Tampoco sabemos qué hicieron con los deportados, ni cuánta gente llegó a escuchar los edictos y qué le parecieron. Faltan las voces de Kalinga.",
+        abierto="Por qué no lo puso ahí. Hultzsch pensaba que simplemente no correspondía: esa gente necesitaba otras órdenes. Puede haber sido vergüenza, prudencia o miedo a una revuelta. Una piedra hallada en Sannati, en el sur, complica todas las respuestas: ahí también están los dos edictos especiales en lugar del 13, y no era Kalinga. Tampoco sabemos qué hicieron con los deportados, ni cuánta gente llegó a escuchar los edictos y qué le parecieron. Faltan las voces de Kalinga.",
     ),
     "decision": decision(
         cuando="hacia 256 a. C., unos cuatro años después de la guerra", lugar="Pataliputra, la capital de los Maurya",
         situacion="Sos Ashoka. Kalinga es tuya: el puerto, los arrozales, los caminos al sur. Te costó una guerra de la que tus propios escribas te trajeron los números. Cien mil muertos. Ciento cincuenta mil personas sacadas de su tierra.\nDesde hace un tiempo visitás a los monjes budistas y dejaste de salir a cazar. Ahora estás preparando una serie de mensajes para grabar en las rocas de todo el imperio, y uno va a hablar de la guerra.\nTus funcionarios esperan. Hay que decidir qué va a decir, y en qué lugares.",
         sabian="Que la conquista estaba hecha y que Kalinga tenía motivos para odiarlo. Que los pueblos del bosque y los reinos del sur miraban si aflojaba. Que una roca grabada iba a durar más que él.",
-        no_sabian="Si un rey arrepentido iba a parecer grande o débil. Si Kalinga se iba a levantar al oír el texto. Que sus nietos perderían el imperio, y que durante siglos nadie iba a poder leer esas letras.",
+        no_sabian="Si un rey arrepentido iba a parecer grande o débil. Si Kalinga se iba a levantar al oír el texto. Que sus descendientes perderían el imperio, y que durante siglos nadie iba a poder leer esas letras.",
         opciones=[
             opcion("Callar las muertes y grabar la victoria.", "los reyes de siempre: Darío de Persia lo había hecho en una montaña",
                    "Un rey fuerte evita guerras, porque nadie se anima a desafiarlo. Contar que te pesa les da una idea a los que esperan el momento de rebelarse.",
@@ -252,6 +252,9 @@ WEEK = {
         ["C. A. F. Rhys Davids, *Psalms of the Early Buddhists I: Psalms of the Sisters* (1909), poema XI, Mutta", "https://archive.org/details/psalmsofearlybud01davi"],
         ["*Majjhima Nikaya* 93, el diálogo con Assalayana, trad. de Lord Chalmers (1927)", "https://buddhadust.net/dhamma-vinaya/chlm/mn/mn.093.chlm.sbb.htm"],
         ["*Rigveda* IX, 112, trad. de R. T. H. Griffith (1896)", "https://sacred-texts.com/hin/rigveda/rv09112.htm"],
+        ["El mismo verso de Griffith, transcripto en *Tamil and Vedas*", "https://tamilandvedas.com/2021/09/20/i-am-a-poet-my-dad-is-a-doctor-and-mother-a-corn-grinder-rig-vedic-poet-post-10117"],
+        ["Vincent A. Smith, *Asoka, the Buddhist Emperor of India* (1901)", "https://archive.org/details/asokabuddhistemp00smituoft"],
+        ["Presses de l'Inalco, capítulo sobre las inscripciones de Ashoka: dónde está cada edicto, y el caso de Sannati", "https://books.openedition.org/pressesinalco/25962"],
         ["Priya Moorjani y otros, «Genetic Evidence for Recent Population Mixture in India», *American Journal of Human Genetics* 93 (2013)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769933"],
         ["Robert A. Yelle, «Was Aśoka really a secularist *avant-la-lettre*?», *Modern Asian Studies* 56 (2022)", "https://doi.org/10.1017/S0026749X21000160"],
         ["Romila Thapar, *Aśoka and the Decline of the Mauryas*: extractos, con la cita de Vincent Smith", "https://cse.iitk.ac.in/users/amit/books/thapar-1973-asoka-decline-of.html"],
@@ -270,7 +273,8 @@ WEEK = {
         "Las cifras de Kalinga son las del propio Ashoka. No hay otra fuente, y pueden ser números redondos para decir «muchísimos».",
         "Las fechas de Ashoka y de la guerra se mueven unos años según cómo se cuente desde su coronación.",
         "El libro de Romila Thapar, el de Patrick Olivelle y el de Vincent Smith no los pudimos leer completos: sus ideas salen de extractos, reseñas y entrevistas.",
-        "El verso del poeta, el médico y la que muele lo vimos citado en un buscador, y no pudimos abrir la página del himno entero.",
+        "Por qué el edicto 13 falta en Kalinga es una conjetura. También falta en Sannati, según el estudio que seguimos (alguna lista menos cuidada dice otra cosa), así que quizás no fue un silencio pensado solo para los kalingas.",
+        "Sobre Vincent Smith: la frase que resumimos, la de la guerra que todavía deja huella en la conciencia del mundo, la vimos citada y no sabemos de qué edición sale. En la de 1901 ya sostiene que el remordimiento fue genuino.",
         "La muerte del último Maurya durante un desfile la cuenta un autor del siglo VII, unos ochocientos años después.",
         "El elefante de Dhauli puede representar al Buda o al rey: los especialistas no están de acuerdo.",
     ],

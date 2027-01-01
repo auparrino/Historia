@@ -12,7 +12,7 @@ WEEK = {
         "Ningún imperio era dueño de ese océano. Lo cruzaban árabes, persas, judíos, guyaratíes, tamiles, malayos, swahilis y chinos, unidos por **cartas, parentescos y confianza**.",
         "**Srivijaya**, en Sumatra, vivía de controlar el paso entre la India y la China. Hacia **1025** el rey tamil **Rajendra Chola** la atacó con una flota.",
         "Los reyes del sudeste asiático tomaron de la India el **sánscrito**, los dioses y el budismo. Hoy casi nadie lo explica como una conquista: eligieron y adaptaron.",
-        "**Angkor** llegó a tener entre 700.000 y 900.000 habitantes, repartidos entre arrozales, canales y represas enormes.",
+        "La región de **Angkor** llegó a tener entre 700.000 y 900.000 habitantes, repartidos entre arrozales, canales y represas enormes.",
         "Angkor se vació **de a poco**. Se discute cuánto pesaron la guerra, las sequías, el comercio marítimo y la partida de los poderosos.",
     ],
     "lesson": {
@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "Un barco cosido",
-                        "r": "Muchos barcos del Índico occidental no llevaban clavos. Las tablas se agujereaban cerca del borde y se ataban con cuerda de **fibra de coco**, la pelusa dura que envuelve la fruta. Después se tapaban los agujeros uno por uno.\nEn 1998 unos pescadores encontraron uno hundido cerca de la isla de Belitung, en Indonesia. Había naufragado hacia el año 830 con unas 60.000 piezas de cerámica china, casi todas tazones. Años después se construyó en Omán una réplica: llevó más de 37.000 agujeros y 120 kilómetros de cuerda.\nMarco Polo vio barcos así en Ormuz, en la entrada del golfo Pérsico, a fines del siglo XIII. No tenían cubierta: tapaban la carga con cueros y arriba subían los caballos que iban a vender a la India.",
+                        "r": "Muchos barcos del Índico occidental no llevaban clavos. Las tablas se agujereaban cerca del borde y se ataban con cuerda de **fibra de coco**, la pelusa dura que envuelve la fruta. Después se tapaban los agujeros uno por uno.\nEn 1998 un buceador que juntaba pepinos de mar encontró uno hundido cerca de la isla de Belitung, en Indonesia. Había naufragado hacia el año 830 con unas 60.000 piezas de cerámica china, casi todas tazones. Años después se construyó en Omán una réplica: llevó más de 37.000 agujeros y 120 kilómetros de cuerda.\nMarco Polo vio barcos así en Ormuz, en la entrada del golfo Pérsico, a fines del siglo XIII. No tenían cubierta: tapaban la carga con cueros y arriba subían los caballos que iban a vender a la India.",
                         "ex": [["«Sus barcos son cosa miserable, y muchos se pierden, porque no tienen herrajes y van apenas cosidos con un hilo hecho de la cáscara de la nuez de la India».", "Marco Polo, *Libro de las maravillas*, libro I, capítulo sobre Ormuz; traducido de la versión inglesa de Henry Yule. La «nuez de la India» es el coco"]],
                         "warn": "Polo los despreciaba. Pero un casco atado es flexible y aguanta golpes contra la arena que partirían una tabla clavada. Se usaron durante más de mil años.",
                     },
@@ -47,12 +47,12 @@ WEEK = {
                     },
                     {
                         "h": "Srivijaya y la montaña de piedra",
-                        "r": "Para ir de la India a la China había que pasar por un embudo: el estrecho de Malaca, entre Sumatra y la península malaya. Ahí creció **Srivijaya**, con centro en Palembang. Cobraba, abastecía y ofrecía puerto mientras cambiaba el viento.\nEra también un lugar de estudio. En 671 el monje chino **Yijing** llegó desde Cantón en unos veinte días y se quedó seis meses aprendiendo gramática sánscrita. Calculó más de mil monjes budistas.\nEn la isla vecina de Java, entre fines del siglo VIII y comienzos del IX, se construyó **Borobudur**: una colina cubierta de terrazas de piedra, con 504 budas y 1.460 escenas talladas. En algunas hay barcos de dos mástiles con flotadores a los costados. En 2003 se armó uno igual, que navegó hasta África.",
+                        "r": "Para ir de la India a la China había que pasar por un embudo: el estrecho de Malaca, entre Sumatra y la península malaya. Ahí creció **Srivijaya**, con centro en Palembang. Cobraba, abastecía y ofrecía puerto mientras cambiaba el viento.\nEra también un lugar de estudio. En 671 el monje chino **Yijing** llegó desde Cantón en unos veinte días y se quedó seis meses aprendiendo gramática sánscrita. Calculó más de mil monjes budistas.\nEn la isla vecina de Java, entre fines del siglo VIII y comienzos del IX, se construyó **Borobudur**: una colina cubierta de terrazas de piedra, con 504 budas y 1.460 escenas talladas. En algunas hay barcos de dos mástiles con flotadores a los costados. En 2003 se armó uno parecido, que navegó hasta África.",
                         "tip": "Las terrazas se recorren caminando, de abajo hacia arriba. Es un libro budista que se lee con los pies.",
                     },
                     {
                         "h": "Angkor: una ciudad de arroz y agua",
-                        "r": "Tierra adentro, en la actual Camboya, los reyes **jemeres** gobernaron desde el siglo IX. En el XII, Suryavarman II levantó **Angkor Wat** para el dios Visnú. A fines de ese siglo, Jayavarman VII, budista, hizo el recinto amurallado de Angkor Thom y sostuvo una red de 102 hospitales.\nDesde el aire, un láser que atraviesa el follaje mostró lo que la selva tapaba: miles de montículos donde hubo casas de madera. La ciudad se abría entre arrozales. Su población llegó en el siglo XIII a unas 700.000 o 900.000 personas, según el cálculo más completo.\nLa sostenía un sistema de canales, diques y embalses de casi mil kilómetros cuadrados, unas cinco veces la ciudad de Buenos Aires. Guardaba agua para la mitad seca del año y desviaba la que sobraba en la otra.",
+                        "r": "Tierra adentro, en la actual Camboya, los reyes **jemeres** gobernaron desde el siglo IX. En el XII, Suryavarman II levantó **Angkor Wat** para el dios Visnú. A fines de ese siglo, Jayavarman VII, budista, hizo el recinto amurallado de Angkor Thom y sostuvo una red de 102 hospitales.\nDesde el aire, un láser que atraviesa el follaje mostró lo que la selva tapaba: miles de montículos donde hubo casas de madera. La ciudad se abría entre arrozales. Con sus alrededores llegó en el siglo XIII a tener entre 700.000 y 900.000 personas, según el cálculo más completo. La región medida es enorme: unos 3.000 kilómetros cuadrados.\nLa sostenía un sistema de canales, diques y embalses de casi mil kilómetros cuadrados, unas cinco veces la ciudad de Buenos Aires. Guardaba agua para la mitad seca del año y desviaba la que sobraba en la otra.",
                     },
                 ],
             },
@@ -61,7 +61,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Comerciar sin policía",
-                        "r": "Imaginate que le das tu pimienta a un capitán y que la plata vuelve, si vuelve, al año. No hay un juez que mande en los dos puertos. ¿Por qué no te roban?\nPorque todos se conocían. En las cartas de Ben Yiju, un pariente vigila a otro, un socio responde por un tercero y las malas noticias viajan rápido. El que estafaba se quedaba sin nadie que le llevara la carga. También ayudaba tener la misma religión o el mismo **gremio**. Los mercaderes tamiles tenían uno famoso, los Quinientos, que dejó en 1088 una inscripción en Barus, en Sumatra.\nA los reyes de los puertos les convenía cuidar a los extranjeros: vivían de los impuestos. En la cuenta de un pedazo de plomo, el socio de Adén anotó hasta el tercio de moneda que se llevó la aduana.",
+                        "r": "Imaginate que le das tu pimienta a un capitán y que la plata vuelve, si vuelve, al año. No hay un juez que mande en los dos puertos. ¿Por qué no te roban?\nPorque todos se conocían. En las cartas de Ben Yiju, un pariente vigila a otro, un socio responde por un tercero y las malas noticias viajan rápido. El que estafaba se quedaba sin nadie que le llevara la carga. También ayudaba tener la misma religión o el mismo **gremio**. En el sur de la India había uno famoso, los Quinientos, nacido en Aihole, en la actual Karnataka. Sus mercaderes dejaron en 1088 una inscripción en tamil en Barus, en Sumatra.\nA los reyes de los puertos les convenía cuidar a los extranjeros: vivían de los impuestos. En la cuenta de un pedazo de plomo, el socio de Adén anotó hasta el tercio de moneda que se llevó la aduana.",
                         "warn": "No fue un paraíso pacífico. Había piratas, secuestros, naufragios y gente vendida. Lo que no hubo hasta el siglo XVI fue una potencia que pretendiera cobrarle permiso a todo el océano.",
                     },
                     {
@@ -76,7 +76,7 @@ WEEK = {
                     },
                     {
                         "h": "Una máquina de agua difícil de arreglar",
-                        "r": "El sistema de Angkor creció durante siglos. Cada rey agregaba un canal o una represa a lo que ya había. El embalse del oeste cubre dieciséis kilómetros cuadrados. Todo dependía de todo: si una compuerta se tapaba, el problema aparecía en otro barrio.\nEso servía con lluvias normales. Los árboles de la región cuentan qué pasó después. Cada año suman un anillo, angosto si faltó agua. En los de Vietnam, el equipo de **Brendan Buckley** leyó décadas secas a mediados del siglo XIV y otra sequía, más corta y por momentos más dura, a comienzos del XV. En el medio hubo años de lluvias violentísimas.\nUn canal del sur quedó relleno con metro y medio de arena gruesa, quizás en una sola crecida. Cuánto explica eso el final de la ciudad es el debate de esta semana.",
+                        "r": "El sistema de Angkor creció durante siglos. Cada rey agregaba un canal o una represa a lo que ya había. El embalse del oeste cubre dieciséis kilómetros cuadrados. Todo dependía de todo: si una compuerta se tapaba, el problema aparecía en otro barrio.\nEso servía con lluvias normales. Los árboles de la región cuentan qué pasó después. Cada año suman un anillo, angosto si faltó agua. En los de Vietnam, el equipo de **Brendan Buckley** leyó décadas secas entre mediados y fines del siglo XIV, y otra sequía, más corta y por momentos más dura, a comienzos del XV. En el medio hubo años de lluvias violentísimas.\nUn canal del sur quedó relleno con casi un metro y medio de arena gruesa y grava, quizás en una sola crecida. Cuánto explica eso el final de la ciudad es el debate de esta semana.",
                     },
                 ],
             },
@@ -124,10 +124,10 @@ WEEK = {
             ),
             tramo(
                 "Los chinos que son marineros de oficio sacan ventaja de que en este país no hace falta ponerse ropa. El arroz es fácil de ganar, las mujeres fáciles de encontrar, las casas fáciles de arreglar, los muebles fáciles de conseguir, el comercio fácil de manejar. Por eso hay siempre algunos que se van para allá.",
-                [["no hace falta ponerse ropa", "Zhou exagera: en otra parte describe las telas que llevaban, según el rango"], ["se van para allá", "el chino es más fuerte: dice que se escapan, que desertan"]],
+                [["no hace falta ponerse ropa", "Zhou exagera: en otra parte describe las telas que llevaban, según el rango. En esta frase seguimos el texto chino, más claro que la versión francesa"], ["se van para allá", "el chino es más fuerte: dice que se escapan, que desertan"]],
             ),
         ],
-        no_dice="Habla de las mujeres que manejaban el mercado, pero no recoge una palabra de ninguna. Tampoco de las personas esclavizadas: sabe su precio y no de qué pueblo venía cada una. De los barrios de campesinos, que eran casi toda la ciudad, cuenta poco. Y no explica qué hacía en realidad la embajada, aunque asegura que logró que el rey aceptara al emperador.",
+        no_dice="Habla de las mujeres que manejaban el mercado, pero no recoge una palabra de ninguna. Tampoco de las personas esclavizadas: anota su precio, y a todas les da el mismo nombre despectivo. De los barrios de campesinos, que eran casi toda la ciudad, cuenta poco. Y no explica qué hacía en realidad la embajada, aunque asegura que logró que el rey aceptara al emperador.",
         compara="Con los relieves del Bayon, el templo en el centro de Angkor Thom, tallados un siglo antes: ahí hay puestos de mercado atendidos por mujeres, cocinas, peleas de gallos y un barco chino. También con las inscripciones de los templos, que cuentan a los trabajadores desde el lado de los reyes. Y con la arqueología de las casas, que llega adonde Zhou no miró.",
     ),
     "debate": debate(
@@ -136,9 +136,9 @@ WEEK = {
         voces=[
             voz(
                 "Lawrence Palmer Briggs", "*The Ancient Khmer Empire* (1951)",
-                "La guerra terminó con Angkor. El poder jemer venía bajando desde el siglo XIV, y la toma de la ciudad por los siameses, en 1431, fue un golpe completo y sin vuelta atrás. La corte se fue porque ya no podía defenderla.",
-                "Había peleas con los siameses desde mucho antes. Zhou Daguan anotó en 1296 que una guerra reciente había arrasado el campo y que obligaron a todo el pueblo a combatir. Ayutthaya crecía justo mientras Angkor dejaba de construir templos y de grabar inscripciones. Las crónicas de los dos países recuerdan una conquista.",
-                "Las fuentes sobre 1431 son tardías y se contradicen. Hubo gente viviendo en la zona y obras grandes hasta el siglo XVI, y eso no cierra con un final de un día para el otro. Además, falta explicar por qué un reino que había aguantado otros ataques no aguantó ese.",
+                "La guerra terminó con Angkor. La toma de la ciudad por los siameses, en 1431, fue el golpe decisivo. Una ciudad muy poblada se vació de repente, cuando la corte y mucha de su gente se fueron.",
+                "Había peleas con los siameses desde mucho antes. Zhou Daguan, que estuvo en 1296 y 1297, cuenta que los choques repetidos habían dejado el campo arrasado, y oyó decir que hacían pelear a todo el pueblo. Ayutthaya crecía justo mientras Angkor dejaba de construir templos y de grabar inscripciones. Las crónicas de los dos países recuerdan una conquista.",
+                "Las fuentes sobre 1431 se contradicen. Las crónicas camboyanas se escribieron a fines del siglo XVIII y en el XIX, y ponen la conquista en distintos años del XIV. Hubo gente viviendo en la zona y obras grandes hasta el siglo XVI, y eso no cierra con un final de un día para el otro. Además, falta explicar por qué un reino que había aguantado otros ataques no aguantó ese.",
                 postura="La derrumbó la guerra",
             ),
             voz(
@@ -168,7 +168,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="hacia 1025, antes de que cambie el viento", lugar="Gangaikonda Cholapuram, en el sur de la India",
-        situacion="Sos Rajendra, rey de los Chola. Tus ejércitos ya ganaron en Sri Lanka y llegaron cerca del Ganges. Tus comerciantes venden telas, perlas y pimienta, y el mercado más grande del mundo está en la China de los Song.\nPara llegar hay que pasar por el estrecho, y el estrecho es de Srivijaya. Con ese reino te llevabas bien: hace veinte años su rey hizo construir un monasterio budista en tu puerto de Nagapattinam, y tu padre le regaló las rentas de una aldea. Ahora se dice que allá molestan a tus barcos.\nCruzar con una flota nunca se hizo desde tu reino. Son semanas de mar abierto, y hay una sola estación para ir.",
+        situacion="Sos Rajendra, rey de los Chola. Tus ejércitos ya ganaron en Sri Lanka y llegaron cerca del Ganges. Tus comerciantes venden telas, perlas y pimienta, y el mercado más grande del mundo está en la China de los Song.\nPara llegar hay que pasar por el estrecho, y el estrecho es de Srivijaya. Con ese reino te llevabas bien: hace veinte años su rey hizo construir un monasterio budista en tu puerto de Nagapattinam, y tu padre le regaló las rentas de una aldea. Ahora se dice que allá molestan a tus barcos.\nTus barcos ya llevaron soldados a Sri Lanka, que está enfrente. Esto es otra cosa: son semanas de mar abierto, y hay una sola estación para ir.",
         sabian="Que Srivijaya era rica y tenía muchos puertos desparramados, difíciles de defender juntos. Que los mercaderes tamiles conocían la ruta y los fondeaderos. Que el viento de vuelta tardaría meses.",
         no_sabian="Si los barcos mercantes servirían para llevar soldados y elefantes. Cuántas naves tenía el enemigo. Cómo lo tomaría la corte china, que recibía embajadas de los dos. Si se podría sostener lo ganado a esa distancia.",
         opciones=[
@@ -192,7 +192,7 @@ WEEK = {
         ["Barco cosido", "Embarcación con las tablas atadas con cuerda vegetal, en lugar de clavadas. Era común en el Índico occidental y en la India.",
          "El barco hundido de Belitung llevaba cuerda donde un barco europeo llevaría hierro.", "Una balsa o un barco precario: los cosidos cruzaban de Arabia a la China con toneladas de carga."],
         ["Gremio mercantil", "Asociación de comerciantes que comparten reglas, protección y contactos en varios puertos.",
-         "Los Quinientos, tamiles, dejaron inscripciones en la India, en Sri Lanka y en Sumatra.", "Un sindicato, que reúne a trabajadores, o un gremio de artesanos de una sola ciudad."],
+         "Los Quinientos, del sur de la India, dejaron inscripciones en la India, en Sri Lanka y en Sumatra.", "Un sindicato, que reúne a trabajadores, o un gremio de artesanos de una sola ciudad."],
         ["Indianización", "Nombre que se le dio a la difusión de la escritura, los dioses y las ideas políticas de la India en el sudeste asiático.",
          "Coedès la usó para Camboya, Java y Sumatra, y Wolters prefirió hablar de «localización».", "Una colonización: no hubo un gobierno indio que mandara en esos reinos."],
         ["Sánscrito", "Lengua sagrada y culta de la India antigua. Funcionó de lengua común entre sabios y cortes de media Asia, como el latín en Europa.",
@@ -256,6 +256,7 @@ WEEK = {
         ["Zhou Daguan, *Zhenla fengtu ji*, texto chino", "https://zh.wikisource.org/wiki/真臘風土記"],
         ["Brendan Buckley y otros, «Climate as a contributing factor in the demise of Angkor, Cambodia», *PNAS* 107 (2010)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2872380/"],
         ["Dan Penny y otros, «Geoarchaeological evidence from Angkor, Cambodia…», *PNAS* 116 (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421400/"],
+        ["Michael Vickery, «Cambodia and Its Neighbors in the 15th Century», ARI Working Paper 27 (2004): las crónicas, 1431 y el giro hacia el mar", "https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_027.pdf"],
         ["Sarah Klassen, Alison Carter y otros, «Diachronic modeling of the population within the medieval Greater Angkor Region», *Science Advances* (2021)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873"],
         ["*South Indian Inscriptions*, vol. 2, n.º 20: la inscripción de Thanjavur sobre la flota, trad. de E. Hultzsch", "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_2/no_20_south_wall_1st_2nd_tiers.html"],
         ["*South Indian Inscriptions*, vol. 2, n.º 66: la lista de mujeres del templo de Thanjavur", "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_2/no_66_68_outside_of_north_enclosure.html"],
@@ -282,9 +283,8 @@ WEEK = {
     "dudas": [
         "La expedición de Rajendra Chola suele fecharse en 1025, pero hay especialistas que prefieren 1026, y Tansen Sen cree que hubo un ataque anterior, en 1017.",
         "Que Ashu fuera la esposa de Ben Yiju y la madre de sus hijos es una deducción de S. D. Goitein a partir de las cartas; ningún papel lo dice.",
-        "El libro de Briggs y la tesis de Vickery los conocemos por las citas de Buckley y de Penny; no pudimos leerlos enteros.",
+        "El libro de Briggs y la tesis de Vickery los conocemos por las citas de Buckley y de Penny; no pudimos leerlos. De Vickery sí consultamos un trabajo de 2004, que sostiene la misma idea.",
         "Las ideas de Coedès y de Wolters las tomamos de estudios que los resumen y los citan.",
         "La fecha y hasta el carácter de la primera mezquita de Shanga, del siglo VIII, tienen quien las discuta.",
-        "El título castellano de la novela de Malraux puede variar según la edición.",
     ],
 }

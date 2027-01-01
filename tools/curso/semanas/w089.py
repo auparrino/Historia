@@ -23,12 +23,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cuatro millones, y muchos de vuelta",
-                        "r": "Entre 1881 y la Primera Guerra Mundial desembarcaron unos 4,2 millones de personas: cerca de dos millones de italianos y 1,4 millones de españoles. También vinieron judíos del Imperio ruso, franceses y gente del Imperio otomano, a la que acá llamaban «turcos». El año más fuerte fue 1912, con unas 300.000 llegadas.\nEl viaje no siempre era para toda la vida. Entre 1881 y 1910 se volvió alrededor del 36 por ciento. Algunos, las ***golondrinas***, iban y venían siguiendo las cosechas de los dos lados del océano. Otros juntaban unos ahorros y regresaban al pueblo. Y hubo campesinos que se fueron porque no habían conseguido la tierra que esperaban.\nDe cada diez inmigrantes, unos siete eran varones. Ese desequilibrio va a importar cuando hablemos de casamientos.",
+                        "r": "Entre 1881 y la Primera Guerra Mundial desembarcaron unos 4,2 millones de personas: cerca de dos millones de italianos y 1,4 millones de españoles. También vinieron judíos del Imperio ruso, franceses y gente del Imperio otomano, a la que acá llamaban «turcos». El año más fuerte fue 1912, con unas 300.000 llegadas.\nEl viaje no siempre era para toda la vida. Entre 1881 y 1910 se volvió alrededor del 36 por ciento. Algunos, las ***golondrinas***, iban y venían siguiendo las cosechas de los dos lados del océano. Otros juntaban unos ahorros y regresaban al pueblo. Y hubo campesinos que se fueron porque no habían conseguido la tierra que esperaban.\nEntre los extranjeros que contó el censo de 1914 había unos 17 varones por cada 10 mujeres. Ese desequilibrio va a importar cuando hablemos de casamientos.",
                         "warn": "Vas a leer que «llegaron seis millones y se quedó la mitad». Esa cuenta abarca más tiempo, hasta 1930. Para la época de esta semana son unos cuatro millones.",
                     },
                     {
                         "h": "Trigo en tierra de otro",
-                        "r": "Entre 1888 y 1910, la superficie sembrada con maíz, trigo y lino pasó de 1,6 a 11,8 millones de hectáreas. Las vías, que en 1876 sumaban unos 2.500 kilómetros, llegaban a casi 34.000 en 1915. Los barcos de vapor y el frío artificial hicieron lo mismo por la carne. Poco antes de la guerra, el país era el tercer exportador de granos del mundo.\nLa tierra venía de antes y de otros. El historiador Roy Hora escribe que era tierra «saqueada a los indígenas» en las campañas que viste en la semana 88. Buena parte ya tenía dueño cuando bajaron los inmigrantes.\nPor eso el que sembraba solía alquilar. Era el ***chacarero***: trabajaba con su familia, a menudo entre 100 y 400 hectáreas, y contrataba peones para la cosecha. Según el censo de 1914, algo más de dos tercios de las explotaciones agrícolas pampeanas estaban en tierra ajena.",
+                        "r": "Entre 1888 y 1910, la superficie sembrada con maíz, trigo y lino pasó de 1,6 a 11,8 millones de hectáreas. Las vías, que en 1880 sumaban unos 2.500 kilómetros, llegaban a casi 34.000 en 1914. Los barcos de vapor y el frío artificial hicieron lo mismo por la carne. Poco antes de la guerra, el país era el tercer exportador de granos del mundo.\nLa tierra venía de antes y de otros. El historiador Roy Hora escribe que era tierra «saqueada a los indígenas» en las campañas que viste en la semana 88. Buena parte ya tenía dueño cuando bajaron los inmigrantes.\nPor eso el que sembraba solía alquilar. Era el ***chacarero***: trabajaba con su familia, a menudo entre 100 y 400 hectáreas, y contrataba peones para la cosecha. Según el censo de 1914, algo más de dos tercios de las explotaciones agrícolas pampeanas estaban en tierra ajena.",
                     },
                     {
                         "h": "Moisés Ville: una colonia que bajó del Weser",
@@ -41,7 +41,7 @@ WEEK = {
                     },
                     {
                         "h": "1907: la huelga de las escobas",
-                        "r": "En agosto la municipalidad anunció una suba de impuestos y los dueños la pasaron enseguida al alquiler. En septiembre paró el primer conventillo, en San Telmo, y pidió una rebaja del 30 por ciento. A fin de mes había 400 casas en huelga. En el pico fueron casi 2.000, también en otras ciudades. Juan Suriano, el historiador que más la estudió, calculó unas 100.000 personas.\nLos hombres salían temprano a trabajar. Las que recibían al oficial de justicia eran las mujeres, con escobas, palos y amenazas de agua hirviendo. En La Boca, los chicos desfilaron con las escobas de la casa.\nEn la segunda mitad de octubre la policía, al mando del coronel Ramón Falcón, atacó a los huelguistas en San Telmo. Un oficial mató de un tiro en la frente a **Miguel Pepe**, un trabajador muy joven. Detrás del cajón, que llevaban mujeres, caminaron al menos setecientas más.",
+                        "r": "En agosto la municipalidad anunció una suba de impuestos y los dueños la pasaron enseguida al alquiler. En septiembre paró el primer conventillo, en San Telmo, y pidió una rebaja del 30 por ciento. A fin de mes había 400 casas en huelga. En el pico fueron casi 2.000, también en otras ciudades. Juan Suriano, el historiador que más la estudió, calculó unas 100.000 personas.\nLos hombres salían temprano a trabajar. Las que recibían al oficial de justicia eran las mujeres, con escobas, palos y amenazas de agua hirviendo. En La Boca, los chicos desfilaron con las escobas de la casa.\nEn la segunda mitad de octubre la policía, al mando del coronel Ramón Falcón, atacó a los huelguistas en San Telmo. Un oficial mató de un tiro en la frente a **Miguel Pepe**, un trabajador de entre 15 y 18 años, según quién lo cuente. Detrás del cajón, que llevaban mujeres, caminaron al menos setecientas más.",
                         "ex": [
                             ["«Las mujeres, armadas de escoba, palos y otros objetos los amenazaron».", "El diario *La Prensa*, sobre un oficial que tuvo que irse de un conventillo. Lo cita *La Izquierda Diario*"],
                         ],
@@ -62,12 +62,12 @@ WEEK = {
                     },
                     {
                         "h": "Un país rico, con la cuenta mal repartida",
-                        "r": "En 1913 la Argentina tenía un ingreso por persona más alto que Francia o Alemania y casi como el de Canadá, según las estimaciones que usan hoy los economistas. Entre 1880 y 1913 ese ingreso se había más que duplicado.\nEs un promedio, y los promedios esconden cosas. Quienes estudian la época señalan dos: la tierra estaba en pocas manos y había menos escuela que en otros países con ese nivel de riqueza. El precio del campo subía más rápido que los ahorros del que lo alquilaba. En la ciudad pasaba algo parecido con las piezas.\nAsí se entiende que en el mismo país convivieran el que progresaba, el que protestaba y el que se volvía. A veces eran la misma persona en años distintos.",
+                        "r": "En 1913 la Argentina tenía un ingreso por persona más alto que Francia o Alemania y casi como el de Canadá, según las estimaciones que usan hoy los economistas. En la primera década del siglo, ese ingreso había crecido más rápido que en casi todo el mundo.\nEs un promedio, y los promedios esconden cosas. Quienes estudian la época señalan dos: la tierra estaba en pocas manos y había menos escuela que en otros países con ese nivel de riqueza. El precio del campo subía más rápido que los ahorros del que lo alquilaba. En la ciudad pasaba algo parecido con las piezas.\nAsí se entiende que en el mismo país convivieran el que progresaba, el que protestaba y el que se volvía. A veces eran la misma persona en años distintos.",
                     },
                     {
                         "h": "Echar sin juicio: la Ley de Residencia",
                         "r": "En noviembre de 1902 los estibadores, que cargaban los barcos a hombro, pararon el puerto en plena temporada. El presidente Julio A. Roca pidió una ley y el Congreso la votó el sábado 22, en pocas horas. Retomaba un proyecto que el senador y escritor **Miguel Cané** había presentado en 1899 sin éxito.\nLa ley 4144 permitía al gobierno sacar del país a «todo extranjero cuya conducta comprometa la seguridad nacional o perturbe el orden público». Sin juez. El lunes siguiente empezó el estado de sitio. El diputado radical Francisco Barroetaveña dijo que era inconstitucional, porque les quitaba a cientos de miles de habitantes «sus jueces naturales».\nEl historiador Carlos Álvarez contó en los papeles de la policía 560 personas alcanzadas por esos decretos entre 1902 y 1914. Al menos dos de cada tres deportados se fueron con su mujer y sus hijos.",
-                        "warn": "No se aplicó solo a los que ponían bombas. Entre los primeros expulsados hubo catorce panaderos, y un gran diario de la época, *La Prensa*, denunció que muchos ni siquiera eran anarquistas.",
+                        "warn": "La ley salió por la huelga del puerto, pero de ese gremio echaron primero a tres dirigentes. El grupo más castigado fueron los panaderos: catorce expulsados. La policía los tenía en la mira por sus huelgas, algunas violentas, y por un ataque con ácido que dejó ciego a un agente.",
                     },
                     {
                         "h": "Falcón y Radowitzky",
@@ -80,7 +80,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la escuela: fabricar argentinos",
-                        "r": "¿Cómo se hace un país con chicos que en la casa hablan genovés, gallego o ídish? Buena parte de la respuesta fue la escuela, con mucha enseñanza patriótica. La **ley 1420**, del 8 de julio de 1884, mandaba que la escuela primaria fuera obligatoria y gratuita, de los 6 a los 14 años. La religión la podía enseñar un ministro de cada culto, a los chicos de su comunidad, antes o después de clase.\nEnseñaba a leer a todos en la misma lengua, varones y mujeres. Las nenas tenían además labores y economía doméstica; los varones, ejercicios militares.\nDespués se sumó el servicio militar obligatorio, donde el hijo del italiano y el peón salteño dormían en la misma cuadra.",
+                        "r": "¿Cómo se hace un país con chicos que en la casa hablan genovés, gallego o ídish? Buena parte de la respuesta fue la escuela, con mucha enseñanza patriótica. La **ley 1420**, del 8 de julio de 1884, mandaba que la escuela primaria fuera obligatoria y gratuita, de los 6 a los 14 años. La religión la podía enseñar un ministro de cada culto, a los chicos de su comunidad, antes o después de clase.\nEnseñaba a leer a todos en la misma lengua, varones y mujeres. Las nenas tenían además labores y economía doméstica; los varones, ejercicios militares.\nEn 1901 se sumó el servicio militar obligatorio, que juntaba en un cuartel a muchachos de familias muy distintas.",
                     },
                     {
                         "h": "Cambió el voto, para algunos",
@@ -109,7 +109,7 @@ WEEK = {
         traduccion="original",
         vista=[["la primera edición (Buenos Aires, 1904), digitalizada por el Ministerio de Trabajo. Modernizamos los acentos", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1.pdf"]],
         contexto="En enero de 1904, durante la segunda presidencia de Roca, el gobierno ordenó averiguar en qué condiciones se trabajaba fuera de Buenos Aires. El ministro Joaquín V. González le encargó a Bialet Massé que recorriera las provincias. Viajó por el Chaco, Santa Fe, Tucumán, Salta, Jujuy, La Rioja y otras. Midió temperaturas, la fuerza de los brazos con un aparato, el largo de la jornada y los precios del almacén. Ese mismo año hizo un segundo viaje.",
-        quien="Un médico que también sabía de derecho y que llevaba treinta y un años trabajando en la Argentina. No escribe como un funcionario neutral: se indigna, discute y propone. Cree en la ciencia de su tiempo, con sus ideas sobre las razas, y las da vuelta: dice que el obrero criollo es superior al importado.",
+        quien="Un médico que también sabía de derecho. Él mismo había bajado de un barco: era catalán y llevaba unos treinta y un años en la Argentina. No escribe como un funcionario neutral: se indigna, discute y propone. Cree en la ciencia de su tiempo, con sus ideas sobre las razas, y las da vuelta: dice que el obrero criollo es superior al importado.",
         para_quien="Para el ministro, al que le habla de «Vuestra Excelencia» en todo el informe. Quería convencer al gobierno y al Congreso de que hacía falta una ley.",
         tramos=[
             tramo(
@@ -135,7 +135,7 @@ WEEK = {
             voz(
                 "Gino Germani", "*Política y sociedad en una época de transición* (edición de 1966)",
                 "La mezcla funcionó y fue rápida. En una sociedad que se modernizaba, las diferencias entre inmigrantes y nativos se fueron deshaciendo, y el camino principal fue el matrimonio. De esa fusión salió una sociedad nueva, distinta de la criolla y de la europea.",
-                "Fue el primero que intentó un estudio sistemático de la inmigración en el país. Usó un estudio de los casamientos de Buenos Aires en el que las uniones entre paisanos iban bajando con los años. Y tenía un argumento fuerte: entre los recién llegados sobraban varones, así que muchos tenían que buscar esposa fuera de su grupo.",
+                "No se quedó en la impresión: fue a los números. Usó un estudio de los casamientos de Buenos Aires en el que las uniones entre paisanos iban bajando con los años. Y tenía un argumento fuerte: entre los recién llegados sobraban varones, así que muchos tenían que buscar esposa fuera de su grupo.",
                 "Los promedios tapan la primera generación. En 1890, en casi dos de cada tres casamientos porteños los dos novios eran extranjeros. Y todavía en 1936, según los cuadros de la demógrafa Susana Torrado, seis de cada diez jefes de familia italianos vivían con una italiana.",
                 postura="Hubo fusión, y rápida",
             ),
@@ -159,7 +159,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="septiembre de 1907", lugar="un conventillo de San Telmo, Buenos Aires",
-        situacion="Sos una de las inquilinas de la casa donde va a empezar todo, en la calle Ituzaingó. Le dicen «Los Cuatro Diques», tiene cuatro patios y viven más de cien familias. Cosés para afuera en la misma pieza donde duermen tus hijos.\nEl dueño acaba de anunciar que el alquiler sube un 47 por ciento. Ya pagás cerca de un cuarto de lo que entra en la casa. Algunos vecinos arman una comisión, con un tal Amaro Crocci de presidente, y proponen no pagar hasta que bajen el precio. En la calle se empieza a hablar de otros conventillos. Hay anarquistas y socialistas que tienen su propia idea de lo que conviene. Esta noche hay asamblea en el patio.",
+        situacion="Sos una de las inquilinas de la casa donde va a empezar todo, en la calle Ituzaingó. Le dicen «El Cuatro Diques», tiene cuatro patios y viven más de cien familias. Cosés para afuera en la misma pieza donde duermen tus hijos.\nEl dueño acaba de anunciar que el alquiler sube un 47 por ciento. Ya pagás cerca de un cuarto de lo que entra en la casa. Algunos vecinos arman una comisión, con un tal Amaro Crocci de presidente, y proponen no pagar hasta que bajen el precio. En la calle se empieza a hablar de otros conventillos. Hay anarquistas y socialistas que tienen su propia idea de lo que conviene. Esta noche hay asamblea en el patio.",
         sabian="Que no pagar terminaba en desalojo, aunque los trámites podían tardar un mes o más. Que conseguir otra pieza era difícil. Que con la Ley de Residencia un extranjero señalado por la policía podía acabar en un barco.",
         no_sabian="Que en semanas los iban a seguir miles de casas. Que los grandes gremios iban a ayudar poco. Que la policía iba a matar a un muchacho. Que muchos dueños iban a ceder y después volver a subir.",
         opciones=[
@@ -189,7 +189,7 @@ WEEK = {
         ["Ley de Residencia", "La ley 4144, de 1902: el gobierno podía expulsar a un extranjero sin que interviniera un juez.",
          "En octubre de 1907 expulsaron con ella a siete militantes.", "Una ley que regula los papeles para quedarse a vivir. Esta servía para echar."],
         ["Estado de sitio", "Suspensión temporaria de algunas garantías de la Constitución: se puede detener gente sin orden de un juez.",
-         "Empezó a regir el 24 de noviembre de 1902 por una huelga, y volvió en mayo de 1910.", "El *sitio* de una ciudad rodeada por un ejército. La expresión viene de ahí, pero acá no hay murallas."],
+         "Empezó a regir el 24 de noviembre de 1902 por una huelga, y volvió después del atentado contra Falcón, en 1909, y en mayo de 1910.", "El *sitio* de una ciudad rodeada por un ejército. La expresión viene de ahí, pero acá no hay murallas."],
         ["Endogamia", "Costumbre de casarse con alguien del mismo grupo: del mismo pueblo, país, religión o clase.",
          "En 1936, más de siete de cada diez jefes de familia españoles de Buenos Aires vivían con una española.", "La prohibición de casarse afuera. Casi siempre era preferencia, cercanía o presión de la familia."],
         ["Pluralismo cultural", "Idea de que varios grupos conviven en una sociedad sin perder sus costumbres ni sus instituciones.",
@@ -232,7 +232,7 @@ WEEK = {
     "seguir": [
         obra("historia", "Fernando Devoto", "Historia de la inmigración en la Argentina", 2003, "El libro de referencia: quiénes vinieron, de qué pueblos, cómo se organizaron y cuántos se fueron. Muchas cifras de esta semana vienen de ahí, citadas por otros."),
         obra("historia", "Juan Suriano", "La huelga de inquilinos de 1907", 1983, "El estudio que citan todos los que escribieron después sobre las escobas, los desalojos y Miguel Pepe."),
-        obra("cuento", "Alberto Gerchunoff", "Los gauchos judíos", 1910, "Estampas de las colonias judías, reunidas en un libro que salió para el Centenario y fue un éxito. De ahí viene la expresión «gauchos judíos».", dp=True),
+        obra("cuento", "Alberto Gerchunoff", "Los gauchos judíos", 1910, "Estampas de las colonias judías, reunidas en un libro que salió el año del Centenario. Él mismo se había criado en una de ellas.", dp=True),
         obra("novela", "Roberto J. Payró", "Divertidas aventuras del nieto de Juan Moreira", 1910, "Un muchacho de provincia hace carrera política a fuerza de trampas. Para entender, riéndote, por qué hacía falta la Ley Sáenz Peña.", dp=True),
         obra("película", "Juan José Jusid", "Los gauchos judíos", 1975, "La versión en cine del libro de Gerchunoff, con Pepe Soriano y China Zorrilla."),
         obra("película", "Ricardo Wullicher", "Quebracho", 1974, "La historia de La Forestal, la empresa inglesa que explotó los montes del norte de Santa Fe. El mundo de los obrajes que recorrió Bialet Massé."),
@@ -241,11 +241,10 @@ WEEK = {
     "fuentes": [
         ["Juan Bialet Massé, *Informe sobre el estado de las clases obreras en el interior de la República*, tomo I (1904), páginas IV, V, 43 y 44", "https://www.argentina.gob.ar/sites/default/files/bialetmasse_tomo1.pdf"],
         ["Lucas Poy y Alejandro Belkin, capítulo sobre la huelga de inquilinos de 1907, en *Rent Strikes* (UCL Press, 2025)", "https://discovery.ucl.ac.uk/id/eprint/10215940/1/Rent-Strikes.pdf"],
-        ["James Baer, «Tenant Mobilization and the 1907 Rent Strike in Buenos Aires», *The Americas* 49 (1993), presentación", "https://www.cambridge.org/core/journals/americas/article/tenant-mobilization-and-the-1907-rent-strike-in-buenos-aires/55506EA97393D5F0CC6DD5F890885047"],
         ["Carlos Álvarez, «La Huelga de Inquilinos de 1907 en Rosario», *Sociohistórica* 49 (2022)", "https://www.sociohistorica.fahce.unlp.edu.ar/article/view/she155/15128"],
         ["Artículo sobre las escobas y el funeral de Miguel Pepe, revista de la Facultad de Arquitectura de la UBA", "https://publicacionescientificas.fadu.uba.ar/index.php/GADU/article/download/2533/2672/8014"],
         ["Artículo sobre mujeres y conventillos en 1907, *e-l@tina* 21 (UBA): cita las memorias de Juana Rouco Buela", "https://publicaciones.sociales.uba.ar/index.php/elatina/article/download/9044/pdf"],
-        ["*Infobae*, «La huelga de las escobas» (2019): la calle Ituzaingó, «Los Cuatro Diques», los conventillos de 1904 y el texto de la ley 4144", "https://www.infobae.com/sociedad/2019/08/14/la-huelga-de-las-escobas-cuando-las-mujeres-de-los-conventillos-salieron-a-la-calle-para-barrer-la-injusticia-por-el-aumento-en-los-alquileres/"],
+        ["*Infobae*, «La huelga de las escobas» (2019): la calle Ituzaingó, «El Cuatro Diques», los conventillos de 1904 y el texto de la ley 4144", "https://www.infobae.com/sociedad/2019/08/14/la-huelga-de-las-escobas-cuando-las-mujeres-de-los-conventillos-salieron-a-la-calle-para-barrer-la-injusticia-por-el-aumento-en-los-alquileres/"],
         ["*La Izquierda Diario*, «Huelga de alquileres»: las citas de *La Prensa* y de *Caras y Caretas*", "https://www.laizquierdadiario.com/Huelga-de-alquileres?amp=1"],
         ["Centro Federal de Educación Política de Alemania (bpb), perfil migratorio de la Argentina: llegadas, retornos y salarios, según Devoto y Williamson", "https://www.bpb.de/themen/migration-integration/regionalprofile/english-version-country-profiles/203942/historical-developments-of-immigration-and-emigration/"],
         ["Susana Torrado, «Raíces de las diferencias étnicas en Argentina. Endogamia y homogamia durante 1870-1930»", "https://www.sociales.uba.ar/wp-content/uploads/19-Susana-Torrado-Ra%C3%ADces.pdf"],
@@ -264,13 +263,18 @@ WEEK = {
         ["Ley 1420 de educación común (1884), Wikisource", "https://es.wikisource.org/wiki/Ley_1420_de_educaci%C3%B3n_com%C3%BAn"],
         ["Ley 8871 (Sáenz Peña), texto original", "https://www.argentina.gob.ar/normativa/nacional/ley-8871-310143/texto"],
         ["Sandra Caponi, sobre Ingenieros y Bialet Massé, *Mundos do Trabalho* (2015)", "http://dx.doi.org/10.5007/1984-9222.2014v7n13p43"],
-        ["Nora Mendizábal, sobre el método de Bialet Massé, *RELMECS* 4 (2014)", "http://www.relmecs.fahce.unlp.edu.ar/"],
-        ["Eric Johns, sobre los relatos del origen del tango (2020), resumen", "https://zenodo.org/records/4745305/files/9-Johns.pdf"],
+        ["Eric Johns, «Tangos Intertextuales: Significación y Raza en Historias de Tango», *Música Oral del Sur* 17 (2020), resumen", "https://zenodo.org/records/4745305"],
+        ["*Fulls del Museu Arxiu de Santa Maria* (Mataró): el origen catalán de Juan Bialet Massé y su llegada en 1873", "https://raco.cat/index.php/FullsMASMM/article/download/387341/513779/617078"],
+        ["Gabriela Dalla Corte, sobre las mujeres en el Grito de Alcorta y la memoria de María Robotti, *La Aljaba* (2013)", "https://diposit.ub.edu/dspace/handle/2445/67715"],
+        ["*La Capital* (Rosario), «Francisco Netri, el abogado de los campesinos»: el asesinato del 5 de octubre de 1916", "https://www.lacapital.com.ar/mas/francisco-netri-el-abogado-los-campesinos-n1258399.html"],
+        ["*Avotaynu*, Paul Armony, sobre los colonos del *Weser* y las tierras que no les entregaron", "https://avotaynuonline.com/2007/07/immigrants-to-argentina-listed-as-baron-de-hirsch-colonists-by-paul-armony/"],
+        ["*Infobae*, «Qué fue la Revolución del Parque» (2015)", "https://www.infobae.com/2015/07/25/1743695-que-fue-la-revolucion-del-parque-y-como-altero-el-curso-la-politica-argentina/"],
     ],
     "dudas": [
-        "El día en que mataron a Miguel Pepe cambia según la fuente: entre el 22 y el 24 de octubre de 1907, y una nota periodística lo pone el 1. Seguimos el trabajo de Poy y Belkin, que lleva al 22.",
-        "El nombre «Los Cuatro Diques» y la dirección salen de la prensa actual. Esa nota habla de 132 familias; un trabajo académico, de unos 130 inquilinos.",
+        "El día en que mataron a Miguel Pepe cambia según la fuente: entre el 22 y el 24 de octubre de 1907, y una nota periodística lo pone el 1. Seguimos el trabajo de Poy y Belkin, que lleva al 22. Tampoco hay acuerdo sobre la edad: las notas dicen 15, 17 o 18 años.",
+        "El nombre «El Cuatro Diques» y la dirección salen de la prensa actual. Esa nota habla de 132 familias; un trabajo académico, de unos 130 inquilinos.",
         "No pudimos abrir los libros de Germani y Suriano ni los artículos de Szuchman y Baily: los contamos por trabajos que los resumen.",
-        "El resumen de la Revolución del Parque se apoya en Wikipedia.",
+        "El resumen de la Revolución del Parque se apoya en notas de divulgación, no en un libro de historia.",
+        "Bialet Massé decía haber nacido en Mataró. Un historiador argentino, Norberto Huber, sostiene que nació en Argentona, cerca de ahí, y con otro nombre.",
     ],
 }

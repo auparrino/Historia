@@ -8,7 +8,7 @@ WEEK = {
     "tema": "Brasil, Chile, Uruguay, el Cóndor, Perú, Centroamérica y Colombia; los Chicago Boys; las comisiones de la verdad",
     "focus": "En 1978, en el Teatro Caupolicán de Santiago, una mujer baila una cueca. Es un baile de pareja, pero al lado no hay nadie. En el pecho lleva la foto de un hombre que los agentes del Estado se llevaron. ¿Cómo llegó medio continente a tener miles de personas buscando a los suyos?",
     "keys": [
-        "Brasil abrió la serie en **1964**. En Chile y en Uruguay los golpes fueron en **1973**. Cada dictadura tuvo su propia historia, y desde 1975 coordinaron la persecución con el **Plan Cóndor**.",
+        "Paraguay ya vivía bajo una dictadura desde 1954. Brasil abrió en **1964** una serie nueva de golpes. En Chile y en Uruguay los golpes fueron en **1973**. Cada dictadura tuvo su propia historia, y desde 1975 coordinaron la persecución con el **Plan Cóndor**.",
         "Salvador Allende ganó en **1970** con poco más de un tercio de los votos. Cayó en medio de una crisis económica, un país partido en dos y una campaña encubierta de **Estados Unidos** en su contra.",
         "En el Perú, **Sendero Luminoso** empezó una guerra justo cuando volvía la democracia. La Comisión de la Verdad estimó **69.280 muertos**; tres de cada cuatro víctimas registradas hablaban de chicos quechua u otra lengua originaria.",
         "En **Guatemala**, una comisión apoyada por la ONU atribuyó al Estado el 93% de las violaciones que registró y concluyó que hubo **actos de genocidio** contra pueblos mayas.",
@@ -22,23 +22,23 @@ WEEK = {
                 "h": "De Brasil a Guatemala: qué pasó",
                 "blocks": [
                     {
-                        "h": "Brasil, 1964: el primero de la serie",
+                        "h": "Brasil, 1964: empieza una serie",
                         "r": "El 13 de marzo de 1964, en Río de Janeiro, el presidente João Goulart habló ante miles de personas y defendió las «reformas de base»: un paquete de cambios que incluía repartir tierras. Para sus enemigos fue la señal. Entre el 31 de marzo y el 1 de abril, los militares lo sacaron del gobierno.\nNo estuvieron solos. Había organizaciones civiles conservadoras que trabajaban contra Goulart desde antes, y diarios importantes que aplaudieron. Uno de ellos, el *Jornal do Brasil*, recién tomó distancia después del Acto Institucional número 5, de diciembre de 1968. Ese decreto permitió echar a políticos elegidos y suspendió el *habeas corpus*, el pedido urgente a un juez para que aparezca un detenido.\nLa Comisión Nacional de la Verdad brasileña confirmó en 2014 **434 muertos y desaparecidos** y una práctica sistemática de tortura.",
-                        "warn": "Esos 434 no incluyen a los pueblos indígenas. En otra parte del informe, la misma comisión calculó al menos 8.350 indígenas muertos por la acción o el abandono del Estado, en los casos que pudo estudiar.",
+                        "warn": "Esos 434 no incluyen a los pueblos indígenas. En otra parte del informe, la misma comisión calculó al menos 8.350 indígenas muertos por la acción o el abandono del Estado. Esa cuenta cubre de 1946 a 1988, más que la dictadura, y solo los pocos pueblos que pudo estudiar.",
                     },
                     {
                         "h": "Chile: mil días de Allende",
-                        "r": "Salvador Allende, médico y socialista, ganó la elección del 4 de septiembre de 1970 con el 36% de los votos, apenas arriba del candidato de la derecha. Como nadie llegó a la mitad, decidió el Congreso, y lo votó. Su plan era llegar al socialismo con la Constitución en la mano.\nEl primer año fue una fiesta para muchos bolsillos. Los sueldos subieron más de un 20% por encima de los precios y el desempleo bajó. El Estado se quedó con las grandes minas de cobre, los bancos y muchas fábricas.\nDespués se dio vuelta. Faltaron productos, creció el mercado negro y en 1973 los precios subieron más de un 600%. Hubo huelgas que paralizaron el país. Aun así, en las elecciones de marzo de 1973 el gobierno sacó alrededor del 45%. Chile estaba partido, y ninguna mitad podía con la otra.",
+                        "r": "Salvador Allende, médico y socialista, ganó la elección del 4 de septiembre de 1970 con el 36% de los votos, apenas arriba del candidato de la derecha. Como nadie llegó a la mitad, decidió el Congreso, y lo votó. Su plan era llegar al socialismo con la Constitución en la mano.\nEl primer año fue una fiesta para muchos bolsillos. Los sueldos subieron más de un 20% por encima de los precios y el desempleo bajó. El Estado se quedó con las grandes minas de cobre, los bancos y muchas fábricas.\nDespués se dio vuelta. Faltaron productos, creció el mercado negro y en 1973 los precios subieron más de un 600%. Hubo huelgas que paralizaron el país. Aun así, en las elecciones de marzo de 1973 el gobierno sacó el 43,4%, más que en 1970. Chile estaba partido, y ninguna mitad podía con la otra.",
                     },
                     {
                         "h": "El martes 11 de septiembre de 1973",
-                        "r": "Esa mañana, desde el palacio de La Moneda, Allende habló varias veces por radio. Al principio todavía confiaba en que una parte del Ejército lo defendiera. Alrededor de las nueve ya sabía que no. Las emisoras que lo transmitían iban siendo bombardeadas.\nEn el último mensaje avisó que no iba a renunciar. Le habló a la campesina, a la obrera, a los jóvenes. Después los aviones atacaron el palacio, y Allende murió adentro. Durante años se discutió cómo; en 2011 los peritos forenses del Estado exhumaron el cuerpo y concluyeron que se había suicidado.\nUna junta militar, con el general Augusto Pinochet a la cabeza, tomó el poder y lo tuvo casi diecisiete años. El Estado chileno reconoce hoy **3.216 muertos y desaparecidos** y **38.254 sobrevivientes** de la prisión política y la tortura.",
+                        "r": "Esa mañana, desde el palacio de La Moneda, Allende habló varias veces por radio. Al principio todavía confiaba en que una parte del Ejército lo defendiera. Alrededor de las nueve ya sabía que no. Las emisoras que lo transmitían iban siendo bombardeadas.\nEn el último mensaje avisó que no iba a renunciar. Le habló a la campesina, a la obrera, a los jóvenes. Después los aviones atacaron el palacio, y Allende murió adentro. Durante años se discutió cómo; en 2011 los peritos forenses del Estado exhumaron el cuerpo y concluyeron que se había suicidado.\nUna junta militar, con el general Augusto Pinochet a la cabeza, tomó el poder y lo tuvo casi diecisiete años. Con las cifras que quedaron en 2011, el Estado chileno reconoce **3.216 muertos y desaparecidos** y **38.254 sobrevivientes** de la prisión política y la tortura.",
                         "ex": [["«Pagaré con mi vida la lealtad del pueblo.»", "Salvador Allende, último mensaje por Radio Magallanes, 11 de septiembre de 1973 (texto en Wikisource)"]],
                         "warn": "Vas a encontrar versiones del discurso con palabras distintas: circulan transcripciones hechas de oído, y a veces se mezclan dos mensajes de esa misma mañana.",
                     },
                     {
                         "h": "Uruguay y el Cóndor: fronteras que no protegen",
-                        "r": "Uruguay tenía fama de país tranquilo. En 1973 también cayó en una dictadura, que duró hasta 1985. Miles de uruguayos, chilenos, paraguayos y bolivianos habían cruzado fronteras buscando refugio, muchos hacia la Argentina.\nA fines de noviembre de 1975, el jefe de la policía secreta chilena, Manuel Contreras, reunió en Santiago a oficiales de inteligencia de la Argentina, Bolivia, Paraguay y Uruguay. De ahí salió el **Plan Cóndor**: un acuerdo para compartir datos, secuestrar y matar opositores fuera de su país. Brasil se sumó después.\nUn equipo de la investigadora Francesca Lessa contó al menos **805 víctimas** de esa persecución entre fronteras, de 1969 a 1981. La mayoría eran de Uruguay, la Argentina y Chile. El número arranca antes de 1975 porque la colaboración ya existía, sin nombre ni acta.",
+                        "r": "Uruguay tenía fama de país tranquilo. El 27 de junio de 1973 el propio presidente elegido, Juan María Bordaberry, cerró el Parlamento con apoyo de los militares. La dictadura duró hasta 1985, tuvo miles de presos políticos y usó la tortura como método. En Paraguay mandaba el general Alfredo Stroessner desde 1954, y en Bolivia, Hugo Banzer desde 1971. Miles de uruguayos, chilenos, paraguayos y bolivianos habían cruzado fronteras buscando refugio, muchos hacia la Argentina.\nA fines de noviembre de 1975, el jefe de la policía secreta chilena, Manuel Contreras, reunió en Santiago a oficiales de inteligencia de la Argentina, Bolivia, Paraguay y Uruguay. La Argentina todavía tenía un gobierno constitucional; el golpe llegó cuatro meses después. De ahí salió el **Plan Cóndor**: un acuerdo para compartir datos, secuestrar y matar opositores fuera de su país. Brasil se sumó después.\nUn equipo de la investigadora Francesca Lessa contó al menos **805 víctimas** de esa persecución entre fronteras, de 1969 a 1981. Casi la mitad, 384, eran de Uruguay; 191, de la Argentina, y 115, de Chile. El número arranca antes de 1975 porque la colaboración ya existía, sin nombre ni acta.",
                     },
                     {
                         "h": "Perú: la guerra que Lima tardó en ver",
@@ -163,7 +163,7 @@ WEEK = {
     "decision": decision(
         cuando="fines de abril de 1988", lugar="Santiago de Chile",
         situacion="Sos dirigente de un partido de izquierda que la dictadura persiguió durante quince años. Pinochet va a hacer un plebiscito: si gana el Sí, sigue en el poder hasta 1997. Para votar hay que anotarse en los registros electorales, que están abiertos desde febrero de 1987.\nLa Concertación de Partidos por el No ya se armó, con democristianos, socialistas, radicales y humanistas. El Partido Comunista todavía no se sumó. Sobre la mesa tenés un informe de un grupo de análisis que asesora a la campaña. Dice que si la inscripción sigue al ritmo de marzo, el No va a perder unos 600.000 votos en los barrios populares de Santiago. La gente de ahí duda: cree que un lápiz no va a sacar a un general.",
-        sabian="Que Pinochet ya había hecho consultas en 1978 y en 1980, sin registros electorales y con graves irregularidades. Que las reglas las había escrito él. Que a fines de marzo había más de cinco millones de inscritos, y que en los barrios pobres faltaban muchos.",
+        sabian="Que Pinochet ya había hecho consultas en 1978 y en 1980, sin registros electorales y con graves irregularidades. Que las reglas las había escrito él. Que ya había millones de inscritos, y que en los barrios pobres de Santiago faltaban muchos.",
         no_sabian="Que iba a haber una franja de propaganda en televisión, con la oposición en pantalla durante casi un mes. Que se iba a inscribir el 92% de los habilitados. Y lo principal: si el gobierno iba a aceptar una derrota.",
         opciones=[
             opcion("Anotarse, hacer campaña casa por casa y votar No.", "la Concertación de Partidos por el No",
@@ -181,7 +181,7 @@ WEEK = {
     "vocab": [
         ["Ley de caducidad", "La ley uruguaya de 1986 por la que el Estado renunció a castigar los crímenes de militares y policías durante la dictadura.",
          "Los familiares juntaron firmas para anularla y perdieron el referéndum de 1989.", "Un indulto, que perdona a una persona ya condenada: esta ley cortaba los casos antes de llegar al juicio."],
-        ["Plan Cóndor", "El acuerdo secreto de varias dictaduras sudamericanas para perseguir opositores más allá de sus fronteras, sellado en Santiago en 1975.",
+        ["Plan Cóndor", "El acuerdo secreto entre los servicios de inteligencia de varios países sudamericanos, casi todos en dictadura, para perseguir opositores más allá de sus fronteras, sellado en Santiago en 1975.",
          "Un uruguayo refugiado en Buenos Aires podía ser secuestrado por agentes de los dos países.", "Toda la represión de la época: la mayoría de las víctimas cayó en su propio país y sin necesidad del Cóndor."],
         ["Doctrina de la seguridad nacional", "La idea militar de que el peor enemigo está adentro del país y que combatirlo vale más que las garantías de la ley.",
          "Con esa lógica, un maestro que organizaba un sindicato podía ser tratado como un combatiente.", "La defensa nacional común, que prepara al ejército para una guerra contra otro Estado."],
@@ -219,7 +219,7 @@ WEEK = {
         hito(1970.68, "septiembre de 1970", "Salvador Allende gana las elecciones en Chile con poco más de un tercio de los votos."),
         hito(1973.69, "11 de septiembre de 1973", "Golpe de Estado en Chile. Muere Allende y Pinochet toma el poder.", clave=True),
         hito(1975.33, "abril de 1975", "Cae Saigón y termina la guerra de Vietnam.", mientras="en Vietnam"),
-        hito(1975.9, "noviembre de 1975", "Cinco dictaduras acuerdan en Santiago el Plan Cóndor."),
+        hito(1975.9, "noviembre de 1975", "Los servicios de inteligencia de cinco países acuerdan en Santiago el Plan Cóndor."),
         hito(1978.2, "1978", "Se baila por primera vez la cueca sola en un teatro de Santiago."),
         hito(1980.4, "1980", "Sendero Luminoso empieza la guerra en el Perú, mientras el país vuelve a votar."),
         hito(1981.95, "diciembre de 1981", "El batallón Atlacatl masacra a la población de El Mozote, en El Salvador."),
@@ -242,10 +242,16 @@ WEEK = {
         "La fecha en que se llevaron a Arquímedes Ascarza aparece como 2 de julio y como 12 de julio de 1983, según la fuente; por eso ponemos solo el mes.",
         "El total de muertos del Perú se discute: el economista Silvio Rendón calculó en 2019 unos 48.000, con más peso del Estado, y los autores de la cuenta original le contestaron que su método deja afuera muertes ya documentadas. De Rendón vimos el resumen de otros, no su artículo.",
         "Algunos médicos forenses cuestionaron la autopsia de Allende de 1973. La pericia de 2011 concluyó suicidio; la conocemos por la prensa, sin haber visto el informe técnico.",
+        "El libro de Arturo Valenzuela sobre la caída de la democracia chilena lo conocemos por una reseña; no pudimos abrir el libro.",
         "No encontramos el día exacto de 1988 en que el Partido Comunista chileno pasó a llamar a votar No.",
         "La fecha del 8 de marzo de 1978 para el estreno de la cueca sola la da la prensa; no pudimos abrir un estudio académico que la confirme, y por eso escribimos solo el año.",
     ],
     "fuentes": [
+        ["Memoria Chilena, «Elecciones parlamentarias de marzo de 1973»", "https://www.memoriachilena.gob.cl/602/w3-article-93515.html"],
+        ["Ministerio Público Fiscal argentino, «La Operación Cóndor»", "https://www.mpf.gob.ar/plan-condor/la-operacion-condor-proceso/"],
+        ["El Mostrador, «Plan Cóndor: el mapa de la barbarie» (2022): las víctimas por país, según Lessa", "https://www.elmostrador.cl/destacado/2022/03/14/plan-condor-el-mapa-de-la-barbarie/"],
+        ["Radio Universidad de Chile y RFI, a 50 años del golpe en Uruguay (2023)", "https://radio.uchile.cl/2023/06/27/uruguay-conmemora-50-anos-del-golpe-de-estado-ratificando-su-compromiso-democratico/"],
+        ["CEH de Guatemala, *Memoria del silencio*: conclusiones en castellano (1999)", "https://www.almendron.com/tribuna/wp-content/uploads/2017/09/UNDP_gt_PrevyRecu_MemoriadelSilencio.pdf"],
         ["CVR del Perú, *Informe final*, tomo VIII, «Conclusiones generales» (2003)", "https://cverdad.org.pe/ifinal/pdf/TOMO%20VIII/CONCLUSIONES%20GENERALES.pdf"],
         ["Patrick Ball, «The Statistics of Mortality Due to Conflict in Peru» (HRDAG, 2019): la respuesta a Rendón", "https://hrdag.org/2019/03/25/the-statistics-of-mortality-due-to-conflict-in-peru/"],
         ["Salvador Allende, último mensaje por radio, en Wikisource", "https://es.wikisource.org/wiki/%C3%9Altima_alocuci%C3%B3n_de_Salvador_Allende"],
@@ -260,11 +266,7 @@ WEEK = {
         ["Memoria Chilena, «Conformación de la ideología neoliberal en Chile (1955-1978)»", "https://www.memoriachilena.gob.cl/602/w3-article-31415.html"],
         ["Observatorio de DDHH, Universidad Diego Portales: las cifras oficiales de víctimas en Chile", "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2023/09/Cifras-DD-EP-exPP-reconocidos-a-Ago2013.pdf"],
         ["Chilevisión, «La historia de la Cueca Sola, a 45 años de su primera presentación» (2023)", "https://www.chilevision.cl/noticias/la-historia-de-la-cueca-sola-a-45-anos-de-su-primera-presentacion"],
-        ["Conflict Textiles (Universidad del Ulster), arpillera *La Cueca Sola*", "https://cain.ulster.ac.uk/conflicttextiles/search-quilts2/fulltextiles1/?id=219"],
-        ["Francesca Lessa sobre el sistema Cóndor (University College London, 2025)", "https://www.ucl.ac.uk/news/2025/nov/analysis-secret-system-terrorised-exiled-south-american-dissidents-50-years-ago"],
-        ["Ministerio Público Fiscal argentino, «La Operación Cóndor»", "https://www.mpf.gob.ar/plan-condor/la-operacion-condor-proceso/"],
         ["*Luchas contra la impunidad* (Uruguay): la ley de caducidad y el referéndum", "https://discovery.ucl.ac.uk/10192650/1/luchas%20contra%20impunidad.pdf"],
-        ["CEH de Guatemala, *Memory of Silence*: conclusiones (1999)", "https://www.ca1.uscourts.gov/sites/ca1/files/citations/Guatemala%20Memory%20of%20Silence%20Report%20of%20the%20Commission%20for%20Historical%20Clarification%20Conclusions%20and%20Recommendations.pdf"],
         ["Comisión de la Verdad para El Salvador, *From Madness to Hope* (ONU, 1993)", "http://www.derechos.org/nizkor/salvador/informes/truth.html"],
         ["Agência Brasil, sobre el informe de la Comisión Nacional de la Verdad (2014)", "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2014-12/comissao-reconhece-mais-de-200-desaparecidos-politicos-durante"],
         ["Marcos Napolitano, guía de lecturas sobre el golpe de 1964 (Universidad de San Pablo)", "https://fflch.usp.br/sites/fflch.usp.br/files/2017-11/Golpe%20civil-militar%20de%201964.pdf"],
@@ -274,7 +276,6 @@ WEEK = {
         ["Comité de Análisis Político, reunión del 27 de abril de 1988 (archivo Ricardo Lagos, UDP)", "https://arle.udp.cl/uploads/r/null/0/9/5/095dca27fb424b02ac093fe603d9955ae340ebec3e3a7fef11560d886e1c4bca/267999.pdf"],
         ["CIPER, el plebiscito, la represión y la inscripción electoral", "https://www.ciperchile.cl/?p=76053"],
         ["Emol, el papel de los partidos en el plebiscito (2018)", "https://www.emol.com/noticias/Nacional/2018/08/31/918961/Triunfo-del-NO-El-rol-que-jugaron-los-actuales-partidos-en-el-trascendental-plebiscito-de-1988.html"],
-        ["Memoria Chilena, «Concertación de Partidos por el No»", "https://www.memoriachilena.gob.cl/602/w3-article-92967.html"],
         ["Cooperativa, el resultado del plebiscito, voto por voto", "https://www.cooperativa.cl/noticias/site/artic/20061004/pags-amp/20061004202727.html"],
     ],
 }

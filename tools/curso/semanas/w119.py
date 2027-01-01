@@ -23,12 +23,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Nueve comandantes en el banquillo",
-                        "r": "El 22 de abril de 1985, en el Palacio de Justicia de Buenos Aires, seis jueces civiles empezaron a escuchar testigos. Los acusados eran nueve jefes de las juntas militares, los grupos de tres comandantes que habían gobernado la dictadura (semana 117). Los había mandado juzgar Raúl Alfonsín, presidente desde diciembre de 1983.\nDeclararon 833 personas: sobrevivientes, familiares, peritos, gente de las fuerzas de seguridad. El fiscal Julio César Strassera eligió 709 casos entre los miles que había. El **9 de diciembre** el tribunal condenó a cinco y absolvió a cuatro. Videla y Massera recibieron reclusión perpetua; Viola, 17 años; Lambruschini, 8; Agosti, cuatro y medio.\nLos jueces dieron por probado que las juntas habían armado un sistema ilegal para secuestrar, torturar y matar.",
+                        "r": "El 22 de abril de 1985, en el Palacio de Justicia de Buenos Aires, seis jueces civiles empezaron a escuchar testigos. Los acusados eran nueve jefes de las juntas militares, los grupos de tres comandantes que habían gobernado la dictadura (semana 117). Los había mandado juzgar Raúl Alfonsín, presidente desde diciembre de 1983.\nDeclararon 833 personas: sobrevivientes como Adriana Calvo, secuestrada cuando estaba embarazada, familiares, peritos, militares. Entre el público estaban las Madres y las Abuelas de Plaza de Mayo. El fiscal Julio César Strassera eligió 709 casos entre los miles que había. El **9 de diciembre** el tribunal condenó a cinco y absolvió a cuatro. Videla y Massera recibieron penas perpetuas; Viola, 17 años; Lambruschini, 8; Agosti, cuatro y medio.\nLos jueces dieron por probado que las juntas habían armado un sistema ilegal para secuestrar, torturar y matar.",
                         "tip": "El fiscal pidió perpetua para cinco y penas de 10 a 15 años para los otros cuatro. El tribunal bajó casi todas las penas porque decidió que cada comandante respondía por su propia fuerza.",
                     },
                     {
                         "h": "Abrir, cerrar y volver a abrir",
-                        "r": "Había miles de oficiales más que podían ser juzgados, y los cuarteles estaban inquietos. En 1986 la ley de **Punto Final** puso un plazo corto para denunciar. En abril de 1987 un grupo de militares se rebeló, con la cara pintada como para el combate: los **carapintadas**. Dos meses después, el 4 de junio, el Congreso votó la ley de **Obediencia Debida**, que daba por sentado que los oficiales de menor rango habían cumplido órdenes.\nEl presidente siguiente, Carlos Menem, indultó a los comandantes condenados en diciembre de 1990.\nEl camino inverso arrancó en 2003, cuando el Congreso anuló las dos leyes. El 14 de junio de **2005** la Corte Suprema las declaró contrarias a la Constitución y los juicios volvieron a andar.",
+                        "r": "Había miles de oficiales más que podían ser juzgados, y los cuarteles estaban inquietos. En 1986 la ley de **Punto Final** puso un plazo corto para denunciar. En abril de 1987 un grupo de militares se rebeló, con la cara pintada como para el combate: los **carapintadas**. Dos meses después, el 4 de junio, el Congreso votó la ley de **Obediencia Debida**, que daba por sentado que los oficiales de menor rango habían cumplido órdenes.\nEn diciembre de 1990 el presidente siguiente, Carlos Menem, indultó a los comandantes condenados.\nEl camino inverso arrancó en 2003, cuando el Congreso anuló las dos leyes. El 14 de junio de **2005** la Corte Suprema las declaró contrarias a la Constitución y los juicios volvieron a andar.",
                         "warn": "Punto Final, Obediencia Debida e indultos se mezclan en la memoria. Las dos primeras son leyes del Congreso, del gobierno de Alfonsín. Los indultos son decretos de Menem: perdonan una condena o cortan un proceso.",
                     },
                     {
@@ -74,7 +74,7 @@ WEEK = {
                     },
                     {
                         "h": "Por qué el uno a uno gustó tanto y duró tanto",
-                        "r": "Visto desde hoy parece obvio que iba a terminar mal. En 1991 se veía otra cosa: la gente salía de dos años de hiperinflación y una regla que no dejaba imprimir billetes de más era un alivio enorme.\nEl sistema funcionaba mientras entraran dólares. Entraron, porque se vendieron empresas del Estado y porque el mundo prestaba. Cuando desde 1998 dejaron de prestar, no había cómo aflojar: devaluar era romper la ley y arruinar a todos los que debían en dólares, que eran muchísimos.\nSalir costaba más cada año. Entonces cada gobierno prefirió esperar un poco más, recortando sueldos y gastos mientras tanto.",
+                        "r": "Visto desde hoy parece obvio que iba a terminar mal. En 1991 se veía otra cosa: la gente salía de dos años de hiperinflación y una regla que no dejaba imprimir billetes de más era un alivio enorme.\nEl sistema funcionaba mientras entraran dólares. Entraron, porque se vendieron empresas del Estado y porque el mundo prestaba. Desde 1998 esos préstamos se hicieron más caros y al final se cortaron. Y no había cómo aflojar: devaluar era romper la ley y arruinar a todos los que debían en dólares, que eran muchísimos.\nSalir costaba más cada año. Entonces cada gobierno prefirió esperar un poco más, recortando sueldos y gastos mientras tanto.",
                         "ex": [
                             ["Imaginá que firmás el alquiler en dólares y cobrás en pesos, porque te juraron que siempre van a valer lo mismo. Mientras dura, es cómodo. El día que se rompe, tu sueldo es el de antes y el alquiler vale tres veces más.", "Un ejemplo inventado, para entender el mecanismo"],
                         ],
@@ -90,7 +90,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Chiapas y Bolivia: los que no estaban en la foto",
-                        "r": "El 1 de enero de 1994 entró en vigor el tratado de libre comercio entre México, Estados Unidos y Canadá. Ese mismo día, indígenas tseltales, tsotsiles, choles y tojolabales armados intentaron tomar siete cabeceras de Chiapas, en el sur mexicano. Era el **Ejército Zapatista**. El gobierno firmó con ellos unos acuerdos en San Andrés, y los zapatistas todavía reclaman que se cumplan.\nEn Bolivia, el dirigente cocalero Evo Morales ganó en 2005 con casi el 54 % y fue el primer presidente indígena. Cobró más impuestos al gas y amplió el gasto social. En 2019 buscó un cuarto mandato, aunque un referéndum le había dicho que no. Hubo denuncias de fraude, protestas, un motín policial y su renuncia. Unos lo llaman golpe; otros, reacción a un fraude. Su partido volvió a ganar en 2020, y en noviembre de 2025 asumió Rodrigo Paz, de centroderecha.",
+                        "r": "El 1 de enero de 1994 entró en vigor el tratado de libre comercio entre México, Estados Unidos y Canadá. Ese mismo día, indígenas tseltales, tsotsiles, choles y tojolabales armados intentaron tomar siete cabeceras de Chiapas, en el sur mexicano. Era el **Ejército Zapatista**. El gobierno firmó con ellos unos acuerdos en San Andrés, y los zapatistas todavía reclaman que se cumplan.\nEn Bolivia, el dirigente cocalero Evo Morales ganó en 2005 con casi el 54 % y fue el primer presidente indígena. Cobró más impuestos al gas y amplió el gasto social. En 2019 buscó un cuarto mandato, aunque un referéndum le había dicho que no. Hubo denuncias de fraude, protestas y un motín policial; las Fuerzas Armadas le sugirieron que se fuera y renunció. Unos lo llaman golpe; otros, reacción a un fraude. Días después, ya con un gobierno interino, hubo matanzas de manifestantes en Sacaba y Senkata. Su partido volvió a ganar en 2020, y en noviembre de 2025 asumió Rodrigo Paz, de centroderecha.",
                     },
                     {
                         "h": "Venezuela: el voto, el petróleo y el éxodo",
@@ -103,7 +103,7 @@ WEEK = {
                     },
                     {
                         "h": "Chile y Brasil, ida y vuelta",
-                        "r": "En octubre de 2019, una suba de 30 pesos en el subte de Santiago encendió en Chile unas protestas enormes. Se reclamaba por jubilaciones, salud y educación. Los partidos acordaron votar si se cambiaba la Constitución. Seis años después, los chilenos eligieron a José Antonio Kast, de derecha, que asumió el 11 de marzo de 2026.\nEn Brasil, Lula da Silva, un obrero metalúrgico, gobernó entre 2003 y 2010. Su programa *Bolsa Família* llegó a 52 millones de personas. Estuvo preso 580 días por corrupción; en 2021 la Corte anuló las condenas. Volvió en 2023, después de Jair Bolsonaro, y el 25 de octubre de 2026 le ganó por poco al hijo de este, Flávio.",
+                        "r": "En octubre de 2019, una suba de 30 pesos en el subte de Santiago encendió en Chile unas protestas enormes. Se reclamaba por jubilaciones, salud y educación. Los partidos acordaron votar si se cambiaba la Constitución. Se escribieron dos proyectos y la gente rechazó los dos: uno en 2022 y otro en 2023. En diciembre de 2025 los chilenos eligieron a José Antonio Kast, de derecha, que asumió el 11 de marzo de 2026.\nEn Brasil, Lula da Silva, un obrero metalúrgico, gobernó entre 2003 y 2010. Su programa *Bolsa Família* llegó a 52 millones de personas. Estuvo preso 580 días por corrupción; en 2021 la Corte anuló las condenas. Volvió en 2023, después de Jair Bolsonaro, y el 25 de octubre de 2026 le ganó por poco al hijo de este, Flávio.",
                     },
                     {
                         "h": "Lo que siguió igual",
@@ -126,7 +126,7 @@ WEEK = {
             ["la transcripción hecha desde el audio por American Rhetoric", "https://www.americanrhetoric.com/speeches/juliocesarstrasseraclosingargument.htm"],
             ["el número 18 de *El Diario del Juicio*, del 24 de septiembre de 1985, que publicó esa parte final", "https://sitiosdememoria.uy/sites/default/files/2025-06/03/el-diario-del-juicio_n18_f24-09-1985.pdf"],
         ],
-        contexto="Durante meses habían pasado por la sala los sobrevivientes. Ahora le tocaba a la fiscalía decir qué pedía y por qué. Los acusados habían decidido no ir a las audiencias y los representaban sus abogados. El alegato ocupó varias jornadas. Nadie sabía qué iban a decidir los jueces, ni si los militares lo iban a aceptar.",
+        contexto="Durante meses habían pasado por la sala los sobrevivientes. Ahora le tocaba a la fiscalía decir qué pedía y por qué. Los acusados no iban a escucharlos: los representaban sus abogados. El 11 de septiembre, cuando empezó la acusación, los nueve se sentaron en la sala por primera vez. El alegato ocupó varias jornadas. Nadie sabía qué iban a decidir los jueces, ni si los militares lo iban a aceptar.",
         quien="Strassera era el fiscal del juicio, un funcionario del Estado, y Moreno Ocampo, su adjunto. Habla como acusador: su trabajo es pedir la condena, y se apoya en lo que había juntado la CONADEP. Elige cada palabra sabiendo que lo escuchan también los que no quieren que el juicio exista.",
         para_quien="En los papeles, para seis jueces. En los hechos, para todo el país y para los cuarteles. Por eso aclara que no juzga a las Fuerzas Armadas, y por eso la última frase sale de la sala: la dice en nombre del pueblo argentino.",
         tramos=[
@@ -139,8 +139,8 @@ WEEK = {
                 [["amnistía", "una ley que borra delitos, como si no hubieran pasado"], ["CONADEP", "la comisión que en 1984 juntó los testimonios sobre las desapariciones"]],
             ),
         ],
-        no_dice="Habla de los comandantes y deja afuera a los empresarios, jueces y obispos que los acompañaron. Tampoco entraron al juicio la violencia sexual ni el robo de bebés: esos cargos no se formularon, y se trataron en causas posteriores. Ofrece una confianza que los años siguientes pusieron a prueba: dice que la condena va a devolver la autoestima al país, sin saber que a los cinco años los condenados iban a estar libres.",
-        compara="Con los dos prólogos del *Nunca Más*, el informe de la CONADEP. El de 1984 empezaba hablando de una Argentina sacudida por el terror de dos lados, y se lo criticó porque parecía igualar a las guerrillas con el Estado. En 2006, el gobierno de Kirchner le agregó otro, que rechazaba esa simetría. Ernesto Sabato, que había presidido la comisión, se molestó. El sociólogo Emilio Crenzel estudió los dos: cada uno cuenta tanto su propio presente como la dictadura.",
+        no_dice="Habla de los comandantes y deja afuera a los empresarios, jueces y obispos que los acompañaron. La violencia sexual no fue uno de los cargos. El robo de chicos sí figuró en la acusación, con unos pocos casos, y el tribunal no condenó a nadie por eso. Las dos cosas se juzgaron en causas posteriores. Ofrece una confianza que los años siguientes pusieron a prueba: dice que la condena va a devolver la autoestima al país, sin saber que a los cinco años los condenados iban a estar libres.",
+        compara="Con los dos prólogos del *Nunca Más*, el informe de la CONADEP. El de 1984 empezaba hablando de una Argentina sacudida por el terror de dos lados, y se lo criticó porque parecía igualar a las guerrillas con el Estado. En 2006, el gobierno de Kirchner le agregó otro, que rechazaba esa simetría. Algunos de los que habían hecho el informe protestaron: decían que había que dejarlo como estaba. El sociólogo Emilio Crenzel estudió los dos: cada uno cuenta tanto su propio presente como la dictadura.",
     ),
     "debate": debate(
         pregunta="¿Por qué a la Argentina le cuesta tanto crecer?",
@@ -148,7 +148,7 @@ WEEK = {
         voces=[
             voz(
                 "Rok Spruk", "«The Rise and Fall of Argentina», *Latin American Economic Review* (2019)",
-                "La causa de fondo son las instituciones rotas: golpes, fraude, cortes supremas cambiadas a gusto del que manda. Sin reglas estables, conviene más acomodarse con el poder que producir. Sin esas rupturas, calcula, el ingreso por habitante sería un 45 % más alto a la larga.",
+                "La causa de fondo son las instituciones rotas: golpes, fraude, cortes supremas cambiadas a gusto del que manda. Sin reglas estables, conviene más acomodarse con el poder que producir. En una de sus cuentas, con instituciones como las de Estados Unidos desde 1850, el ingreso por habitante habría terminado un 45 % más alto.",
                 "Arma una «Argentina sintética»: mezcla datos de países que en su momento se le parecían y mira cómo les fue desde 1850 hasta 2012. La Argentina real queda por debajo de la imaginaria, y el golpe de 1930 pesa mucho en su relato. La ventaja es que pone un número donde solía haber opiniones.",
                 "Una Argentina imaginaria depende de con qué países se la arme. También se puede dar vuelta la flecha: las crisis económicas ayudan a romper instituciones. Y su idea de que la ley del voto secreto de 1912 abrió la puerta a los problemas suena, para muchos, a echarle la culpa a la democracia.",
                 postura="Se rompieron las reglas",
@@ -194,11 +194,11 @@ WEEK = {
                    "Es un motín de cuartel, como tantos. No controlan nada fuera de sus muros. El tiempo juega a favor del que tiene los votos y a los partidos de su lado.",
                    "La plaza no va a esperar tranquila varios días. Y si en otros cuarteles ven que no pasa nada, pueden animarse."),
         ],
-        que_paso="Alfonsín voló en helicóptero a Campo de Mayo mientras la multitud lo esperaba en la plaza. Volvió horas más tarde y saludó desde el balcón: «¡Felices Pascuas!». Contó que la rebelión había terminado y cerró con una frase que se hizo famosa: «la casa está en orden, y no hay sangre en la Argentina».\nEl jefe del Ejército fue reemplazado. El 4 de junio salió la ley de Obediencia Debida, y más de mil acusados quedaron fuera de los juicios. Para unos fue una claudicación y la plaza se sintió usada. Otros recuerdan que la ley ya estaba en marcha desde antes y que no murió nadie. El presidente dijo que no había hecho concesiones. Rico se volvió a levantar en enero de 1988.",
+        que_paso="Alfonsín voló en helicóptero a Campo de Mayo mientras la multitud lo esperaba en la plaza. Volvió horas más tarde y saludó desde el balcón: «¡Felices Pascuas!». Contó que la rebelión había terminado y cerró con una frase que se hizo famosa: «la casa está en orden y no hay sangre en la Argentina».\nEl jefe del Ejército fue reemplazado. El 4 de junio salió la ley de Obediencia Debida, y más de mil acusados quedaron fuera de los juicios. Para unos fue una claudicación y la plaza se sintió usada. Otros recuerdan que la ley ya estaba en marcha desde antes y que no murió nadie. El presidente dijo que no había hecho concesiones. Rico se volvió a levantar en enero de 1988.",
     ),
     "vocab": [
         ["Juicio a las Juntas", "El proceso de 1985 en que jueces civiles juzgaron a nueve comandantes de la dictadura argentina por sus crímenes.",
-         "Una sobreviviente contó, frente a los acusados, lo que le hicieron en un centro clandestino.", "Los juicios que se hacen desde mediados de los 2000, con cientos de acusados de todos los rangos."],
+         "Una sobreviviente contó, frente a seis jueces, lo que le hicieron en un centro clandestino.", "Los juicios que se hacen desde mediados de los 2000, con cientos de acusados de todos los rangos."],
         ["Carapintadas", "Militares argentinos que se rebelaron cuatro veces entre 1987 y 1990, con la cara pintada como para el combate.",
          "Aldo Rico y los suyos, que en la Pascua de 1987 ocuparon la Escuela de Infantería de Campo de Mayo.", "Los golpistas de 1976: aquellos tomaron el gobierno con todas las Fuerzas Armadas; estos eran una parte del Ejército."],
         ["Convertibilidad", "La regla que entre 1991 y comienzos de 2002 fijó por ley que un peso valía un dólar en la Argentina.",
@@ -259,9 +259,11 @@ WEEK = {
         obra("documental", "Fernando «Pino» Solanas", "Memoria del saqueo", 2004, "La década del noventa y el estallido contados por un director que tomó partido. Mirala como lo que es: un alegato."),
     ],
     "fuentes": [
-        ["Julio César Strassera, alegato final, transcripción desde el audio (American Rhetoric)", "https://www.americanrhetoric.com/speeches/juliocesarstrasseraclosingargument.htm"],
-        ["*El Diario del Juicio*, n.º 18, 24 de septiembre de 1985", "https://sitiosdememoria.uy/sites/default/files/2025-06/03/el-diario-del-juicio_n18_f24-09-1985.pdf"],
-        ["Ley 23.521, de Obediencia Debida, texto oficial", "https://www.argentina.gob.ar/normativa/nacional/norma-21746/texto"],
+        ["Cámara Federal, sentencia de la causa 13, 9 de diciembre de 1985: cargos, condenas y absoluciones", "https://idehpucp.pucp.edu.pe/images/boletin_ddhh/CASOS/cccf%20-%20causa%2013-9-12-85.pdf"],
+        ["Argentina.gob.ar, «El juicio a las juntas. Los ex comandantes en el banquillo» (2022)", "https://www.argentina.gob.ar/sites/default/files/2022/09/juicio_a_las_juntas_final_oct.pdf/"],
+        ["*Perfil*, 27 de febrero de 2015: un fiscal recuerda a Strassera y el 11 de septiembre de 1985", "https://www.perfil.com/noticias/amp/columnistas/se-murio-un-procer-que-no-tiene-caballo-ni-sable-20150227-0058-arwed1q9Tryi.phtml"],
+        ["*Río Negro*, 2006: el rechazo al nuevo prólogo del *Nunca Más*", "https://www.rionegro.com.ar/rechazaron-el-prologo-kirchnerista-del-nunca-mas-GBHRN0605201420607/?amp=1"],
+        ["*24 Horas* (Chile), resultados del plebiscito de 2023", "https://www.24horas.cl/proceso-constituyente/resultados-plebiscito-2023-gano-la-opcion-en-contra"],
         ["Natalia Casola y Bruno Napoli, «¿Un rayo que atraviesa un cielo despejado?», XII Jornadas Interescuelas de Historia (2009): Las Perdices, Semana Santa y la obediencia debida", "https://cdsa.aacademica.org/000-008/1231.pdf"],
         ["Susana Viau, «20 años de la casa en orden», *Página/12*, 8 de abril de 2007", "https://www.pagina12.com.ar/diario/elpais/1-82986-2007-04-08.html"],
         ["CELS, *Informe 2002*, capítulo sobre protestas y represión en diciembre de 2001", "https://www.cels.org.ar/web/wp-content/uploads/2002/06/IA2002.-Hechos-2001-2-Protestas-y-represion-en-diciembre-1.pdf"],
@@ -282,7 +284,6 @@ WEEK = {
         ["Wikipedia, «Ley de Convertibilidad del Austral»", "https://es.wikipedia.org/wiki/Ley_de_Convertibilidad_del_Austral"],
         ["Wikipedia, «Presidencia de Javier Milei»", "https://es.wikipedia.org/wiki/Presidencia_de_Javier_Milei"],
         ["Wikipedia, «Paro agropecuario en Argentina de 2008»", "https://es.wikipedia.org/wiki/Paro_agropecuario_en_Argentina_de_2008"],
-        ["Wikipedia, «Ni una menos»", "https://es.wikipedia.org/wiki/Ni_una_menos"],
         ["Wikipedia, «Aborto en Argentina»", "https://es.wikipedia.org/wiki/Aborto_en_Argentina"],
         ["Wikipedia, «Ejército Zapatista de Liberación Nacional»", "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_Zapatista_de_Liberaci%C3%B3n_Nacional"],
         ["Wikipedia, «Crisis política en Bolivia de 2019»", "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2019"],
@@ -294,6 +295,8 @@ WEEK = {
         "El número de muertos de diciembre de 2001 cambia según la lista: unos treinta, 37 o 39.",
         "Los datos de pobreza de 2002 y de 2024 a 2026 salen de encuestas que cambiaron de método: sirven para ver el tamaño del problema, no para compararlos punto por punto.",
         "No pudimos abrir los estudios de Crenzel sobre los dos prólogos del *Nunca Más*: los contamos por sus resúmenes.",
+        "Cuántas personas declararon en el juicio de 1985 cambia según la fuente: 833 u 839.",
+        "La situación de Maduro y del gobierno de Venezuela la controlamos con notas de 2026, pero ninguna de la que estemos seguros que sea de diciembre.",
         "Varias fechas de los países vecinos y de los gobiernos argentinos recientes las vimos solo en Wikipedia o en diarios.",
     ],
 }

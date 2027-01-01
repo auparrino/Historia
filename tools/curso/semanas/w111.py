@@ -49,7 +49,7 @@ WEEK = {
                     },
                     {
                         "h": "Los cristeros: otra guerra campesina",
-                        "r": "En 1926 el presidente **Plutarco Elías Calles** hizo cumplir con castigos las normas contra el poder de la Iglesia. Los obispos respondieron suspendiendo las misas desde el 31 de julio. Miles de católicos, muchos del campo, tomaron las armas. Se los llamó **cristeros**, por Cristo Rey.\nLa guerra duró hasta junio de 1929, cuando el presidente Emilio Portes Gil y los obispos llegaron a un arreglo: volvían las misas y las leyes quedaban como estaban. El historiador Jean Meyer calculó unas 90.000 víctimas.\nA mediados de los años treinta hubo un rebrote. Grupos católicos atacaron a los maestros rurales de la escuela socialista: al menos cien fueron agredidos o asesinados.",
+                        "r": "En 1926 el presidente **Plutarco Elías Calles** hizo cumplir con castigos las normas contra el poder de la Iglesia. Los obispos respondieron suspendiendo las misas desde el 31 de julio. Miles de católicos, muchos del campo, tomaron las armas. Se los llamó **cristeros**, por Cristo Rey.\nLa guerra duró hasta junio de 1929, cuando el presidente Emilio Portes Gil y los obispos llegaron a un arreglo: volvían las misas y las leyes quedaban como estaban. Muchas mujeres les llevaban municiones y comida a escondidas, en las Brigadas Juana de Arco. Los muertos pasaron de 250.000, según la cifra oficial que repite el historiador Jean Meyer. Entre 80.000 y 100.000 eran combatientes; los demás, civiles, muchos por hambre, frío y epidemias.\nA mediados de los años treinta hubo un rebrote. Grupos católicos atacaron a los maestros rurales de la escuela socialista: al menos cien fueron agredidos o asesinados.",
                     },
                     {
                         "h": "Cárdenas: la tierra y el petróleo",
@@ -108,14 +108,14 @@ WEEK = {
         titulo="El Plan de Ayala: la tierra, ahora",
         fecha="28 de noviembre de 1911",
         autor="La Junta Revolucionaria del Estado de Morelos; se atribuye la redacción a Otilio Montaño y Emiliano Zapata",
-        donde="Firmado en Ayala, Morelos. Artículos 6, 7 y 15.",
+        donde="Fechado en Ayala, Morelos, y proclamado en Ayoxustla, un pueblo de la sierra de Puebla. Artículos 6, 7 y 15.",
         derechos="dp",
         traduccion="original",
         vista=[
             ["el texto completo en los anexos de David Cienfuegos y Humberto Santos, *Plan de Ayala: pensamiento y lucha campesina*", "https://iepen.congresogro.gob.mx/libros/plan-de-ayala-pensamiento-y-lucha-campesina.pdf"],
             ["la traducción inglesa de John Womack, para comparar", "https://users.pop.umn.edu/~rmccaa/la20c/ayala.htm"],
         ],
-        contexto="Madero había prometido en su llamado devolver a las comunidades las tierras usurpadas. Por eso lo siguió Zapata. Cuando Madero llegó a la presidencia, la devolución no llegaba y había tropas federales en Morelos. Entonces los jefes del sur firmaron este plan. En México un *plan* era la proclama con la que se empezaba una rebelión: decía contra quién, por qué y con qué programa. Otilio Montaño, uno de sus autores, ya al sumarse a la rebelión contra Díaz daba discursos contra las haciendas.",
+        contexto="Madero había prometido en su llamado devolver a las comunidades las tierras usurpadas. Por eso lo siguió Zapata. Cuando Madero llegó a la presidencia, la devolución no llegaba y había tropas federales en Morelos. Entonces los jefes del sur firmaron este plan. En México un *plan* era la proclama con la que se empezaba una rebelión: decía contra quién, por qué y con qué programa. Otilio Montaño, uno de sus autores, ya al sumarse a la rebelión contra Díaz daba discursos contra las haciendas. La Comisión Nacional de los Derechos Humanos de México le atribuye el prólogo a una mujer, la periodista zapatista Dolores Jiménez y Muro.",
         quien="Jefes rebeldes de Morelos que se sienten traicionados. Conocen de cerca el pleito por la tierra y hablan en nombre de los pueblos. Son parte en la pelea: a Madero lo llaman tirano, aunque había llegado a la presidencia por el voto.",
         para_quien="Para los pueblos del sur, que tenían que seguir peleando, y para el resto de los rebeldes del país. Por eso reconocen como jefe a Pascual Orozco, un hombre del norte, y dejan a Zapata como reemplazo.",
         tramos=[
@@ -211,7 +211,7 @@ WEEK = {
     ],
     "mapa": mapa(
         "La guerra y los trenes", [-118, 14, -86, 33.5],
-        [punto("Anenecuilco y Ayala", -98.98, 18.78, "el pueblo de Zapata y el lugar del Plan, en Morelos", "fuerte"),
+        [punto("Anenecuilco y Ayala", -98.98, 18.78, "el pueblo de Zapata y el que le dio nombre al Plan, en Morelos", "fuerte"),
          punto("Ciudad Juárez", -106.49, 31.74, "su caída, en mayo de 1911, terminó con Díaz"),
          punto("Zacatecas", -102.57, 22.77, "la victoria de Villa que hundió a Huerta, en junio de 1914"),
          punto("Aguascalientes", -102.29, 21.88, "la Convención de 1914: los vencedores no se ponen de acuerdo"),
@@ -253,7 +253,6 @@ WEEK = {
     "fuentes": [
         ["Sandra Kuntz Ficker, «Algunos efectos de la comunicación ferroviaria en el Porfiriato», *Sociológica* 26 (1994)", "https://sociologicamexico.azc.uam.mx/index.php/Sociologica/article/download/701/674"],
         ["Plan de Ayala y sus reformas, en D. Cienfuegos Salgado y H. Santos Bautista, *Plan de Ayala: pensamiento y lucha campesina* (Congreso de Guerrero), anexos", "https://iepen.congresogro.gob.mx/libros/plan-de-ayala-pensamiento-y-lucha-campesina.pdf"],
-        ["Plan de Ayala, traducción de John Womack (1969)", "https://users.pop.umn.edu/~rmccaa/la20c/ayala.htm"],
         ["Robert McCaa, «Missing Millions: The Human Cost of the Mexican Revolution» (Universidad de Minnesota, 2001): los muertos, Morelos y la cronología de la guerra", "https://users.pop.umn.edu/~rmccaa/missmill/mxrev.htm"],
         ["Berta Ulloa, *Historia de la Revolución mexicana*, tomo 4 (El Colegio de México): Xochimilco, el desfile y el pacto fallido", "https://repositorio.colmex.mx/downloads/ns0646752?locale=en"],
         ["Romana Falcón, «El revisionismo revisado», *Estudios Sociológicos* V: 14 (1987): Knight, Ruiz y los clásicos", "https://repositorio.colmex.mx/downloads/bk128b36q?locale=en"],
@@ -261,7 +260,6 @@ WEEK = {
         ["Pedro L. San Miguel, «Mito e historia en la épica campesina: John Womack y la Revolución mexicana»", "https://www.redalyc.org/pdf/3191/319127434006.pdf"],
         ["«Los orígenes del revisionismo», en *Aproximaciones a la historiografía de la Revolución mexicana* (UNAM)", "https://historicas.unam.mx/publicaciones/publicadigital/libros/449/449_04_05_OrigenesRevisionismo.pdf"],
         ["John Womack, «La economía de México durante la Revolución, 1910-1920», *Argumentos* 69 (2012): la lectura de Jean Meyer", "https://www.scielo.org.mx/pdf/argu/v25n69/v25n69a2.pdf"],
-        ["Ficha de Ramón Eduardo Ruiz, *The Great Rebellion* (Norton)", "https://wwnorton.co.uk/books/9780393951295-the-great-rebellion"],
         ["Andrés Reséndez Fuentes, «Battleground Women: Soldaderas and Female Soldiers in the Mexican Revolution», *The Americas*", "https://doi.org/10.2307/1007679"],
         ["Helga Baitenmann, reseña en *Signos Históricos* 49 (2023): las mujeres del zapatismo y los varios zapatismos", "https://doi.org/10.24275/shis.v25n49.16"],
         ["Horacio Crespo, «Haciendas y recursos territoriales en la modernización agroindustrial azucarera», *Ulúa*: las tierras de Morelos en 1909", "https://ulua.uv.mx/index.php/ulua/article/download/1094/2025"],
@@ -274,6 +272,9 @@ WEEK = {
         ["Biblioteca del Congreso (EE. UU.), las mujeres en la Revolución: «La Adelita» y Valentina Ramírez", "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/viewpoints-on-women.html"],
         ["Comisión Nacional de los Derechos Humanos (México), ficha sobre Francisco Villa", "https://www.cndh.org.mx/sites/default/files/documentos/2025-07/FRN_JUL_20-1.pdf"],
         ["Artículo sobre el conflicto cristero, *Revista Mexicana de Sociología* 3/95: la suspensión del culto y los arreglos", "https://revistamexicanadesociologia.unam.mx/index.php/rms/article/download/60882/53706/172864"],
+        ["BBC Mundo, sobre las guerras cristeras: los 250.000 muertos, las Brigadas Juana de Arco y los arreglos de 1929", "https://acento.com.do/bbc-news-mundo/que-fueron-las-guerras-cristeras-la-sangrienta-confrontacion-que-marco-la-relacion-entre-el-estado-y-la-iglesia-en-mexico-9730223.html"],
+        ["*Diario de Yucatán*, crónica de una conferencia de Jean Meyer (2026): combatientes y civiles muertos", "https://www.yucatan.com.mx/imagen/2026/10/10/la-cristiada-dejo-heridas.html"],
+        ["Comisión Nacional de los Derechos Humanos (México), ficha sobre el Plan de Ayala: Jumiltepec, Ayoxustla y Dolores Jiménez y Muro", "https://www.cndh.org.mx/sites/default/files/documentos/2025-11/FRN_NOV_28.pdf"],
         ["*Americas Quarterly*, sobre la guerra cristera: la cifra de Meyer y los ataques a maestros", "https://americasquarterly.org/article/the-long-shadow-of-mexicos-war-over-catholicism/"],
         ["María Eugenia Romero Ibarra, «La reforma agraria de Cárdenas y la agroindustria azucarera de México», *Historia Agraria* 52 (2010)", "https://dialnet.unirioja.es/descarga/articulo/3344978.pdf"],
         ["Omar Fabián González Salinas, sobre la movilización por la expropiación petrolera, *EHMCM* 52 (2016)", "https://www.scielo.org.mx/pdf/ehmcm/n52/0185-2620-ehmcm-52-00088.pdf"],
@@ -283,8 +284,8 @@ WEEK = {
     ],
     "dudas": [
         "No pudimos abrir los libros de Ruiz, Knight, Tannenbaum ni Jean Meyer: los contamos por artículos académicos que los discuten.",
-        "El Plan de Ayala lleva la fecha del 28 de noviembre de 1911, pero algunas fuentes dicen que se firmó el 25 y se proclamó el 28.",
+        "El Plan de Ayala lleva la fecha del 28 de noviembre de 1911 y dice «Ayala», pero se terminó de escribir el 25 en Jumiltepec y se proclamó el 28 en Ayoxustla. Hay varias versiones sobre quiénes ayudaron a redactarlo.",
         "Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron.",
-        "No hay un total firme de muertos de la guerra cristera: los 90.000 son el cálculo de Jean Meyer, citado por una revista; otros hablan de más de 200.000.",
+        "No hay un total firme de muertos de la guerra cristera. Los 250.000 son la cifra oficial, y los conocemos por notas de prensa que citan a Jean Meyer. Una revista le atribuye a él unas 90.000 víctimas, un número parecido al de los combatientes muertos.",
     ],
 }

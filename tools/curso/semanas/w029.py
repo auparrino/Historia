@@ -68,7 +68,7 @@ WEEK = {
                     },
                     {
                         "h": "859: los que se defendieron solos",
-                        "r": "¿Y los señores no estaban para proteger? En 859, entre el Sena y el Loira, la gente común se juramentó para pelear contra los daneses instalados en el Sena. El cronista reconoce que resistieron con valor.\nDespués los mataron con facilidad, dice, «los más poderosos de los nuestros»: los nobles francos. La razón que da es que habían hecho su juramento sin cuidado.\nEs una línea, y alcanza para ver el problema. Un campesino armado servía contra el enemigo, pero un grupo de campesinos unidos por un juramento propio también podía decirle que no a su señor. En Sajonia había pasado unos años antes, con una revuelta llamada **Stellinga**, que los nobles aplastaron.",
+                        "r": "¿Y los señores no estaban para proteger? En 859, entre el Sena y el Loira, la gente común se juramentó para pelear contra los daneses instalados en el Sena. El cronista reconoce que resistieron con valor.\nDespués los mataron con facilidad, dice, «los más poderosos de los nuestros»: los nobles francos. La razón que da es que habían hecho su juramento sin cuidado.\nEs una línea, y alcanza para ver el problema. Un campesino armado servía contra el enemigo, pero un grupo de campesinos unidos por un juramento propio también podía decirle que no a su señor. En Sajonia había pasado a comienzos de la década de 840, con una revuelta de campesinos llamada **Stellinga**, que el rey Luis el Germánico aplastó en 842. Los mismos anales cuentan 140 decapitados.",
                         "ex": [["«Como su juramento se hizo sin cautela, los más poderosos de los nuestros los matan con facilidad».", "Anales de Saint-Bertin, año 859; traducción propia del latín, ed. de G. Waitz (1883)"]],
                     },
                     {
@@ -83,11 +83,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: miles de libros y una letra",
-                        "r": "Carlomagno quería curas que supieran rezar sin errores y funcionarios que entendieran una orden. Los monasterios copiaron libros como nunca. Del siglo IX sobreviven unos siete mil manuscritos del mundo franco; de los siglos anteriores, unos pocos cientos en la misma zona.\nUsaban una letra nueva, redonda y separada. Seis siglos más tarde, los humanistas italianos la imitaron creyendo que era romana, y de ellos pasó a la imprenta. Las minúsculas que estás leyendo descienden de esa letra.\nTambién escribieron mujeres. Entre 841 y 843, **Dhuoda**, una noble del sur de Francia, redactó un libro de consejos para su hijo Guillermo, de unos quince años. Se lo habían llevado a la corte como garantía de que el padre sería leal. Al menor se lo sacaron cuando era bebé.",
+                        "r": "Carlomagno quería curas que supieran rezar sin errores y funcionarios que entendieran una orden. Los monasterios copiaron libros como nunca. De los siglos VIII y IX sobreviven unos siete mil manuscritos hechos con su letra, contando pedazos. En latín, de todos los siglos anteriores al año 800, quedan menos de dos mil.\nEsa letra era nueva, redonda y separada. Seis siglos más tarde, los humanistas italianos la imitaron creyendo que era romana, y de ellos pasó a la imprenta. Las minúsculas que estás leyendo descienden de esa letra.\nTambién escribieron mujeres. Entre 841 y 843, **Dhuoda**, una noble que vivía en Uzès, en el sur de Francia, redactó un libro de consejos para su hijo Guillermo, de unos quince años. El padre lo había mandado a la corte del rey como garantía de que sería leal. También se había llevado al menor, cuando era bebé.",
                     },
                     {
                         "h": "Cambió: el castillo queda más cerca que el rey",
-                        "r": "En los reinos francos, el rey se fue quedando lejos. Los condes, que gobernaban en su nombre, pasaron el cargo a sus hijos. En el siglo X y en el XI se multiplicaron los castillos, al principio torres de madera sobre una lomita. Quien tenía uno podía juzgar, cobrar y mandar en los pueblos de alrededor. Si ese cambio fue brusco o lento es el debate de esta semana.\nLos vikingos también cambiaron. Hacia 911 el rey franco le dio tierras en la boca del Sena a un jefe llamado **Rollón**, a cambio de bautizarse y frenar a otros como él. De esos «hombres del norte» viene Normandía. Sus nietos hablaban francés.",
+                        "r": "En los reinos francos, el rey se fue quedando lejos. Los condes, que gobernaban en su nombre, pasaron el cargo a sus hijos. En el siglo X y en el XI se multiplicaron los castillos, al principio torres de madera sobre una lomita. Quien tenía uno podía juzgar, cobrar y mandar en los pueblos de alrededor. Si ese cambio fue brusco o lento es el debate de esta semana.\nLos vikingos también cambiaron. Hacia 911 el rey franco le dio tierras en la boca del Sena a un jefe llamado **Rollón**, a cambio de bautizarse y frenar a otros como él. De esos «hombres del norte» viene Normandía. En pocas generaciones hablaban francés.",
                     },
                     {
                         "h": "Siguió igual: el que come pan lo debe",
@@ -95,7 +95,7 @@ WEEK = {
                     },
                     {
                         "h": "Quién apagó la luz",
-                        "r": "Hacia 1340 el poeta italiano **Petrarca** soñaba con que volviera la claridad de la antigua Roma y llamó tinieblas a lo que había en el medio. A comienzos del siglo XVII el cardenal **Baronio** llamó «oscuro» al siglo X porque le faltaban escritores. Otros estiraron la palabra a mil años. Así quedaban mejor ellos: si antes había noche, el propio tiempo era el amanecer.\nHay una parte de verdad. En algunos lugares, como la Inglaterra de los siglos V y VI, casi no hay textos. Pero eso es oscuridad para nosotros, los que miramos de lejos, y la arqueología la va achicando.\nEl chiste es que Petrarca leía a los romanos gracias a copias hechas, en gran parte, en esos siglos que despreciaba.",
+                        "r": "Hacia 1343 el poeta italiano **Petrarca** soñaba con que volviera la claridad de la antigua Roma y llamó tinieblas a lo que había en el medio. A comienzos del siglo XVII el cardenal **Baronio** llamó «oscuro» al siglo X porque le faltaban escritores. Otros estiraron la palabra a mil años. Así quedaban mejor ellos: si antes había noche, el propio tiempo era el amanecer.\nHay una parte de verdad. En algunos lugares, como la Inglaterra de los siglos V y VI, casi no hay textos. Pero eso es oscuridad para nosotros, los que miramos de lejos, y la arqueología la va achicando.\nEl chiste es que Petrarca leía a los romanos gracias a copias hechas, en gran parte, en esos siglos que despreciaba.",
                         "tip": "Probá este filtro: cuando un período tiene un nombre que es un elogio o un insulto, preguntá quién se lo puso y cuándo.",
                     },
                 ],
@@ -142,7 +142,7 @@ WEEK = {
         voces=[
             voz(
                 "Georges Duby", "*La sociedad en los siglos XI y XII en la región de Mâcon* (en francés, 1953)",
-                "Entre 980 y 1030, más o menos, se derrumbó la autoridad pública en esa región de Borgoña. Los dueños de castillos se independizaron del conde, se quedaron con la justicia y les exigieron pagos a todos los campesinos de la zona, fueran suyos o no.",
+                "Entre fines del siglo X y comienzos del XI se derrumbó la autoridad pública en esa región de Borgoña. Los dueños de castillos se independizaron del conde, se quedaron con la justicia y les exigieron pagos a todos los campesinos de la zona, fueran suyos o no.",
                 "Leyó los miles de documentos de la abadía de Cluny y de sus vecinos. Vio que los hombres importantes dejaban de ir al tribunal del conde, que aparecían señores con castillo propio y cobros antes desconocidos. Otros historiadores encontraron procesos parecidos en Cataluña y en otras regiones, y el modelo se extendió a media Europa.",
                 "Mâcon pudo ser un caso particular. Además, los documentos los escribían monjes en pleito con sus vecinos, y a cualquier rival lo describían como un violento. El propio Duby bajó el tono en los años ochenta.",
                 postura="Un quiebre rápido: caen los tribunales",
@@ -191,7 +191,7 @@ WEEK = {
                    "Los vikingos no son un bloque. Un jefe que se vuelve aliado y cristiano puede irse a pelear por su propio trono, o defender la costa de otros.",
                    "Se le paga igual, y además se lo honra. Todo depende de la palabra de un hombre que vive de la guerra, y los otros jefes siguen sueltos."),
         ],
-        que_paso="Pagaron diez mil libras. La *Crónica anglosajona*, el registro que llevaban los monjes, anota que el primero en aconsejarlo fue el arzobispo Sigerico. En 992 probaron con la flota, y un noble avisó al enemigo la noche anterior. En 994 pagaron dieciséis mil; el noruego Olaf fue recibido por el rey, prometió no volver como enemigo y cumplió.\nLlegaron otros. Hubo un pago de 24.000 libras en 1002, y ese mismo año el rey mandó matar a los daneses que vivían en Inglaterra. En 1013 el rey danés Svend conquistó el país, y en 1016 lo heredó su hijo Canuto.\nDurante siglos se usó a Etelredo como ejemplo de que pagar no sirve. Simon Coupland estudió los tributos que pagó el rey franco Carlos el Calvo en el siglo IX y encontró otra cosa: ahí, los que cobraron cumplieron y se fueron.",
+        que_paso="Pagaron diez mil libras. La *Crónica anglosajona*, el registro que llevaban los monjes, anota que el primero en aconsejarlo fue el arzobispo Sigerico. En 992 probaron con la flota, y un noble avisó al enemigo la noche anterior. En 994 pagaron dieciséis mil; el noruego Olaf fue recibido por el rey, prometió no volver como enemigo y cumplió.\nLlegaron otros. Hubo un pago de 24.000 libras en 1002, y ese mismo año el rey mandó matar a los daneses que vivían en Inglaterra. En 1013 el rey danés Svend conquistó el país y murió a los pocos meses. Etelredo volvió, pero el hijo de Svend, Canuto, siguió la guerra y desde fines de 1016 fue rey.\nDurante siglos se usó a Etelredo como ejemplo de que pagar no sirve. Simon Coupland estudió los tributos que pagó el rey franco Carlos el Calvo en el siglo IX y encontró otra cosa: ahí, los que cobraron cumplieron y se fueron.",
     ),
     "vocab": [
         ["Capitular", "Una orden escrita de los reyes francos, dividida en capítulos cortos. Podía tratar de la guerra, de los curas, del precio del pan o de las gallinas.",
@@ -268,12 +268,18 @@ WEEK = {
     ],
     "fuentes": [
         ["*Capitulare de villis*, texto latino completo, Bibliotheca Augustana", "https://www.hs-augsburg.de/~harsch/Chronologia/Lspost08/CarolusMagnus/kar_vill.html"],
-        ["*Annales Bertiniani*, ed. de G. Waitz (Hannover, 1883): años 841, 843 y 859, en latín", "https://archive.org/details/annalesbertinian00wait"],
+        ["*Annales Bertiniani*, ed. de G. Waitz (Hannover, 1883): años 841, 842, 843 y 859, en latín", "https://archive.org/details/annalesbertinian00wait"],
         ["Los anales de Saint-Bertin y el sitio de París, extractos en inglés, Fordham", "https://sourcebooks.fordham.edu/source/843bertin.asp"],
         ["Eileen Power, *Medieval People* (1924), cap. II, con el texto latino sobre Bodo en la nota 1", "https://www.gutenberg.org/ebooks/13144"],
         ["El capitular de Fráncfort (794), precios del pan, Fordham", "https://sourcebooks.fordham.edu/source/794capit-frankfort.asp"],
         ["*The Anglo-Saxon Chronicle*, traducción de J. Ingram: años 865, 991 a 1018", "https://www.gutenberg.org/ebooks/657"],
         ["*Annals of Ulster*, CELT, University College Cork: año 821", "https://celt.ucc.ie/published/T100001A.html"],
+        ["*La batalla de Maldon*, la respuesta de Byrhtnoth, traducida al inglés por la Universidad de Cambridge", "https://www.asnc.cam.ac.uk/spokenword/oe_maldon1.php?d=tt"],
+        ["Kasper H. Andersen, «Havde vikingernes hjelme horn?», enciclopedia danesa *Lex*: los cascos y la ópera de Wagner", "https://lex.dk/MYTE_Havde_vikingernes_hjelme_horn%3F"],
+        ["Charles West, *Reframing the Feudal Revolution* (2013), comienzo de la introducción", "https://assets.cambridge.org/97811070/28869/excerpt/9781107028869_excerpt.pdf"],
+        ["Jeremy Norman, *History of Information*: los manuscritos carolingios que se conservan", "https://historyofinformation.com/detail.php?id=1698"],
+        ["Jeremy Norman, *History of Information*: los manuscritos latinos anteriores al año 800", "https://historyofinformation.com/detail.php?entryid=240"],
+        ["*Saga de los groenlandeses*, en inglés, Fordham: el primer encuentro en Vinlandia", "https://sourcebooks.fordham.edu/mod/1000Vinland.asp"],
         ["Rimberto, *Vida de Anskar*, en inglés, Fordham: Frideburg y Catla en Birka", "https://sourcebooks.fordham.edu/basis/anskar.asp"],
         ["*The Works of Liudprand of Cremona*, trad. de F. A. Wright (1930): los mercaderes de Verdún", "https://archive.org/details/in.ernet.dli.2015.168391"],
         ["Marek Jankowiak, «What Does the Slave Trade in the Saqaliba Tell Us about Early Islamic Slavery?», *IJMES* 49 (2017)", "https://cambridge.org/core/product/EDDD35D8FD593AB8D576D11550CF62C6/core-reader"],
@@ -289,9 +295,11 @@ WEEK = {
         ["Wikipedia, «Massacre of Verden», «Rollo», «Dhuoda», «Carolingian Renaissance» y «Saga of the Greenlanders», como orientación", "https://en.wikipedia.org/wiki/Massacre_of_Verden"],
     ],
     "dudas": [
+        "Las cuentas de manuscritos conservados son aproximadas y cambian según qué fechas y qué fragmentos se incluyan.",
+        "Las fechas exactas del cambio que describe Duby no las pudimos ver en su libro: las reseñas hablan de la segunda mitad del siglo X o de los alrededores del año 1000.",
         "Los libros de Duby, Bois, Barthélemy, West y Wickham los conocemos por reseñas y estados de la cuestión; no pudimos leerlos enteros.",
         "Los mercaderes de Verdún los cuenta un solo autor, Liutprando, en una frase. No hay restos ni documentos que confirmen la escala del negocio.",
-        "El poema sobre la batalla de Maldon lo resumimos por descripciones de la Universidad de Cambridge: no pudimos abrir el texto completo. Es literatura, y la respuesta de Byrhtnoth puede ser inventada.",
+        "El poema sobre la batalla de Maldon es literatura, y la respuesta de Byrhtnoth puede ser inventada. Leímos ese pasaje, no el poema entero.",
         "El pago de 991 se discute: hay un tratado con los vikingos que unos fechan en ese año y otros en 994. Las cifras de los pagos más grandes también, porque algunos historiadores creen que el reino no podía juntar tanto.",
         "El acuerdo de 911 con Rollón se conoce sobre todo por un cronista que escribió un siglo después para sus descendientes.",
     ],

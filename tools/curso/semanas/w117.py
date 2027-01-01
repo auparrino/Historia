@@ -6,7 +6,7 @@ WEEK = {
     "week": 117,
     "title": "La dictadura argentina y el terrorismo de Estado",
     "tema": "El golpe de 1976, los centros clandestinos, los desaparecidos y sus números, las Madres y las Abuelas, la economía, Malvinas y los juicios",
-    "focus": "Un sábado de abril de 1977, Haydée García Buela bajó del subte con el documento y la plata justa en un monedero. No llevó cartera para que nadie sospechara. Iba a la Plaza de Mayo, a encontrarse con otras mujeres que buscaban a sus hijos. El Estado que debía ayudarlas a buscarlos era el que se los había llevado.",
+    "focus": "Un sábado de abril de 1977, Haydée Gastelú bajó del subte con el documento y la plata justa en un monedero. No llevó cartera para que nadie sospechara. Iba a la Plaza de Mayo, a encontrarse con otras mujeres que buscaban a sus hijos. El Estado que debía ayudarlas a buscarlos era el que se los había llevado.",
     "keys": [
         "El **24 de marzo de 1976** las Fuerzas Armadas derrocaron a Isabel Perón. Gobernaron hasta el **10 de diciembre de 1983**.",
         "El Estado secuestró, torturó y mató en secreto, y negó tener a los secuestrados. Eso quiere decir **desaparecido**.",
@@ -31,7 +31,7 @@ WEEK = {
                     },
                     {
                         "h": "Qué quiere decir desaparecer",
-                        "r": "El método se repetía. Un grupo armado llegaba de noche a una casa, o esperaba a alguien en la calle o a la salida del trabajo. Antes se avisaba a la comisaría de la zona para que no interviniera. Se llevaban a la persona encapuchada y muchas veces robaban lo que había.\nEl destino era un **centro clandestino de detención**: una cárcel secreta en un cuartel, una comisaría, un taller. Ahí torturaban a los secuestrados para sacarles información. Algunos fueron liberados o pasaron a una cárcel legal. A muchos los mataron y escondieron los cuerpos. Hubo prisioneros arrojados al río y al mar desde aviones.\nCuando la familia preguntaba, la respuesta era que nadie los tenía. Los pedidos a los jueces casi siempre volvían con una respuesta negativa.",
+                        "r": "El método se repetía. Un grupo armado llegaba de noche a una casa, o esperaba a alguien en la calle o a la salida del trabajo. Antes se avisaba a la comisaría de la zona para que no interviniera. Se llevaban a la persona encapuchada y muchas veces robaban lo que había.\nEl destino era un **centro clandestino de detención**: una cárcel secreta en un cuartel, una comisaría, un taller. Ahí torturaban a los secuestrados para sacarles información. Hubo además violaciones: hasta fines de 2025, 59 sentencias incluían delitos de violencia sexual, contra mujeres y varones. Algunos fueron liberados o pasaron a una cárcel legal. A muchos los mataron y escondieron los cuerpos. Hubo prisioneros arrojados al río y al mar desde aviones.\nCuando la familia preguntaba, la respuesta era que nadie los tenía. Los pedidos a los jueces casi siempre volvían con una respuesta negativa.",
                         "tip": "La CONADEP contó unos 340 centros clandestinos en 1984. Después aparecieron más: el Estado reconoce hoy más de 800.",
                     },
                     {
@@ -45,7 +45,7 @@ WEEK = {
                     },
                     {
                         "h": "Gritar un gol, quemar un libro",
-                        "r": "En junio de 1978 la Argentina fue sede del **Mundial** de fútbol y lo ganó. A poco más de diez cuadras del estadio de River funcionaba uno de los mayores centros clandestinos, la Escuela de Mecánica de la Armada, la **ESMA**. Un sobreviviente, Ricardo Coquet, contó que vio el 6 a 0 contra Perú en el sótano. Festejaron. Cuando salieron, había un compañero muerto en el piso.\nAfuera se vivía con miedo y con **censura**, que es el control de lo que se publica. En 1980, en un baldío de Sarandí, la policía quemó alrededor de un millón y medio de libros y fascículos del Centro Editor de América Latina. Costó que prendieran: estaban húmedos y apretados. Hubo que traer combustible.",
+                        "r": "En junio de 1978 la Argentina fue sede del **Mundial** de fútbol y lo ganó. A poco más de diez cuadras del estadio de River funcionaba uno de los mayores centros clandestinos, la Escuela de Mecánica de la Armada, la **ESMA**. Un sobreviviente, Ricardo Coquet, contó que vio el 6 a 0 contra Perú en el sótano. Festejaron. Cuando salieron, había un compañero muerto en el piso.\nAfuera se vivía con miedo, y miles de personas se fueron al exilio. También había **censura**, es decir, control de lo que se publica. En 1980, en un baldío de Sarandí, la policía quemó alrededor de un millón y medio de libros y fascículos del Centro Editor de América Latina. Costó que prendieran: estaban húmedos y apretados. Hubo que traer combustible.",
                         "ex": [
                             ["«Nos gritaban, nos escupían a los que estábamos haciendo la cola».", "Cristina Muro, esposa de un desaparecido. Esperaba para denunciar ante la Comisión Interamericana de Derechos Humanos, en septiembre de 1979, mientras otros festejaban un mundial juvenil (*Diario de Cuyo*, 2019)"],
                         ],
@@ -62,7 +62,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un enemigo sin límites",
-                        "r": "Los militares aprendieron de otros. Oficiales franceses habían usado la tortura y la clandestinidad en Argelia, y los Estados Unidos difundieron sus propias ideas contra la insurgencia. De ahí salió una doctrina: el enemigo estaba adentro del país y podía ser cualquiera.\nLa guerrilla había matado y secuestrado, y eso pesó en el clima previo al golpe. Pero hacia 1976 los grupos armados habían perdido gran parte de su fuerza, según coinciden historiadores como Gabriela Águila y Hugo Vezzetti. El plan iba mucho más lejos que derrotarlos.\nEl secreto servía para varias cosas a la vez. Evitaba juicios y protestas de otros países, dejaba a las familias sin respuesta y hacía que todos los demás se cuidaran de hablar.",
+                        "r": "Los militares aprendieron de otros. Oficiales franceses habían usado la tortura y la clandestinidad en Argelia, y los Estados Unidos difundieron sus propias ideas contra la insurgencia. De ahí salió una doctrina: el enemigo estaba adentro del país y podía ser cualquiera.\nTampoco actuaron solos. Con las dictaduras vecinas, entre ellas las de Chile, Uruguay y Paraguay, armaron el **Plan Cóndor** para perseguir a los opositores que habían cruzado la frontera. En 2016 un tribunal de Buenos Aires condenó a 15 acusados por esos crímenes.\nLa guerrilla había matado y secuestrado, y eso pesó en el clima previo al golpe. Pero hacia 1976 los grupos armados habían perdido gran parte de su fuerza, según la historiadora Gabriela Águila. El plan iba mucho más lejos que derrotarlos.\nEl secreto servía para varias cosas a la vez. Evitaba juicios y protestas de otros países, dejaba a las familias sin respuesta y hacía que todos los demás se cuidaran de hablar.",
                     },
                     {
                         "h": "Una economía para otro país",
@@ -71,7 +71,7 @@ WEEK = {
                     },
                     {
                         "h": "Los que apoyaron, los que callaron",
-                        "r": "El golpe no lo hicieron solo los militares. Hubo empresarios, dirigentes políticos, obispos y diarios que lo apoyaron o lo esperaban. Mucha gente común sintió alivio: venían de meses de crisis económica y de violencia política.\nMarcos Novaro y Vicente Palermo hablan de un **consenso reactivo**: la mayoría no salió a aplaudir, pero toleró y esperó algo bueno.\n¿Cuánto se sabía? Dependía de quién y dónde. Muchos secuestros se hacían en la calle y a la luz del día, con testigos. También hubo quienes firmaron pedidos y denunciaron. Entre el que colaboró, el que se benefició, el que tuvo miedo y el que no quiso ver hay diferencias grandes, y conviene no juntarlos en una sola bolsa.",
+                        "r": "El golpe no lo hicieron solo los militares. Hubo empresarios, dirigentes políticos, obispos y diarios que lo apoyaron o lo esperaban. Mucha gente común sintió alivio: venían de meses de crisis económica y de violencia política.\nMarcos Novaro y Vicente Palermo hablan de un consenso «difuso y **reactivo**»: muy extendido, pero nacido más del rechazo a lo que había antes que del entusiasmo por los militares.\n¿Cuánto se sabía? Dependía de quién y dónde. Muchos secuestros se hacían en la calle y a la luz del día, con testigos. También hubo quienes firmaron pedidos y denunciaron. Entre el que colaboró, el que se benefició, el que tuvo miedo y el que no quiso ver hay diferencias grandes, y conviene no juntarlos en una sola bolsa.",
                     },
                 ],
             },
@@ -86,7 +86,7 @@ WEEK = {
                             "rows": [
                                 ["8.961 (CONADEP, 1984)", "Personas que seguían desaparecidas, según las denuncias recibidas en nueve meses"],
                                 ["22.000 (Batallón 601, 1978)", "Muertos y desaparecidos desde 1975, según militares argentinos citados en un cable secreto chileno"],
-                                ["7.018 (registro oficial, 2015)", "Personas que seguían desaparecidas; no suma a sobrevivientes ni asesinados con cuerpo hallado"],
+                                ["7.018 (registro oficial, 2015)", "Personas desaparecidas entre 1967 y 1983 que seguían sin aparecer; no suma a sobrevivientes ni asesinados con cuerpo hallado"],
                                 ["30.000 (organismos)", "Estimación y símbolo, nacida de las denuncias en dictadura"],
                             ],
                         },
@@ -94,11 +94,11 @@ WEEK = {
                     },
                     {
                         "h": "Los juicios, con idas y vueltas",
-                        "r": "El 22 de abril de 1985 empezó el **Juicio a las Juntas**. El 9 de diciembre, Videla y Massera fueron condenados a reclusión perpetua. Otros tres jefes recibieron penas menores y cuatro fueron absueltos. Que un tribunal civil juzgara a los comandantes de una dictadura por sus crímenes era algo casi sin precedentes.\nLa presión militar trajo después dos leyes, Punto Final y Obediencia Debida, que frenaron la mayoría de las causas durante casi veinte años. El Congreso las anuló en 2003 y la Corte Suprema las declaró inconstitucionales en 2005, en la causa por el secuestro de José Poblete, Gertrudis Hlaczik y su beba, Claudia Victoria.\nDesde 2006 y hasta diciembre de 2025 hubo 357 sentencias, con 1.208 personas condenadas y 247 absueltas.",
+                        "r": "El 22 de abril de 1985 empezó el **Juicio a las Juntas**. El 9 de diciembre, Videla y Massera fueron condenados a pasar presos el resto de su vida. Otros tres jefes recibieron penas menores y cuatro fueron absueltos. Que un tribunal civil juzgara a los comandantes de una dictadura por sus crímenes era algo casi sin precedentes.\nLa presión militar trajo después dos leyes, Punto Final y Obediencia Debida, que frenaron la mayoría de las causas durante casi veinte años. Y a fines de 1990 el presidente Carlos Menem **indultó** a los cinco comandantes condenados: les perdonó la pena por decreto.\nLos organismos siguieron buscando la forma de juzgar. El Congreso anuló las dos leyes en 2003 y la Corte Suprema las declaró inconstitucionales en 2005, en la causa por el secuestro de José Poblete, Gertrudis Hlaczik y su beba, Claudia Victoria. Los indultos a Videla y a Massera también cayeron en la justicia, en 2007.\nDesde 2006 y hasta diciembre de 2025 hubo 357 sentencias, con 1.208 personas condenadas y 247 absueltas.",
                     },
                     {
                         "h": "Lo que sigue abierto",
-                        "r": "Las elecciones del 30 de octubre de 1983 las ganó Alfonsín con el 52 % de los votos. El 10 de diciembre asumió. Desde entonces no hubo otra dictadura en la Argentina, y eso es lo que más cambió.\nLa deuda quedó y condicionó a todos los gobiernos siguientes, como vas a ver en la semana 119. La mayoría de los cuerpos no apareció y los responsables casi nunca dijeron dónde están.\nLas Abuelas habían encontrado a 140 nietos y nietas a fines de 2026 y calculan que faltan casi 300. El número 140 se anunció en julio de 2025: nació en 1977 en un centro clandestino de Bahía Blanca, mientras su madre, Graciela Romero, estaba cautiva. Lo buscaba una hermana, Adriana.",
+                        "r": "Las elecciones del 30 de octubre de 1983 las ganó Alfonsín con el 52 % de los votos. El 10 de diciembre asumió. Desde entonces no hubo otra dictadura en la Argentina, y eso es lo que más cambió.\nLa deuda quedó y condicionó a todos los gobiernos siguientes, como vas a ver en la semana 119. La mayoría de los cuerpos no apareció y los responsables casi nunca dijeron dónde están.\nLas Abuelas habían encontrado a 140 nietos y nietas a fines de 2026 y calculan que faltan unos 300. El número 140 se anunció en julio de 2025: nació en 1977 en un centro clandestino de Bahía Blanca, mientras su madre, Graciela Romero, estaba cautiva. Lo buscaba una hermana, Adriana.",
                         "more": ["Si naciste entre 1975 y 1983 y dudás de tu identidad, Abuelas recibe consultas. Las personas que buscan hoy tienen alrededor de cincuenta años."],
                     },
                 ],
@@ -140,7 +140,7 @@ WEEK = {
             voz(
                 "Marcos Novaro y Vicente Palermo", "*La dictadura militar 1976/1983* (2003)",
                 "Fue un régimen autoritario extremadamente violento. Quería desmovilizar a la sociedad y terminar con el populismo, que para los militares era la raíz de todos los males. Por eso atacó a los sindicatos y a la industria que los sostenía. Una parte grande de la población lo toleró.",
-                "Miran la política de todo el período, en lugar de un solo tema. Muestran que no buscaba movilizar a las masas detrás de una idea nueva, como los totalitarismos. Las peleas entre Videla y Massera, que tenían planes distintos, ayudan a entender por qué el proyecto se trabó. El «consenso reactivo» explica por qué el golpe encontró tan poca resistencia.",
+                "Miran la política de todo el período, en lugar de un solo tema. Muestran que no buscaba movilizar a las masas detrás de una idea nueva, como los totalitarismos. Las peleas entre Videla y Massera, que tenían planes distintos, ayudan a entender por qué el proyecto se trabó. La idea de un consenso «difuso y reactivo» explica por qué el golpe encontró tan poca resistencia.",
                 "Para Feierstein, este enfoque ve a las víctimas como individuos a los que les violaron derechos y pierde de vista lo que el terror le hizo al conjunto. También se puede preguntar cuánto de ese consenso era acuerdo y cuánto era miedo.",
                 postura="Un autoritarismo contra el populismo",
             ),
@@ -161,7 +161,7 @@ WEEK = {
             voz(
                 "Paula Canelo", "*El Proceso en su laberinto* (2008)",
                 "Las Fuerzas Armadas no eran un bloque. Estaban divididas por la política económica y por la salida que querían: duros, moderados y partidarios de negociar. La «lucha antisubversiva» era lo que las mantenía unidas. Cuando se agotó, hacia 1978, los conflictos crecieron.",
-                "Trabaja con discursos, diarios y documentos militares. El poder estaba repartido en tercios entre las tres fuerzas, y eso alimentó las peleas. Discute con quienes ven a la dictadura como una herramienta de los grandes empresarios: para ella la masacre fue una decisión política, con motivos que iban más allá de imponer un modelo económico.",
+                "Trabaja con discursos, diarios y documentos militares. El poder estaba repartido entre las tres fuerzas, y eso alimentó las peleas. Discute con quienes ven a la dictadura como una herramienta de los grandes empresarios: para ella la masacre fue una decisión política, con motivos que iban más allá de imponer un modelo económico.",
                 "Casi todas sus fuentes son de los que mandaban, como le marca un reseñador. Y mirado a más largo plazo, el resultado económico favoreció a grupos concretos: ahí se apoyan los que hablan de una revancha de clase contra los trabajadores.",
                 postura="Militares divididos, unidos por la represión",
             ),
@@ -171,7 +171,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="abril de 1977", lugar="Buenos Aires, en la iglesia Stella Maris",
-        situacion="Estás en la fila otra vez. Es la iglesia de la Armada, y el cura Emilio Graselli, secretario del vicario militar, recibe a las familias de a una. Te va a decir que espere, que va a averiguar. Ya fuiste al Ministerio del Interior, a la comisaría, al juzgado. Tu hijo falta hace meses.\nEn el fondo del pasillo una mujer bajita habla fuerte. Se llama Azucena Villaflor, y le faltan un hijo y la nuera. Dice que así, cada una por su lado, no van a conseguir nada. Propone ir todas juntas a la Plaza de Mayo, frente a la Casa de Gobierno. Anota teléfonos.\nHay estado de sitio y están prohibidas las reuniones. En tu casa quedan otros hijos. Alguien te pide que contestes si vas.",
+        situacion="Estás en la fila otra vez. Es la iglesia de la Armada, y el cura Emilio Graselli, secretario del vicario militar, recibe a las familias de a una. Te va a decir que espere, que va a averiguar. Ya fuiste al Ministerio del Interior, a la comisaría, al juzgado. Tu hijo falta hace meses.\nEn el fondo del pasillo una mujer habla con otras. Se llama Azucena Villaflor, y le faltan un hijo y la nuera. Dice que así, cada una por su lado, no van a conseguir nada. Propone ir todas juntas a la Plaza de Mayo, frente a la Casa de Gobierno. Anota teléfonos.\nHay estado de sitio y están prohibidas las reuniones. En tu casa quedan otros hijos. Alguien te pide que contestes si vas.",
         sabian="Que las oficinas no daban respuestas. Que a la gente se la llevaban por mucho menos que protestar. Que entre ellas las historias se parecían demasiado para ser casualidad.",
         no_sabian="Si sus hijos estaban vivos. Que existían cientos de centros clandestinos. Que alguien iba a infiltrarse entre ellas antes de fin de año, ni que tres de sus compañeras iban a desaparecer también.",
         opciones=[
@@ -235,6 +235,7 @@ WEEK = {
         hito(1982.25, "2 de abril de 1982", "Tropas argentinas desembarcan en Malvinas. La guerra termina con la rendición, el 14 de junio.", clave=True),
         hito(1983.8, "30 de octubre de 1983", "Raúl Alfonsín gana las elecciones. Asume el 10 de diciembre.", clave=True),
         hito(1985.9, "9 de diciembre de 1985", "Sentencia del Juicio a las Juntas: cinco condenados y cuatro absueltos."),
+        hito(1990.99, "diciembre de 1990", "Menem indulta a los comandantes condenados en 1985."),
         hito(2005.5, "14 de junio de 2005", "La Corte Suprema declara inconstitucionales las leyes de Punto Final y Obediencia Debida."),
         hito(2012.5, "5 de julio de 2012", "Videla es condenado a 50 años de prisión por el robo sistemático de bebés."),
     ],
@@ -251,16 +252,14 @@ WEEK = {
     "lamina": "Tres madres con pañuelo blanco en la Plaza de Mayo. El primero, en octubre de 1977, fue un pañal de tela: servía para reconocerse en medio de una peregrinación. Caminaban en ronda porque la policía no las dejaba quedarse quietas en grupo.",
     "fuentes": [
         ["Rodolfo Walsh, *Carta abierta de un escritor a la Junta Militar* (1977), Comisión Provincial por la Memoria", "https://www.comisionporlamemoria.org/archivos/educacion/walsh-carta-abierta.pdf"],
-        ["CONADEP, *Nunca Más* (1984): prólogo, centros clandestinos, víctimas, gremialistas y conclusiones", "http://www.desaparecidos.org/nuncamas/web/investig/articulo/nuncamas/nmas0001.htm"],
+        ["CONADEP, *Nunca Más* (1984): prólogo, centros clandestinos, víctimas, gremialistas y conclusiones", "http://www.desaparecidos.org/nuncamas/web/investig/articulo/nuncamas/nmas0002.htm"],
         ["Victoria Ginzberg, «Madres de Plaza de Mayo», Comisión Provincial por la Memoria: la primera reunión, el pañal, Astiz", "https://www.comisionporlamemoria.org/archivos/educacion/organismos/dossier3.pdf"],
         ["Victoria Ginzberg, nota sobre los 25 años de las Madres, *Página/12*, 28 de abril de 2002", "https://www.pagina12.com.ar/diario/elpais/1-4518-2002-04-28.html"],
         ["Emilio Crenzel, «¿Cuántos son los desaparecidos…?», *Latin American Research Review*: la historia de las cifras", "https://www.cambridge.org/core/product/E9485B72CFF433F9F64858317AAD4A64/core-reader"],
-        ["Chequeado, sobre el origen de las cifras de desaparecidos", "https://chequeado.com/el-explicador/la-cifra-de-los-desaparecidos-durante-la-ultima-dictadura-militar-cual-es-el-origen-de-los-datos-disponibles/"],
         ["Gabriela Águila, *Historia de la última dictadura militar* (2023), introducción", "https://sigloxxieditores.com.ar/wp-content/uploads/2023/11/Aguila.-Historia-de-la-ultima-dictadura-militar-web.pdf"],
         ["Daniel Feierstein, artículo sobre guerra, genocidio y terrorismo de Estado, *Política y Sociedad* 48 (2011)", "https://revistas.ucm.es/index.php/POSO/article/download/36417/36922"],
         ["Reseña de *El genocidio como práctica social*, *Sociohistórica* 27 (2010)", "https://sociohistorica.fahce.unlp.edu.ar/article/download/n27a08/303/461"],
         ["Hugo Vezzetti, «El imperativo de la memoria y la demanda de justicia», *Iberoamericana* (2001)", "https://journals.iai.spk-berlin.de/index.php/iberoamericana/article/download/348/20/874"],
-        ["*Nombrar la dictadura*, Archivo Nacional de la Memoria: textos sobre las categorías en debate, con citas de Vezzetti", "https://argentina.gob.ar/sites/default/files/2023/06/4._nombrar_la_dictadura_online_.pdf"],
         ["Norberto Ferreras, reseña de Novaro y Palermo, *Perseu* 2 (2008)", "https://revistaperseu.fpabramo.org.br/index.php/revista-perseu/article/download/166/128"],
         ["Patricio Grande, reseña de *El Proceso en su laberinto*, de Paula Canelo, Universidad de Luján", "https://www.didacticadelahistoria.unlu.edu.ar/sites/www.didacticadelahistoria.unlu.edu.ar/files/site/RESE%C3%91A%20CANELO.pdf"],
         ["CONICET, entrevista a Paula Canelo (2021): el comunicado número 1", "https://www.conicet.gov.ar/?p=97037"],
@@ -277,14 +276,17 @@ WEEK = {
         ["Procuraduría de Crímenes contra la Humanidad, informe de diciembre de 2025", "https://www.fiscales.gob.ar/wp-content/uploads/2025/12/Lesa-Informe-estadistico-de-diciembre-2025-de-la-PCCH.pdf"],
         ["*El Litoral*, sobre los 20 años del fallo «Simón»", "https://www.ellitoral.com/politica/pais-1201-condenados-crimenes-lesa-humanidad-20-anos-fallo-simon-dato-sentencias-juicios-corte-suprema_0_XgYDH65mGY.amp.html"],
         ["*El Litoral*, 7 de julio de 2025: el nieto 140", "https://www.ellitoral.com/politica/abuelas-plaza-mayo-nieto-140-restitucion-identidad-derechos-humanos-busqueda-dictadura_0_gs6KxdnMBp.amp.html"],
-        ["Abuelas de Plaza de Mayo: los casos resueltos", "https://abuelas.org.ar/"],
         ["Wikipedia, «Proceso de Reorganización Nacional»: la noche del golpe, el ministro y las elecciones", "https://es.wikipedia.org/wiki/Proceso_de_Reorganizaci%C3%B3n_Nacional"],
-        ["Wikipedia, «Juicio a las Juntas»: las penas", "https://es.wikipedia.org/wiki/Juicio_a_las_Juntas"],
+        ["Cámara Federal de Buenos Aires, fallo de la causa 13/84 (9 de diciembre de 1985), en Equipo Nizkor: las penas", "https://derechos.org/nizkor/arg/causa13/fallo.html"],
+        ["*Diario Judicial*, 25 de abril de 2007: la Cámara Federal y el decreto de indultos 2741/90", "https://www.diariojudicial.com/news-18866-los-indultos-son-inconstitucionales"],
+        ["*Página/12*, 28 de mayo de 2016: la sentencia por el Plan Cóndor", "https://www.pagina12.com.ar/diario/elpais/1-300467-2016-05-28.html"],
+        ["Mora González Canosa, «Consenso y dictadura», *Naveg@mérica* (2011): cita a Novaro y Palermo, p. 25", "https://revistas.um.es/navegamerica/article/download/138591/125221/526691"],
     ],
     "dudas": [
         "De los libros de Novaro y Palermo, Feierstein, Vezzetti y Canelo no abrimos el texto completo: los contamos por artículos de los mismos autores y por reseñas.",
         "La quema de libros de Sarandí aparece fechada el 26 de junio de 1980 en unas fuentes y el 30 de agosto en otras.",
         "Sabemos que el salario real cayó de golpe en 1976, pero las cuentas del porcentaje varían y no encontramos una que pudiéramos dar por segura.",
+        "La noche del golpe y los resultados de la elección de 1983 los tomamos de Wikipedia, sin otra fuente que los confirme.",
         "La carta de Walsh lleva fecha del 24 de marzo; algunas fuentes dicen que la repartió el 25, el mismo día en que lo emboscaron.",
     ],
 }

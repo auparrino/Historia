@@ -32,7 +32,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Dónde está el rey?",
-                        "r": "En Teotihuacan hay jaguares, diosas, serpientes con plumas y sacerdotes que siembran. Falta el retrato de un gobernante con nombre, algo que en otras ciudades de la época está por todos lados. Tampoco se encontró una tumba que sea, con seguridad, la de un rey.\nManzanilla cree que gobernaba un grupo, quizás cuatro jefes a la vez. Otros piensan que hubo reyes fuertes, al menos al principio. Alguien mandó levantar la pirámide de la Serpiente Emplumada, hacia el año 200, y enterrar debajo a más de **doscientas personas** sacrificadas. Un consejo también puede mandar matar.\nLa ciudad usaba signos pintados, pero todavía no los sabemos leer. En 2025 dos investigadores propusieron que anotan una lengua antepasada del náhuatl. Es una hipótesis en discusión.",
+                        "r": "En Teotihuacan hay jaguares, diosas, serpientes con plumas y sacerdotes que siembran. Falta el retrato de un gobernante con nombre, algo que en otras ciudades de la época está por todos lados. Tampoco se encontró una tumba que sea, con seguridad, la de un rey.\nManzanilla cree que gobernaba un grupo, quizás dos o cuatro jefes a la vez, de distintas partes de la ciudad. Otros piensan que hubo reyes fuertes, al menos al principio. Alguien mandó levantar la pirámide de la Serpiente Emplumada, hacia el año 200, y enterrar debajo a más de **doscientas personas** sacrificadas. Un consejo también puede mandar matar.\nLa ciudad usaba signos pintados, pero todavía no los sabemos leer. En 2025 dos investigadores propusieron que anotan una lengua antepasada del náhuatl. Es una hipótesis en discusión.",
                     },
                     {
                         "h": "Reyes con fecha de nacimiento",
@@ -44,7 +44,7 @@ WEEK = {
                     },
                     {
                         "h": "La Señora Seis Cielo llega a Naranjo",
-                        "r": "En agosto de 682 una princesa de Dos Pilas llegó a **Naranjo**, otra ciudad maya, que se había quedado sin rey después de una derrota. Venía a casarse y a poner en pie una dinastía. Los glifos de su nombre se leen en parte; se la conoce como **Señora Seis Cielo**.\nA los cinco años tuvo un hijo, y cuando el chico cumplió cinco lo sentaron en el trono. La que mandaba era ella. En una piedra aparece de pie sobre un prisionero, la pose de los reyes guerreros.\nNunca se la llamó señora sagrada de Naranjo: firmaba con el título de su ciudad natal. Detrás de ese casamiento estaba la gran rivalidad del mundo maya, entre **Tikal** y **Calakmul**, que pasaron siglos juntando aliados para rodear a la otra.",
+                        "r": "En agosto de 682 una princesa de Dos Pilas llegó a **Naranjo**, otra ciudad maya, que se había quedado sin rey después de una derrota. Venía a casarse y a poner en pie una dinastía. Los glifos de su nombre se leen en parte; se la conoce como **Señora Seis Cielo**.\nPoco más de cinco años después tuvo un hijo, y en 693, cuando el chico tenía cinco, lo sentaron en el trono. La que mandaba era ella. En una piedra aparece de pie sobre un prisionero, la pose de los reyes guerreros.\nNunca se la llamó señora sagrada de Naranjo: firmaba con el título de su ciudad natal. Detrás de ese casamiento estaba la gran rivalidad del mundo maya, entre **Tikal** y **Calakmul**, que pasaron siglos juntando aliados para rodear a la otra.",
                         "tip": "Los casamientos eran política exterior. Una hija en el palacio vecino valía tanto como una tropa.",
                     },
                 ],
@@ -80,7 +80,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: los mayas",
-                        "r": "Mientras el sur se vaciaba, en el norte de Yucatán crecían Uxmal y **Chichén Itzá**. Después vino Mayapán. Cuando llegaron los españoles había puertos, mercados y libros mayas. En 1562 el fraile Diego de Landa hizo quemar los que encontró en Maní; quedan cuatro en el mundo. El último reino maya, en el lago Petén Itzá, cayó recién en **1697**.\nEn los años cincuenta, el ruso Yuri Knórozov entendió que los glifos anotaban sonidos. En 1960 Tatiana Proskouriakoff mostró que las piedras contaban vidas de reyes y reinas. Hoy también los leen y los escriben mayas.\nEn el censo de Guatemala de 2018, más de seis millones de personas se reconocieron mayas. En México, unas 775.000 hablan maya yucateco, y hay otras lenguas. Muchas mujeres tejen con el telar de cintura, que se ata a un árbol y a la cadera: el mismo que se ve en figuritas de barro de hace más de mil años.",
+                        "r": "Mientras el sur se vaciaba, en el norte de Yucatán crecían Uxmal y **Chichén Itzá**. Después vino Mayapán. Cuando llegaron los españoles había puertos, mercados y libros mayas. En 1562 el fraile Diego de Landa hizo quemar los que encontró en Maní; quedan cuatro en el mundo. El último reino maya, en el lago Petén Itzá, cayó recién en **1697**.\nEn los años cincuenta, el soviético Yuri Knórozov entendió que los glifos anotaban sonidos. En 1960 Tatiana Proskouriakoff mostró que las piedras contaban vidas de reyes y reinas. Hoy también los leen y los escriben mayas.\nEn el censo de Guatemala de 2018, más de seis millones de personas se reconocieron mayas. En México, unas 775.000 hablan maya yucateco, y hay otras lenguas. Muchas mujeres tejen con el telar de cintura, que se ata a un árbol y a la cadera: el mismo que se ve en figuritas de barro de hace más de mil años.",
                         "warn": "«Los mayas desaparecieron misteriosamente» es falso. Dejaron de existir unos reinos. Sus descendientes votan, tejen, dan clases y discuten sobre quién cuida esas ruinas.",
                     },
                 ],
@@ -126,19 +126,19 @@ WEEK = {
             voz(
                 "Gerald Haug y su equipo", "«Climate and the Collapse of Maya Civilization», *Science* (2003)",
                 "El final de las ciudades coincide con un largo período seco. Un siglo con menos lluvia ya había dejado a todos al límite, y sobre eso cayeron sequías más fuertes, de varios años, hacia 810, 860 y 910. Esos golpes ayudaron a la caída.",
-                "Estudiaron barro del fondo del mar frente a Venezuela, donde se apilan capas finísimas año tras año. Cuando llueve mucho, los ríos llevan más titanio; cuando hay sequía, menos. Después, una estalagmita de una cueva de Yucatán permitió contar casi estación por estación: hubo ocho sequías de tres años o más entre 871 y 1021, y una duró trece.",
+                "Estudiaron barro del fondo del mar frente a Venezuela, donde se apilan capas finísimas año tras año. Cuando llueve mucho, los ríos llevan más titanio; cuando hay sequía, menos. En 2025 otro equipo leyó una estalagmita de una cueva de Yucatán casi estación por estación: hubo ocho sequías de tres años o más entre 871 y 1021, y una duró trece.",
                 "El mar de Venezuela queda lejos del Petén. Además, varias ciudades ya estaban en guerra o vacías antes de 810, y Chichén Itzá prosperó en el norte, que es más seco. Los propios autores de la estalagmita avisan que coincidir en el tiempo no es causar.",
                 postura="Las sequías dieron el golpe",
             ),
             voz(
                 "Arthur Demarest", "las excavaciones del Petexbatún (*Ancient Mesoamerica*, 1997) y su síntesis de 2013",
                 "En el sudoeste del Petén todo empezó antes de las sequías, y empezó con guerra. Detrás había un problema político: reyes y nobles cada vez más numerosos, que competían con templos, fiestas y campañas. Ante la crisis hicieron más de lo mismo y la agravaron.",
-                "Su equipo excavó Dos Pilas, Aguateca y otros sitios. Encontró murallas desde cerca de 760, aldeas mudadas a las alturas y un palacio desarmado para hacer un muro. Hacia 830 quedaba muy poca gente. Las fechas son anteriores a casi todas las sequías conocidas.",
-                "El Petexbatún es una zona chica y especialmente violenta. Él mismo advierte que no hay que convertirla en la explicación de todas las demás. En otras ciudades no se ve una destrucción así, y ahí la falta de agua pudo pesar mucho más.",
+                "Su equipo excavó Dos Pilas, Aguateca y otros sitios. Encontró aldeas que se iban o se mudaban a las alturas desde principios del siglo VIII, y en Dos Pilas, destruida hacia 761, un palacio desarmado para hacer un muro. Hacia 830 quedaba muy poca gente. Las fechas son anteriores a casi todas las sequías conocidas.",
+                "El Petexbatún es una zona chica y especialmente violenta. Él mismo avisa que lo que pasó en una región no explica todas las demás, y acepta que la sequía fue un factor tardío pero importante en algunas.",
                 postura="Guerra y reyes que competían",
             ),
             voz(
-                "Patricia McAnany y Tomás Gallareta Negrón", "su capítulo en *Questioning Collapse* (2009)",
+                "Patricia McAnany y Tomás Gallareta Negrón", "«Bellicose Rulers and Climatological Peril?», capítulo de *Questioning Collapse* (2009)",
                 "«Colapso» hace pensar en un pueblo que se extinguió por sus errores. Lo que se terminó fue una forma de gobierno. Mientras unas regiones se vaciaban, otras se llenaban. Irse de una ciudad que ya no funciona también es una manera de resolver un problema.",
                 "Miran las dos mitades del mapa a la vez, el sur que pierde gente y el norte que la gana. Recuerdan que los mayas siguen ahí, y que contarles que su historia terminó en el siglo IX tiene consecuencias. Sospechan de los relatos que proyectan al pasado nuestros miedos por el clima.",
                 "Cambiar la palabra puede suavizar demasiado. Ciudades de decenas de miles de habitantes quedaron desiertas en un siglo, y buena parte de esa zona no se volvió a poblar. Es difícil creer que todos hayan llegado a otro lado: muchos tienen que haber muerto de hambre o de enfermedad, aunque no sepamos cuántos.",
@@ -217,7 +217,7 @@ WEEK = {
         hito(762, "762", "El califa al-Mansur funda Bagdad.", mientras="en el Irak"),
         hito(805, "hacia 800-810", "Aguateca es atacada y quemada. Muchas ciudades mayas del sur se vacían en el siglo que sigue.", clave=True),
         hito(907, "907", "Cae la dinastía Tang, después de tres siglos.", mientras="en China"),
-        hito(929, "929-942", "Trece años seguidos de sequía en el norte de Yucatán."),
+        hito(929, "hacia 929-942", "Trece años seguidos de sequía en el norte de Yucatán, con un margen de seis años."),
         hito(1697, "1697", "Los españoles toman Nojpetén, la capital del último reino maya."),
     ],
     "seguir": [
@@ -235,6 +235,7 @@ WEEK = {
         ["Michael E. Smith y otros, «Apartment compounds, households, and population in the ancient city of Teotihuacan» (2019)", "https://par.nsf.gov/servlets/purl/10117616"],
         ["Universidad Estatal de Arizona, entrevista a Michael Smith sobre la desigualdad en Teotihuacan (2018)", "https://news.asu.edu/20180119-discoveries-asu-michael-smith-archaeology-teotihuacan"],
         ["Linda Manzanilla, «Cooperation and tensions in multiethnic corporate societies…», *PNAS* (2015)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522775/"],
+        ["Linda Manzanilla, sobre el palacio de Xalla y el consejo de gobierno (2019)", "https://www.iia.unam.mx/sites/default/files/archivos/MANL510125/2019-Manzanilla_PalacioXalla.pdf"],
         ["Sobre los sacrificios de la Serpiente Emplumada, *Ancient Mesoamerica* (2024)", "https://doi.org/10.1017/s0956536123000238"],
         ["Magnus Pharao Hansen y Christophe Helmke, «The Language of Teotihuacan Writing», *Current Anthropology* (2025)", "https://www.journals.uchicago.edu/doi/10.1086/737863"],
         ["David Stuart, «The Arrival of Strangers»: los textos de 378", "https://www.mesoweb.com/pari/publications/news_archive/25/strangers/strangers.html"],
@@ -243,7 +244,7 @@ WEEK = {
         ["Universidad de Tulane, las nuevas estimaciones de población (2025)", "https://news.tulane.edu/pr/ancient-maya-population-may-have-topped-16-million-tulane-research-shows"],
         ["Gerald Haug y otros, «Climate and the Collapse of Maya Civilization», *Science* 299 (2003), resumen", "https://doi.org/10.1126/science.1080444"],
         ["Daniel James y otros, la estalagmita de Tzabnah, *Science Advances* (2025)", "https://doi.org/10.1126/sciadv.adw7661"],
-        ["*Eos*, sobre ese estudio", "https://eos.org/articles/major-droughts-coincided-with-classic-maya-collapse"],
+        ["Universidad de Cambridge, sobre ese estudio, con la advertencia de los autores", "https://www.cam.ac.uk/stories/mexico-cave-maya-drought"],
         ["Arthur Demarest, Matt O'Mansky y Claudia Wolley, las defensas del Petexbatún, *Ancient Mesoamerica* 8 (1997), resumen", "https://www.cambridge.org/core/product/40E9CECD7C0850E99C78FACB98E396B1"],
         ["Arthur Demarest, síntesis sobre el fin de los reinos del sudoeste del Petén (2013)", "https://www.mesoweb.com/publications/MMS/2_Demarest.pdf"],
         ["Patricia McAnany y Norman Yoffee, introducción a *Questioning Collapse* (2009), extracto", "https://assets.cambridge.org/97805215/15726/excerpt/9780521515726_excerpt.htm"],
@@ -256,6 +257,7 @@ WEEK = {
         ["Venicia Slotten, David Lentz y Payson Sheets, los cultivos de Joya de Cerén (2020)", "https://www.colorado.edu/anthropology/sites/default/files/attached-files/slotten_lentz_sheets_2020_ceren_polyculture.pdf"],
         ["El reservorio y el agua de Tikal, *PNAS* (2012)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3411963"],
         ["*Mexico News Daily*, la estela 46 de El Palmar (2026)", "https://mexiconewsdaily.com/culture/ancient-campeche-monument-reveals-regions-oldest-maya-calendar-date/"],
+        ["Christophe Helmke e Ivan Savchenko, *Estudios de Cultura Maya* (2024): la regencia y la coronación de 693 en Naranjo", "https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/download/1369/1972/9239"],
         ["Wikipedia, «Lady Six Sky», «Copán», «Dos Pilas», «Maya codices» y «Nojpetén», como orientación", "https://en.wikipedia.org/wiki/Lady_Six_Sky"],
     ],
     "dudas": [
@@ -263,7 +265,7 @@ WEEK = {
         "Del capítulo de McAnany y Gallareta Negrón leímos lo que cuenta la introducción de su propio libro y reseñas, no el texto entero.",
         "De los artículos de Haug (2003) y de Demarest (1997) leímos los resúmenes; la posición de Demarest se completa con su texto de 2013, que está abierto.",
         "La traducción de los glifos del dintel 24 sale de la transcripción que publica Wikipedia, y algunas palabras siguen en discusión.",
-        "Los datos de la vida de la Señora Seis Cielo, del altar L de Copán y de la toma de Nojpetén los tomamos de Wikipedia, que cita a los especialistas; no vimos los libros originales.",
+        "Algunos datos sobre la Señora Seis Cielo (su retrato sobre un prisionero, sus títulos), el altar L de Copán y la toma de Nojpetén los tomamos de Wikipedia, que cita a los especialistas; no vimos los libros originales.",
         "La fecha del incendio de Teotihuacan se discute: hay estudios que ven fuegos anteriores y otros que ponen el final después de 600.",
     ],
 }

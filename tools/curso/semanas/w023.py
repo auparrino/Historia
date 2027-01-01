@@ -28,7 +28,7 @@ WEEK = {
                     },
                     {
                         "h": "Ordenar mil años de leyes",
-                        "r": "Imaginate un juicio donde cada abogado trae un rollo distinto, escrito hace tres siglos, y los dos tienen razón. Así funcionaba el derecho romano. Justiniano le encargó el arreglo a un equipo dirigido por el jurista **Triboniano**.\nEn 529 salió el *Código*, con las leyes de los emperadores. En 533, el *Digesto*: pedazos elegidos de los grandes juristas de los siglos anteriores. Lo acompañaba un manual para estudiantes. Las leyes nuevas de Justiniano, que se fueron sumando después, se conocen como *Novelas*.\nEl conjunto volvió a estudiarse en Italia quinientos años más tarde, y de ahí salió buena parte del derecho de Europa y de América Latina. El Código Civil argentino de Vélez Sarsfield todavía lo citaba en sus notas.\nEra también la ley de una sociedad con esclavos. El manual enseñaba que por naturaleza todos nacen libres, y a renglón seguido explicaba que las guerras habían traído la esclavitud.",
+                        "r": "Imaginate un juicio donde cada abogado trae un rollo distinto, escrito hace tres siglos, y los dos tienen razón. Así funcionaba el derecho romano. Justiniano les encargó el arreglo a varios equipos de juristas. El más importante se llamaba **Triboniano**.\nEn 529 salió el *Código*, con las leyes de los emperadores. En 533, ya con Triboniano al frente, el *Digesto*: pedazos elegidos de los grandes juristas de los siglos anteriores. Lo acompañaba un manual para estudiantes. Las leyes nuevas de Justiniano, que se fueron sumando después, se conocen como *Novelas*.\nEl conjunto volvió a estudiarse en Italia quinientos años más tarde, y de ahí salió buena parte del derecho de Europa y de América Latina. El Código Civil argentino de Vélez Sarsfield todavía lo citaba en sus notas.\nEra también la ley de una sociedad con esclavos. El manual enseñaba que por naturaleza todos nacen libres, y a renglón seguido explicaba que las guerras habían traído la esclavitud.",
                     },
                     {
                         "h": "Niká: la semana en que ardió la capital",
@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "Doscientos años con la enfermedad en casa",
-                        "r": "La peste se fue y volvió. En Antioquía, un chico de escuela llamado **Evagrio** se contagió en la primera ola y se salvó. Fue abogado y escribió una historia de la Iglesia. Ahí cuenta que en las olas siguientes perdió a su mujer, a varios de sus hijos y a muchos parientes y sirvientes. Cuando tenía 58 años, la cuarta visita se llevó a una hija y a un nieto.\nHubo brotes hasta alrededor del año 750, en Siria, en Italia, en la Galia, en España. También en el Imperio persa. Después desapareció de la región, y no volvió hasta el siglo XIV con la Peste Negra (semana 37).\nEn Gerasa, hoy Jerash, en Jordania, unos arqueólogos encontraron más de doscientos cuerpos apilados en el hipódromo abandonado. En 2025 se publicó el ADN de la bacteria que tenían en los dientes.",
+                        "r": "La peste se fue y volvió. En Antioquía, un chico de escuela llamado **Evagrio** se contagió en la primera ola y se salvó. Fue abogado y escribió una historia de la Iglesia. Ahí cuenta que en las olas siguientes perdió a su mujer, a varios de sus hijos y a muchos parientes y sirvientes. Lo escribió a los 58 años. Hacía menos de dos que la cuarta visita se había llevado a una hija y a un nieto.\nHubo brotes hasta alrededor del año 750, en Siria, en Italia, en la Galia, en España. También en el Imperio persa. Después desapareció de la región, y no volvió hasta el siglo XIV con la Peste Negra (semana 37).\nEn Gerasa, hoy Jerash, en Jordania, unos arqueólogos encontraron más de doscientos cuerpos apilados en el hipódromo abandonado. En 2025 se publicó el ADN de la bacteria que tenían en los dientes.",
                     },
                 ],
             },
@@ -59,7 +59,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una pulga, una rata y un granero",
-                        "r": "La culpable es una bacteria, *Yersinia pestis*. Vive sobre todo en roedores salvajes, y las pulgas la pasan de uno a otro. Cuando una epidemia mata a las ratas, sus pulgas hambrientas saltan a lo que haya cerca: a veces, una persona.\nAhora pensá en el pan de Constantinopla. Cada año salían de Egipto barcos cargados de trigo, el trigo iba a graneros enormes, y donde hay grano hay ratas. Es la explicación más repetida del viaje de la peste, y encaja con lo que vio Procopio sobre la costa. Igual es una deducción: ningún testigo habla de ratas muertas.\nAlgunos investigadores creen que en las epidemias grandes ayudaron también las pulgas y los piojos de las personas. Los de la época buscaban otras causas. Juan de Éfeso vio un castigo de Dios. Procopio dijo que la razón no alcanzaba y se puso a describir.",
+                        "r": "La culpable es una bacteria, *Yersinia pestis*. Vive sobre todo en roedores salvajes, y las pulgas la pasan de uno a otro. Cuando una epidemia mata a las ratas, sus pulgas hambrientas saltan a lo que haya cerca: a veces, una persona.\nAhora pensá en el pan de Constantinopla. Cada año salían de Egipto barcos cargados de trigo, el trigo iba a graneros enormes, y donde hay grano hay ratas. Es la explicación más repetida del viaje de la peste, y encaja con lo que vio Procopio sobre la costa. Hay un testigo que ayuda: Juan de Éfeso vio vacas, perros y hasta ratas con bultos, que caían y se morían. Pero nadie en esa época unió las ratas con los barcos. Esa parte es una deducción nuestra.\nAlgunos investigadores creen que en las epidemias grandes ayudaron también las pulgas y los piojos de las personas. Los de la época buscaban otras causas. Juan de Éfeso vio un castigo de Dios. Procopio dijo que la razón no alcanzaba y se puso a describir.",
                     },
                     {
                         "h": "Lo que guardan los dientes",
@@ -81,7 +81,7 @@ WEEK = {
                     },
                     {
                         "h": "María, los íconos y un emperador santo",
-                        "r": "Cuando la medicina no alcanzó, la gente buscó protección en otra parte. En 542 se fijó el 2 de febrero como fiesta en la capital: la presentación de Jesús en el templo, que con el tiempo quedó muy ligada a María. Las fuentes la relacionan con la peste. Crecieron las procesiones y el culto de los íconos, las imágenes de santos pintadas sobre madera.\nTambién cambió el emperador. En 534 había festejado la victoria sobre los vándalos en el hipódromo, al estilo de los viejos triunfos. En 559 hizo otra entrada solemne, y esa vez el centro fue el rezo.\nLas mujeres pobres aparecen poco, pero aparecen. Una ley de 535 describe a los que recorrían las provincias engañando a chicas con la promesa de ropa para encerrarlas en burdeles de la capital, y anula esos contratos. Teodora abrió un convento para ellas. Un cronista dice que las liberó; Procopio, que las metió a la fuerza.",
+                        "r": "Cuando la medicina no alcanzó, la gente buscó protección en otra parte. Por esos años la capital pasó del 14 al 2 de febrero la fiesta de la presentación de Jesús en el templo, que con el tiempo quedó muy ligada a María. Según el historiador Mischa Meier, las fuentes presentan el cambio como un remedio contra la peste. Crecieron las procesiones y el culto de los íconos, las imágenes de santos pintadas sobre madera.\nTambién cambió el emperador. En 534 había festejado la victoria sobre los vándalos en el hipódromo, al estilo de los viejos triunfos. En 559 hizo otra entrada solemne, y esa vez el centro fue el rezo.\nLas mujeres pobres aparecen poco, pero aparecen. Una ley de 535 describe a los que recorrían las provincias engañando a chicas con la promesa de ropa para encerrarlas en burdeles de la capital, y anula esos contratos. Teodora abrió un convento para ellas. Un cronista dice que las liberó; Procopio, que las metió a la fuerza.",
                     },
                     {
                         "h": "El otro imperio",
@@ -158,7 +158,7 @@ WEEK = {
             ),
         ],
         acuerdo="Nadie discute que hubo una epidemia, que la causó *Yersinia pestis*, que llegó a la capital en 542 y que volvió durante dos siglos. Tampoco que la mortandad en Constantinopla fue terrible. Y todos coinciden en que los números de los cronistas no sirven como estadística.",
-        abierto="Falta la cifra, y quizás no la tengamos nunca. Faltan también excavaciones: casi todo el ADN publicado viene de Europa occidental, lejos del centro de la epidemia, y Gerasa es una excepción muy reciente. Con más fosas del este y más lagos bien fechados se podría saber si hubo regiones arrasadas al lado de otras que casi no la notaron. Algunos, como Alain Bresson, buscan un punto medio: un golpe fuerte, sin llegar a la mitad de la población.",
+        abierto="Falta la cifra, y quizás no la tengamos nunca. Faltan también excavaciones: casi todo el ADN publicado viene de Europa occidental, lejos del centro de la epidemia, y Gerasa es una excepción muy reciente. Con más fosas del este y más lagos bien fechados se podría saber si hubo regiones arrasadas al lado de otras que casi no la notaron. También se discute el método. Alain Bresson, en una reseña del libro de Harper, dice que ya no se pueden ignorar el clima y las enfermedades, y advierte que no hay que aceptar sin crítica que la naturaleza lo decida todo.",
     ),
     "decision": decision(
         cuando="domingo 18 de enero de 532", lugar="el palacio imperial de Constantinopla, pegado al hipódromo",
@@ -257,6 +257,8 @@ WEEK = {
         ["«Cultural consequences of the Justinian plague», resumen del artículo de Mischa Meier (2016)", "https://www.medieval.eu/cultural-consequences-justinian-plague/"],
         ["Alain Bresson, «Fates of Rome», *Journal of Roman Studies* 110 (2020): reseña de Harper", "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/fates-of-romes/582207A45A234E88E0B7159CD94C27B6"],
         ["John Haldon y otros, respuesta a Harper, tercera parte, *History Compass* (2018), resumen", "https://cris.huji.ac.il/en/publications/plagues-climate-change-and-the-end-of-an-empire-a-response-to-kyl-3/"],
+        ["William Smith (dir.), *A Dictionary of Greek and Roman Antiquities*, «Codex Justinianeus»: las dos comisiones del Código y el papel de Triboniano", "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Codex_Justinianeus.html"],
+        ["Smithsonian Magazine, sobre los muertos de Gerasa (2026)", "https://www.smithsonianmag.com/smart-news/dead-bodies-filled-a-mass-grave-when-the-first-pandemic-struck-this-early-medieval-city-new-research-explores-the-identity-of-the-victims-180988652/"],
         ["Marcel Keller y otros, genomas de la primera pandemia, *PNAS* (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6589673/"],
         ["«Genetic Evidence of *Yersinia pestis* from the First Pandemic», *Genes* 16 (2025): la fosa de Gerasa", "https://www.mdpi.com/2073-4425/16/8/926"],
         ["Ulf Büntgen y otros, «Cooling and societal change during the Late Antique Little Ice Age», *Nature Geoscience* (2016)", "https://www.nature.com/articles/ngeo2652"],
@@ -266,12 +268,12 @@ WEEK = {
         ["Wikipedia, «Hagia Sophia», «Nika riots», «Theodora», «Corpus Juris Civilis» y «Byzantine-Sasanian War of 602-628», como orientación", "https://en.wikipedia.org/wiki/Hagia_Sophia"],
     ],
     "dudas": [
-        "El artículo de Sarris de 2022, el de Meier de 2016 y el libro de Harper no los pudimos leer completos: sus argumentos salen de presentaciones, resúmenes y reseñas.",
+        "El artículo de Sarris de 2022, el de Meier de 2016 y el libro de Harper no los pudimos leer completos, y de la reseña de Bresson vimos solo el comienzo: sus argumentos salen de presentaciones, resúmenes y reseñas.",
         "La fosa de Gerasa tiene fechas distintas según el estudio: el de 2025 dice entre 550 y 660, y otro de 2026 la pone hacia 640-659. Puede ser de una ola posterior a la de Justiniano.",
         "La población de Constantinopla hacia 540 se calcula entre 300.000 y más de 500.000 personas, según el autor.",
         "El volcán de 536 no está identificado con seguridad: se propusieron Islandia y América del Norte.",
         "La fecha de la *Historia secreta* se discute; suele ponerse hacia 550, y algunos la corren unos años.",
         "La idea de que el dicho de la mortaja acusa a Justiniano de tirano es una lectura moderna. El parecido con Isócrates lo comprobamos; la intención de Procopio, no se puede.",
-        "Que la fiesta del 2 de febrero se haya fijado en 542 por la peste lo tomamos de un resumen de Meier, sin ver la fuente antigua.",
+        "Que la fiesta se haya pasado al 2 de febrero por la peste lo tomamos de un resumen de Meier, sin ver la fuente antigua. Suele darse el año 542, pero no lo pudimos confirmar.",
     ],
 }

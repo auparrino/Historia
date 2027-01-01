@@ -33,8 +33,8 @@ WEEK = {
                     },
                     {
                         "h": "México, agosto de 1982",
-                        "r": "En los setenta los bancos tenían plata de sobra, en buena parte depositada por los países petroleros, y salieron a prestarla. México, que exportaba petróleo, tomó muchísima. Después subieron las tasas de interés y bajó el precio del petróleo.\nEl jueves 12 de agosto de 1982 el secretario de Hacienda, Jesús Silva Herzog, mandó avisar a los acreedores que el lunes no podría devolver lo que vencía. El 20, en Nueva York, les pidió a los representantes de 115 bancos que esperaran 90 días. En total, más de 500 bancos le habían prestado fuerte al país.\nEl 1 de septiembre el presidente José López Portillo nacionalizó los bancos privados y culpó a los acreedores de afuera, FMI incluido. Aun así, el 23 de diciembre el FMI aprobó un préstamo a tres años, con un ajuste fuerte como condición.",
-                        "tip": "El FMI no abrió la caja hasta que los bancos privados se comprometieron a poner 5.000 millones de dólares más. Con esa plata, México pudo seguir pagándoles los intereses a esos mismos bancos.",
+                        "r": "En los setenta los bancos tenían plata de sobra, en buena parte depositada por los países petroleros, y salieron a prestarla. México, que exportaba petróleo, tomó muchísima. Después subieron las tasas de interés y bajó el precio del petróleo.\nEl jueves 12 de agosto de 1982 el secretario de Hacienda, Jesús Silva Herzog, mandó avisar a los acreedores que el lunes no podría devolver lo que vencía. El 20, en Nueva York, les pidió a los representantes de 115 bancos que esperaran 90 días para cobrar el capital; los intereses se siguieron pagando. En total, más de 500 bancos le habían prestado fuerte al país.\nEl 1 de septiembre el presidente José López Portillo nacionalizó los bancos privados, a los que acusó de ayudar a sacar los dólares del país. «Ya nos saquearon», dijo ante el Congreso. Las charlas con el FMI quedaron frenadas unas semanas. Aun así, el 23 de diciembre el FMI aprobó un préstamo a tres años, con un ajuste fuerte como condición.",
+                        "tip": "El FMI les exigió a los bancos privados que pusieran 5.000 millones de dólares más. Cuando aprobó su propio préstamo ya le habían prometido unos 4.300; el resto llegó en marzo. Con esa plata, México pudo seguir pagándoles los intereses a esos mismos bancos.",
                     },
                     {
                         "h": "Bangkok, 1997: el contagio",
@@ -47,7 +47,7 @@ WEEK = {
                     },
                     {
                         "h": "Savar, 2013: el edificio de las cinco fábricas",
-                        "r": "Rana Plaza tenía ocho pisos y cinco talleres de ropa, en las afueras de Daca, la capital de Bangladesh. El 23 de abril de 2013 aparecieron grietas y se evacuó el edificio. Al otro día los encargados hicieron volver a la gente.\nRoksana y Beauty se quedaron un rato en la vereda. No querían entrar. Según contó Roksana a la organización Human Rights Watch, los jefes dijeron que quien se fuera sin terminar el pedido perdía el sueldo del día y las horas extra. Esa mañana el edificio se vino abajo.\nMurieron más de 1.100 personas; la Organización Internacional del Trabajo contó 1.135. Roksana pasó dos noches atrapada. En ninguno de los cinco talleres había un sindicato que pudiera plantarse y decir que no se entraba.",
+                        "r": "Rana Plaza tenía ocho pisos y cinco talleres de ropa, en las afueras de Daca, la capital de Bangladesh. El 23 de abril de 2013 aparecieron grietas y se evacuó el edificio. Al otro día los encargados hicieron volver a la gente.\nRoksana y Beauty se quedaron un rato en la vereda. No querían entrar, y los encargados insistieron hasta que subieron. Según contó Roksana a la organización Human Rights Watch, ya adentro les dijeron que quien se fuera sin terminar el pedido perdía el sueldo del día y dos horas extra. Esa mañana el edificio se vino abajo.\nMurieron más de 1.100 personas; la Organización Internacional del Trabajo contó 1.135. Roksana pasó dos noches atrapada. En ninguno de los cinco talleres había un sindicato que pudiera plantarse y decir que no se entraba.",
                         "ex": [
                             ["«No tenía ganas de entrar, el corazón me latía muy fuerte».", "Beauty, sobreviviente de Rana Plaza, a Human Rights Watch (2015). Traducción nuestra, desde el inglés"],
                         ],
@@ -59,7 +59,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Porque llevar cosas dejó de costar",
-                        "r": "Si mover una tonelada es carísimo, conviene fabricar cerca del que compra. Si es casi gratis, conviene fabricar donde el trabajo cuesta menos. El contenedor empujó de un caso al otro.\nTres economistas, Daniel Bernhofen, Zouheir El-Sahli y Richard Kneller, compararon el comercio antes y después de que cada país tuviera puertos y trenes preparados para contenedores, entre 1962 y 1990. El efecto más grande apareció entre los países ricos, y les dio mayor que el de los tratados de libre comercio. Ellos mismos avisan que el número puede estar inflado: los países que adoptaron la caja no lo hicieron al azar.",
+                        "r": "Si mover una tonelada es carísimo, conviene fabricar cerca del que compra. Si es casi gratis, conviene fabricar donde el trabajo cuesta menos. El contenedor empujó de un caso al otro.\nTres economistas, Daniel Bernhofen, Zouheir El-Sahli y Richard Kneller, compararon el comercio antes y después de que cada país tuviera puertos y trenes preparados para contenedores, entre 1962 y 1990. El efecto más grande apareció entre los países ricos, y les dio mayor que el de los tratados de libre comercio. Sostienen que ahí la caja fue causa del aumento, y no una simple coincidencia. Para los países más pobres, que la adoptaron más tarde, avisan que sus datos no alcanzan para decir eso.",
                         "tip": "También ayudó una guerra. En Vietnam los puertos estaban atascados de carga suelta, y el ejército de Estados Unidos contrató a la empresa de McLean. Los barcos volvían vacíos, y ella se instaló en el Japón para llenarlos.",
                     },
                     {
@@ -68,7 +68,7 @@ WEEK = {
                     },
                     {
                         "h": "Porque el que encarga no es el que fabrica",
-                        "r": "La marca que vende una remera casi nunca tiene el taller. Encarga a un proveedor, que a veces encarga a otro. A esa fila se la llama **cadena de suministro**. Cada eslabón compite por precio y por plazo, y la presión baja hasta la que está cosiendo.\nPara Bangladesh esas fábricas son enormes. En 2015 daban trabajo a unos cuatro millones de personas, ocho de cada diez mujeres, en un negocio de unos 24.000 millones de dólares por año. Según Human Rights Watch, de ellas dependen quizás veinte millones de bangladesíes.\nLas dos cosas son ciertas a la vez: era el sueldo del que vivía una familia y era un lugar donde no se podía decir que no.",
+                        "r": "La marca que vende una remera casi nunca tiene el taller. Encarga a un proveedor, que a veces encarga a otro. A esa fila se la llama **cadena de suministro**. Cada eslabón compite por precio y por plazo, y la presión baja hasta la que está cosiendo.\nPara Bangladesh esas fábricas son enormes. En 2015 daban trabajo a unos cuatro millones de personas, ocho de cada diez mujeres, en un negocio de más de 24.000 millones de dólares por año. La cámara de los fabricantes calculaba que más de veinte millones de personas dependían de ellas, de manera directa o indirecta.\nLas dos cosas son ciertas a la vez: era el sueldo del que vivía una familia y era un lugar donde no se podía decir que no.",
                     },
                 ],
             },
@@ -82,7 +82,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió: pueblos que perdieron la fábrica",
-                        "r": "Los economistas David Autor, David Dorn y Gordon Hanson estudiaron qué pasó en Estados Unidos cuando entraron los productos chinos. Según los cálculos que reúnen, entre 1999 y 2011 esa competencia costó unos dos millones de empleos.\nEl promedio del país casi no lo mostraba, porque el golpe cayó en lugares concretos: pueblos de muebles, de ropa, de textiles. Los manuales decían que la gente iba a pasar a otros trabajos. Una década después, en esas zonas los sueldos seguían bajos y el desempleo, alto.\nParte del enojo político de los últimos años se explica por ahí. En 2016 el Reino Unido votó irse de la Unión Europea y los nacionalismos crecieron en varios países. Cuánto pesaron la fábrica cerrada, la inmigración, 2008 o la identidad es algo que se sigue discutiendo.",
+                        "r": "Los economistas David Autor, David Dorn y Gordon Hanson estudiaron qué pasó en Estados Unidos cuando entraron los productos chinos. Según los cálculos que reúnen, entre 1999 y 2011 esa competencia costó entre 2 y 2,4 millones de empleos.\nEl promedio del país casi no lo mostraba, porque el golpe cayó en lugares concretos: pueblos de muebles, de ropa, de textiles. Los manuales decían que la gente iba a pasar a otros trabajos. Una década después, en esas zonas los sueldos seguían bajos y el desempleo, alto.\nParte del enojo político de los últimos años se explica por ahí. En 2016 el Reino Unido votó irse de la Unión Europea y los nacionalismos crecieron en varios países. Cuánto pesaron la fábrica cerrada, la inmigración, 2008 o la identidad es algo que se sigue discutiendo.",
                     },
                     {
                         "h": "Cambió: la conversación cruza el mundo gratis",
@@ -125,8 +125,8 @@ WEEK = {
                 [["subsidios", "la parte del precio que paga el Estado para que algo salga más barato"]],
             ),
         ],
-        no_dice="No dice cuánto van a perder los sueldos. Lo que promete cuidar está escrito en general, y lo que promete recortar tiene número y fecha. Tampoco cuenta que el equipo del Fondo había pedido un déficit cercano al 6 % y que México había contestado que por debajo del 10 % era ruinoso: el 8,5 % es un punto medio. Y no dice nada de la responsabilidad de los bancos que prestaron.",
-        compara="Con el informe que López Portillo leyó el 1 de septiembre, dos meses antes: ahí el FMI aparece entre los culpables. Y con la cuenta de los sueldos. Un estudio del Instituto de Investigaciones Económicas de la UNAM calculó que, a fines de 1987, el salario real (lo que de verdad se puede comprar con el sueldo) había caído un 46 % desde 1982.",
+        no_dice="No dice cuánto van a perder los sueldos. Lo que promete cuidar está escrito en general, y lo que promete recortar tiene número y fecha. Tampoco cuenta que el equipo del Fondo había pedido un déficit cercano al 6 % y que México había contestado que por debajo del 10 % era ruinoso: el 8,5 % quedó en algún lugar del medio. Y no dice nada de la responsabilidad de los bancos que prestaron.",
+        compara="Con el informe que López Portillo leyó el 1 de septiembre, dos meses antes: ahí los culpables son las tasas de interés de afuera y, sobre todo, los bancos mexicanos y quienes sacaron sus dólares. Al FMI lo nombra una sola vez, para contar que empezaron las conversaciones. Y con la cuenta de los sueldos. Un estudio del Instituto de Investigaciones Económicas de la UNAM calculó que, a fines de 1987, el salario real (lo que de verdad se puede comprar con el sueldo) había caído un 46 % desde 1982.",
     ),
     "debate": debate(
         pregunta="¿Ganó el mundo con la globalización?",
@@ -150,14 +150,14 @@ WEEK = {
                 "Dani Rodrik", "*La paradoja de la globalización* (2011; en castellano, 2012)",
                 "No se puede tener todo junto: integración económica total, soberanía nacional y democracia. Hay que elegir dos. Él elige las dos últimas y una globalización más moderada, con lugar para que cada país ponga sus reglas.",
                 "Mira hacia atrás. Con las reglas de Bretton Woods los países comerciaban cada vez más y a la vez podían controlar capitales, proteger industrias y sostener su Estado de bienestar. China, Alemania y Corea del Sur prosperaron con políticas muy distintas. Cuando las reglas del comercio pasan por encima de lo que la gente votó, la gente termina enojada con las dos cosas.",
-                "Para la jurista Rosa Lastra, volver al Estado nacional no es la respuesta: las finanzas ya cruzan las fronteras, y las reglas también tendrían que cruzarlas. Además, «proteger» suele terminar favoreciendo al que tiene amigos en el gobierno.",
+                "Para la jurista Rosa Lastra, volver al Estado nacional no alcanza: las finanzas ya cruzan las fronteras, y hacen falta reglas internacionales que obliguen de verdad. Otra crítica frecuente es que «proteger» puede terminar favoreciendo al que tiene amigos en el gobierno.",
                 postura="Menos apuro y más democracia",
             ),
             voz(
-                "Branko Milanović", "*Desigualdad mundial* (2016; en castellano, del Fondo de Cultura Económica)",
+                "Branko Milanović", "*Desigualdad mundial* (2016; en castellano, 2017)",
                 "Depende de a quién mires. Ganaron sobre todo las clases medias de Asia y el 1 % más rico del planeta. Quedaron casi quietas las clases medias bajas de los países ricos.",
                 "Junta encuestas de hogares de más de cien países y ordena a toda la humanidad por ingreso, como si fuera un solo país. El dibujo de quién mejoró entre 1988 y 2008 parece un elefante: lomo alto en el medio, caída después y trompa levantada en la punta. En un trabajo de 2024 muestra que la desigualdad mundial bajó de 69 a 60 puntos de Gini (0 es todos iguales, 100 es uno solo con todo) entre 1988 y 2018.",
-                "Adam Corlett, de la Resolution Foundation, rehízo la cuenta en 2016. Una parte de la caída del elefante viene del Japón, del derrumbe de la Europa comunista y de cambios en la población. En varios países ricos los ingresos de abajo sí crecieron; en Estados Unidos, muy poco.",
+                "Adam Corlett, de la Resolution Foundation, rehízo la cuenta en 2016. Una parte de la caída del elefante viene del Japón (con datos que le parecen dudosos), del derrumbe de la Europa comunista y de cambios en la población. En varios países ricos los ingresos de abajo sí crecieron; en Estados Unidos, muy poco.",
                 postura="Ganó Asia y ganó el 1 %",
             ),
         ],
@@ -180,7 +180,7 @@ WEEK = {
                    "La amenaza de irse es lo único fuerte que tiene México. Del otro lado también hay miedo: si caen los bancos, caen los suyos.",
                    "Quedan horas, todos llevan dos noches casi sin dormir y, si no hay acuerdo, no va a quedar tiempo para ordenar la salida."),
         ],
-        que_paso="López Portillo contestó que sin mejores condiciones había que decir que no. Silva Herzog se preparó para volver y cerrar los bancos. McNamar ubicó a su jefe, Donald Regan, que jugaba al golf con el presidente Reagan, y lo convenció de que el sistema financiero entero corría peligro. Paul Volcker, el jefe de la Reserva Federal, tomó la negociación: la comisión bajó a la mitad y el interés también se redujo.\nEl adelanto se cobró el 24 de agosto. El viernes 20 los bancos aceptaron esperar 90 días. Después vinieron la nacionalización de los bancos, la carta de noviembre y el ajuste. México siguió pagando intereses. El esquema de ese mes, con el FMI, un comité de bancos y un programa de recortes, fue el modelo para las otras deudas de la década.",
+        que_paso="López Portillo contestó que sin mejores condiciones había que decir que no. Silva Herzog se preparó para volver y cerrar los bancos. McNamar ubicó a su jefe, Donald Regan, que jugaba al golf con el presidente Reagan, y lo convenció de que el sistema financiero entero corría peligro. Paul Volcker, el jefe de la Reserva Federal, tomó la negociación: la comisión bajó a la mitad y el interés también se redujo.\nEl adelanto se cobró el 24 de agosto. El viernes 20 los bancos aceptaron de palabra esperar 90 días por el capital. Después vinieron la nacionalización de los bancos, la carta de noviembre y el ajuste. México siguió pagando intereses. El esquema de ese mes, con el FMI, un comité de bancos y un programa de recortes, fue el modelo para las otras deudas de la década.",
     ),
     "vocab": [
         ["Contenedor", "Caja de metal de medidas fijas, hecha para pasar del camión al tren y al barco sin abrirla.",
@@ -249,10 +249,12 @@ WEEK = {
         ["James Boughton, *Silent Revolution: The IMF 1979-1989* (FMI, 2001), capítulo 7: México en 1982, día por día. Es la historia oficial del Fondo", "https://www.imf.org/external/pubs/ft/history/2001/ch07.pdf"],
         ["Banco de México, *Historia del Banco de México*, tomo XVII: la carta de intención y sus metas", "https://www.banxico.org.mx/elib/hbm/17/5.html"],
         ["Roberto Martínez Martínez, tesis de la UNAM (1984): el texto de la carta de intención", "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000009998/3/0009998.pdf"],
+        ["José López Portillo, *Sexto informe de gobierno*, 1 de septiembre de 1982: texto completo (Universidad Autónoma Metropolitana, México)", "https://cede.izt.uam.mx/wp-content/uploads/2023/02/1982-JLP-6o-informe.pdf"],
         ["«Algunos efectos de la crisis», Instituto de Investigaciones Económicas de la UNAM: la caída del salario real", "https://ru.iiec.unam.mx/2418/1/AlgunosEfectosDeLaCrisis.pdf"],
         ["Oficina del Historiador del Departamento de Estado: el fin de Bretton Woods, 1971-1973", "https://history.state.gov/milestones/1969-1976/nixon-shock"],
         ["Federal Reserve History: el fin de la convertibilidad en oro", "https://www.federalreservehistory.org/essays/gold-convertibility-ends"],
         ["Federal Reserve History: la crisis asiática", "https://www.federalreservehistory.org/essays/asian-financial-crisis"],
+        ["*Foreign Policy Bulletin*, Cambridge University Press: la renuncia de Suharto en 1998 (consultada solo en la ficha)", "https://cambridge.org/core/journals/foreign-policy-bulletin/article/abs/indonesia-suharto-resigns-economic-crisis-riots-end-32-year-rule/EA07721B976CDC8B4E8C99BCE6535278"],
         ["Federal Reserve History: Lehman, Bear Stearns y AIG", "https://www.federalreservehistory.org/essays/support-for-specific-institutions"],
         ["Federal Reserve History: la Gran Recesión y sus efectos", "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"],
         ["Jean-Paul Rodrigue, *The Geography of Transport Systems*: el *Ideal-X*", "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"],
@@ -260,8 +262,9 @@ WEEK = {
         ["Bernhofen, El-Sahli y Kneller, «Estimating the effects of the container revolution on world trade» (2013)", "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf"],
         ["Bank Underground, blog del Banco de Inglaterra (2018): la caída del comercio mundial en 2009", "https://bankunderground.co.uk/2018/09/20/the-world-turned-upside-down-how-the-global-economy-was-hit-by-the-crisis/"],
         ["*Prospect*, «Is Stiglitz right?»: las críticas de Kenneth Rogoff", "https://prospectmagazine.co.uk/magazine/isstiglitzright"],
-        ["Rosa Lastra, reseña de *The Globalization Paradox*, *International Journal of Constitutional Law* 11, 3 (2013): la consultamos solo en resumen", "https://academic.oup.com/icon/article/11/3/809/789521"],
+        ["Rosa Lastra, reseña de *The Globalization Paradox*, *International Journal of Constitutional Law* 11, 3 (2013): la consultamos solo en extractos", "https://academic.oup.com/icon/article/11/3/809/789521"],
         ["Human Rights Watch, 22 de abril de 2015: Roksana y Beauty", "https://www.hrw.org/news/2015/04/22/witness-rana-plaza-factory-collapse-still-plagues-survivors"],
+        ["Human Rights Watch, *Whoever Raises Their Head Suffers the Most* (2015): los talleres de Bangladesh en cifras, las denuncias de golpes y despidos", "https://www.hrw.org/report/2015/04/22/whoever-raises-their-head-suffers-most/workers-rights-bangladeshs-garment"],
         ["Organización Internacional del Trabajo: cronología de la industria de la ropa en Bangladesh", "https://www.ilo.org/resource/chronology-recent-events-bangladesh-ready-made-garment-rmg-sector"],
         ["Terry Fitzgerald, reseña de *Why Globalization Works*, Banco de la Reserva Federal de Mineápolis (2006)", "https://www.minneapolisfed.org/article/2006/why-globalization-works"],
         ["Kaushik Basu, «The Stiglitz Verdict», Universidad de Cornell (2003): reseña de *El malestar en la globalización*", "https://cae.economics.cornell.edu/Stiglitz%20Review%2061.pdf"],
@@ -279,5 +282,6 @@ WEEK = {
         "El costo de 5,83 dólares contra menos de 16 centavos por tonelada es una cuenta de la época que se atribuye a McLean. No mide el viaje entero, solo la carga del barco.",
         "No pudimos abrir los libros de Wolf, Stiglitz, Rodrik y Milanović: los contamos por reseñas y por otros trabajos de los autores.",
         "El texto de la carta de intención lo leímos en una transcripción de 1984 con errores de tipeo, no en el original.",
+        "La historia oficial del FMI dice que López Portillo culpó también al Fondo en su informe del 1 de septiembre de 1982. En el texto publicado del informe no encontramos esa acusación.",
     ],
 }

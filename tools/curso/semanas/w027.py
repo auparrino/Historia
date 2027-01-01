@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "El gran Buda y la viruela",
-                        "r": "Entre 735 y 737, una epidemia, seguramente viruela, entró por el puerto del sur y llegó a la capital. El historiador William Wayne Farris calcula, con papeles de impuestos, que murió entre un cuarto y un tercio de los adultos. Cayeron los cuatro hermanos Fujiwara, que manejaban el gobierno.\nEl emperador Shomu se sintió responsable. En 743 ordenó fundir un Buda gigante de bronce, de unos quince metros sentado. Se usaron unas quinientas toneladas de cobre. El oro para cubrirlo apareció en 749, en el norte. Lo mandó un gobernador que descendía de los reyes de Baekje.\nEn 752 un monje nacido en la India pintó los ojos de la estatua, y con eso quedó consagrada. El templo cuenta 2,6 millones de colaboradores, cifra que hay que tomar con cuidado. El costo casi fundió al reino.",
+                        "r": "Entre 735 y 737, una epidemia, seguramente viruela, entró por el puerto del sur y llegó a la capital. El historiador William Wayne Farris calcula, con papeles de impuestos, que murió entre un cuarto y un tercio de los adultos. Cayeron los cuatro hermanos Fujiwara, que manejaban el gobierno.\nEl emperador Shomu se sintió responsable. En 743 ordenó fundir un Buda gigante de bronce, de unos quince metros sentado. Se usaron unas quinientas toneladas de cobre. El oro para cubrirlo apareció en 749, en el norte. Lo mandó un gobernador que descendía de los reyes de Baekje.\nEn 752 un monje nacido en la India pintó los ojos de la estatua, y con eso quedó consagrada. Shomu ya había dejado el trono y reinaba su hija, la emperatriz **Koken**. El templo cuenta 2,6 millones de colaboradores, cifra que hay que tomar con cuidado. El gasto fue enorme para un país que venía de perder a tanta gente.",
                     },
                     {
                         "h": "El norte que no quería ser Japón",
@@ -68,7 +68,7 @@ WEEK = {
                     },
                     {
                         "h": "Hijas que valían un gobierno",
-                        "r": "Los **Fujiwara** mandaban sin ser emperadores. Casaban a sus hijas con el emperador, esperaban un nieto varón y gobernaban en su nombre. Para que el emperador visitara a la hija, la rodeaban de damas brillantes. Shonagon y Murasaki eran eso: talento contratado para dos emperatrices rivales.\nAyudaba que las mujeres nobles heredaban casas y tierras, y que muchas veces el marido se mudaba a lo de la esposa. Tenían algo propio, aunque no podían ocupar cargos del Estado.\nMurasaki cuenta que de chica escuchaba las lecciones de chino de su hermano y aprendía más rápido que él. Su padre, que era estudioso, lamentó que no hubiera nacido varón.",
+                        "r": "Los **Fujiwara** mandaban sin ser emperadores. Casaban a sus hijas con el emperador, esperaban un nieto varón y gobernaban en su nombre. Para que el emperador visitara a la hija, la rodeaban de damas brillantes. Shonagon y Murasaki eran eso: talento contratado para dos emperatrices rivales.\nAyudaba que las mujeres nobles heredaban casas y tierras, y que muchas veces el marido se mudaba a lo de la esposa. Tenían algo propio. Dentro del palacio había oficinas enteras a cargo de mujeres, con sus rangos, pero los ministros y los gobernadores eran hombres.\nMurasaki cuenta que de chica escuchaba las lecciones de chino de su hermano y aprendía más rápido que él. Su padre, que era estudioso, lamentó que no hubiera nacido varón.",
                         "more": ["De grande, Murasaki le enseñó a la emperatriz Shoshi poemas chinos a escondidas. Cuando el padre de Shoshi se enteró, no se enojó: mandó copiar más libros para la hija."],
                     },
                     {
@@ -82,12 +82,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: los barcos sin embajador",
-                        "r": "La última embajada japonesa a los Tang zarpó en 838 y fue un desastre: dos intentos fallidos, un barco perdido, con 140 personas que nunca llegaron a China, y un subjefe que se negó a embarcar. Para volver, los enviados alquilaron barcos de Silla.\nEse detalle dice mucho. En el siglo IX, los que se movían por esos mares eran los mercaderes. El más famoso, Jang Bogo, tuvo desde 828 una base en una isla del sur de Silla y persiguió a los piratas que vendían gente.\nCuando se acabaron las embajadas, siguieron llegando libros, perfumes y telas en barcos privados. Japón no se cerró. Lo que buscaba en China cambió, y lo que ya tenía lo mezcló a su manera.",
+                        "r": "La última embajada japonesa a los Tang zarpó en 838 y fue un desastre: dos intentos fallidos, un barco perdido y un subjefe que se negó a embarcar. Para volver, buena parte de los enviados alquiló barcos de Silla.\nEse detalle dice mucho. En el siglo IX, los que se movían por esos mares eran los mercaderes. El más famoso, Jang Bogo, tuvo desde 828 una base en una isla del sur de Silla y persiguió a los piratas que vendían gente.\nCuando se acabaron las embajadas, siguieron llegando libros, perfumes y telas en barcos privados. Japón no se cerró. Lo que buscaba en China cambió, y lo que ya tenía lo mezcló a su manera.",
                         "warn": "Vas a leer que en 894 Japón «abolió» las embajadas y que por eso nació una cultura puramente japonesa. Los especialistas ya no lo sostienen. Mirá la decisión de esta semana.",
                     },
                     {
                         "h": "Cambió: la hora de los guerreros",
-                        "r": "En 988, los campesinos y los jefes locales de la provincia de Owari llevaron a la capital una lista de treinta y una quejas contra su gobernador. Entre otras cosas, decían que había aumentado el impuesto en seda. Al año siguiente lo sacaron del puesto. Su defensa no se conserva.\nEn las provincias hacían falta personas armadas: para cobrar, para escoltar los envíos y para defenderse de los que cobraban. Nobles de segunda línea se instalaron lejos de la corte, armaron familias de jinetes arqueros y se quedaron.\nEn 939 uno de ellos, **Taira no Masakado**, tomó varias provincias del este y se proclamó «nuevo emperador». Duró pocos meses: en 940 lo mataron las fuerzas de un primo suyo y de otro jefe de la zona. La corte había necesitado guerreros para frenar a un guerrero.",
+                        "r": "En 988, los jefes locales y los labradores de la provincia de Owari llevaron a la capital una lista de treinta y una quejas contra su gobernador. Entre otras cosas, decían que exigía la misma pieza de seda por cerca de la mitad de tierra. Los que firmaban no eran los más pobres: muchos manejaban campos grandes, con gente trabajando para ellos. Al año siguiente lo sacaron del puesto. Su defensa no se conserva.\nEn las provincias hacían falta personas armadas: para cobrar, para escoltar los envíos y para defenderse de los que cobraban. Nobles de segunda línea se instalaron lejos de la corte, armaron familias de jinetes arqueros y se quedaron.\nEn 939 uno de ellos, **Taira no Masakado**, tomó varias provincias del este y se proclamó «nuevo emperador». Duró pocos meses: en 940 lo mataron las fuerzas de un primo suyo y de otro jefe de la zona. La corte había necesitado guerreros para frenar a un guerrero.",
                     },
                     {
                         "h": "Cambió: de Silla a Goryeo",
@@ -240,7 +240,7 @@ WEEK = {
         obra("memorias", "Sei Shonagon", "El libro de la almohada", 1000, "Se abre en cualquier página y se lee de a pedacitos. La argentina Amalia Sato lo tradujo para la editorial Adriana Hidalgo; también hay una selección de Borges y María Kodama."),
         obra("novela", "Murasaki Shikibu", "La historia de Genji", 1008, "Larga, triste y sutil. Probá con los primeros capítulos y prestá atención a lo que sienten las mujeres que Genji deja. Está en castellano en la editorial Atalanta."),
         obra("historia", "Ivan Morris", "El mundo del príncipe resplandeciente", 1964, "Cómo se vivía en la corte de Heian: los horarios, las casas, los amores, las supersticiones. El mejor compañero para leer *Genji*."),
-        obra("crónica", "Iryeon", "Memorias de los Tres Reinos (Samguk yusa)", 1285, "Un monje coreano junta leyendas, milagros y noticias de Silla, Baekje y Goguryeo. Hay traducción al castellano de la Universidad de Málaga."),
+        obra("crónica", "Iryeon", "Samguk Yusa. Memorias de los Tres Reinos Coreanos", 1285, "Un monje coreano de fines del siglo XIII junta leyendas, milagros y noticias de Silla, Baekje y Goguryeo. Lo tradujo al castellano Kab Dong Cho para la Universidad de Málaga (2023); ahí el autor figura como Ilyeon."),
         obra("historia", "Song-nai Rhee, C. Melvin Aikens y Gina Barnes", "Archaeology and History of Toraijin", 2021, "El libro para entrar en el debate de esta semana, con mapas y fotos de las excavaciones. Está en inglés y se baja gratis."),
         obra("película", "Isao Takahata", "El cuento de la princesa Kaguya", 2013, "Un cuento japonés de hace más de mil años, dibujado como con pincel. Mirá qué le pasa a la chica cuando la llevan del campo a la capital."),
     ],
@@ -256,7 +256,10 @@ WEEK = {
         ["Niall Cooke y otros, «Ancient genomics reveals tripartite origins of Japanese populations», *Science Advances* 7 (2021)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448447"],
         ["Takigawa Koji, «Sugawara no Michizane y las embajadas a los Tang (1)», *Shirin* 65 (2019), en japonés: los dos documentos de 894, con texto y traducción moderna", "https://doi.org/10.18910/71477"],
         ["Mizuguchi Motoki, sobre el mito de 894 y la «cultura nacional», *ChiReKo* (Teikoku Shoin, 2026), en japonés", "https://www.teikokushoin.co.jp/files/news2/common/%E5%BA%83%E5%A0%B1%E5%AE%A4/ChiReKo/2026/05_hsggbl_2026_03_p09_11.pdf"],
-        ["*The Last Japanese Embassy to Tang China* (Chinese University of Hong Kong Press), introducción: la negativa de Ono no Takamura", "https://cup.cuhk.edu.hk/image/catalog/preview/9789882373839_SampleChapter.pdf"],
+        ["*The Last Japanese Embassy to Tang China* (Chinese University of Hong Kong Press), introducción: los dos intentos fallidos y la negativa de Ono no Takamura", "https://cup.cuhk.edu.hk/image/catalog/preview/9789882373839_SampleChapter.pdf"],
+        ["Universidad de Colorado, Program for Teaching East Asia: la ceremonia de 752, con la emperatriz Koken y Shomu ya retirado", "https://www.colorado.edu/ptea-curriculum/media/80"],
+        ["Sobre las oficinas de mujeres del palacio: «Kokyu Junishi», Japanese Wiki Corpus", "https://japanese-wiki-corpus.github.io/history/Kokyu%20Junishi.html"],
+        ["Samguk Yusa en castellano: ficha de la Digital Library of Korean Literature (LTI Korea)", "https://library.ltikorea.or.kr/translatedbooks/410033"],
         ["Ministerio de Turismo de Japón, «Japanese Missions to Tang China»: barcos y rutas", "https://www.mlit.go.jp/tagengo-db/common/001653199.docx"],
         ["Sarah Schneewind, *An Outline History of East Asia to 1200*, 8.05: el registro de las aldeas de Silla", "https://human.libretexts.org/Bookshelves/History/World_History/An_Outline_History_of_East_Asia_to_1200_(Schneewind)/08%3A_Tang_and_Silla/8.05%3A_Silla_Villagers_and_their_Farms"],
         ["Sobre la petición de Owari: «Fujiwara no Motonaga», Japanese Wiki Corpus", "https://www.japanesewiki.com/person/FUJIWARA%20no%20Motonaga.html"],
@@ -275,5 +278,8 @@ WEEK = {
         "Las cifras del gran Buda (2,6 millones de colaboradores, quinientas toneladas de cobre) vienen de la tradición del templo y se repiten sin mucha discusión.",
         "El nombre de Aterui, sus hechos y su muerte los conocemos solo por las crónicas de sus enemigos.",
         "La orden de suspender la embajada de 894 aparece en una sola crónica, escrita bastante después, y se discute si la fecha es exacta.",
+        "Que los enviados de 838 volvieran en barcos alquilados a gente de Silla, y que se perdiera un barco, lo vimos en resúmenes y no en el diario del monje Ennin, que viajó con ellos.",
+        "La fecha del *Samguk yusa* es aproximada: se escribió a fines del siglo XIII, y se discute si Iryeon es el único autor.",
+        "Sobre la petición de Owari: el despido del gobernador en 989 y el detalle del impuesto en seda los tomamos de resúmenes; no vimos la crónica ni el documento completo.",
     ],
 }

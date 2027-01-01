@@ -45,7 +45,7 @@ WEEK = {
                     },
                     {
                         "h": "Del otro lado: la cárcel, el diario, la cátedra",
-                        "r": "En 1946 las universidades perdieron un tercio de sus profesores: 423 echados y 823 que renunciaron. En 1949 la mayoría peronista le sacó los **fueros**, la protección que impide detener a un legislador, al diputado radical Ricardo Balbín, acusado de desacato por un discurso. Lo detuvieron en marzo de 1950, cuando fue a votar, y pasó 297 días preso.\nEn abril de 1951 el Congreso expropió *La Prensa*, uno de los grandes diarios opositores, que reapareció en noviembre en manos de la CGT. Ese año los ferroviarios hicieron una huelga por sus compañeros presos. El gobierno puso a los trabajadores bajo mando militar y detuvo a unos dos mil.\nLa violencia iba y venía. El 15 de abril de 1953, comandos antiperonistas pusieron bombas durante un acto en la Plaza de Mayo y mataron a siete personas. Esa noche, grupos peronistas quemaron el Jockey Club y la sede socialista. La policía arrestó a casi cuatro mil opositores.",
+                        "r": "En 1946 las universidades perdieron un tercio de sus profesores: 423 echados y 823 que renunciaron. En 1949 la mayoría peronista le sacó los **fueros**, la protección que impide detener a un legislador, al diputado radical Ricardo Balbín, acusado de desacato por un discurso. Lo detuvieron en marzo de 1950, cuando fue a votar, y pasó 297 días preso.\nEn abril de 1951 el Congreso expropió *La Prensa*, uno de los grandes diarios opositores, que reapareció en noviembre en manos de la CGT. Ese año los ferroviarios hicieron una huelga por sus compañeros presos. El gobierno puso a los trabajadores bajo mando militar y detuvo a unos dos mil.\nLa violencia iba y venía. El 15 de abril de 1953, comandos antiperonistas pusieron bombas durante un acto en la Plaza de Mayo y mataron a seis o siete personas, según la fuente. Esa noche, grupos peronistas quemaron el Jockey Club y la sede socialista. La policía arrestó a casi cuatro mil opositores.",
                     },
                     {
                         "h": "1955: las bombas sobre la plaza",
@@ -83,7 +83,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió a medias: ¿cuánto mejoró el sueldo?",
-                        "r": "Juan Carlos Torre y Elisa Pastoriza escriben que en 1949 el salario real, lo que se puede comprar con el sueldo, era un 62 % mayor que en 1945. Con la crisis cayó cerca de un 26 %. Hacia 1955 había vuelto a subir, y los asalariados recibían la mitad de lo que producía el país.\nEn 2017 Carlos Newland y otros economistas rehicieron la cuenta con otros precios y más oficios. Les dio que los obreros industriales mejoraron, los peones rurales y las empleadas domésticas quedaron igual, y los empleados del Estado perdieron. En conjunto, el sueldo de 1955 se parecía al de 1939.\nLas dos cuentas empiezan en años distintos y miden con canastas distintas. Y ninguna mide las vacaciones, la jubilación o la casa.",
+                        "r": "Juan Carlos Torre y Elisa Pastoriza escriben que en 1949 el salario real, lo que se puede comprar con el sueldo, era un 62 % mayor que en 1945. Con la crisis cayó cerca de un 26 %. Hacia 1955 había vuelto a subir, y los asalariados recibían la mitad de lo que producía el país.\nEn 2017 Carlos Newland y Eduardo Martín Cuesta rehicieron la cuenta con otros precios y más oficios. Les dio que los obreros industriales mejoraron, los peones rurales y las empleadas domésticas quedaron igual, y los empleados del Estado perdieron. En conjunto, el sueldo de 1955 se parecía al de 1939.\nLas dos cuentas empiezan en años distintos y miden con canastas distintas. Y ninguna mide las vacaciones, la jubilación o la casa.",
                         "tip": "Cuando alguien te dé un porcentaje, preguntale desde qué año cuenta y a quiénes incluye. Acá, una cuenta arranca en 1945 y la otra en 1939, y cambia todo.",
                     },
                     {
@@ -154,7 +154,7 @@ WEEK = {
             voz(
                 "Daniel James", "*Resistencia e integración. El peronismo y la clase trabajadora argentina, 1946-1976* (1988, en inglés)",
                 "Hubo mejoras, y hubo además otra cosa: un lenguaje que trataba a los trabajadores con respeto. El peronismo puso en público humillaciones que cada uno había vivido callado, y les dio vuelta el sentido.",
-                "Escucha cómo hablaba la gente y qué palabras usaba Perón. Frente a una década que los obreros recordaban con resignación, el peronismo les ofreció orgullo. Ser ciudadano dejó de ser solo votar y pasó a incluir el trabajo y el sindicato. Por eso era «hereje»: se metía con jerarquías que parecían naturales.",
+                "Escucha cómo hablaba la gente y qué palabras usaba Perón. Frente a una década que los obreros recordaban con resignación, el peronismo les ofreció orgullo. Ser ciudadano dejó de ser solo votar y pasó a incluir el trabajo y el sindicato. James habla de un «impacto herético»: el peronismo se metía con jerarquías que parecían naturales.",
                 "Las palabras convencen más cuando vienen con un aumento, y es difícil separar cuánto pesó cada cosa. También queda poco a la vista el obrero que no se sintió incluido: el comunista preso o el ferroviario detenido en 1951.",
                 postura="Un cambio de trato, además de sueldo",
             ),
@@ -178,7 +178,7 @@ WEEK = {
                    "Le debemos mucho, pero una central obrera no puede aparecer en la calle por un coronel. Si la huelga defiende salarios y leyes, mañana seguimos siendo nosotros.",
                    "Todos van a entender por quién es. Tejada ya lo dijo en la mesa: por más argumentos que se usen, el punto de fondo es la libertad del coronel. Callarlo puede parecer miedo."),
         ],
-        que_paso="La huelga ganó por **16 a 11**. Pontieri, el secretario general, votó en contra, y también Tejada, que había pedido una medida enérgica por Perón. La declaración salió como quería Álvarez: pidió la libertad de los presos civiles y militares, elecciones y salario mínimo, sin escribir el nombre de Perón. Eran las doce menos cuarto.\nA la mañana siguiente las columnas salieron solas, un día antes. Perón habló esa noche, y el jueves el paro se hizo igual, como festejo. Los sindicalistas fundaron después el Partido Laborista, que puso buena parte de los votos de 1946. Perón lo disolvió ese mismo año.",
+        que_paso="La huelga ganó por **16 a 11**. Pontieri, el secretario general, votó en contra, y también Tejada, que había pedido gestiones enérgicas por la libertad de Perón. La declaración salió como quería Álvarez: pidió la libertad de los presos civiles y militares, elecciones y salario mínimo, sin escribir el nombre de Perón. Eran las doce menos cuarto.\nA la mañana siguiente las columnas salieron solas, un día antes. Perón habló esa noche, y el jueves el paro se hizo igual, como festejo. Los sindicalistas fundaron después el Partido Laborista, que puso buena parte de los votos de 1946. Perón lo disolvió ese mismo año.",
     ),
     "vocab": [
         ["Secretaría de Trabajo y Previsión", "La oficina del Estado que Perón armó a fines de 1943 para intervenir entre patrones y obreros, hacer cumplir las leyes y firmar convenios.",
@@ -234,7 +234,7 @@ WEEK = {
     ],
     "seguir": [
         obra("historia", "Juan Carlos Torre (director)", "Los años peronistas (1943-1955)", 2002, "El tomo 8 de la *Nueva Historia Argentina*. Cada capítulo, un tema: la economía, las vacaciones, Evita, los militares, la Iglesia. Nos acompañó toda la semana."),
-        obra("crónica", "Félix Luna", "El 45. Crónica de un año decisivo", 1968, "Un clásico de la divulgación argentina, dedicado entero al año en que nació el peronismo. Para quedarse a vivir en octubre."),
+        obra("crónica", "Félix Luna", "El 45. Crónica de un año decisivo", 1969, "Un clásico de la divulgación argentina, dedicado al año en que nació el peronismo. Lo escribió un radical confeso."),
         obra("historia", "Daniel James", "Resistencia e integración. El peronismo y la clase trabajadora argentina, 1946-1976", 1988, "Para entender qué sintieron los obreros además de lo que cobraron. Siglo XXI lo reeditó en castellano."),
         obra("ensayo", "Ezequiel Martínez Estrada", "¿Qué es esto? Catilinaria", 1956, "El enojo antiperonista en estado puro, escrito meses después del golpe por un gran ensayista. Conviene leerlo al lado de James."),
         obra("novela", "Tomás Eloy Martínez", "Santa Evita", 1995, "El viaje del cuerpo embalsamado de Evita después de 1955. Es ficción y mezcla a propósito lo probado con lo inventado."),
@@ -248,19 +248,22 @@ WEEK = {
         ["Juan Carlos Torre (dir.), *Los años peronistas (1943-1955)*, Nueva Historia Argentina, tomo 8 (2002): capítulos de Torre, Potash, Gerchunoff y Antúnez, Torre y Pastoriza, Navarro, Doyon, Caimari y Sigal", "https://ens9004-infd.mendoza.edu.ar/sitio/nueva-historia-argentina/upload/Nueva_Historia_Argentina_Tomo_8.pdf"],
         ["Archivo Nacional de la Memoria, *Bombardeo del 16 de junio de 1955* (edición revisada, 2015): la lista de víctimas y los testimonios", "https://www.argentina.gob.ar/sites/default/files/anm_-_bombardeo_16_de_junio_de_1955_1_0.pdf"],
         ["Marcia Martínez Depetrini, «Sobre los orígenes del peronismo», *Sudamérica* 13 (2020): el debate de Germani a James", "https://fh.mdp.edu.ar/revistas/index.php/sudamerica/article/download/4671/4908"],
-        ["Carlos Newland y otros, «Peronismo y salarios reales: otra mirada al período 1939-1956», *Investigaciones y Ensayos* 64 (2017)", "https://portal.amelica.org/ameli/journal/237/2371031003/2371031003.pdf"],
+        ["Carlos Newland y Eduardo Martín Cuesta, «Peronismo y salarios reales: otra mirada al período 1939-1956», *Investigaciones y Ensayos* 64 (2017)", "https://portal.amelica.org/ameli/journal/237/2371031003/2371031003.pdf"],
         ["Susana Bianchi, «Peronismo y sufragio femenino: la ley electoral de 1947», *Anuario IEHS* 1 (1986): el proyecto de 1932 y la asamblea de 1945", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2657/2508/6914"],
         ["CONICET, entrevista a Silvana Palermo y Adriana Valobra sobre el voto femenino", "https://www.conicet.gov.ar/todas-las-voces-todas-las-mujeres-por-el-voto-femenino/"],
         ["Sabrina Ajmechet, sobre el debate del voto femenino, *Revista SAAP* 8, 2: el padrón de 1951", "https://dialnet.unirioja.es/descarga/articulo/5119907.pdf"],
         ["Carolina Barry, «De la Casa Carabassa al Museo Evita», documento de trabajo 670 de la UCEMA (2018): cómo se financiaba la Fundación Eva Perón", "https://cl2.ucema.edu.ar/publicaciones/download/documentos/670.pdf"],
         ["Adrián Pignatelli, «Cuando Balbín perdió los fueros», *Perfil*, 27 de octubre de 2017", "https://www.perfil.com/noticias/columnistas/cuando-balbin-perdio-los-fueros.phtml"],
         ["Alberto Lettieri, «Fascismo y peronismo. Nueva mirada sobre un viejo debate» (2005): la expropiación de *La Prensa*", "https://cdsa.aacademica.org/000-006/503.pdf"],
+        ["Infobae, «Un acto de la CGT, una Plaza de Mayo llena y Perón desde el balcón de la Rosada» (15 de abril de 2025): los nombres de seis muertos del atentado de 1953", "https://www.infobae.com/sociedad/2025/04/15/un-acto-de-la-cgt-una-plaza-de-mayo-llena-y-peron-desde-el-balcon-de-la-rosada-el-dia-que-tres-bombas-mataron-a-seis-manifestantes/"],
+        ["Biblioteca Nacional Mariano Moreno, publicación con un ensayo sobre Félix Luna: el año de *El 45*", "https://www.bn.gob.ar/micrositios/admin_assets/issues/files/7bd8b8d8209afaf1ee5d1af43b51fc6a.pdf"],
         ["Ensayo sobre Arturo Jauretche (CEDINPE, UNSAM): qué sostiene Martínez Estrada en *¿Qué es esto?*", "https://cedinpe.unsam.edu.ar/sites/default/files/pdfs/jauretche_el_ensayo_nacional_y_la_coloni.pdf"],
     ],
     "dudas": [
+        "Los 297 días de cárcel de Ricardo Balbín salen de una nota periodística. No encontramos un documento que los confirme.",
         "No encontramos un conteo confiable de cuánta gente hubo el 17 de octubre. El medio millón sale de la versión oficial del discurso.",
         "Las tesis de Germani, Murmis y Portantiero, Torre y James las contamos por un artículo que las compara, sin abrir los libros.",
-        "Los siete muertos del atentado del 15 de abril de 1953 salen de un solo autor, Juan Carlos Torre. No pudimos compararlos con otra lista.",
+        "Los muertos del atentado del 15 de abril de 1953 no coinciden: Juan Carlos Torre cuenta siete, y una lista con nombres publicada por la prensa trae seis.",
         "Las dos transcripciones del discurso del 17 de octubre no coinciden, y no escuchamos la grabación para saber cuál es más fiel.",
     ],
 }
