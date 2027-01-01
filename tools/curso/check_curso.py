@@ -102,7 +102,7 @@ for e in temario.ERAS:
         err("paisajes", "falta docs/escenas/e%d.js (%s)" % (e["n"], e["nombre"]))
 for donde, x in (("hilos", HS), ("historias", HI), ("láminas", PIES)):
     for s in textos(x):
-        if s.replace("**", "").count("*") % 2 or s.count("«") != s.count("»"):
+        if not s.startswith("http") and (s.replace("**", "").count("*") % 2 or s.count("«") != s.count("»")):
             err(donde, "cursiva o comillas sin cerrar: %s" % s[:70])
 
 # las imágenes: cada una con su crédito y de dominio público, y todas usadas

@@ -215,7 +215,7 @@ WEEK = {
               punto("Hobart", 147.33, -42.88, "el gobierno de Tasmania durante la guerra"),
               punto("Isla Flinders", 148.05, -40, "adonde llevaron a los sobrevivientes de Tasmania"),
               punto("Myall Creek", 150.7, -29.8, "la matanza de 1838, una de las pocas que llegaron a juicio"),
-              punto("Jigalong", 120.78, -23.4, "el pueblo de Molly, Daisy y Gracie, las nenas que volvieron caminando"),
+              punto("Jigalong", 120.78, -23.4, "el pueblo de Molly, Daisy y Gracie; Molly y Daisy volvieron caminando"),
               punto("Waitangi", 174.08, -35.27, "el tratado de 1840", "fuerte"),
               punto("Waikato", 175.15, -37.8, "la tierra del rey maorí, invadida en 1863"),
               punto("Parihaka", 173.84, -39.29, "el pueblo de Te Whiti y Tohu, ocupado en 1881")]),
@@ -247,7 +247,7 @@ WEEK = {
         hito(1992, "3 de junio de 1992", "El fallo Mabo reconoce que los pueblos originarios tenían derechos sobre la tierra."),
     ],
     "seguir": [
-        obra("película", "Phillip Noyce", "Generación robada (Rabbit-Proof Fence)", 2002, "Tres nenas se escapan de un internado y vuelven a casa siguiendo un alambrado de más de dos mil kilómetros. Está basada en el libro de Doris Pilkington, hija de una de ellas."),
+        obra("película", "Phillip Noyce", "Generación robada (Rabbit-Proof Fence)", 2002, "Tres nenas se escapan de un internado para volver a casa siguiendo un alambrado de más de dos mil kilómetros. Está basada en el libro de Doris Pilkington, hija de una de ellas."),
         obra("novela", "Eleanor Catton", "Las luminarias", 2013, "Misterio en la fiebre del oro de Nueva Zelanda, en 1866. Muestra el mundo de los recién llegados, con personajes chinos y un maorí que mira a todos. Es larga y adictiva."),
         obra("novela", "Kate Grenville", "The Secret River", 2005, "Un barquero de Londres, condenado por robo, consigue un campo en Australia que ya es de otros. La autora se inspiró en un antepasado. El título quiere decir «El río secreto». No encontramos una edición en castellano."),
         obra("historia", "Robert Hughes", "La costa fatídica (The Fatal Shore)", 1987, "El gran relato sobre los presos mandados a Australia, lleno de voces y de detalles. Mira mucho más a los condenados que a los pueblos originarios: leelo sabiendo eso."),

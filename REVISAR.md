@@ -501,11 +501,19 @@ De la segunda lectura:
 
 ### 35. Los mongoles
 
-- La cifra de 53 millones de personas en el norte de China en 1207 la tomamos de una obra de consulta; no vimos el registro original de los Jin.
+- Los 700.000 muertos de Merv que se le atribuyen a Ibn al-Athir los tomamos de una obra de consulta; no vimos el pasaje.
+- Para el norte de China en 1207, la historia oficial de los Jin da 45.816.079 personas. Pero también dice que eran 8.827.065 más que en 1187, y esa suma da 53.532.151. No sabemos cuál de los dos números está mal copiado.
 - Del trabajo de Petrushevski leímos el resumen de la editorial y lo que cuenta la *Encyclopaedia Iranica*, no el capítulo completo.
-- La reseña de Timothy May sobre el libro de Weatherford la conocemos por resúmenes de otros. De Weatherford tampoco pudimos ver el libro entero.
+- De Weatherford no pudimos ver el libro entero: sus ideas las tomamos de reseñas, sobre todo de la de Timothy May.
 - La *Historia secreta* termina con «el año de la rata», que puede ser 1228, 1240 o 1252. Las palabras de Ögödei sobre sus faltas tienen que ser de un agregado posterior a 1228.
-- Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos y el pescado no es dorado, sino brillante.
+- Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos (también en el resumen siguen un poco más: los cortamos donde dice […]) y el pescado no es dorado, sino brillante.
+
+De la segunda lectura:
+
+- Petrushevski, Jackson, Allsen y Weatherford no se leyeron enteros: solo resúmenes, presentaciones o reseñas. Lo de Allsen no se volvió a controlar.
+- Los 700.000 muertos de Merv según Ibn al-Athir salen de Wikipedia; no vimos el pasaje.
+- La propuesta de casar a Sorghaghtani con Güyük y su respuesta: no encontramos el pasaje en el texto digitalizado de Rashid al-Din.
+- Las 200 millas diarias de los correos de Marco Polo: no las ubicamos en el texto digitalizado.
 
 ### 36. Malí, Kilwa y Gran Zimbabue
 
@@ -1433,6 +1441,13 @@ De la segunda lectura:
 - El polvo de *Bravo* llegó a Rongelap entre tres y cinco horas después de la explosión, según la fuente.
 - Las cifras de bombas y de muertos en Corea las tomamos de una enciclopedia que cita a historiadores; falta verlas en sus libros. La destrucción de las ciudades sí la vimos en un artículo de Bruce Cumings.
 
+De la segunda lectura:
+
+- Los libros de Williams, Gaddis y Westad no se abrieron. El dato de la edición de 1962 de Williams sale de Wikipedia.
+- Solo en Wikipedia: las toneladas y los 101 muertos del puente aéreo, los 22 torpedos del B-59, los dientes de leche y los 108 minutos de Gagarin. El tonelaje de bombas y napalm en Corea y el total de muertos siguen en `dudas`.
+- No apareció una edición en castellano de *Laika*, de Abadzis; el texto ya lo avisa.
+- No se controlaron en esta lectura: las coordenadas, la zona del mapa, Tereshkova, Kuboyama ni los títulos en castellano de Westad y Gaddis.
+
 ### 102. India y Pakistán: nacer partidos
 
 - El hambre de Bengala, el plan de 1946, el trabajo de Radcliffe, la devolución de las mujeres y la primera elección los seguimos por Wikipedia, que cita obras académicas. Falta confirmarlos en esas obras.
@@ -1478,10 +1493,17 @@ De la segunda lectura:
 
 ### 105. África se independiza
 
-- De la edición en castellano de *Un grano de trigo* y de la obra de Césaire no pudimos ver la ficha: los títulos en castellano pueden variar.
-- Los libros de Rodney, Mamdani, Cooper y Bayart los contamos por reseñas, artículos y presentaciones: no pudimos abrir los textos completos.
-- Las cifras de muertos de Argelia, de Biafra y de los harkis salen de obras generales que repiten estimaciones ajenas. Tomalas como órdenes de magnitud.
+- De la obra de Césaire sobre Lumumba no encontramos una edición en castellano.
+- Los libros de Rodney, Mamdani, Cooper y Bayart los contamos por reseñas, artículos y presentaciones: no pudimos abrir los textos completos. La crítica de Copans a Mamdani la conocemos por extractos.
+- Las cifras de muertos de Argelia, de Biafra, de Kenia y de los harkis salen de obras generales que repiten estimaciones ajenas. Tomalas como órdenes de magnitud.
 - Del discurso de Lumumba hay versiones distintas. Usamos una transcripción en francés que parece completa, pero no la comparamos con la grabación entera.
+
+De la segunda lectura:
+
+- «Una realidad tangible»: la página con la resolución de El Cairo no se dejó abrir esta vez; queda por la lectura de quien escribió la semana. El compromiso de respetar las fronteras sí apareció en la búsqueda.
+- La reserva de Somalia: solo por el título de una resolución africana de 1986 que la menciona.
+- La reseña de Copans completa, y el artículo de Blacker, que conocemos por Wikipedia.
+- Si la obra de Césaire sobre Lumumba tiene edición en castellano.
 
 ### 106. Vietnam y Camboya
 
@@ -1490,6 +1512,12 @@ De la segunda lectura:
 - Los libros de Logevall, Moyar, Nguyen, Chandler y Robinson los contamos por reseñas, presentaciones y respuestas de los autores, no por el libro entero.
 - Las 21.000 bicicletas y los 261.500 trabajadores de Dien Bien Phu son cifras oficiales vietnamitas, sin una cuenta independiente que hayamos visto.
 - Quién sacó la foto de Kim Phuc se discute desde 2025: la firmaba Nick Ut, y World Press Photo suspendió esa atribución, sin dársela a otro.
+
+De la segunda lectura:
+
+- Solo en Wikipedia: el rescate de Thompson (11 personas y un nene), las cifras de muertos vietnamitas (Hirschman, gobierno, Obermeyer) y los muertos del ejército del Sur.
+- No se volvieron a controlar: las cifras de los campos de reeducación y de los balseros, las de Dien Bien Phu, las de herbicidas, la falta de juicios en Indonesia, y las tesis de Logevall y Moyar, que siguen apoyadas en reseñas.
+- El año de la primera edición de Bao Ninh: 1990 o 1991.
 
 ### 107. Derechos civiles y un país que se mira
 
@@ -1506,16 +1534,32 @@ De la segunda lectura:
 
 ### 108. La píldora, la tele y el Estado de bienestar
 
-- No encontramos un cálculo independiente de cuántos abortos clandestinos había en Francia en 1971: el millón del manifiesto es una cifra de sus autoras.
+- Nadie sabe bien cuántos abortos clandestinos había en Francia: el manifiesto dice un millón por año y Simone Veil, en 1974, dijo 300.000. No dimos con el estudio detrás de ninguna de las dos cifras, ni de las 5.000 muertes que menciona la revista.
 - El 90 % de Islandia lo repiten las organizadoras y la prensa, pero no dimos con el recuento. Para la plaza, unas fuentes dicen 25.000 y las organizadoras, 30.000.
-- Las cifras del mayo francés las tomamos de Wikipedia y falta confirmarlas con un estudio.
-- El libro de Laura Briggs lo contamos por su presentación y por comentarios ajenos.
+- Los huelguistas del mayo francés no se contaron bien: los sindicatos hablaron de casi diez millones y un trabajo de 1998 calcula siete, más otros tres que no pudieron llegar al trabajo por falta de transporte.
+- El libro de Laura Briggs lo contamos por la presentación de su editorial (University of California Press) y por comentarios ajenos.
+
+De la segunda lectura:
+
+- Crafts y Toniolo: la página con el resumen no abrió esta vez.
+- Laura Briggs: sigue de segunda mano (ya está en `dudas`).
+- Delia Mestre y la falta de autopsias: solo Wikipedia.
+- Que Simone de Beauvoir redactó el manifiesto: solo Wikipedia; el texto dice «atribuido».
+- El 90 % de Islandia: lo repiten todas las fuentes, sin recuento (ya está en `dudas`).
 
 ### 109. 1989: cae el Muro, se va la Unión Soviética
 
 - La hora exacta en que se abrió la barrera de Bornholmer no es segura: los relatos dicen entre las 23.20 y las 23.30. El gobierno alemán pone las 21.20, que parece ser cuando salieron los primeros, con el documento sellado.
+- El largo de la cadena humana del Báltico varía según la fuente: entre 600 y 675 kilómetros.
+- Los catorce civiles muertos en Vilna incluyen, según varias fuentes, a uno que murió de un ataque al corazón.
 - A Kotkin, Zubok y Plokhy los leímos a través de reseñas largas, no en sus libros.
-- Las cifras de la inflación rusa de 1992, los 202 nombres de las Madres de Tiananmén, los casi diez millones de afiliados de Solidaridad y los catorce muertos de Vilna los tomamos de Wikipedia: falta confirmarlos en otra fuente.
+- Las cifras de la inflación rusa de 1992, los casi diez millones de afiliados de Solidaridad y las 70.000 personas de Leipzig los tomamos de Wikipedia: falta confirmarlos en otra fuente.
+
+De la segunda lectura:
+
+- Inflación rusa de 1992, afiliados de Solidaridad y las 70.000 personas de Leipzig: siguen solo con Wikipedia (en `dudas`).
+- Los catorce hombres de Jäger: *South China Morning Post* no dejó abrir la página.
+- No se volvieron a controlar las cifras de Chernóbil, las coordenadas ni las ediciones en castellano de Alexiévich y Ruge.
 
 ## Estación 12 · América Latina en el siglo XX
 
@@ -1748,11 +1792,21 @@ De la segunda lectura:
 
 ### 127. Rusia y Ucrania
 
-- La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es de mediados de noviembre.
-- No abrimos el libro de Plokhy: contamos su tesis por entrevistas y por la presentación de la editorial.
-- Nadie publica una cifra completa de soldados ucranianos muertos. La de «hasta 140.000» es de un centro de estudios de Washington, de enero de 2026.
+- La votación de 328 a 0 que destituyó a Yanukóvich la encontramos solo en Wikipedia; la destitución del 22 de febrero de 2014 sí está en otras fuentes.
+- La guerra sigue. Las cifras, el frente y las negociaciones están contados hasta fines de diciembre de 2026; de las conversaciones de paz, lo último que encontramos es del 30 de diciembre, cuando Moscú habló de una posible ronda en enero.
+- No abrimos el libro de Plokhy: contamos su tesis por una entrevista y por la presentación de la editorial.
+- Nadie publica una cifra completa de soldados ucranianos muertos. La de 125.000 a 150.000 es una estimación de un centro de estudios de Washington, el CSIS, que la prensa publicó en julio de 2026.
 - Cuántos judíos murieron en las matanzas de 1648 se discute: las crónicas de la época dan números mucho más altos que los cálculos de los historiadores.
 - La autoría del gallo de Borodianka no está confirmada.
+- Los muertos del Maidán varían según la fuente: la ONU contó 83 manifestantes entre el 21 de enero y el 20 de febrero de 2014, y otras listas pasan de cien. Tampoco coinciden las cuentas de policías: la ONU habla de 13 y la asamblea del Consejo de Europa, de 17.
+- Los 3,7 millones de desplazados dentro de Ucrania salen de un informe de la ONU sobre 2025: a fines de 2026 el número puede ser otro.
+
+De la segunda lectura:
+
+- El libro de Plokhy no se abrió: su tesis está tomada de una entrevista.
+- La votación 328 a 0 que destituyó a Yanukóvich: solo apareció en Wikipedia y derivados. Pasó a `dudas`.
+- Los 83 manifestantes de la ONU y los 3,7 millones de desplazados internos: las páginas no abrieron en esta lectura.
+- Las coordenadas del mapa no se cotejaron.
 
 ### 128. Pestes del siglo XX y del XXI
 
@@ -1772,8 +1826,14 @@ De la segunda lectura:
 ### 129. El clima y nosotros
 
 - No pudimos leer entero el artículo de Malm y Hornborg ni el de Crutzen de 2002: los contamos por sus resúmenes, por la presentación de *Capital fósil* y por lo que citan otros autores.
-- No encontramos la carta con que la Comisión Interamericana contestó el reclamo inuit, así que no sabemos con qué razones lo dejó afuera.
+- No vimos entera la carta con que la Comisión Interamericana contestó el reclamo inuit: la contamos por lo que citan la prensa del Ártico y trabajos académicos.
 - Los datos de emisiones y de energía de 2025 son recientes y se corrigen cada año. Pueden cambiar un poco.
+
+De la segunda lectura:
+
+- Malm y Hornborg (2014) y Crutzen (2002) siguen sin leerse enteros; está dicho en `dudas`.
+- La carta de la Comisión Interamericana no se vio en el original; está dicho en `dudas`.
+- No se volvieron a controlar en esta lectura: las de Steffen, la temperatura de 2025 de la OMM, las fechas de recuperación del ozono, el puesto de Brasil e Indonesia con los bosques incluidos, las coordenadas del mapa ni las ediciones en castellano de los demás libros, salvo que *La caída del cielo* figura en las novedades de 2024 de la editorial.
 
 ## Estación 14 · El oficio de historiar
 
@@ -1782,20 +1842,42 @@ De la segunda lectura:
 - No pudimos abrir la edición de las actas que hizo Del Col. Tradujimos los pasajes desde las citas que reproduce la Wikipedia italiana y los comparamos con el libro de Ginzburg.
 - En la versión del vecino, las citas que vimos en italiano y en castellano dicen que los gusanos se volvieron hombres; una reseña de la edición inglesa dice ángeles.
 - No se conserva un registro de la ejecución. Una historiadora la ubica en la plaza de Portogruaro; otro estudio dice que el lugar exacto no se conoce.
+- La fecha exacta de la tortura cambia según quién la cuente: Ginzburg da el 5 de agosto de 1599 y Del Col, el 2.
 - Si Menocchio leyó el Corán se discute: Ginzburg lo da como posible y Del Col, como seguro.
+
+De la segunda lectura:
+
+- No se vio la edición de las actas de Del Col (1990): las citas vienen de quienes las reproducen.
+- La tortura: Ginzburg la fecha el 5 de agosto y Del Col, el 2. Pasó a `dudas`; el texto no da el día.
+- La objeción de Valeri se leyó por una reseña, no en su original.
 
 ### 132. Objetos, fotos, mapas y huesos
 
+- Susan Sontag dice que el Ministerio de Guerra británico le prohibió a Fenton fotografiar muertos. La Biblioteca del Congreso y la Tate lo explican por el gusto de la época, y no encontramos la orden.
+- El 90 % de Sarr y Savoy lo tomamos de una enciclopedia que cita la página 11 del informe: no pudimos abrir el documento.
 - No pudimos abrir los libros de Cuno y de Hicks ni el informe de Sarr y Savoy: los contamos por reseñas, por un artículo que los discute y por una enciclopedia.
 - Ninguna fuente dice quién movió las balas de Fenton ni para qué. El orden de las fotos sale de las piedras, según la comparación de Dennis Purcell.
 - La muerte de Inacayal se fecha en septiembre de 1888 o en septiembre de 1887, según qué documento se siga.
 - La cantidad de restos humanos en el Museo de La Plata sale de una nota de diario de hace unos diez años; no encontramos un número oficial más nuevo.
 
+De la segunda lectura:
+
+- El 90 % de Sarr y Savoy: lo da Wikipedia con la página del informe; el PDF no se dejó abrir.
+- Los libros de Cuno y de Hicks no se abrieron: van por reseña y por el artículo de Lundén.
+- La vuelta del cráneo de Kryýgi en 2012 y la crítica de Curtis se vieron solo en resúmenes del buscador.
+- Las cifras del estudio de la leche, las del polen, los doce ducados de Cantino y los años de las ediciones en castellano no se volvieron a controlar.
+
 ### 133. Cuando la fuente habla: historia oral y memoria
 
-- Que Jessie Butler era blanca y Augustus Ladson afroamericano se deduce de cómo les habla Susan Hamlin y de los comentarios de la Universidad George Mason; no encontramos una ficha que lo diga.
+- La Universidad George Mason afirma que Jessie Butler era blanca. De Augustus Ladson aclara que no se sabe, y supone que era afroamericano por cómo le habla Susan Hamlin.
 - No leímos el libro de Nora ni el de Sarlo enteros: los contamos por reseñas y artículos académicos que los citan.
 - Las cifras del proyecto de relatos (2.300 entrevistas, un 2 % de los sobrevivientes, 140 empleados negros) las tomamos de una tesis de grado; no pudimos abrir la página de la Biblioteca del Congreso.
+
+De la segunda lectura:
+
+- El 2 % de sobrevivientes y los 140 empleados negros sobre 4.500 siguen saliendo solo de una tesis de grado: la página de la Biblioteca del Congreso no abrió. Está en `dudas`.
+- Nora y Sarlo, por reseñas y artículos, no por los libros. Está en `dudas`.
+- No se volvieron a controlar las fichas de Borges y Carri, ni las coordenadas contra una fuente.
 
 ### 134. Comparar versiones
 
@@ -1803,19 +1885,44 @@ De la segunda lectura:
 - La versión del Inca Garcilaso y el informe de Hernando Pizarro los conocemos por el artículo de Patricia Seed, que los cita y los resume.
 - No vimos la tapa original de *Crítica* del 17 de octubre de 1945: el título lo tomamos de un estudio sobre las fotos de ese día.
 - Las notas periodísticas no coinciden en la fecha exacta en que el ministerio israelí prohibió el libro de las dos versiones: una lo ubica en 2010 y otras lo dan por prohibido desde antes.
-- El año de «En el bosque» aparece como 1921 o 1922 según quién lo cite.
+- Que el ministerio palestino haya prohibido el libro lo cuenta solo *The Forward*. Otras noticias de octubre de 2010 dicen que lo había aceptado para dos escuelas.
+
+De la segunda lectura:
+
+- La cita de Bloch sobre las balanzas y el chico que contesta 6: la edición digital de Zenodo no nos dejó entrar. Quedan con la fuente de quien escribió la semana.
+- En *The Forward* (acceso cerrado): el número de ejemplares, el depósito y el apoyo del *Jerusalem Post*; los vimos solo en extractos del buscador.
+- No se abrieron *Metahistoria*, el libro de Evans ni «Unus testis» completo.
+- No se controlaron las coordenadas ni las fechas «mientras tanto».
 
 ### 135. Detectar falsificaciones
 
 - El primer origen del Plan Andinia, atribuido a un grupo nazi de los años sesenta, lo tomamos de la Liga Antidifamación; no vimos el documento original.
+- Del testimonio de Timerman sobre el Plan Andinia vimos el resumen que hace la revista *Jacobin*, no el libro *Preso sin nombre, celda sin número*.
+- Sobre el telegrama del general, las fuentes no coinciden: el archivista Josef Henke dice que el libro de discursos traía bien el dato y que Kujau lo entendió al revés; Robert Harris dice que el error ya estaba en el libro. Seguimos a Henke, que revisó los cuadernos.
+- La fecha de la foto de Lenin con Trotski y Kámenev (5 de mayo de 1920) la tomamos de la ficha del archivo de imágenes; la reseña del libro de King que usamos la ubica en 1917.
 - El lugar de la foto de Stalin y Yezhov figura casi siempre como el canal Moscú-Volga; alguna publicación nombra otro canal.
 - No pudimos confirmar el año de la edición castellana del libro de Grafton.
 
+De la segunda lectura:
+
+- El libro de Timerman y el documento original del Plan Andinia: no se pudieron abrir.
+- El año de la edición castellana de Grafton.
+- El origen exacto de la Donación según la investigación reciente: no se consultó bibliografía posterior a Coleman.
+- No se cotejaron las coordenadas, los hitos «mientras» ni los títulos de Eco y Eisner.
+
 ### 136. Los números: cuántos eran, cuántos murieron
 
-- No pudimos abrir los libros de Fogel y Engerman, de Gutman ni de Henige: los contamos por reseñas y por otros historiadores. Los críticos dan distintas cifras corregidas de azotes por persona (alrededor de 1 por año).
-- Los totales del censo de 1869 los tomamos de un trabajo que copia sus cuadros, no del libro original de 1872. La copia tiene algún error de suma: el total de extranjeros de las provincias, sumado por nosotros, da 210.185.
+- No pudimos abrir los libros de Fogel y Engerman, de Gutman ni de Henige: los contamos por reseñas y por otros historiadores. Los críticos dan distintas cifras corregidas de azotes por persona (alrededor de 1 por año). La idea de que mostró otra cosa con el diario de Barrow la tomamos de la reseña de Thomas Haskell.
+- Los totales del censo de 1869 los tomamos de un trabajo que copia sus cuadros, no del libro original de 1872. La copia tiene errores: en otras páginas da 1.734.923 y 1.743.353 para las provincias. El 1.736.923 sale de sumar las cuatro regiones del cuadro, y cierra con el total general. El total de extranjeros de las provincias, sumado por nosotros, da 210.185.
 - Leímos los resúmenes, y no el texto completo, del artículo de Rendón de 2019 y de la respuesta de Manrique-Vallier y Ball. La respuesta de Hobsbawm a Stone también la conocemos por un resumen.
+
+De la segunda lectura:
+
+- Los libros de Fogel y Engerman, Gutman y Henige no se abrieron: van por reseñas.
+- El total de las provincias en 1869 no se cotejó con el libro original de 1872.
+- El texto completo de Rendón (2019) y el de Hobsbawm (1980): solo resúmenes o fragmentos.
+- El año de *Estadística y nación*: unos lo citan como 2006 y otros como 2007. Quedó 2006.
+- *Abril rojo* y *The Joy of Stats* no se controlaron en esta lectura.
 
 ### 137. Por qué pasó: causas y lo que pudo ser
 
@@ -1862,6 +1969,151 @@ De la segunda lectura:
 - No se controlaron aparte *Dora Bruder*, el libro de Eco, el de Wilkinson ni las coordenadas de los mapas.
 - La traducción del galés conviene que la mire alguien que lo hable.
 
-## Semanas sin segunda lectura
+## Hilos, historias y láminas
 
-35, 101, 105, 106, 108, 109, 127, 129, 131, 132, 133, 134, 135, 136.
+### hilos-01-pan
+
+- El año 1956 sale solo del discurso del Nobel; una búsqueda no dio otra fuente que lo repita.
+- La semana 129 toca los fertilizantes de costado y no habla de la revolución verde.
+
+### hilos-02-fronteras
+
+- El reparto entre los herederos mongoles, pensado primero por gente: se apoya en una glosa de la semana 35 y en ese resumen; no se leyó el capítulo.
+
+### hilos-03-pestes
+
+- Quién murió más en la Peste Negra, en Buenos Aires en 1871 y con el covid: las semanas no traen un reparto claro, y la tabla lo dice.
+
+### hilos-04-revoluciones
+
+- Los enlaces entre un paso y otro (México con 1848, Rusia con Madero, Irán con México) son síntesis del hilo, no de un historiador citado.
+- El paso de 2011 es nuevo y nadie más lo leyó.
+
+### hilos-05-trabajo
+
+- Las ideas de Finley, Wood y Beckles salen de las semanas 14 y 71, que avisan que no se vieron los libros sino reseñas o trabajos de otros.
+- Quedan afuera el trabajo forzado del nazismo y de la Unión Soviética, y los siervos rusos.
+
+### hilos-06-mujeres
+
+- Cuánto del *Libro de los Han* escribió Ban Zhao: las fuentes no coinciden. El texto dice que trabajó en completarlo.
+- La fecha de sus *Advertencias*: unas fuentes dicen hacia 80 y otras, entre 99 y 105. «Hacia el año 100» es aproximado.
+
+### hilos-07-clima
+
+- Muertos en Etiopía: el rango de 300.000 a 1,2 millones sale de Wikipedia, que remite a la agencia de ayuda de los Estados Unidos y a otros cálculos; no se abrieron esas fuentes.
+- El artículo de Kuper y Kröpelin no se pudo abrir completo.
+- Muertos en Japón en 1640-1643: la cifra de 50.000 a 100.000 sigue sin buena fuente; queda «decenas de miles».
+- Parker y Davis, por reseñas, como en las semanas 58 y 73.
+
+### hilos-08-migraciones
+
+- El total de venezolanos que se fueron no es un número único: 7,7 millones según la plataforma de la ONU y 9,1 según otro estudio (semana 119). El texto da los dos.
+- Los 161.500 venezolanos en la Argentina son lo que contó el censo de 2022; no se buscó una cifra posterior.
+
+### hilos-10-deuda
+
+- La caída de Ismail en 1879 por presión de Londres y París, y el monto de la deuda egipcia, salen del resumen del buscador.
+- Ese monto de la deuda egipcia varía según la fuente (91 o 94 millones de libras); por eso dice «más de noventa».
+- El empréstito Baring y la deuda de Egipto no están contados en ninguna semana; la 76 solo trae la ocupación de 1882.
+- El paso de Egipto es nuevo y nadie más lo leyó.
+
+### hilos-11-imperios
+
+- Las comparaciones entre imperios (forasteros mongoles y chicos del sultán, Persia y la India británica) son del hilo, no de un historiador citado.
+
+### hilos-12-infancia
+
+- El fin de 2026 en los datos de las Abuelas y de Ucrania sale de las semanas 117 y 127; no se volvió a buscar.
+- Los juegos siguen apareciendo poco: las semanas casi no los cuentan.
+
+### historias-01
+
+- El estudio de tatuajes de 2024 y la carta de Weber no se pudieron abrir enteros: van por Live Science y por el resumen del buscador.
+- La fecha de la acupuntura china se vio solo en Wikipedia; el texto no da cifra.
+- El 2010 se apoya solo en prensa, no en un documento de la provincia.
+
+### historias-02
+
+- El artículo de 2023 y el de la miel se vieron solo por su resumen; Diodoro, por extractos.
+- Casi todo depende de un único testigo, Jenofonte; el texto lo avisa.
+
+### historias-03
+
+- Que el kan fuera el hijo de Tong Yabgu: la propuesta (La Vaissière, 2010) se vio solo en resúmenes. El texto la cuenta como discusión.
+
+### historias-04
+
+- Del artículo de Elad se vio el resumen y las notas, no el texto completo; de Elger, solo la nota de *Qantara*.
+
+### historias-05
+
+- La muerte de Martín hacia 1569: coinciden Garrido Palacios (2023) y, sin el año, Barjau; no se vio el documento. El texto dice «según sus biógrafos».
+- El libro de Townsend, Gómara y el pleito de 1560 no se vieron directamente, solo a través de artículos y una reseña.
+- Que «la muger de Xaramillo» sea Malintzin es una identificación de los historiadores; el testigo no la nombra, y el texto lo dice.
+- La fecha de la estatua varía según la fuente (1981 o 1982): el texto dice «hacia».
+
+### historias-06
+
+- El relato de Saint-Tropez, la puñalada a Vizcaíno, la excepción de Hasekura y ocho más en el desarme y el testimonio de Sotelo se leyeron solo transcriptos en Wikipedia, que cita las ediciones. El desarme en sí está confirmado en Barrón Soto y la UNESCO.
+- El artículo de León-Portilla sobre Chimalpahin y el PDF de la embajada de Japón en Francia dieron error 403: no se pudieron abrir.
+
+### historias-07
+
+- Las escenas del camino, del barco, de Ceuta y del regreso salen casi solo de su memoria; el texto lo dice.
+- La salida del Cusco «a fines de 1783» se deduce de los siete meses de cárcel, los cuarenta días de viaje y los cinco meses en Lima; no apareció un documento con el día.
+- Autoría y fecha del folleto siguen abiertas, y así se cuentan. Que fuera el candidato de Belgrano se repite mucho, pero no se halló prueba directa: queda como «se suele decir».
+- El artículo de Hernán Neira no se pudo abrir; se cita a través de Hurtado y Hachim.
+
+### historias-08
+
+- El nombre Nickerson, los impactos del Keokuk y que Smalls ayudó a sacar minas: solo en Wikipedia.
+- La cifra de hasta 5.000 reclutas de la orden de 1862: no se abrió la orden.
+
+### historias-09
+
+- La fuga entera: el único testigo es él.
+- Año de la prisión (1850 o 1851) y día de la muerte: contados como discutidos.
+- Los veinte años de Baigorria: llegada hacia 1831 y vuelta tras la caída de Rosas (Tamagnini); la cifra es aproximada.
+- El manuscrito no se vio: sus frases salen de los estudios.
+
+### historias-10
+
+- Las citas se tradujeron del inglés, no del ídish ni del polaco.
+- Cómo murieron Lichtensztajn, Gela y Margolit: no se sabe, y el texto lo dice.
+- El total de tomos: el Instituto dice 38; otras notas, anteriores o de terceros, dicen 36 o 39.
+
+### historias-11
+
+- La fecha de la llamada (1973 o 1975) y la nave soviética de 1960: el texto las cuenta como discutidas.
+- Las explosiones nucleares: sin informe original, y el texto lo avisa.
+- Ultragenyx: no apareció nada posterior a marzo de 2026; la fecha de septiembre queda como la puso quien la escribió.
+- No se volvieron a abrir: la suspensión de la licencia de Southam antes del año a prueba, el Discoverer XVIII y el control alemán (la búsqueda da 17 o 18 %, compatible con «casi una de cada cinco»).
+
+### historias-12
+
+- Si Matilde Lanuscou fue encontrada: no apareció noticia y el texto lo dice.
+- Si Eduardo Cagnola fue identificado después de 2008.
+
+### historias-13
+
+- Los asaltos y el helicóptero del viaje en barco: solo los cuentan Haidara y Diakité; el texto lo dice.
+- La rebaja de condena se vio en el resumen del buscador de la página de la CPI, que no abrió.
+- Las fechas exactas de los ataques a los mausoleos (fines de junio al 11 de julio) no se volvieron a ver en una fuente abierta.
+
+### historias-14
+
+- De Beattie y de Killen se vieron solo resúmenes, extractos y títulos; no los artículos.
+- Los padres húngaros de Kober salen solo de Wikipedia.
+- Las cifras y la lectura «cautivas» son de la edición de 1956; no se cotejaron con estudios recientes.
+- La postal: la página de Cambridge la fecha en 1955 y su transcripción en 1956. Nash pone la entrega del libro en julio de 1955. El texto no da fecha.
+
+### paisajes-y-laminas
+
+- Paisaje 3: el zigurat sigue la reconstrucción de Woolley, que es una hipótesis.
+- Paisaje 4: la ceiba que se ve es de tierra más baja que el valle de México.
+- Paisaje 9: la cúpula es de una época posterior a la Persia antigua; el mismo paisaje se usa para siglos distintos.
+- Paisaje 11: la mezquita de Djenné que se ve es la reconstruida en 1907.
+- Paisaje 17: la guarda está inspirada en tejidos, no copia uno documentado.
+- Paisaje 20: junta el Obelisco y la Plaza de Mayo, que no se ven a la vez.
+- Lámina de la semana 123: muestra un camión; las fuentes hablan de jeeps.

@@ -14,7 +14,7 @@
  * caché vieja.  Las cachés llevan el prefijo «clio-»: en el mismo origen
  * viven otras apps y sus cachés no se tocan nunca.
  */
-var VERSION = "clio-v0.1.0";
+var VERSION = "clio-v1.0";
 var PREFIX = "clio-";
 var DATA = "lang/es/data/";
 

@@ -1,6 +1,6 @@
 # Segunda lectura: hilo 12, la infancia
 
-Quedó en catorce pasos y 26 semanas (se sumaron la 32, la 45, la 73, la 74, la 98 y la 99). Dos búsquedas en la web.
+Quedó en catorce pasos y 27 semanas (se sumaron la 32, la 45, la 73, la 74, la 98 y la 99). Dos búsquedas en la web.
 
 ## Corregido
 

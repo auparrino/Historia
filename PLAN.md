@@ -12,10 +12,12 @@ medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 | 1 | Comparar planes de estudio y cursos, y armar el temario (`TEMARIO.md`, `tools/curso/temario.py`) | hecho |
 | 2 | El motor, tomado de Ágora y adaptado: fuente, debate, decisión, mapa, línea de tiempo, voces | hecho |
 | 3 | La semana modelo (51, Potosí) con su paisaje y su lámina, mirada en el celular | hecho |
-| 4 | Escribir las otras 125 semanas y leerlas de nuevo con otro agente | **en curso** |
+| 4 | Escribir las otras 125 semanas y leerlas de nuevo con otro agente | hecho (informes en `tools/curso/revision/`) |
 | 5 | Los 21 paisajes y las 126 láminas | hecho (los pies de las estaciones 7 y 10 a 14 los escribe cada semana, en `lamina`) |
-| 6 | Los hilos, las 14 historias por entregas y los recorridos | pendiente |
-| 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | pendiente |
+| 6 | Los 12 hilos, las 14 historias por entregas y los 16 recorridos, cada uno leído por otro agente | hecho |
+| 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | hecho |
+| 8 | Pasar a `main` y prender GitHub Pages | lo decide el dueño |
+| 9 | Leer a mano lo de `REVISAR.md`, empezando por la Argentina y los conflictos abiertos | pendiente |
 
 ## Decisiones
 

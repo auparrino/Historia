@@ -20,7 +20,7 @@
 (function () {
   "use strict";
   var N = window.Nucleo;
-  var APP_VERSION = "v0.1.0";
+  var APP_VERSION = "v1.0";
   var DATA = "lang/es/data/";
   var html = document.documentElement;
   var $app = document.getElementById("app");

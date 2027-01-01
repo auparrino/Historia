@@ -98,7 +98,7 @@ Los largos los controla `python3 tools/curso/validar_semana.py NN`.
   que se consiguen en castellano, primero; si no hay traducción, avisalo.
 - **`lamina`** (15 a 50 palabras): el pie del dibujo de la semana, solo si no está en
   `tools/curso/laminas/`. El dibujo ya está hecho: mirá qué muestra en `L[NN].que`, en
-  `docs/laminas/estN.js`, y que la semana lo explique.
+  `docs/laminas/` (el archivo de tu estación), y que la semana lo explique.
 - **`fuentes`** (5 a 30): lo que consultaste de verdad, con su dirección.
 
 ## Cómo suena
