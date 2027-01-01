@@ -53,11 +53,11 @@ WEEK = {
                     },
                     {
                         "h": "Un gringo presidente de Nicaragua",
-                        "r": "En 1855 los liberales de Nicaragua estaban en guerra con los conservadores y contrataron ayuda. Llegó **William Walker**, un periodista y abogado de Tennessee, con 58 hombres armados. En pocos meses tomó Granada, la ciudad rival. En julio de 1856 se hizo elegir presidente y volvió a permitir la esclavitud, abolida hacía décadas.\nCosta Rica le declaró la guerra, y se sumaron Guatemala, El Salvador y Honduras. También lo combatió el millonario Cornelius Vanderbilt, a quien le había quitado el negocio de cruzar pasajeros hacia California.\nWalker se rindió en mayo de 1857. Antes de irse, su gente quemó Granada. Los soldados costarricenses volvieron con cólera, que mató a unas 9.600 personas en diez semanas. Walker insistió, y en 1860 lo fusilaron en Honduras.",
+                        "r": "En 1855 los liberales de Nicaragua estaban en guerra con los conservadores y contrataron ayuda. Llegó **William Walker**, un periodista y abogado de Tennessee, con 58 hombres armados. En pocos meses tomó Granada, la ciudad rival. En julio de 1856 se hizo elegir presidente y volvió a permitir la esclavitud, abolida hacía décadas.\nCosta Rica ya le había declarado la guerra unos meses antes, y se sumaron Guatemala, El Salvador y Honduras. También lo combatió el millonario Cornelius Vanderbilt, a quien le había quitado el negocio de cruzar pasajeros hacia California.\nWalker se rindió en mayo de 1857. Antes de irse, su gente quemó Granada. Los soldados costarricenses volvieron con cólera, que mató a unas 9.600 personas en diez semanas. Walker insistió, y en 1860 lo fusilaron en Honduras.",
                     },
                     {
                         "h": "Del guano al salitre",
-                        "r": "Frente a la costa del Perú hay islas donde los pájaros habían dejado montañas de bosta. Seca, es un abono buenísimo: se llama **guano**. Desde 1841 el Estado peruano la vendió a Europa, y en cuatro décadas salieron más de once millones de toneladas. La paleaban presos y trabajadores chinos contratados, los culíes de la semana 74, entre un polvo tóxico.\nCon esa plata, en 1854 el presidente **Ramón Castilla** terminó con el tributo indígena y con la esclavitud. Después vinieron préstamos, trenes a medio hacer y, en 1876, la quiebra.\nEn 1878 Bolivia le subió un impuesto a una empresa chilena que sacaba **salitre**, otro fertilizante, del desierto de Atacama. Chile ocupó Antofagasta en febrero de 1879, y el Perú entró por una alianza secreta con Bolivia. Chile ganó y ocupó Lima en 1881. El Perú perdió Tarapacá y Bolivia se quedó sin mar.",
+                        "r": "Frente a la costa del Perú hay islas donde los pájaros habían dejado montañas de bosta. Seca, es un abono buenísimo: se llama **guano**. Desde 1841 el Estado peruano la vendió a Europa, y en cuatro décadas salieron más de once millones de toneladas. La paleaban presos y trabajadores chinos contratados, los culíes de la semana 74, entre un polvo tóxico.\nEn 1854 el general **Ramón Castilla**, alzado contra el presidente Echenique, terminó por decreto con el tributo indígena y con la esclavitud. Al año siguiente ya gobernaba, y el Estado vivía cada vez más del guano. Después vinieron préstamos, trenes a medio hacer y, en 1876, la quiebra.\nEn 1878 Bolivia le subió un impuesto a una empresa chilena que sacaba **salitre**, otro fertilizante, del desierto de Atacama. Chile ocupó Antofagasta en febrero de 1879, y el Perú entró por una alianza secreta con Bolivia. Chile ganó y ocupó Lima en 1881. El Perú perdió Tarapacá y Bolivia se quedó sin mar.",
                     },
                 ],
             },
@@ -84,7 +84,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: votar, aunque fuera mal",
-                        "r": "En 1853 la Nueva Granada, la actual Colombia, sacó de su Constitución los requisitos de plata y de saber leer: podían votar los hombres adultos. Una de sus provincias, **Vélez**, les dio el voto también a las mujeres, cuarenta años antes que Nueva Zelanda, el primer país que lo hizo. El derecho cayó en 1855, cuando esa constitución provincial dejó de regir.\nEn el Brasil del emperador votaban en 1872 unos once de cada cien habitantes, muchos de ellos pobres y analfabetos. En Gran Bretaña, en 1870, eran siete. Después el Brasil fue para atrás: una reforma de 1881 dejó afuera a los que no sabían leer, y en 1886 votó menos del 1 %.\nHabía fraude, palizas y listas armadas. Aun así, el que mandaba tenía que decir que lo había elegido el pueblo.",
+                        "r": "En 1853 la Nueva Granada, la actual Colombia, sacó de su Constitución los requisitos de plata y de saber leer: podían votar los hombres adultos. Una de sus provincias, **Vélez**, les dio el voto también a las mujeres, cuarenta años antes que Nueva Zelanda, el primer país que lo hizo. Duró poco: la Corte Suprema anuló esa constitución provincial, hacia fines de 1854 o comienzos de 1855.\nEn el Brasil del emperador votaban en 1872 unos once de cada cien habitantes, muchos de ellos pobres y analfabetos. En Gran Bretaña, en 1870, eran siete. Después el Brasil fue para atrás: una reforma de 1881 dejó afuera a los que no sabían leer, y en 1886 votó menos del 1 %.\nHabía fraude, palizas y listas armadas. Aun así, el que mandaba tenía que decir que lo había elegido el pueblo.",
                     },
                     {
                         "h": "Cambió: el mapa",
@@ -261,7 +261,6 @@ WEEK = {
         ["Recurso de once diputados a la Suprema Corte, junio de 1848: los 51 votos contra 35", "https://www.memoriapoliticademexico.org/Textos/2ImpDictadura/1848-Rec11Dip.html"],
         ["Plan de Jarauta, Lagos, 1 de junio de 1848", "https://www.memoriapoliticademexico.org/Textos/2ImpDictadura/1848-PDJ.html"],
         ["Memoria Política de México, «Se canjean las ratificaciones del Tratado de Guadalupe Hidalgo»: fechas, votos y superficie", "https://www.memoriapoliticademexico.org/Efemerides/5/30051848.html"],
-        ["*Historia de las relaciones internacionales de México*, vol. 1, *América del Norte* (Secretaría de Relaciones Exteriores): la negociación con Trist", "https://portales.sre.gob.mx/acervo/images/libros/RI/vol_1_america_del_norte.pdf"],
         ["«Treaty of Guadalupe Hidalgo», Wikipedia en inglés: las superficies", "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"],
         ["Justo Sierra O'Reilly, nota a James Buchanan, Washington, 23 de mayo de 1848", "https://www.memoriapoliticademexico.org/Textos/2ImpDictadura/1848-JSO-EU-YUC.html"],
         ["Circular a los obispos sobre la «guerra de castas», 21 de junio de 1848", "https://www.memoriapoliticademexico.org/Textos/2ImpDictadura/1848CDP.html"],
@@ -269,7 +268,6 @@ WEEK = {
         ["«Caste War of Yucatán», *Encyclopedia of Latin American History and Culture*", "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/caste-war-yucatan"],
         ["«Caste War of Yucatán», Wikipedia en inglés: las cartas de Pat y de Chi, y el combate de 1933", "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n"],
         ["Carlos Chablé Mendoza, «Noj Kaaj Santa Cruz Xbáalam Naj y la llamada Guerra de Castas de Yucatán», *Con-temporánea* 14 (INAH)", "https://revistas.inah.gob.mx/index.php/contemporanea/article/view/17530/18855"],
-        ["«María Uicab», Wikipedia en castellano", "https://es.wikipedia.org/wiki/Mar%C3%ADa_Uicab"],
         ["Ley Lerdo, 1856, texto en Wikisource: el artículo 8 y los ejidos", "https://es.wikisource.org/wiki/Ley_Lerdo"],
         ["Benito Juárez, manifiesto del 15 de julio de 1867", "https://www.memoriapoliticademexico.org/Textos/4IntFrancesa/1867MAN.html"],
         ["Memoria Política de México, sobre el fusilamiento de Maximiliano, 19 de junio de 1867", "https://www.memoriapoliticademexico.org/Efemerides/6/19061867.html"],
@@ -280,7 +278,9 @@ WEEK = {
         ["Fernando Cajías de la Vega, «El tributo indígena» (IFEA): su peso en la Bolivia republicana", "https://books.openedition.org/ifea/7490"],
         ["«Mariano Melgarejo», Wikipedia en castellano, con citas de la *Historia de América Latina* de Leslie Bethell", "https://es.wikipedia.org/wiki/Mariano_Melgarejo"],
         ["«Empire of Brazil», Wikipedia en inglés: cuántos votaban, con datos de José Murilo de Carvalho y Ronaldo Vainfas", "https://en.wikipedia.org/wiki/Empire_of_Brazil"],
-        ["«Women's suffrage in Colombia», Wikipedia en inglés: Vélez, 1853-1855", "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_Colombia"],
+        ["Nathalie Goldwaser, «La primera promulgación de derecho al voto femenino en Latinoamérica», *e-l@tina* 49 (2014): el documento de Vélez y su anulación", "https://publicaciones.sociales.uba.ar/index.php/elatina/article/download/589/pdf_20"],
+        ["«Ramón Castilla», Wikipedia en castellano, con citas de Jorge Basadre: los decretos de 1854 y su vuelta al gobierno", "https://es.wikipedia.org/wiki/Ram%C3%B3n_Castilla"],
+        ["Ma. Guadalupe Flores Rodríguez, *La Guerra de Castas y la Cruz Parlante* (INPI): María Uicab", "https://www.gob.mx/cms/uploads/attachment/file/634725/libro-la-guerra-de-castas-la-cruz-parlante-inpi.pdf"],
         ["Hilda Sabato, *Republics of the New World*, presentación de Princeton University Press", "https://press.princeton.edu/books/hardcover/9780691161440/republics-of-the-new-world"],
         ["Cardoso y Faletto, *Dependency and Development in Latin America*, presentación de la University of California Press", "https://www.ucpress.edu/books/dependency-and-development-in-latin-america/paper"],
         ["Florencia Mallon, *Peasant and Nation* (1995), presentación de la editorial: los campesinos y la nación en México y el Perú", "https://www.ucpress.edu/books/peasant-and-nation/paper"],
@@ -291,6 +291,6 @@ WEEK = {
         "La carta de Jacinto Pat a un inglés de Belice la conocemos por una cita traducida al inglés. Por eso va en resumen.",
         "No hay una cuenta firme de los muertos de la guerra de castas. Se calcula que Yucatán perdió entre un tercio y la mitad de su gente, pero ahí se mezclan muertos, enfermos y personas que huyeron.",
         "Que los mayas dejaron el sitio de Mérida para ir a sembrar se repite en casi todos los libros. No encontramos un documento de los rebeldes que lo diga.",
-        "El voto de las mujeres en Vélez figura en la ley de 1853; no encontramos pruebas de que alguna haya llegado a votar.",
+        "El voto de las mujeres en Vélez figura en la ley de 1853; la historiadora Nathalie Goldwaser, que encontró el documento en el archivo, no halló pruebas de que alguna haya llegado a votar. Tampoco es segura la fecha exacta de la anulación.",
     ],
 }

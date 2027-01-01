@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Sierras, lagunas, ríos y el fin del mundo",
-                        "r": "En las sierras de Córdoba había pueblos que sembraban y hacían casas medio enterradas, frescas en verano y abrigadas en invierno. Más al oeste, en Cuyo, los **huarpes** regaban huertas, juntaban algarroba y pescaban en las lagunas de Guanacache en balsas de junco.\nPor los grandes ríos habían bajado los **guaraníes**, que cultivaban y hacían una cerámica pintada que se reconoce desde Brasil hasta la isla Martín García. En el Chaco vivían, entre otros, los **qom**, a los que otros llamaron tobas. En la cordillera y a sus dos lados, los que hoy se nombran **mapuches**.\nEn Tierra del Fuego, los **selk'nam** seguían al guanaco a pie, en un territorio repartido entre familias con límites que todos conocían.",
+                        "r": "En las sierras de Córdoba había pueblos que sembraban y hacían algunas casas medio enterradas. Más al oeste, en Cuyo, los **huarpes** regaban huertas, juntaban algarroba y pescaban en las lagunas de Guanacache en balsas de junco.\nPor los grandes ríos habían bajado los **guaraníes**, que cultivaban y hacían una cerámica pintada que se reconoce desde Brasil hasta la isla Martín García. En el Chaco vivían, entre otros, los **qom**, a los que otros llamaron tobas. En la cordillera y a sus dos lados, los que hoy se nombran **mapuches**.\nEn Tierra del Fuego, los **selk'nam** seguían al guanaco a pie, en un territorio repartido entre familias con límites que todos conocían.",
                         "table": {
                             "head": ["Dónde", "Quiénes", "De qué vivían"],
                             "rows": [
@@ -48,7 +48,7 @@ WEEK = {
                     },
                     {
                         "h": "Humo en el horizonte",
-                        "r": "El portugués de los fuegos se llamaba **Pero Lopes de Sousa** y escribió un diario. En el Río de la Plata lo rodearon cuatro canoas de hasta veinte metros, con cuarenta remeros de pie en cada una. Le cambiaron pescado por mercadería.\nDespués subió por el Delta hasta una barranca, cerca de la actual San Pedro. Era, le dijeron los indígenas que llevaba a bordo, la tierra de los *carandins*: los **querandíes**. Sus hombres, que habían viajado hasta la India, andaban pasmados y no se querían ir.\nLos querandíes se movían siguiendo el agua y los venados. Cazaban con **boleadoras**, piedras atadas a una cuerda que enredan las patas del animal. También hacían harina y grasa de pescado para guardar.",
+                        "r": "El portugués de los fuegos se llamaba **Pero Lopes de Sousa** y escribió un diario. En el Río de la Plata lo rodearon cuatro canoas de hasta veinte metros, con cuarenta remeros de pie en cada una. Le dieron mucho pescado.\nDespués subió por el Delta hasta una barranca, cerca de la actual San Pedro. Era, le dijeron los indígenas que llevaba a bordo, la tierra de los *carandins*: los **querandíes**. Llevaba alemanes, italianos, franceses y hombres que habían ido hasta la India. Todos, escribió, andaban pasmados con la hermosura del lugar y no se acordaban de volver.\nLos querandíes se movían siguiendo el agua y los venados. Cazaban con **boleadoras**, piedras atadas a una cuerda que enredan las patas del animal. También hacían harina y grasa de pescado para guardar.",
                         "ex": [
                             ["«Es la más hermosa tierra y más apacible que puede ser».", "Pero Lopes de Sousa, diario, diciembre de 1531, sobre la tierra de los querandíes. Traducción nuestra del portugués, según el texto que publica Gustavo Politis (2014)"],
                         ],
@@ -74,7 +74,7 @@ WEEK = {
                     },
                     {
                         "h": "En Asunción comían del trabajo de las guaraníes",
-                        "r": "Los guaraníes sembraban mandioca y maíz. Y las que trabajaban las huertas eran sobre todo las mujeres. Además querían aliados contra sus enemigos del río. Para ellos una alianza se sellaba entregando una hija o una hermana: el recién llegado pasaba a ser cuñado, y un cuñado ayuda.\nLos españoles tomaron las mujeres y dejaron de lado las obligaciones. En el papel que Irala dejó en Buenos Aires en 1541, para avisar adónde iba, dice que los guaraníes habían dado **trescientas mujeres** para servir en las casas y en las huertas. Pronto hubo expediciones para llevárselas por la fuerza, las **rancheadas**, y también ventas. Un cura, Martín González, lo denunció ante el rey durante años.",
+                        "r": "Los guaraníes sembraban mandioca y maíz. Y las que trabajaban las huertas eran sobre todo las mujeres. Además querían aliados contra sus enemigos del río. Para ellos una alianza se sellaba entregando una hija o una hermana: el recién llegado pasaba a ser cuñado, y un cuñado ayuda.\nLos españoles tomaron las mujeres y dejaron de lado las obligaciones. En el papel que Irala dejó en Buenos Aires en 1541, para avisar adónde iba, habla de **trescientas mujeres** guaraníes para servir a los cristianos en las casas y en las huertas. Pronto hubo expediciones para llevárselas por la fuerza, las **rancheadas**, y también ventas. Un cura, Martín González, lo denunció ante el rey durante años.",
                         "ex": [
                             ["«…300 mugeres para que las sirvan en sus casas y en las rroças».", "Relación que dejó Domingo Martínez de Irala en Buenos Aires, 1541, Archivo de Indias. La cita el historiador Guillaume Candela (2014). Las «rozas» son las huertas abiertas en el monte"],
                         ],
@@ -91,7 +91,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la tierra: un cacique por vecino",
-                        "r": "El miércoles 28 de marzo de 1582, Garay se sentó con un escribano y repartió a la gente. El documento se conserva en copias. Renglón por renglón, pone «en cabeza» de cada vecino a un cacique con todos los suyos: Tugalbampen para Alonso de Escobar, Allapen para Juan Fernández Enciso, Tatanú, guaraní, para Francisco Bernal.\nSon decenas de nombres y es de lo poco que queda de ellos. También es un deseo puesto por escrito. Muchos de esos caciques no estaban sometidos, y que figuraran en la lista no quiere decir que fueran a trabajar.\nA cada español le tocaba en el papel una **encomienda**: el derecho a cobrarles en trabajo o en tributo a cambio de protegerlos y enseñarles la fe (semana 46).",
+                        "r": "El miércoles 28 de marzo de 1582, Garay se sentó con un escribano y repartió a la gente. El documento se conserva en copias. Renglón por renglón, pone «en cabeza» de cada vecino a un cacique con todos los suyos: Tugalbampen para Alonso de Escobar, Allapen para Juan Fernández Enciso, Taoabá, guaraní de las islas del Paraná, para Alonso Parejo.\nSon decenas de nombres y es de lo poco que queda de ellos. También es un deseo puesto por escrito. Muchos de esos caciques no estaban sometidos, y que figuraran en la lista no quiere decir que fueran a trabajar.\nA cada español le tocaba en el papel una **encomienda**: el derecho a cobrarles en trabajo o en tributo a cambio de protegerlos y enseñarles la fe (semana 46).",
                     },
                     {
                         "h": "Siguió igual: casi todo el mapa",
@@ -117,7 +117,7 @@ WEEK = {
         traduccion="original",
         vista=[["la edición de *Cartas de Indias*, de 1877, páginas 619 a 621, digitalizada en Internet Archive. Modernizamos la ortografía y dejamos las palabras", "https://archive.org/details/adq6885.0001.001.umich.edu"]],
         contexto="Pasaron veinte años desde el hambre. En Asunción el gobernador Irala acaba de repartir a los indígenas de la zona entre los conquistadores, viejos y nuevos. A Isabel de Guevara no le tocó nadie. Entonces le escribe a Juana de Austria, que gobierna España mientras su padre y su hermano están en Flandes. Le cuenta qué hicieron las mujeres de la expedición, y después pide lo suyo: gente que trabaje para ella y un cargo para su marido, Pedro de Esquivel, un caballero de Sevilla.",
-        quien="Una española de la que casi no se sabe nada fuera de esta carta. Estuvo en Buenos Aires, remontó el río y se casó en Asunción. Vio lo que cuenta y también tiene un interés: cuanto más hayan hecho las mujeres, más le deben a ella.",
+        quien="Una española de la que casi no se sabe nada fuera de esta carta. Estuvo en Buenos Aires, remontó el río y en 1556 vivía en Asunción, casada. Vio lo que cuenta y también tiene un interés: cuanto más hayan hecho las mujeres, más le deben a ella.",
         para_quien="Para la princesa gobernadora, otra mujer con poder. Aun así, mide las palabras: dice que calla cosas por «la honra de los hombres». La carta es una *relación de méritos*, el pedido en que un conquistador enumeraba sus servicios para cobrarlos. Los hombres mandaban muchísimas; las de mujeres son raras.",
         tramos=[
             tramo(
@@ -148,7 +148,7 @@ WEEK = {
                 postura="Un pueblo reemplazó a otro",
             ),
             voz(
-                "Raúl Mandrini y Sara Ortelli", "«Repensando los viejos problemas: observaciones sobre la araucanización de las pampas», revista *Runa* (1996)",
+                "Raúl Mandrini y Sara Ortelli", "«Repensando viejos problemas: observaciones sobre la araucanización de las pampas», revista *Runa* XXII (1995)",
                 "Fue un proceso largo, con dos ritmos. Primero viajaron las cosas y las costumbres: en el siglo XVIII los pueblos de la pampa adoptaron tejidos, palabras y símbolos de la Araucanía porque les servían. El asentamiento grande de grupos del otro lado recién se ve en las primeras décadas del siglo XIX.",
                 "Mandrini leyó las fuentes buscando la economía. Encontró criadores que juntaban ganado, lo engordaban y lo arreaban a Chile; los arqueólogos hallaron los corrales de piedra en las sierras bonaerenses. Con ese comercio viajaban parientes, mantas y palabras. La gente de la pampa eligió qué tomar: participó del cambio.",
                 "Al fechar tarde la llegada de grupos, el argumento se puede usar, contra la intención de los autores, para decir que los mapuches son recién llegados. Y los papeles coloniales con que se fecha registran mal a quienes vivían lejos de los fuertes.",
@@ -174,14 +174,14 @@ WEEK = {
     ),
     "decision": decision(
         cuando="otoño de 1541", lugar="el puerto de Buenos Aires",
-        situacion="Sos Domingo Martínez de Irala. Bajaste de Asunción en marzo con dos bergantines, unos barcos livianos de vela y remo. Cinco años después del hambre, Buenos Aires es un puñado de casas de madera, una iglesia y un barco viejo, en tierra, que hace de fuerte.\nHay animales y hay comida guardada. Los que viven acá no se quieren ir. Cuando se supo a qué venías, alguien te leyó un pedido formal ante escribano para que no lo hicieras. A tu lado está el **veedor** Alonso Cabrera, el funcionario que cuida la plata del rey, y dice que el puerto no se sostiene y que nunca va a llegar ayuda de España. En Asunción están casi todos tus hombres. Hay que decidir si el Plata sigue teniendo una puerta al mar.",
+        situacion="Sos Domingo Martínez de Irala. Bajaste de Asunción en marzo con dos bergantines, unos barcos livianos de vela y remo. Cinco años después del hambre, Buenos Aires es un puñado de casas de madera, una iglesia y un barco viejo, en tierra, que hace de fuerte.\nHay animales y hay comida guardada. Los que viven acá no se quieren ir. Antes de que salieras, cuando se supo a qué venías, alguien te leyó un pedido formal ante escribano para que no lo hicieras. A tu lado está el **veedor** Alonso Cabrera, el funcionario que cuida la plata del rey, y dice que el puerto no se sostiene y que nunca va a llegar ayuda de España. En Asunción están casi todos tus hombres. Hay que decidir si el Plata sigue teniendo una puerta al mar.",
         sabian="Que entre los dos pueblos hay cientos de leguas de río. Que en Asunción se come gracias a los guaraníes. Que sin Buenos Aires ningún barco de España sabe dónde parar. Según un testigo, los indígenas de la zona avisan que en Brasil hay cuatro naves de cristianos en camino.",
         no_sabian="Que la ayuda existe: el nuevo gobernador, Álvar Núñez Cabeza de Vaca, ya está en la isla de Santa Catalina, en la costa de Brasil. Que van a pasar casi cuarenta años hasta que alguien vuelva a poblar este lugar.",
         opciones=[
             opcion("Quemar todo y llevar a la gente a Asunción.", "el veedor Alonso Cabrera, y al final Irala",
                    "Somos muy pocos para dos pueblos tan lejos uno del otro. Separados, cualquier ataque nos termina. Juntos hay comida, aliados y fuerza para buscar la plata del oeste.",
                    "Se cierra el camino más corto a España. Los que vengan van a encontrar cenizas. Y te conviene a vos: allá arriba nadie te discute el mando."),
-            opcion("Quedarse: el puerto tiene comida y está fortificado.", "los pobladores, que lo pidieron ante escribano",
+            opcion("Quedarse: el puerto tiene comida y está fortificado.", "los pobladores, y quien se lo pidió a Irala ante escribano",
                    "Ya pasamos lo peor. Hay animales, provisiones y defensas. Sin un puerto en la boca del río, toda la provincia queda encerrada, y cualquier socorro del rey se pierde.",
                    "Con tan poca gente, una mala cosecha o una guerra repiten lo de 1536. Y nadie puede prometer cuándo llega el próximo barco."),
             opcion("Mudar el puerto a otro lugar del río.", "el capitán Juan de Ortega, enviado de Irala, que ya lo había intentado en 1540",
@@ -254,7 +254,7 @@ WEEK = {
         obra("cuento", "Manuel Mujica Lainez", "Misteriosa Buenos Aires", 1950, "Cuarenta y dos cuentos, cada uno en un año de la ciudad. El primero, «El hambre», pasa en 1536, y en otro aparece Ana Díaz."),
         obra("novela", "Juan José Saer", "El entenado", 1983, "Un grumete europeo vive diez años con un pueblo del Paraná y pasa el resto de su vida tratando de entenderlo. Inventa mucho y piensa mejor que muchos manuales."),
         obra("película", "Alberto Fischerman, Ricardo Wullicher y Oscar Barney Finn", "De la misteriosa Buenos Aires", 1981, "Tres cuentos de Mujica Lainez filmados. El de Fischerman es «El hambre»: el cerco, el frío y lo que hace la gente cuando no queda nada."),
-        obra("documental", "Anne Chapman y Ana Montes de González", "El pueblo ona: vida y muerte en Tierra del Fuego", 1977, "Una antropóloga que conoció a los últimos hablantes de selk'nam arma esta memoria con sus voces y con fotos viejas. «Ona» es el nombre que les daban otros."),
+        obra("documental", "Anne Chapman y Ana Montes de González", "Los onas: vida y muerte en Tierra del Fuego", 1977, "Una antropóloga que conoció a los últimos hablantes de selk'nam arma esta memoria con sus voces y con fotos viejas. «Ona» es el nombre que les daban otros."),
     ],
     "fuentes": [
         ["Isabel de Guevara, carta a la princesa Juana (1556), en *Cartas de Indias* (Madrid, 1877), pp. 619-621", "https://archive.org/details/adq6885.0001.001.umich.edu"],
@@ -276,15 +276,20 @@ WEEK = {
         ["Diana Lenton, «Los araucanos en la Argentina: un caso de interdiscursividad nacionalista» (1998), reproducido en un blog", "https://desmonumentemosaroca.blogspot.com/2010/05/lecturas-recomendadas.html"],
         ["Verónica Martí y Florencia Vázquez, sobre la reducción de los Quilmes, *Memoria Americana* (2025)", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1851-37512025000100056"],
         ["Jeffrey Barnett, «Ysabel de Guevara: la persuasión epistolar de una conquistadora», *CELEHIS*", "https://fh.mdp.edu.ar/revistas/index.php/celehis/article/download/184/270"],
-        ["Wikipedia, «Araucanización»: el párrafo de José Millalén y la declaración de investigadores del CONICET de 2017", "https://es.wikipedia.org/wiki/Araucanizaci%C3%B3n"],
+        ["Raúl Mandrini y Sara Ortelli, «Repensando viejos problemas: observaciones sobre la araucanización de las pampas», *Runa* XXII (1995), pp. 135-150", "https://dialnet.unirioja.es/descarga/articulo/5081047.pdf"],
+        ["José Millalén Paillal, «La sociedad mapuche prehispánica: kimün, arqueología y etnohistoria», en *¡…Escucha, winka…!* (LOM, 2006)", "https://docs.enriquedussel.com/txt/Textos_200_Obras/Filosofias_pueblos_originarios/Escucha_winka-Varios_autores.pdf"],
+        ["Pedro de Angelis, *Fundación de la ciudad de Buenos Aires* (1836), en Project Gutenberg: los vecinos de 1580 y los caciques repartidos en 1582", "https://www.gutenberg.org/ebooks/18157"],
+        ["Wikipedia, «Araucanización»: la declaración de investigadores del CONICET de 2017", "https://es.wikipedia.org/wiki/Araucanizaci%C3%B3n"],
         ["Wikipedia, «Selknam», «Huarpe», «Comechingones», «Cultura Santa María» y «Juan de Garay», para orientarse", "https://es.wikipedia.org/wiki/Selknam"],
         ["Siglo XXI, ficha de *La Argentina aborigen*", "https://sigloxxieditores.com.ar/libro/la-argentina-aborigen/"],
     ],
     "dudas": [
+        "La cifra de trescientas mujeres guaraníes sale de la lectura que Guillaume Candela hizo del papel de Irala de 1541. No pudimos compararla con el manuscrito ni con otra edición.",
+        "En las sierras de Córdoba se discute cuánto pesaba el maíz en la comida y si las casas medio enterradas eran comunes o excepcionales.",
         "No se sabe cuánta gente vivía en el actual territorio argentino hacia 1500. Encontramos cálculos que van de unas 300.000 personas a más de un millón y medio, sin poder revisar cómo se hicieron, y por eso no van en el texto.",
         "El sitio de la primera Buenos Aires no apareció. También se discute si la fecha fue el 2 o el 3 de febrero de 1536.",
         "No encontramos si la princesa le contestó a Isabel de Guevara ni si alguna vez le dieron lo que pedía.",
-        "A José Millalén lo leímos en un párrafo citado por Wikipedia, y a Salvador Canals Frau, por lo que cuentan de él otros investigadores. No pudimos abrir sus libros, ni el artículo de Mandrini y Ortelli de 1996: lo contamos por el resumen que hizo Mandrini en 2007.",
+        "A Salvador Canals Frau lo contamos por lo que dicen de él otros investigadores: no pudimos abrir sus libros.",
         "La vida de huarpes, serranos de Córdoba y selk'nam está resumida en parte con enciclopedias. Conviene confirmarla con estudios de cada pueblo.",
     ],
 }

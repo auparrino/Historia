@@ -6,14 +6,14 @@ WEEK = {
     "week": 87,
     "title": "Un país en el papel: la Constitución, Sarmiento y las escuelas",
     "tema": "La Constitución sin Buenos Aires, el Chacho Peñaloza, el tren, las maestras, el primer censo, la fiebre amarilla y 1880",
-    "focus": "En septiembre de 1869, tres mil personas salieron con un cuaderno a contar a los habitantes de la República. No dejaban una planilla en cada casa para pasar a buscarla después: en muchas no había nadie que pudiera llenarla. El país ya tenía Constitución, presidente y tren. Faltaba saber quiénes vivían ahí.",
+    "focus": "En septiembre de 1869, más de tres mil personas salieron con un cuaderno a contar a los habitantes de la República. No dejaban una planilla en cada casa para pasar a buscarla después: en muchas no había nadie que pudiera llenarla. El país ya tenía Constitución, presidente y tren. Faltaba saber quiénes vivían ahí.",
     "keys": [
         "La **Constitución de 1853** la votaron trece provincias. La más rica, **Buenos Aires**, se quedó afuera hasta 1860.",
         "Después de **Pavón** (1861), Buenos Aires mandó tropas al interior. En La Rioja, el **Chacho Peñaloza** se levantó y lo mataron en 1863, ya prisionero y sin juicio, según la versión más aceptada.",
         "**Alberdi** proponía una «república posible»: libertad para trabajar, comerciar y rezar, y mucha cautela con el voto popular.",
         "El **censo de 1869** contó 1,8 millones de habitantes. Entre los mayores de 14 años no sabían leer unos dos de cada tres varones y casi cuatro de cada cinco mujeres.",
-        "**Juana Manso** dirigió en Buenos Aires, desde 1859, una escuela con chicas y chicos juntos. La atacaron tanto que renunció.",
-        "En **1880**, tras una batalla con miles de bajas, la ciudad de Buenos Aires dejó de ser de su provincia y pasó a ser la capital de todos.",
+        "**Juana Manso** dirigió en Buenos Aires, desde 1859, una escuela con chicas y chicos juntos. En 1865 le ordenaron sacar a los varones de más de ocho años, y renunció.",
+        "En **1880**, tras los combates de junio, la ciudad de Buenos Aires dejó de ser de su provincia y pasó a ser la capital de todos.",
     ],
     "lesson": {
         "intro": "Un país puede empezar por un papel. En 1853, en Santa Fe, unos veintitantos hombres votaron una Constitución para un territorio sin moneda común, sin ejército único y casi sin caminos, y cuya ciudad principal no había ido a la reunión. El texto hablaba en nombre del pueblo de la Confederación. Ese pueblo, en su mayoría, no podía leerlo.\nEn los veintisiete años siguientes ese papel se fue volviendo un Estado, con escuelas, vías, censos y correo. También con una guerra contra las provincias que no aceptaban cómo se armaba. Esta semana vas a seguir las dos cosas a la vez, porque muchas veces las hicieron las mismas personas. Domingo Faustino Sarmiento, el que abría escuelas, fue también el encargado de la guerra contra el Chacho.",
@@ -33,7 +33,7 @@ WEEK = {
                         "h": "La guerra en los Llanos",
                         "r": "Después de Pavón salieron columnas del ejército hacia el norte y Cuyo. En La Rioja se les plantó Ángel Vicente Peñaloza, el **Chacho**, un general federal de más de sesenta años que se movía con cientos de paisanos a caballo. Firmó la paz en 1862 y volvió a levantarse en marzo de 1863. Llegó a entrar en la ciudad de Córdoba.\nEl gobierno le encargó la campaña a Sarmiento, gobernador de San Juan. El 12 de noviembre, en Olta, el Chacho cayó en manos de una partida. Según la versión más aceptada, estaba rendido y desarmado cuando el mayor Pablo Irrazábal lo mató de un lanzazo. Le cortaron la cabeza y la clavaron en un poste.\nEl periodista José Hernández publicó enseguida otra versión: lo habían apuñalado en la cama, mientras dormía.",
                         "ex": [
-                            ["«…yo inspirado en los hombres pacíficos y honrados he aplaudido la medida precisamente por su forma».", "Sarmiento a Mitre, 18 de noviembre de 1863, citado por Mónica Bueno en su edición de *El Chacho* (2014)"],
+                            ["«…yo inspirado en los hombres pacíficos y honrados he aplaudido la medida precisamente por su forma, sin cortarle la cabeza al inveterado pícaro, las chusmas no se habrían aquietado en seis meses».", "Sarmiento a Mitre, 18 de noviembre de 1863, citado por Mónica Bueno en su edición de *El Chacho* (2014)"],
                         ],
                         "warn": "No todos en el gobierno aplaudieron. Lo cuenta el propio Sarmiento, molesto: una orden del día del ejército reprobó que Irrazábal lo hubiera ejecutado sin juicio. De castigo no dice nada.",
                     },
@@ -63,7 +63,7 @@ WEEK = {
                     },
                     {
                         "h": "1880: la capital se gana a tiros",
-                        "r": "El último choque fue por la ciudad. En 1880 el presidente saliente, Nicolás Avellaneda, apoyaba a Julio Argentino Roca. El gobernador de Buenos Aires, Carlos Tejedor, también quería la presidencia y armó a sus milicias. Avellaneda sacó el gobierno de la ciudad y se instaló en Belgrano, que entonces era un pueblo aparte.\nEn junio se peleó en los bordes de Buenos Aires: en los Corrales y en los puentes del Riachuelo. Los muertos se calculan entre mil y tres mil. Perdió la provincia.\nEn septiembre el Congreso **federalizó** la ciudad: la separó de su provincia y la puso bajo el gobierno nacional. Roca asumió en octubre. Habían pasado veintisiete años desde aquel artículo que ya decía dónde iba la capital.",
+                        "r": "El último choque fue por la ciudad. En 1880 el presidente saliente, Nicolás Avellaneda, apoyaba a Julio Argentino Roca. El gobernador de Buenos Aires, Carlos Tejedor, también quería la presidencia y armó a sus milicias. Avellaneda sacó el gobierno de la ciudad y se instaló en Belgrano, que entonces era un pueblo aparte.\nEn junio se peleó en los bordes de Buenos Aires: en los Corrales y en los puentes del Riachuelo. Los muertos se calculan entre mil y tres mil, sin un recuento seguro. Perdió la provincia.\nEn septiembre el Congreso **federalizó** la ciudad: la separó de su provincia y la puso bajo el gobierno nacional. Roca asumió en octubre. La Constitución ya la nombraba capital en 1853. La reforma de 1860 lo había dejado para una ley, y la ley tardó veinte años.",
                     },
                 ],
             },
@@ -80,7 +80,7 @@ WEEK = {
                     {
                         "h": "Sarmiento: la escuela para el que ya está",
                         "r": "Sarmiento compartía el desprecio por la vida del gaucho, y sacaba otra conclusión: había que educar a todos, y sin demora. En San Juan, en plena guerra, sus enemigos le reprochaban haber convertido una iglesia en escuela.\nComo presidente impulsó las **escuelas normales**, las que forman maestros. La de Paraná abrió en 1871, en el edificio donde había funcionado el gobierno de la Confederación. Para enseñar en ellas hizo traer docentes de los Estados Unidos. Llegaron unos sesenta y cinco, casi todas mujeres, en tres décadas. Muchas pasaban primero por Paraná para aprender castellano.\nMary Olstine Graham, de Misuri, llegó en 1879. Trabajó en San Juan y después fundó la normal de La Plata, que dirigió hasta su muerte.",
-                        "tip": "Las escuelas no empezaron de cero con él. Hacia 1870, casi la mitad de los alumnos de Buenos Aires iba a escuelas que no eran del Estado, y la Argentina ya leía más que México o Brasil.",
+                        "tip": "Las escuelas no empezaron de cero con él. Hacia 1870, casi la mitad de los alumnos de Buenos Aires iba a escuelas que no eran del Estado, y la Argentina ya leía más que Chile o Brasil.",
                     },
                     {
                         "h": "Por qué se levantaba un riojano",
@@ -96,11 +96,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: había un Estado",
-                        "r": "En 1880 el presidente podía mandar tropas en tren y órdenes por telégrafo. Ningún gobernador volvió a pelearle la ciudad de Buenos Aires. Había normales en varias provincias y una idea instalada: que enseñar a leer era asunto público.\nEl censo de 1895 mostró el efecto, y también sus límites. Los que no sabían leer habían bajado a un 54 %. La escuela obligatoria, gratuita y sin religión en el horario de clase la fijó para la Capital y los territorios la ley 1420, de 1884, que vas a ver en la semana 89.\nEse mismo Estado, con el mismo ejército y los mismos trenes, avanzó enseguida sobre las tierras indígenas del sur. De eso trata la semana 88.",
+                        "r": "En 1880 el presidente podía mandar tropas en tren y órdenes por telégrafo. Ningún gobernador volvió a pelearle la ciudad de Buenos Aires. Había normales en varias provincias y una idea instalada: que enseñar a leer era asunto público.\nEl censo de 1895 mostró el efecto, y también sus límites. Los que no sabían leer habían bajado a algo más de la mitad: 53 o 54 %, según la fuente. La escuela obligatoria, gratuita y sin religión en el horario de clase la fijó para la Capital y los territorios la ley 1420, de 1884, que vas a ver en la semana 89.\nEse mismo Estado, con el mismo ejército y los mismos trenes, avanzó enseguida sobre las tierras indígenas del sur. De eso trata la semana 88.",
                     },
                     {
                         "h": "Cambió a medias: las mujeres y la escuela",
-                        "r": "En abril de 1859 Juana Manso, escritora y periodista, se hizo cargo en Buenos Aires de una escuela donde chicas y chicos estudiaban juntos. Ganaba menos que un varón en el mismo puesto. Hubo vecinos que apedrearon el edificio. En 1865 le exigieron que sacara a los varones mayores y renunció.\nSiguió con una revista para maestros y con conferencias públicas, algo que se consideraba propio de los curas. Hubo insultos y burlas. Murió en 1875 y la enterraron en el cementerio británico, porque no quiso confesarse para entrar en el de la ciudad.\nLa docencia terminó siendo la gran puerta de las mujeres al trabajo con título. Con los años llegaron a ser más del 80 % de los maestros. Los cargos de arriba siguieron siendo de varones.",
+                        "r": "En abril de 1859 Juana Manso, escritora y periodista, se hizo cargo en Buenos Aires de una escuela donde chicas y chicos estudiaban juntos. Ganaba menos que un varón en el mismo puesto. Hubo vecinos que apedrearon el edificio. En 1865 el jefe de las escuelas, un sacerdote, ordenó sacar a los varones de más de ocho años. Ella misma contó que los chicos lloraban al irse. En septiembre renunció.\nSiguió con una revista para maestros y con conferencias públicas, algo que hasta entonces hacían solo los varones. En una le tiraron piedras al local. Se había hecho protestante. Murió en 1875 y la enterraron en el cementerio británico, porque no aceptó los sacramentos católicos que le pedían para entrar en el de la ciudad.\nLa docencia terminó siendo la gran puerta de las mujeres al trabajo con título. Con los años llegaron a ser más del 80 % de los maestros. Los cargos de arriba siguieron siendo de varones.",
                     },
                     {
                         "h": "Siguió igual: el gaucho y el juez",
@@ -149,7 +149,7 @@ WEEK = {
         voces=[
             voz(
                 "Natalio Botana", "*El orden conservador* (1977)",
-                "Lo que estaba en construcción era un orden. Alberdi dio la receta: «libertad política para pocos y libertad civil para todos». La guerra civil termina cuando un poder nacional somete a los poderes locales, incluido el de Buenos Aires, y eso recién ocurre en 1880.",
+                "Lo que estaba en construcción era un orden. Botana resume así la receta de Alberdi: «libertad política para pocos y libertad civil para todos». La guerra civil termina cuando un poder nacional somete a los poderes locales, incluido el de Buenos Aires, y eso recién ocurre en 1880.",
                 "Junta la teoría con la práctica. Lee las *Bases* y después sigue de cerca cómo se elegían los presidentes, qué hacían los gobernadores y cómo funcionaba el fraude. Así explica algo raro: dirigentes que querían cambiar la economía, la población y la cultura, y que no soltaban el gobierno. Según él, apostaban a la educación para formar, algún día, a los ciudadanos de la república verdadera.",
                 "Mira desde arriba, y lo avisa: no pretende explicar la economía ni la sociedad. Tulio Halperin Donghi había sido más duro con la «república posible»: la describió en 1958 como una dictadura con máscara republicana, heredera de los instrumentos de fuerza de Rosas. Y los gauchos que murieron en el camino casi no aparecen.",
                 postura="Un orden para pocos, a propósito",
@@ -243,7 +243,7 @@ WEEK = {
     "seguir": [
         obra("poesía", "José Hernández", "El gaucho Martín Fierro y La vuelta de Martín Fierro", 1872, "Empezá por los tres primeros cantos, en voz alta. Así lo conoció mucha gente que no sabía leer.", dp=True),
         obra("crónica", "Domingo Faustino Sarmiento", "El Chacho, último caudillo de la montonera de los Llanos", 1868, "El vencedor cuenta la guerra que dirigió y copia las cartas de su enemigo. Leelo discutiendo con él.", dp=True),
-        obra("historia", "Ariel de la Fuente", "Los hijos de Facundo", 2000, "La guerra riojana contada desde los gauchos, con juicios y canciones. Hay edición en castellano."),
+        obra("historia", "Ariel de la Fuente", "Los hijos de Facundo", 2000, "La guerra riojana contada desde los gauchos, con juicios y canciones. En castellano lo editó Prometeo en 2007."),
         obra("historia", "Natalio Botana", "El orden conservador", 1977, "Para entender cómo una elite modernizó el país y se guardó el voto. Exigente y muy bien escrito."),
         obra("novela", "Manuel Gálvez", "La maestra normal", 1914, "Una maestra joven en la ciudad de La Rioja, con chismes, curas y política de pueblo. Muestra qué le pedían a una mujer que enseñaba."),
         obra("película", "Lucas Demare", "Su mejor alumno", 1944, "Sarmiento y su hijo Dominguito, que murió en la guerra del Paraguay. Mirala también como documento de cómo se lo quería recordar en 1944."),
@@ -263,6 +263,9 @@ WEEK = {
         ["Ariel Otal Landi, «Revolución sin jefe», *Pasado Abierto* (2015), sobre Fermín Chávez y la objeción de Svampa", "https://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/article/download/2013/2110"],
         ["Marcos Mele, sobre Fermín Chávez y el revisionismo (Universidad Nacional de Lanús)", "https://www.unla.edu.ar/documentos/centros/manuel_ugarte/producciones/marcos%20mele%20pensamiento%20nacional%20pedagogia%20colonial%20y%20revisionismo%20historico%20en%20fermin%20chavez.pdf"],
         ["Duke University Press, presentación, índice y reseñas de *Children of Facundo*, de Ariel de la Fuente", "https://www.dukeupress.edu/children-of-facundo"],
+        ["Victoria Baratta, reseña de *Los hijos de Facundo*, de Ariel de la Fuente (Prometeo, 2007), *Antíteses* (2008): los capítulos, las canciones de 1921 y el federalismo riojano", "https://dialnet.unirioja.es/descarga/articulo/5026849.pdf"],
+        ["Laura Graciela Rodríguez, «Domingo F. Sarmiento y Juana P. Manso: la educación de las mujeres en la revista *Anales de la Educación Común*», *Anuario sobre Bibliotecas, Archivos y Museos Escolares* (2023): la escuela mixta y la renuncia", "https://cendie.abc.gob.ar/revistas/index.php/abame/article/download/1662/2810/2320"],
+        ["*Juana Paula Manso* (EUDEM): las conferencias, las piedras y el entierro", "https://eudem.mdp.edu.ar/admin/img/ebook/Juana%20Paula%20Manso.pdf"],
         ["José Hernández, *El gaucho Martín Fierro* (1872), Project Gutenberg", "https://www.gutenberg.org/ebooks/14765"],
         ["José Hernández, *La vuelta de Martín Fierro* (1879), Project Gutenberg", "https://www.gutenberg.org/ebooks/15066"],
         ["Cronología de José Hernández, Biblioteca Virtual Miguel de Cervantes", "https://cervantesvirtual.com/portales/jose_hernandez/autor_cronologia/"],
@@ -280,8 +283,8 @@ WEEK = {
     "dudas": [
         "No hay un solo relato de la muerte del Chacho. La versión más repetida dice que Irrazábal lo mató ya rendido; Hernández escribió que lo apuñalaron dormido. Lo de su mujer barriendo la plaza encadenada lo encontramos contado, sin un documento de la época.",
         "A Sarmiento se le atribuye una carta que aconseja no ahorrar sangre de gauchos. Circula con fechas distintas y no vimos el original, así que no la citamos.",
-        "No pudimos abrir el libro de Ariel de la Fuente ni los de Fermín Chávez: los contamos por la presentación de la editorial y por artículos de otros.",
+        "No pudimos abrir el libro de Ariel de la Fuente ni los de Fermín Chávez: los contamos por la presentación de la editorial, por reseñas y por artículos de otros.",
         "El ancho de las tierras que recibió el Central Argentino cambia según el autor: media legua o una legua a cada lado de la vía. No lo confirmamos con el contrato.",
-        "La historia de la escuela de Juana Manso, el tren y el combate de 1880 la seguimos sobre todo por Wikipedia y los libros que cita. Falta cotejarla con esos libros.",
+        "El primer viaje de *La Porteña*, la ganancia del 7 % del Central Argentino, las piedras contra la escuela de Juana Manso y los muertos de 1880 los tomamos de Wikipedia y de los libros que cita. Para 1880 las cifras van de mil a tres mil y no encontramos un recuento de la época.",
     ],
 }

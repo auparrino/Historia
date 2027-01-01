@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Primavera de 1915: los soldados, los notables, los pueblos",
-                        "r": "En diciembre de 1914 el ejército otomano atacó a Rusia en las montañas del Cáucaso y fue destrozado en Sarikamish. La prensa del partido empezó a hablar de los armenios como un enemigo de adentro.\nEl historiador Raymond Kévorkian reconstruyó lo que siguió, pueblo por pueblo. En febrero de 1915 desarmaron a los soldados armenios del ejército y los pasaron a batallones de trabajo. Muchos fueron fusilados. En abril, las tropas mataron a miles de aldeanos alrededor de la ciudad de **Van**. Los armenios de la ciudad se atrincheraron y resistieron hasta que llegaron los rusos, en mayo.\nLa noche del **24 de abril**, la policía detuvo en Estambul a cientos de diputados, médicos, maestros, curas y periodistas. Casi todos fueron asesinados después. En la lista había una sola mujer, Zabel Yesayan, que logró escapar a Bulgaria.",
+                        "r": "En diciembre de 1914 el ejército otomano atacó a Rusia en las montañas del Cáucaso y fue destrozado en Sarikamish. La prensa del partido empezó a hablar de los armenios como un enemigo de adentro.\nEl historiador Raymond Kévorkian reconstruyó lo que siguió, pueblo por pueblo. En febrero de 1915 desarmaron a los soldados armenios del ejército y los pasaron a batallones de trabajo. Muchos fueron fusilados. En abril, las tropas mataron a miles de aldeanos alrededor de la ciudad de **Van**. Los armenios de la ciudad se atrincheraron y resistieron hasta que llegaron los rusos, en mayo.\nLa noche del **24 de abril**, la policía detuvo en Estambul a cientos de diputados, médicos, maestros, curas y periodistas. A muchos los asesinaron en los meses siguientes. En la lista había una sola mujer, Zabel Yesayan, que logró escapar a Bulgaria.",
                     },
                     {
                         "h": "Las caravanas",
@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "El desierto, y los que no eran armenios",
-                        "r": "Los que llegaron quedaron en campamentos a lo largo del Éufrates. En 1916 el gobierno volvió a matar. Un tribunal otomano contó después 192.750 personas asesinadas en la zona de **Deir ez-Zor** entre julio y diciembre de ese año.\nA otros los salvó cambiar de nombre y de fe. Entre 100.000 y 200.000 mujeres y chicos terminaron en casas musulmanas, convertidos. A algunos los habían escondido por compasión; a otros los habían robado.\nLos **asirios**, cristianos que hablaban lenguas emparentadas con el arameo, llaman a ese año *Sayfo*, «la espada». Sus delegados declararon 250.000 muertos; nadie pudo verificar la cifra. De los griegos otomanos murieron, entre 1914 y 1922, entre 289.000 y 750.000, según los cálculos académicos.",
+                        "r": "Los que llegaron quedaron en campamentos a lo largo del Éufrates. En 1916 el gobierno volvió a matar. Un tribunal otomano contó después 192.750 personas asesinadas en la zona de **Deir ez-Zor** entre julio y diciembre de ese año.\nA otros los salvó cambiar de nombre y de fe. Entre 100.000 y 200.000 mujeres y chicos terminaron en casas musulmanas, convertidos. A algunos los habían escondido por compasión; a otros los habían robado.\nLos **asirios**, cristianos que hablaban lenguas emparentadas con el arameo, llaman a ese año *Sayfo*, «la espada». En la conferencia de paz de París sus delegados hablaron de 250.000 muertos, sin que se sepa bien cómo los contaron. El historiador David Gaunt calcula entre 250.000 y 300.000, cerca de la mitad de ese pueblo. De los griegos otomanos murieron, entre 1914 y 1922, entre 289.000 y 750.000, según los cálculos académicos.",
                         "ex": [
                             ["«Anyone I could save with my bare hands I saved, and the rest went down the river never to return.» (A todos los que pude salvar con mis manos los salvé, y los demás se fueron río abajo para no volver.)", "Mehmed Celal, gobernador de Konya, en sus memorias publicadas en el diario *Vakit* en 1918; las leímos en inglés"],
                         ],
@@ -75,7 +75,7 @@ WEEK = {
                     },
                     {
                         "h": "Una casa vacía es una oportunidad",
-                        "r": "Cuando una familia salía al camino, quedaban la casa, el taller, los animales y el campo. El gobierno dictó leyes para administrar esos «bienes abandonados». Nunca previeron devolverlos.\nUna parte fue para refugiados musulmanes de los Balcanes, que también lo habían perdido todo. Otra parte enriqueció a gente del partido y a vecinos. El comité quería una clase de comerciantes turcos, y la armó con negocios ajenos. Kévorkian cree que las ganas de quedarse con algo empujaron a muchos que, en otras circunstancias, no habrían participado.\nEl embajador estadounidense, Henry Morgenthau, contó que Talat llegó a pedirle la lista de los armenios con seguro de vida en compañías de Nueva York. Como no quedaban herederos, le dijo, la plata era del Estado.",
+                        "r": "Cuando una familia salía al camino, quedaban la casa, el taller, los animales y el campo. El gobierno dictó leyes para administrar esos «bienes abandonados». Decían que era para protegerlos; en los hechos, los dueños los perdieron.\nUna parte fue para refugiados musulmanes de los Balcanes, que también lo habían perdido todo. Otra parte enriqueció a gente del partido y a vecinos. El comité quería una clase de comerciantes turcos, y la armó con negocios ajenos. Kévorkian cree que las ganas de quedarse con algo empujaron a muchos que, en otras circunstancias, no habrían participado.\nEl embajador estadounidense, Henry Morgenthau, contó que Talat llegó a pedirle la lista de los armenios con seguro de vida en compañías de Nueva York. Como no quedaban herederos, le dijo, la plata era del Estado.",
                     },
                     {
                         "h": "Cómo se sabe",
@@ -84,7 +84,7 @@ WEEK = {
                     },
                     {
                         "h": "¿De dónde salen las cifras?",
-                        "r": "Nadie contó los muertos uno por uno. Se hace una resta: cuántos armenios había antes y cuántos quedaban después. Cada número de esa resta se discute.\nEl Museo del Holocausto de Washington parte de alrededor de 1,5 millones de armenios en 1915 y calcula entre 664.000 y 1,2 millones de muertos. Kévorkian parte de unos dos millones antes de la guerra. Llega a 1,3 millones de víctimas, y a casi 1,5 si suma las matanzas del Cáucaso y de Irán. En 1919 el propio jefe del gobierno otomano, Damat Ferid, reconoció 800.000 muertos.\nTambién cambia el resultado según qué se cuente. ¿Entra el que murió de tifus en 1919? ¿Y la nena que sobrevivió con otro nombre?",
+                        "r": "Nadie contó los muertos uno por uno. Se hace una resta: cuántos armenios había antes y cuántos quedaban después. Cada número de esa resta se discute.\nEl Museo del Holocausto de Washington parte de alrededor de 1,5 millones de armenios en 1915 y calcula entre 664.000 y 1,2 millones de muertos. Kévorkian parte de unos dos millones antes de la guerra. Llega a 1,3 millones de víctimas, y a casi 1,5 si suma las matanzas del Cáucaso y de Irán. En 1919, ya derrotado el partido, el propio gobierno otomano reconoció 800.000 muertos.\nTambién cambia el resultado según qué se cuente. ¿Entra el que murió de tifus en 1919? ¿Y la nena que sobrevivió con otro nombre?",
                     },
                 ],
             },
@@ -93,7 +93,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: los mandatos y la rebelión de Irak",
-                        "r": "El imperio se rindió en octubre de 1918. En abril de 1920, en San Remo, los vencedores repartieron las provincias árabes. Las llamaron **mandatos**: territorios que una potencia iba a gobernar hasta que pudieran «valerse solos», según ella. Siria y el Líbano fueron para Francia. Palestina y la Mesopotamia, el futuro Irak, para Gran Bretaña.\nEn Bagdad empezaron las protestas en mayo. Sunitas y chiitas, las dos grandes ramas del islam, se juntaban a rezar y a reclamar en las mismas mezquitas. En el verano la rebelión llegó a las tribus del Éufrates. Los británicos la aplastaron con tropas y aviones. Murieron entre 2.000 y 10.000 iraquíes, y unos mil soldados británicos e indios.\nGran Bretaña cambió entonces la forma: puso un rey árabe, Faysal, hijo de Husayn, y se quedó con la influencia.",
+                        "r": "El imperio se rindió en octubre de 1918. En abril de 1920, en San Remo, los vencedores repartieron las provincias árabes. Las llamaron **mandatos**: territorios que una potencia iba a gobernar hasta que pudieran «valerse solos», según ella. Siria y el Líbano fueron para Francia. Palestina y la Mesopotamia, el futuro Irak, para Gran Bretaña.\nEn Bagdad empezaron las protestas en mayo. Sunitas y chiitas, las dos grandes ramas del islam, se juntaban a rezar y a reclamar en las mismas mezquitas. En el verano la rebelión llegó a las tribus del Éufrates. Los británicos la aplastaron con tropas y aviones. Los muertos iraquíes se calculan entre 2.000 y 10.000; los británicos e indios, entre 500 y 1.000.\nGran Bretaña cambió entonces la forma: puso un rey árabe, Faysal, hijo de Husayn, y se quedó con la influencia.",
                     },
                     {
                         "h": "Cambió: Turquía nace y millones se mudan",
@@ -167,7 +167,7 @@ WEEK = {
                 "Ronald Grigor Suny", "*«They Can Live in the Desert but Nowhere Else»* (2015)",
                 "No estaba escrito. Fue el resultado de elecciones que hicieron unos dirigentes en plena guerra, movidos por el miedo y el resentimiento. Veían en los armenios una amenaza que en gran parte imaginaban, y en la matanza, una salida.",
                 "Desconfía de las explicaciones que hablan de dos pueblos enemigos desde siempre, o de los turcos como gente violenta por naturaleza: le parecen casi racistas. Busca, en cambio, los momentos en que los jefes pudieron hacer otra cosa. Sus bisabuelos murieron en 1915.",
-                "Si se pone el acento en las emociones y en la guerra, puede perder peso lo que venía de antes. Akçam cree que contaron más los problemas de fondo del imperio, como el choque repetido entre reformas y matanzas, que lo que pasó en el frente.",
+                "Si se pone el acento en las emociones y en la guerra, puede perder peso lo que venía de antes. Akçam señala que la persecución ya se había endurecido en 1914, antes de las grandes derrotas en el frente.",
                 postura="Elecciones tomadas en la guerra",
             ),
         ],
@@ -176,7 +176,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="verano de 1915", lugar="Estambul, sede del Comité de Unión y Progreso",
-        situacion="Sos Mehmed Celal, tenés 52 años y llevás cinco como gobernador de una provincia tras otra. También fuiste ministro del Interior. Hasta junio mandabas en Alepo. Ahí creíste al principio que alejar a los armenios del frente era una medida de guerra, por un tiempo, y hasta pediste plata para construirles casas. Después entendiste. Protestaste, te negaste a deportar a los de Antioquía y te sacaron.\nAhora te ofrecen Konya, en el medio de Anatolia. Por ahí pasa el tren que lleva a los deportados hacia Siria. Viniste a la capital con la excusa de que te revisaran los ojos, y estás frente a los hombres del partido. Te piden que dejes de lado tu opinión personal por el ideal nacional.",
+        situacion="Sos Mehmed Celal, tenés 52 años y desde 1910 gobernaste varias provincias. También fuiste ministro del Interior. Hasta junio mandabas en Alepo. Ahí creíste al principio que alejar a los armenios del frente era una medida de guerra, por un tiempo, y hasta pediste plata para construirles casas. Después entendiste. Protestaste, te negaste a deportar a los de Antioquía y te sacaron.\nAhora te ofrecen Konya, en el medio de Anatolia. Por ahí pasa el tren que lleva a los deportados hacia Siria. Viniste a la capital con la excusa de que te revisaran los ojos, pero fuiste directo a la sede del partido. Querés saber para qué te mandan.",
         sabian="Que los deportados no iban a vivir en ningún lado: ya había visto las caravanas desde Alepo. Que en el partido lo acusaban de traidor. Que el que lo reemplazara iba a cumplir la orden.",
         no_sabian="Si le iban a cumplir alguna promesa. Cuánto podía demorar los trenes antes de que lo echaran otra vez. Si el imperio ganaría la guerra, y si alguien iba a juzgar alguna vez a los que obedecían.",
         opciones=[
@@ -190,7 +190,7 @@ WEEK = {
                    "Hay guerra, los rusos avanzan por el este y los británicos atacan los Dardanelos. Un funcionario no elige qué órdenes le gustan. Si cada gobernador decide por su cuenta, no hay Estado.",
                    "Ya sabe cómo termina el viaje. Los que salen de Konya son familias que viven a cientos de kilómetros del frente."),
         ],
-        que_paso="Celal fue a Konya con la promesa de que no se tocaría a los armenios de la ciudad. Cuando llegó, a la mayoría ya la habían deportado. Mandó de vuelta a sus casas a los que todavía esperaban en la estación. Retuvo a los que traían de otras provincias; según contó, llegaron a ser 30.000 o 40.000. Desde la capital le exigían que los hiciera seguir.\nEl 3 de octubre de 1915 lo echaron. En tres días las autoridades informaron la salida de 10.000 personas. No le dieron otro puesto hasta después de la guerra, y su familia pasó apuros.\nFaik Ali volvió a Kütahya y siguió en el cargo. Celal murió en Estambul en febrero de 1926. Al entierro fueron miles de armenios y de turcos.",
+        que_paso="Celal fue a Konya con la promesa de que no se tocaría a los armenios de la ciudad. Cuando llegó, a la mayoría ya la habían deportado. Mandó de vuelta a sus casas a los que todavía esperaban en la estación. Retuvo a los que traían de otras provincias; según contó, llegaron a ser 30.000 o 40.000. Desde la capital le exigían que los hiciera seguir, y que dejara de lado su opinión personal por el ideal nacional.\nEl 3 de octubre de 1915 lo echaron. En tres días las autoridades informaron la salida de 10.000 personas. No le dieron otro puesto hasta después de la guerra, y su familia pasó apuros.\nFaik Ali volvió a Kütahya y siguió en el cargo. Se encontró con que, en su ausencia, el jefe de policía había obligado a muchos armenios a hacerse musulmanes. Celal murió en Estambul en febrero de 1926. Al entierro fueron miles de armenios y de turcos.",
     ),
     "vocab": [
         ["Jóvenes Turcos", "Los opositores que obligaron al sultán a devolver la Constitución en 1908. Su grupo principal, el Comité de Unión y Progreso, gobernó solo desde 1913.",
@@ -261,7 +261,8 @@ WEEK = {
     ],
     "seguir": [
         obra("novela", "Franz Werfel", "Los cuarenta días del Musa Dagh", 1933, "La resistencia del monte Musa Dagh contada por un escritor judío austríaco. Se leyó a escondidas en los guetos de la Segunda Guerra, donde la entendían demasiado bien."),
-        obra("novela", "Varujan Vosganian", "El libro de los susurros", 2009, "Un escritor rumano de familia armenia reúne historias de personas reales marcadas por el genocidio y el exilio. Hay traducción al castellano, de Joaquín Garrigós (2010)."),
+        obra("novela", "Varujan Vosganian", "El libro de los susurros", 2009, "Un escritor rumano de familia armenia reúne historias de personas reales marcadas por el genocidio y el exilio. Hay traducción al castellano, de Joaquín Garrigós."),
+        obra("memorias", "Zabel Yesayan", "Los jardines de Silihdar", 1935, "La escritora que escapó de la lista del 24 de abril recuerda su infancia en un barrio de Estambul. Traducido al castellano por María Ohannesian."),
         obra("historia", "Ronald Grigor Suny", "They Can Live in the Desert but Nowhere Else", 2015, "Una de las tres voces del debate, y el mejor libro para entender cómo se llegó a 1915. Está en inglés."),
         obra("memorias", "Henry Morgenthau", "Ambassador Morgenthau's Story", 1918, "El embajador cuenta sus charlas con Talat y Enver. Leelo sabiendo que lo publicó en plena guerra para convencer. En inglés y gratis en Project Gutenberg.", dp=True),
         obra("película", "Atom Egoyan", "Ararat", 2002, "Un director filma la defensa de Van en el Canadá de hoy, y cada uno de los que trabajan con él carga esa historia de otra manera."),
@@ -288,6 +289,9 @@ WEEK = {
         ["La Declaración Balfour, Proyecto Avalon (Yale)", "https://avalon.law.yale.edu/20th_century/balfour.asp"],
         ["Wikipedia, «Armenian genocide» y «Causes of the Armenian genocide»: panorama y bibliografía", "https://en.wikipedia.org/wiki/Armenian_genocide"],
         ["Wikipedia, «Sayfo»: los asirios y las cifras de sus delegados", "https://en.wikipedia.org/wiki/Sayfo"],
+        ["David Gaunt, «The Assyrian Genocide of 1915», Seyfo Center: las cifras del Sayfo", "https://seyfocenter.com/?p=38"],
+        ["Librería Tipos Infames: la edición en castellano de *Los jardines de Silihdar*", "https://www.tiposinfames.com/libros/los-jardines-de-silihdar/94745/"],
+        ["Wikipedia, «Casualties of the Armenian genocide»: los 800.000 muertos que reconoció el gobierno otomano en 1919", "https://en.wikipedia.org/wiki/Casualties_of_the_Armenian_genocide"],
         ["Wikipedia, «Greek genocide»: las estimaciones y la guerra de 1919-1922", "https://en.wikipedia.org/wiki/Greek_genocide"],
         ["Wikipedia, «Iraqi Revolt»: la rebelión de 1920", "https://en.wikipedia.org/wiki/1920_Iraqi_Revolt"],
         ["Wikipedia, «Population exchange between Greece and Turkey»", "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey"],
@@ -295,9 +299,9 @@ WEEK = {
         ["Wikipedia, «Faik Ali Ozansoy» y «Zabel Yesayan»", "https://en.wikipedia.org/wiki/Faik_Ali_Ozansoy"],
     ],
     "dudas": [
-        "La historia de las dos mujeres y el libro de Mush la leímos en relatos armenios recientes, que no coinciden en la fecha (1915 o 1917) ni dan nombres.",
+        "La historia de las dos mujeres y el libro de Mush la leímos en relatos armenios recientes, que no coinciden en la fecha (1915 o 1917) ni en cómo se salvó la segunda mitad.",
         "No pudimos abrir los libros de Kévorkian y Suny ni el artículo completo de Akçam: los contamos por un texto largo del propio Kévorkian, por el resumen de Akçam y por una charla de Suny.",
         "Las palabras de Mehmed Celal las leímos traducidas al inglés, no en el diario turco de 1918.",
-        "Las cifras de la rebelión de Irak, del Sayfo y de los griegos otomanos descansan en Wikipedia, que cita estudios que no pudimos abrir.",
+        "Las cifras de la rebelión de Irak, de los griegos otomanos y los 800.000 muertos que reconoció el gobierno otomano en 1919 descansan en Wikipedia, que cita estudios que no pudimos abrir.",
     ],
 }

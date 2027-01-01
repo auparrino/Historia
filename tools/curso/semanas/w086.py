@@ -48,7 +48,7 @@ WEEK = {
                     },
                     {
                         "h": "Los últimos: viejos, chicos, heridos",
-                        "r": "Humaitá cayó en julio de 1868. En enero de 1869 las tropas brasileñas ocuparon y saquearon Asunción. López se fue a las sierras con lo que quedaba. Veía conspiraciones en todos lados: mandó torturar y ejecutar a cientos de personas, entre ellas ministros, extranjeros y su hermano Benigno.\nEl emperador Pedro II exigía terminar con él y nombró jefe a su yerno, el conde d'Eu. El 12 de agosto cayó Piribebuy. Testimonios paraguayos cuentan que degollaron prisioneros y quemaron el hospital con los heridos adentro.\nEl 16, en **Acosta Ñu**, unos 20.000 aliados alcanzaron a la retaguardia: entre 3.000 y 6.000 hombres, en buena parte chicos y viejos. Murieron unos 2.000, o más, contra unas decenas de aliados. López cayó en Cerro Corá el 1.º de marzo de 1870.",
+                        "r": "Humaitá cayó en julio de 1868. En enero de 1869 las tropas brasileñas ocuparon y saquearon Asunción. López se fue a las sierras con lo que quedaba. Veía conspiraciones en todos lados: mandó torturar y ejecutar a cientos de personas, entre ellas ministros, extranjeros y su hermano Benigno.\nEl emperador Pedro II exigía terminar con él y nombró jefe a su yerno, el conde d'Eu. El 12 de agosto cayó Piribebuy. Los relatos paraguayos cuentan que degollaron prisioneros y quemaron el hospital con los heridos adentro; que ardió está claro, pero si hubo una orden se discute.\nEl 16, en **Acosta Ñu**, unos 20.000 aliados alcanzaron a la retaguardia: entre 3.000 y 6.000 hombres, en buena parte chicos y viejos. Murieron unos 2.000, o más. Del lado aliado, según la fuente, entre unos treinta y unos 180. López cayó en Cerro Corá el 1.º de marzo de 1870.",
                         "warn": "En muchas páginas vas a leer que les pintaron bigotes con hollín. El relato circula desde hace mucho, pero no encontramos un testigo que lo cuente. Que había chicos peleando sí está probado: Thompson los vio ya en 1866.",
                     },
                 ],
@@ -62,7 +62,7 @@ WEEK = {
                     },
                     {
                         "h": "La apuesta de López",
-                        "r": "López heredó de su padre un Estado que era dueño de gran parte de la tierra y del comercio de la yerba. Tenía tren, astillero y fundición, montados con técnicos británicos. Tenía muchos soldados, más que cualquier vecino por separado.\nCalculó que los blancos resistirían, que Urquiza, el caudillo de Entre Ríos, se levantaría contra Mitre y que el Brasil tardaría en reaccionar. Las tres cosas salieron mal. Terminó peleando contra países que juntos lo superaban varias veces en gente y en plata.\nEra además un gobierno sin oposición. El que le llevaba una mala noticia se jugaba la vida, y Thompson cuenta que aprendieron a decirle solo lo que le gustaba.",
+                        "r": "López heredó de su padre un Estado que era dueño de gran parte de la tierra y del comercio de la yerba. Tenía tren, astillero y fundición, montados con técnicos británicos. Tenía muchos soldados, más que cualquier vecino por separado.\nCalculó que los blancos resistirían, que Urquiza, el caudillo de Entre Ríos, se levantaría contra Mitre y que el Brasil tardaría en reaccionar. Las tres cosas salieron mal. Terminó peleando contra países que juntos lo superaban varias veces en gente y en plata.\nEra además un gobierno sin oposición. Thompson cuenta que insinuar siquiera que el enemigo podía lograr algo se pagaba con la muerte. Así, pocos le llevaban una mala noticia.",
                     },
                     {
                         "h": "Por qué no se frenó en 1866",
@@ -70,7 +70,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Con quién se llenaba un ejército?",
-                        "r": "En el Brasil los primeros fueron voluntarios. Cuando se acabaron, el gobierno compró la libertad de hombres esclavizados para mandarlos al frente. Ricardo Salles calcula que no pasaron del 10 % del ejército, aunque una gran parte de los soldados libres también eran negros y mulatos, y pobres. Del lado paraguayo hubo otro tanto: Thompson cuenta que López repartió 6.000 esclavizados entre sus batallones en 1866.\nEn la Argentina iba la **Guardia Nacional**, los vecinos obligados a servir. En las provincias eran casi siempre peones y gauchos sin nadie que los salvara. El enviado Julio Campos le avisaba a Mitre desde La Rioja que la palabra «contingente» alcanzaba para vaciar un pueblo.",
+                        "r": "En el Brasil los primeros fueron voluntarios. Cuando se acabaron, el gobierno compró la libertad de hombres esclavizados para mandarlos al frente. Ricardo Salles calcula que no pasaron del 10 % del ejército, aunque una gran parte de los soldados libres también eran negros y mulatos, y pobres. Del lado paraguayo hubo otro tanto: Thompson cuenta que López repartió 6.000 esclavizados entre sus batallones en 1866.\nEn la Argentina iba la **Guardia Nacional**, los vecinos obligados a servir. En las provincias eran casi siempre peones y gauchos sin nadie que los salvara. Julio Campos, un porteño puesto de gobernador en La Rioja, escribía que la palabra «contingente» alcanzaba para vaciar un pueblo.",
                         "ex": [
                             ["Dos amigos reciben la citación. Uno es hijo de un abogado y consigue que lo exceptúen. El otro es peón y lo van a buscar al rancho. La ley es la misma para los dos.", "Un ejemplo inventado, para entender el mecanismo"],
                         ],
@@ -86,12 +86,12 @@ WEEK = {
                     },
                     {
                         "h": "Cuántos murieron: una cuenta difícil",
-                        "r": "Faltan censos, y los que hay son malos. El de 1857, que da más de un millón de habitantes, casi seguro fue inventado para asustar a los vecinos. Todo depende de cuánta gente calcules antes y cuánta después.\nLa tabla muestra a tres grupos serios que miran casi los mismos papeles. El recuento de 1870 es el punto más discutido: para unos prueba la catástrofe; para Reber estaba incompleto, porque después la población habría tenido que duplicarse en dieciséis años. Ninguno niega una mortandad enorme.\nDel lado aliado se suele hablar de unos 50.000 brasileños y unos 18.000 argentinos, también con dudas.",
+                        "r": "Faltan censos, y los que hay son malos. El de 1857, que da más de un millón de habitantes, casi seguro fue inventado para asustar a los vecinos. Todo depende de cuánta gente calcules antes y cuánta después.\nLa tabla muestra a tres grupos serios que miran casi los mismos papeles. El recuento de 1870 es el punto más discutido: para unos prueba la catástrofe; para Reber estaba incompleto, porque después la población habría tenido que duplicarse en dieciséis años. Kleinpenning parte de un censo de 1873 que da más gente, y prueba con los dos cálculos de población anteriores a la guerra: por eso su margen es tan ancho. Ninguno niega una mortandad enorme.\nDel lado aliado se suele hablar de unos 50.000 brasileños y unos 18.000 argentinos, también con dudas.",
                         "table": {
                             "head": ["Quién", "Había antes", "Se perdió"],
                             "rows": [
                                 ["Vera Blinn Reber (1988)", "unos 300.000", "del 7 al 18,5 %"],
-                                ["Jan Kleinpenning (2002)", "389.000 a 457.000", "del 43 al 52 %"],
+                                ["Jan Kleinpenning (2002)", "292.000 a 457.000", "del 24 al 52 %"],
                                 ["Whigham y Potthast (1999)", "420.000 a 450.000", "del 60 al 69 %"],
                             ],
                         },
@@ -179,7 +179,7 @@ WEEK = {
             opcion("Irte de noche, sin pelear con nadie, y volver a tu casa.", "los soldados de Nogoyá y de Victoria que dieron la señal",
                    "No tenés nada contra el Paraguay. Irse en silencio y todos juntos es más seguro que rebelarse: no pueden fusilar a tres mil.",
                    "Pueden fusilar a algunos para dar el ejemplo. Y la guerra sigue: van a volver a buscarte, a vos o a otro más pobre."),
-            opcion("Ofrecerte a pelear, pero contra Mitre y el Imperio.", "el general Ricardo López Jordán, en una carta a Urquiza después del desbande",
+            opcion("Ofrecerte a pelear, pero contra Mitre y el Imperio.", "el general Ricardo López Jordán, según una carta a Urquiza que se cita siempre, aunque otros relatos dicen que esa noche trató de frenar la fuga",
                    "El amigo es el Paraguay y el enemigo está en Buenos Aires y en Río de Janeiro. Con la caballería entrerriana, las provincias pueden cambiar el resultado.",
                    "Es empezar otra guerra civil con un ejército extranjero metido en Corrientes. Sin Urquiza al frente, lo más probable es perder."),
         ],
@@ -197,7 +197,7 @@ WEEK = {
         ["Estero", "Un terreno bajo y llano cubierto de agua poco profunda y de plantas, típico del sur del Paraguay y de Corrientes.",
          "En Curupaytí los atacantes se hundían en el barro con las escaleras al hombro.", "Un estuario, la boca ancha de un río que se mezcla con el mar."],
         ["Residenta", "En el Paraguay, la mujer que siguió al ejército de López en su retirada, por decisión propia o porque la obligaron a evacuar.",
-         "Las residentas cargaban bultos, cocinaban, sembraban en cada parada y enterraban a los muertos.", "La *destinada*, que iba presa y desterrada por orden de López. En la marcha, el hambre fue el mismo."],
+         "Las residentas cargaban bultos, cocinaban, sembraban en cada parada y enterraban a los muertos.", "La *destinada*, que iba presa y desterrada por orden de López. En la marcha, el hambre fue la misma."],
         ["Voluntários da Pátria", "Los batallones que el Brasil formó desde 1865 con hombres que se ofrecían a cambio de una paga y de tierras.",
          "Con el tiempo, muchos «voluntarios» fueron llevados por la fuerza, o mandados por un dueño que los liberaba para no ir él.", "Los guardias nacionales brasileños, que eran vecinos obligados por ley a servir."],
         ["Legión Paraguaya", "Un cuerpo de exiliados paraguayos, enemigos de López, que peleó junto a los aliados.",
@@ -275,6 +275,8 @@ WEEK = {
         ["Adrián Pignatelli, sobre la vida de Cándido López, *Infobae*, 2022", "https://www.infobae.com/sociedad/2022/12/31/candido-lopez-la-increible-vida-del-soldado-artista-que-paso-a-la-historia-como-el-manco-de-curupayti/"],
         ["Adrián Pignatelli, sobre Acosta Ñu, *Infobae*, 2022", "https://www.infobae.com/sociedad/2022/08/16/acosta-nu-la-tragedia-de-los-ninos-soldados-que-fueron-masacrados-mientras-imploraban-por-sus-vidas/"],
         ["«Las tropas argentinas (Guerra del Paraguay)», *La Gazeta*: cartas de López Jordán, Campos y Urquiza, tomadas de Chávez y del Archivo Mitre", "https://www.lagazeta.com.ar/tropas_argentinas.htm"],
+        ["Facundo Escobar, «Movilización política en las provincias argentinas del oeste andino...», *Anuario del Centro de Estudios Históricos «Prof. Carlos S. A. Segreti»*: Pozo de Vargas y las etapas de la rebelión", "https://dialnet.unirioja.es/descarga/articulo/3847563.pdf"],
+        ["Wikipedia en inglés, «Battle of Acosta Ñu»: las bajas de los dos lados, tomadas de Hooker", "https://en.wikipedia.org/wiki/Battle_of_Acosta_%C3%91u"],
         ["Wikipedia, «Desbande de Basualdo»", "https://es.wikipedia.org/wiki/Desbande_de_Basualdo"],
         ["Wikipedia, «Guerra de la Triple Alianza»: fechas, campañas y límites", "https://es.wikipedia.org/wiki/Guerra_de_la_Triple_Alianza"],
         ["Wikipedia en inglés, «Paraguayan War casualties»: las estimaciones y sus críticas", "https://en.wikipedia.org/wiki/Paraguayan_War_casualties"],
@@ -286,6 +288,8 @@ WEEK = {
         "Las cartas de Basualdo, el grito de los soldados y el aullido de los zorros los leímos en transcripciones modernas, no en los archivos.",
         "No pudimos abrir una fuente de la época sobre la quema del hospital de Piribebuy: unos la atribuyen a una orden y otros a los cañonazos. Tampoco encontramos el origen del relato de los bigotes pintados en Acosta Ñu.",
         "Los libros de Pomer y de Doratioto no los pudimos leer enteros: contamos sus ideas por dos artículos firmados por ellos.",
+        "Que Urquiza le vendió miles de caballos al Brasil se repite en muchos libros, pero no encontramos el documento de la venta ni una cifra segura.",
+        "La carta de López Jordán a Urquiza la leímos citada por autores posteriores, sin ver el original ni su fecha.",
         "Las cifras de muertos argentinos y brasileños salen de una obra de síntesis; Vera Blinn Reber cree que las aliadas también se exageraron.",
     ],
 }

@@ -56,7 +56,7 @@ WEEK = {
                     },
                     {
                         "h": "1776: el borde pasa a ser capital",
-                        "r": "Portugal tenía desde 1680 una ciudad justo enfrente, **Colonia del Sacramento**, y por ahí entraba contrabando portugués e inglés. España la tomó y la devolvió varias veces.\nEn agosto de 1776, Carlos III mandó una gran expedición y creó un **virreinato** nuevo, con capital en Buenos Aires. Incluía Potosí. Al año siguiente, el virrey Pedro de Cevallos tomó Colonia y ordenó que la plata sin acuñar saliera solo por Buenos Aires. En 1778 el rey permitió comerciar con muchos puertos de España. Lo que había sido delito durante casi dos siglos pasó a ser política oficial.\nCon el comercio abierto crecieron los cueros, la ciudad y la trata. Desde 1777 entraron al Río de la Plata cerca de **70.000 africanos** esclavizados, según el historiador Alex Borucki: una parte directo de África y otra desde Brasil.",
+                        "r": "Portugal tenía desde 1680 una ciudad justo enfrente, **Colonia del Sacramento**, y por ahí entraba contrabando portugués e inglés. España la tomó y la devolvió varias veces.\nEn agosto de 1776, Carlos III mandó una gran expedición y creó un **virreinato** nuevo, con capital en Buenos Aires. Incluía Potosí. Al año siguiente, el virrey Pedro de Cevallos tomó Colonia y ordenó que la plata sin acuñar saliera solo por Buenos Aires. En 1778 el rey permitió comerciar con muchos puertos de España. Lo que había sido delito durante casi dos siglos pasó a ser política oficial.\nCon el comercio abierto crecieron los cueros, la ciudad y la trata. Desde 1777 entraron al Río de la Plata cerca de **70.000 africanos** esclavizados hasta 1812, según el historiador Alex Borucki: una parte directo de África y otra desde Brasil.",
                     },
                     {
                         "h": "Una casa porteña, hacia 1770",
@@ -101,7 +101,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: un pueblo al que declaran extinguido",
-                        "r": "Los quilmes de Buenos Aires tuvieron cabildo propio y pleitearon en los tribunales. En 1704 una mujer, Isabel Pallamay, reclamó el cacicazgo. En 1810, cuando unos vecinos quisieron comprar sus tierras, escribieron que los miraban «sin facultades y sin letras para defender nuestro derecho».\nEn agosto de 1812 el gobierno de la Revolución declaró el pueblo «libre a toda clase de personas», pasó la tierra al Estado y suprimió los derechos de «los pocos indios que existen». El fiscal hablaba de igualdad entre indios y españoles. A los quilmes, esa igualdad les costó la tierra.\nEn los valles, en cambio, muchas familias habían ido volviendo. Hoy la Comunidad India Quilmes vive en Tucumán y reclama la ciudad de piedra de sus antepasados, que se visita como «ruinas».",
+                        "r": "Los quilmes de Buenos Aires tuvieron cabildo propio y pleitearon en los tribunales. En 1704 una mujer, Isabel Pallamay, reclamó el cargo de cacique contra el hijo de Agustín Filca, y en 1708 el gobernador le dio la razón. En 1810, cuando unos vecinos quisieron comprar sus tierras, escribieron que los miraban «sin facultades y sin letras para defender nuestro derecho».\nEn agosto de 1812 el gobierno de la Revolución declaró el pueblo «libre a toda clase de personas», pasó la tierra al Estado y suprimió los derechos de «los pocos indios que existen». Los dejaba en sus terrenos «por ahora», hasta que se hiciera el plano del pueblo. El fiscal hablaba de igualdad entre indios y españoles. A los quilmes, esa igualdad les costó la tierra.\nEn los valles, en cambio, muchas familias habían ido volviendo. Hoy la Comunidad India Quilmes vive en Tucumán y reclama la ciudad de piedra de sus antepasados, que se visita como «ruinas».",
                         "ex": [
                             ["«…se derogan, y suprimen todos los derechos y privilegios que gozaban los pocos indios que existen en dicha población…»", "Decreto del Triunvirato, 14 de agosto de 1812, citado por Daniel Santilli, *Anuario IEHS* 22 (2007)"],
                         ],
@@ -152,8 +152,8 @@ WEEK = {
             ),
             voz(
                 "Erika Denise Edwards", "*Hiding in Plain Sight* (2020)",
-                "En Córdoba el cambio empezó antes de la gran inmigración, y lo empujaron también las mujeres negras, que desde fines del siglo XVIII buscaron que ellas y sus hijos dejaran de ser anotados así.",
-                "Siguió a las mismas personas de un censo a otro. Josefa Rodríguez figura en 1813 como negra esclava y en 1822 como parda libre. Las autoridades usaban «pardo» para meter a todos los que no eran blancos en una misma bolsa. Las mujeres, por su lado, buscaban para ellas y sus hijos un lugar mejor, con menos prohibiciones. No fueron solo víctimas de un plan ajeno.",
+                "En Córdoba el cambio empezó antes de la gran inmigración, y lo empujaron las mujeres de origen africano, que desde fines del siglo XVIII buscaron que a ellas y a sus hijos los reconocieran como blancos.",
+                "Muestra cómo lo hacían: con la ropa, la educación y la fama de mujer honrada, y con juicios cuando alguien les discutía el lugar. También comparó censos. Josefa Rodríguez figura en 1813 como negra esclava y en 1822 como parda libre. Las autoridades usaban «pardo» para meter a todos los que no eran blancos en una misma bolsa. Esposas, madres, hijas y concubinas no fueron solo víctimas de un plan ajeno.",
                 "Córdoba era una ciudad chica, del interior y muy católica. No es seguro que lo mismo valga para el puerto. Y elegir dentro de un sistema que te castiga por tu color es elegir con muy poco margen.",
                 postura="Salir de la categoría para vivir mejor",
             ),
@@ -179,7 +179,7 @@ WEEK = {
         cuando="junio de 1666", lugar="río Tercero, al sur de Córdoba",
         situacion="Sos Gabriel Sarmiento de Vega, teniente de gobernador de Córdoba. En la orilla del río Tercero acampan cientos de quilmes, llegados a pie desde los valles Calchaquíes. Es casi invierno.\nEl hombre que los trajo, Luis de Toledo y Velazco, te acaba de mandar un escrito. Dice que están desnudos y muy maltratados, que ya murieron muchos y que se siguen muriendo. Dice además que se los engañó: salieron de su tierra con la condición de vivir todos juntos en el distrito de Tucumán, y ahora los mandan a Buenos Aires y los dividen.\nSobre la mesa tenés la otra carta. El gobernador ordena que sigan viaje. Buenos Aires ayudó a pagar la guerra y los espera para sus obras.",
         sabian="Que los quilmes se habían rendido con una condición y que se les estaba faltando. Que se morían en el camino. Que varios ya se habían escapado para volver. Que Toledo tenía interés propio: su familia reclamaba desde hacía años el derecho a hacerlos trabajar para ella.",
-        no_sabian="Cuántos iban a llegar vivos. Que en catorce años quedaría menos de la mitad. Que los que se escapaban iban a encontrar refugio entre parientes de otros pueblos. Que la reducción iba a durar casi un siglo y medio.",
+        no_sabian="Cuántos iban a llegar vivos. Que en catorce años la reducción iba a perder, como mínimo, cuatro de cada diez personas. Que los que se escapaban iban a encontrar refugio entre parientes de otros pueblos. Que la reducción iba a durar casi un siglo y medio.",
         opciones=[
             opcion("Que sigan a Buenos Aires, como está ordenado.", "el gobernador Mercado, la Audiencia de Buenos Aires y el propio Sarmiento",
                    "Hay una orden y un trato con quienes pusieron recursos para la guerra. Si se quedan acá, tan cerca del camino de vuelta, se van a ir escapando de a poco, y con ellos puede volver el alzamiento.",
@@ -258,7 +258,7 @@ WEEK = {
         ["Concolorcorvo (Alonso Carrió de la Vandera), *El lazarillo de ciegos caminantes*, ed. de la Junta de Historia y Numismática Americana (Buenos Aires, 1908)", "https://archive.org/details/ellazarillodecie00conc_0"],
         ["Zacarías Moutoukias, «Burocracia, contrabando y autotransformación de las élites. Buenos Aires en el siglo XVII», *Anuario IEHS* 3 (1988)", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2630"],
         ["Miguel Ángel Palermo y Roxana Boixadós, «Transformaciones en una comunidad desnaturalizada: los quilmes, del valle Calchaquí a Buenos Aires», *Anuario IEHS* 6 (1991)", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2585"],
-        ["Daniel Santilli, sobre la supresión de la reducción de los Quilmes en 1812, *Anuario IEHS* 22 (2007): la presentación de 1810 y el decreto", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2209/2076/6399"],
+        ["Daniel V. Santilli, «De la dependencia colonial a la liberación revolucionaria. La supresión de la reducción de los Quilmes en 1812 a través de sus protagonistas, beneficiados y perjudicados», *Anuario IEHS* 22 (2007): la presentación de 1810 y el decreto", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2209/2076/6399"],
         ["Lorena Rodríguez, «Efectos imprevistos de las desnaturalizaciones del valle Calchaquí», *Chungara* 49 (2017): los que volvieron", "https://www.chungara.cl/Vols/2017/49-4/07-RODRIGUEZ.pdf"],
         ["Robert H. Jackson, «Una mirada a los patrones demográficos de las misiones jesuitas de Paraguay», *Fronteras de la Historia* 9 (2004)", "https://www.redalyc.org/pdf/833/83300904.pdf"],
         ["Gonzalo de Doblas, *Memoria histórica, geográfica, política y económica sobre la provincia de Misiones de indios guaranís* (1785)", "https://www.gutenberg.org/ebooks/23617"],
@@ -284,6 +284,6 @@ WEEK = {
         "No se sabe cuántos quilmes llegaron a Buenos Aires: los historiadores calculan entre 750 y 1.000, ya sumados los acalianes.",
         "La carta de San Luis de 1768 está en guaraní. La contamos desde una versión inglesa de 1901, que la recorta; no pudimos ver el original ni una traducción directa.",
         "Andrews, Edwards, Geler y Frigerio están contados por reseñas y artículos, algunos de los propios autores. No pudimos abrir los libros enteros.",
-        "Las cifras de los censos de 1887 y 2022 las vimos en Wikipedia y no en la publicación oficial.",
+        "Las cifras de los censos de 1887 y 2022 las vimos citadas en otros textos, entre ellos Wikipedia, y no en la publicación oficial.",
     ],
 }

@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "1806: los ingleses y el vecino con fusil",
-                        "r": "El 27 de junio de 1806, unos 1.600 soldados británicos tomaron Buenos Aires casi sin pelear. El virrey Sobremonte se fue a Córdoba a juntar tropas. La bandera inglesa flameó en el fuerte 46 días, hasta que una fuerza armada en Montevideo y los vecinos reconquistaron la ciudad, el 12 de agosto. La mandaba Santiago de Liniers, un marino francés al servicio de España.\nComo todos esperaban otra invasión, la ciudad se armó. Miles de hombres entraron en **milicias**, cuerpos de vecinos que eran soldados por un rato y elegían a sus oficiales. Los nacidos en Buenos Aires formaron el de Patricios, con Cornelio Saavedra a la cabeza. Hubo también una compañía de indios, pardos y morenos.\nEl 5 de julio de 1807 los ingleses volvieron, con un ejército mucho mayor, y perdieron en las calles. La ciudad aprendió dos cosas: que el rey no la había defendido y que ella sola podía.",
+                        "r": "El 27 de junio de 1806, unos 1.600 soldados británicos tomaron Buenos Aires casi sin pelear. El virrey Sobremonte se fue a Córdoba a juntar tropas. La bandera inglesa flameó en el fuerte 46 días, hasta que una fuerza armada en Montevideo y los vecinos reconquistaron la ciudad, el 12 de agosto. La mandaba Santiago de Liniers, un marino francés al servicio de España.\nComo todos esperaban otra invasión, la ciudad se armó. Miles de hombres entraron en **milicias**, cuerpos de vecinos que eran soldados por un rato y elegían a sus oficiales. Los nacidos en Buenos Aires formaron el de Patricios, con Cornelio Saavedra a la cabeza. Hubo también una compañía de indios, pardos y morenos.\nAl año siguiente los ingleses volvieron, con un ejército mucho mayor. El 5 de julio de 1807 entraron en la ciudad y perdieron en las calles. La ciudad aprendió dos cosas: que el rey no la había defendido y que ella sola podía.",
                     },
                     {
                         "h": "La semana de Mayo, sin la lámina",
@@ -35,7 +35,7 @@ WEEK = {
                     },
                     {
                         "h": "Moreno, Saavedra y los primeros muertos",
-                        "r": "La Junta mandó una expedición al interior para que las demás ciudades la reconocieran. Unas aceptaron. Montevideo y Asunción se negaron, y en Córdoba se organizó la resistencia, con Liniers, el héroe de 1806. La Junta lo hizo fusilar el 26 de agosto de 1810, junto con otros jefes. Castelli, uno de los vocales, leyó la sentencia.\nAdentro también se peleaban. Moreno quería ir rápido: romper con los leales a España y que los diputados del interior redactaran una constitución. Saavedra, apoyado en los cuarteles, prefería esperar y sumar a esos diputados al gobierno. Ganó Saavedra. Moreno aceptó una misión a Londres y murió en el barco, en marzo de 1811.\nEn abril de ese año, gente de las quintas y los suburbios, movida por los alcaldes de barrio, llenó la plaza para pedir que echaran a los morenistas. Desde entonces, los de arriba se disputaron el poder contando con los de abajo.",
+                        "r": "La Junta mandó una expedición al interior para que las demás ciudades la reconocieran. Unas aceptaron. Montevideo y Asunción se negaron, y en Córdoba se organizó la resistencia, con Liniers, el héroe de 1806. La Junta lo hizo fusilar el 26 de agosto de 1810, junto con otros jefes. Castelli, uno de los vocales, viajó para hacer cumplir la sentencia.\nAdentro también se peleaban. Moreno quería ir rápido: romper con los leales a España y que los diputados del interior redactaran una constitución. Saavedra, apoyado en los cuarteles, prefería esperar y sumar a esos diputados al gobierno. Ganó Saavedra. Moreno aceptó una misión a Londres y murió en el barco, en marzo de 1811.\nEn abril de ese año, gente de las quintas y los suburbios, movida por los alcaldes de barrio, llenó la plaza para pedir que echaran a los morenistas. Desde entonces, los de arriba se disputaron el poder contando con los de abajo.",
                     },
                     {
                         "h": "El norte: irse con todo y quemar lo que queda",
@@ -44,11 +44,11 @@ WEEK = {
                     },
                     {
                         "h": "Artigas: otra revolución, del lado de enfrente",
-                        "r": "En la Banda Oriental, el actual Uruguay, mandaba José Artigas, un oficial que conocía la campaña palmo a palmo. En 1811 Buenos Aires pactó con los realistas de Montevideo y lo dejó solo. Miles de personas cargaron sus carros y se fueron con él al otro lado del río Uruguay. La gente lo llamó «la redota», la derrota. El padrón contó 4.435 personas, sin las tropas; muchos historiadores calculan cerca de 16.000.\nArtigas quería provincias con gobierno propio, unidas por un pacto. Buenos Aires quería mandar desde el centro. En 1813 la Asamblea reunida en la capital rechazó a la mayoría de los diputados orientales, y el asunto terminó en guerra entre revolucionarios.\nEn 1815 lo seguían la Banda Oriental, Entre Ríos, Corrientes, Santa Fe y los pueblos de Misiones, y por un tiempo Córdoba: la **Liga de los Pueblos Libres**. Ese año ordenó repartir tierras. Es la fuente de esta semana.",
+                        "r": "En la Banda Oriental, el actual Uruguay, mandaba José Artigas, un oficial que conocía la campaña palmo a palmo. En 1811 Buenos Aires pactó con los realistas de Montevideo y lo dejó solo. Miles de personas cargaron sus carros y se fueron con él al otro lado del río Uruguay. La gente lo llamó «la redota», la derrota. El padrón contó 4.435 personas, sin las tropas; muchos historiadores calculan cerca de 16.000.\nArtigas quería provincias con gobierno propio, unidas por un pacto. Buenos Aires quería mandar desde el centro. En 1813 la Asamblea reunida en la capital rechazó a los diputados orientales, y el asunto terminó en guerra entre revolucionarios.\nEn 1815 lo seguían la Banda Oriental, Entre Ríos, Corrientes, Santa Fe y los pueblos de Misiones, y por un tiempo Córdoba: la **Liga de los Pueblos Libres**. Ese año ordenó repartir tierras. Es la fuente de esta semana.",
                     },
                     {
                         "h": "Tucumán, 1816: independientes y sin rey elegido",
-                        "r": "Fue el peor momento para declararse libres. Fernando VII había vuelto al trono en 1814 y quería recuperar lo suyo. Casi todas las demás revoluciones del continente habían caído. En Tucumán se juntaron diputados de buena parte de las provincias y de tres distritos del Alto Perú. Los de la Liga de Artigas faltaron, salvo Córdoba.\nEl 9 de julio votaron ser «una nación libre e independiente del rey Fernando séptimo, sus sucesores y metrópoli». Diez días después, en sesión secreta, agregaron: «y toda otra dominación extranjera». Corría el rumor de que se negociaba la entrega a otra corona.\nEl Congreso mandó imprimir 1.500 ejemplares en castellano, 1.000 en quechua y 500 en aimara. La versión quechua llamó al congreso «gran reunión de sabios». Belgrano propuso además coronar a un descendiente de los incas. San Martín y Güemes lo apoyaron; los porteños se burlaron y la idea cayó.",
+                        "r": "Fue el peor momento para declararse libres. Fernando VII había vuelto al trono en 1814 y quería recuperar lo suyo. Casi todas las demás revoluciones del continente habían caído. En Tucumán se juntaron diputados de buena parte de las provincias y de tres distritos del Alto Perú. Los de la Liga de Artigas faltaron, salvo Córdoba.\nEl 9 de julio votaron ser «una nación libre e independiente del rey Fernando séptimo, sus sucesores y metrópoli». Diez días después, en sesión secreta, agregaron: «y toda otra dominación extranjera». Corría el rumor de que se negociaba la entrega a otra corona.\nEl Congreso mandó imprimir 1.500 ejemplares en castellano, 1.000 en quechua y 500 en aimara. Belgrano propuso además coronar a un descendiente de los incas. San Martín y Güemes lo apoyaron; los porteños se burlaron y la idea cayó.",
                     },
                     {
                         "h": "Cruzar los Andes",
@@ -70,14 +70,14 @@ WEEK = {
                     },
                     {
                         "h": "Gauchos que dejaron de pagar el arriendo",
-                        "r": "¿Por qué un peón de Salta iba a pelear por una junta de Buenos Aires? La respuesta vieja era el amor a la patria que Güemes supo contagiar. La historiadora Sara Mata miró qué hicieron esos hombres, además de pelear. Dejaron de pagar arriendos, de trabajar gratis para el dueño del campo y de conchabarse como peones, y ocuparon tierras en las grandes propiedades del valle de Lerma.\nEntre ellos había esclavos que se habían sumado sin permiso. En 1821, uno le pidió la libertad a Güemes con un argumento difícil de contestar.\nLa gente rica de Salta no se lo perdonó a su gobernador. En mayo de 1821 quisieron destituirlo, acusándolo de darle alas a la muchedumbre. Una semana después entraron los realistas.",
+                        "r": "¿Por qué un peón de Salta iba a pelear por una junta de Buenos Aires? La respuesta vieja era el amor a la patria que Güemes supo contagiar. La historiadora Sara Mata miró qué hicieron esos hombres, además de pelear. Dejaron de pagar arriendos, de trabajar gratis para el dueño del campo y de conchabarse como peones, y ocuparon tierras en las grandes propiedades del valle de Lerma.\nEntre ellos había esclavos que se habían sumado sin permiso. En 1821, uno le pidió la libertad a Güemes con un argumento difícil de contestar.\nLa gente rica de Salta no se lo perdonó a su gobernador. El 24 de mayo de 1821 el Cabildo quiso destituirlo, acusándolo, entre otras cosas, de «engañar a la muchedumbre». No pudo. Dos semanas después, con ayuda de algunos de esos opositores, entraron los realistas.",
                         "ex": [
                             ["«…hacer libres a nuestros hermanos es el objeto de nuestros votos y el alma de nuestros sacrificios. ¿Y a nosotros únicamente nos habrá de envolver sin esperanzas el funesto lazo de la esclavitud?»", "Un gaucho esclavo, pidiéndole la libertad a Güemes, 1821. Lo cita Sara Mata en el *Boletín del Instituto Ravignani* (2011)"],
                         ],
                     },
                     {
                         "h": "La libertad, a cambio del cuerpo",
-                        "r": "El ejército necesitaba infantería y los dueños tenían hombres. El Estado los compró, los recibió en donación o los exigió. El hombre pasaba a ser **liberto**: dejaba de tener amo y le debía al Estado años de servicio, por lo general cinco. Muchos no llegaron a cumplirlos.\nEn Cuyo se tomaron dos de cada tres esclavizados, unos 710 hombres. ¿Cuántos cruzaron los Andes? John Lynch habla de 1.554; George Reid Andrews, de entre 2.000 y 3.000. La diferencia depende de a quién se cuente: solo a los rescatados, o también a los negros libres y a los de las milicias.\nEran soldados y no oficiales: los ascensos les estaban cerrados y San Martín apenas consiguió discutir que llegaran a cabos y sargentos. Hubo motines y deserciones. Raúl Fradkin los lee como gente que se tomaba en serio la palabra «libertad» y pedía lo prometido.",
+                        "r": "El ejército necesitaba infantería y los dueños tenían hombres. El Estado los compró, los recibió en donación o los exigió. El hombre pasaba a ser **liberto**: dejaba de tener amo y le debía al Estado años de servicio, por lo general cinco. Muchos no llegaron a cumplirlos.\nEn Cuyo se tomaron dos de cada tres esclavizados, unos 710 hombres. ¿Cuántos cruzaron los Andes? John Lynch habla de 1.554; George Reid Andrews, de entre 2.000 y 3.000. La diferencia depende de a quién se cuente: solo a los rescatados, o también a los negros libres y a los de las milicias.\nEran soldados y no oficiales. Los ascensos les estaban cerrados, y San Martín pidió que al menos pudieran llegar a cabos y sargentos. Hubo motines y deserciones. Raúl Fradkin los lee como gente que se tomaba en serio la palabra «libertad» y pedía lo prometido.",
                         "warn": "Vas a leer que de 2.500 soldados negros volvieron con vida 143. La cifra circula mucho y no encontramos el documento que la respalde. Que murieron muchísimos, y que muy pocos cobraron lo prometido, está claro.",
                     },
                 ],
@@ -87,7 +87,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: se acabó el rey, apareció el soldado",
-                        "r": "En quince años desaparecieron el virrey, la obediencia a España y el derecho de un hombre a mandar por haber sido nombrado en Madrid. La Asamblea de 1813 suprimió el tributo que pagaban los indígenas y la mita, el trabajo forzado por turnos. El decreto se tradujo al quechua, al aimara y al guaraní.\nLa guerra hizo otra cosa que nadie había planeado: metió a la mayoría en la política. Peones, artesanos y libertos llevaban años con un arma, oyendo hablar de derechos y eligiendo a quién seguir. En la semana 84 vas a ver qué hicieron con eso, y cómo los caudillos aprendieron a hablarles.",
+                        "r": "En quince años desaparecieron el virrey, la obediencia a España y el derecho de un hombre a mandar por haber sido nombrado en Madrid. La Asamblea de 1813 confirmó el fin del tributo que pagaban los indígenas, ya suprimido en 1811, y terminó con la mita, el trabajo forzado por turnos. El decreto se tradujo al quechua, al aimara y al guaraní.\nLa guerra hizo otra cosa que nadie había planeado: metió a la mayoría en la política. Peones, artesanos y libertos llevaban años con un arma, oyendo hablar de derechos y eligiendo a quién seguir. En la semana 84 vas a ver qué hicieron con eso, y cómo los caudillos aprendieron a hablarles.",
                     },
                     {
                         "h": "Cambió: el camino de la plata se cortó",
@@ -95,7 +95,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió a medias: nacer libre y esperar veinte años",
-                        "r": "La Asamblea decidió a comienzos de 1813 que los hijos de mujeres esclavizadas nacían libres. Viste esa fórmula, la libertad de vientres, en la semana 71. Las madres seguían siendo propiedad de alguien. Los chicos quedaban en la casa del amo hasta que se casaban o cumplían los 16, las mujeres, y los 20, los varones.\nLa esclavitud duró cuarenta años más. La terminó la Constitución de 1853, y en Buenos Aires, que no la había aceptado, recién en 1861. Entre los soldados de Chacabuco había padres de chicos en esa situación.",
+                        "r": "La Asamblea decidió a comienzos de 1813 que los hijos de mujeres esclavizadas nacían libres. Viste esa fórmula, la libertad de vientres, en la semana 71. Las madres seguían siendo propiedad de alguien. Los chicos quedaban en la casa del amo hasta que se casaban o cumplían los 16, las mujeres, y los 20, los varones.\nLa esclavitud duró cuarenta años más. La terminó la Constitución de 1853, y en Buenos Aires, que no la había aceptado, recién en 1861.",
                     },
                     {
                         "h": "Siguió igual: una capitana pidiendo limosna",
@@ -185,7 +185,7 @@ WEEK = {
                    "Si no hay rey, la autoridad vuelve a los pueblos. Saavedra lo dijo al votar: que no quede duda de que es el pueblo el que confiere el mando. Es la única base que no depende de lo que pase en España.",
                    "¿Qué pueblo? Hay 250 personas en una ciudad de más de 30.000, y es una sola ciudad. El mismo argumento lo puede usar mañana Montevideo contra Buenos Aires."),
         ],
-        que_paso="Votaron 224 y pasaron la medianoche: 155 por el cese y 69 por la continuidad, según el recuento de Ricardo Levene. Unos veinte se habían ido antes de su turno. La fórmula de Saavedra fue la más votada, con 87.\nEl Cabildo anotó solo que había ganado el cese «á pluralidad con exceso» y el 24 puso a Cisneros a presidir la nueva junta. Duró un día: los vocales quisieron irse esa noche y el 25, presionado, Cisneros renunció. Entonces se formó la Primera Junta, que prometió consultar a las demás ciudades y, a la vez, mandó 500 soldados al interior.\nMontevideo y Asunción no la reconocieron. Lué murió en 1812. Castelli, el mismo año, enfermo de cáncer en la lengua y con un juicio abierto por la derrota de Huaqui.",
+        que_paso="Votaron 224 y pasaron la medianoche: 155 por el cese y 69 por la continuidad, según el recuento de Ricardo Levene. Unos veinte se habían ido antes de su turno. Muchos votaron con la fórmula de Saavedra.\nEl Cabildo anotó solo que había ganado el cese «á pluralidad con exceso» y el 24 puso a Cisneros a presidir la nueva junta. Duró un día: los vocales quisieron irse esa noche y el 25, presionado, Cisneros renunció. Entonces se formó la Primera Junta, que prometió consultar a las demás ciudades y, a la vez, mandar al interior una expedición de 500 hombres armados.\nMontevideo y Asunción no la reconocieron. Lué murió en 1812. Castelli, el mismo año, enfermo de cáncer en la lengua y con un juicio abierto por la derrota de Huaqui.",
     ),
     "vocab": [
         ["Cabildo abierto", "Una reunión extraordinaria del cabildo, el gobierno de la ciudad, con vecinos invitados. Se llamaba para asuntos graves.",
@@ -193,7 +193,7 @@ WEEK = {
         ["Máscara de Fernando", "La idea de que los revolucionarios juraban por el rey preso para disimular que buscaban la independencia.",
          "Saavedra escribió años después que habían cubierto a la Junta con el manto de Fernando VII por política.", "La fidelidad sincera, que también existió. Cuánto hubo de cada cosa es parte del debate."],
         ["Alto Perú", "Las tierras altas de la actual Bolivia, con Potosí, La Paz y Charcas. Desde 1776 eran parte del virreinato del Río de la Plata.",
-         "Buenos Aires mandó varias expediciones entre 1810 y 1815 y las perdió todas.", "El Perú, que era otro virreinato, con capital en Lima y el ejército realista más fuerte de la región."],
+         "Buenos Aires mandó varias expediciones entre 1810 y 1815. Ganaron algunas batallas y todas terminaron en derrota.", "El Perú, que era otro virreinato, con capital en Lima y el ejército realista más fuerte de la región."],
         ["Rescate de esclavizados", "El mecanismo por el que el Estado tomaba hombres de sus dueños, pagándolos o exigiéndolos, para hacerlos soldados a cambio de la libertad futura.",
          "Los batallones 7 y 8 del Ejército de los Andes se llenaron en gran parte así.", "La abolición: el rescate alcanzaba al hombre que servía en el ejército. Su madre, su mujer y sus hermanas seguían esclavizadas."],
         ["Director Supremo", "El hombre que gobernaba las Provincias Unidas desde 1814, elegido primero por la Asamblea y después por el Congreso.",
@@ -234,13 +234,13 @@ WEEK = {
         hito(1810.5, "1810", "Kamehameha reúne todas las islas de Hawái bajo su mando.", mientras="en el Pacífico"),
         hito(1811.47, "junio de 1811", "Derrota de Huaqui: se pierde el Alto Perú."),
         hito(1812.65, "agosto de 1812", "Éxodo jujeño. En septiembre, Belgrano desobedece al gobierno y gana en Tucumán."),
-        hito(1813.1, "1813", "La Asamblea suprime el tributo y la mita, y declara libres a los hijos de las esclavizadas."),
+        hito(1813.1, "1813", "La Asamblea confirma el fin del tributo, suprime la mita y declara libres a los hijos de las esclavizadas."),
         hito(1815.46, "junio de 1815", "Napoleón pierde en Waterloo. Los reyes de Europa vuelven a repartirse el poder.", mientras="en Europa"),
         hito(1815.7, "septiembre de 1815", "Artigas firma el reglamento de tierras."),
         hito(1816.52, "9 de julio de 1816", "El Congreso de Tucumán declara la independencia de las Provincias Unidas.", clave=True),
         hito(1817.12, "febrero de 1817", "El Ejército de los Andes cruza la cordillera y vence en Chacabuco.", clave=True),
         hito(1819.1, "1819", "Los británicos fundan un puerto en Singapur, para el comercio con China.", mientras="en el sudeste de Asia"),
-        hito(1820.1, "1820", "Artigas pierde en Tacuarembó contra los portugueses y se exilia en el Paraguay. No vuelve más."),
+        hito(1820.1, "1820", "Los portugueses vencen a Artigas en Tacuarembó. Después lo derrota Francisco Ramírez, su antiguo aliado entrerriano, y se exilia en el Paraguay. No vuelve más."),
         hito(1821.46, "junio de 1821", "Muere Güemes, herido por una partida realista en Salta."),
     ],
     "seguir": [
@@ -265,6 +265,8 @@ WEEK = {
         ["Pablo Chami, «El mito de los orígenes revisado, en Mitre, Levene y Chiaramonte» (2007): las citas de Mitre", "https://www.aacademica.org/000-108/585.pdf"],
         ["Raúl Fradkin, «Los actores de la revolución y el orden social», *Boletín Ravignani* 33 (2011)", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0524-97672011000100013"],
         ["Sara Mata, «En torno a un problema historiográfico: revolución y orden social», *Boletín Ravignani* 33 (2011): Salta, los arriendos y los gauchos esclavos", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0524-97672011000100017"],
+        ["Sara Mata, artículo sobre la muerte de Güemes, *Anuario del Instituto de Historia Argentina* 20 (2), e121 (2020-2021): el intento del Cabildo del 24 de mayo de 1821 y la complicidad con los realistas", "https://www.anuarioiha.fahce.unlp.edu.ar/article/download/AIHAe121/13102"],
+        ["«Los negros de la patria», *Los Andes* (Mendoza, 2024): los 710 esclavizados de Cuyo, por ciudad", "https://www.losandes.com.ar/opinion/los-negros-de-la-patria"],
         ["Jorge Gelman, «Cambio económico y desigualdad: la revolución y las economías rioplatenses», *Boletín Ravignani* 33 (2011), con el comentario final de Halperin Donghi", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0524-97672011000100019"],
         ["Lucas Rebagliati, reseña de *¡Viva el bajo pueblo!*, de Gabriel Di Meglio, *Boletín Ravignani* (2009): abril de 1811 y la plebe", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0524-97672009000100007"],
         ["Pablo Ortemberg, reseña del *Castelli* de Fabio Wasserman, *Boletín Ravignani* (2012)", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S0524-97672012000200008"],
@@ -279,6 +281,7 @@ WEEK = {
         ["Wikipedia, «Libertad de vientres» y «Afroargentino»: el decreto de 1813, los años de servicio y el censo de 1810", "https://es.wikipedia.org/wiki/Libertad_de_vientres"],
     ],
     "dudas": [
+        "En qué términos exactos nombraba al congreso la versión quechua del acta de 1816: en la revisión no pudimos volver a abrir el artículo de César Itier que lo estudia.",
         "Cuántos soldados negros cruzaron los Andes y cuántos volvieron: las cifras de Lynch y de Andrews las tomamos de Wikipedia, que los cita, y los «143 que volvieron» no los pudimos rastrear hasta un documento.",
         "El bando de Belgrano de 1812 y las memorias de Saavedra los leímos transcriptos en Wikipedia, no en una edición de sus papeles.",
         "No encontramos cuántas personas recibieron tierras con el reglamento de Artigas. Los libros de Sala, De la Torre, Rodríguez y Vázquez Franco los conocemos por otros historiadores.",
