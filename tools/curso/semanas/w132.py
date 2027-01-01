@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una tarde en el zanjón",
-                        "r": "En abril de 1855, británicos, franceses y otomanos sitiaban Sebastopol, el puerto ruso de la península de Crimea. **Roger Fenton** andaba por el campamento con un carro que le servía de cuarto oscuro. Había ido a hacer fotos para vender en Inglaterra.\nA un barranco cerca de las baterías, los soldados lo llamaban el valle de la muerte, porque ahí caían los tiros rusos que pasaban de largo. El 23, Fenton pidió dos mulas y bajó con el carro. Un proyectil rebotó hacia ellos. El lugar que había elegido estaba en la línea de fuego y se conformó con otro, unos cien metros antes.\nMientras nivelaba la cámara, otra bala rodó hasta sus pies. La guardó en el carro para regalársela a su mujer, Grace, y siguió trabajando.",
+                        "r": "En abril de 1855, británicos, franceses y otomanos sitiaban Sebastopol, el puerto ruso de la península de Crimea. **Roger Fenton** andaba por el campamento con un carro que le servía de cuarto oscuro. Había ido a hacer fotos para vender en Inglaterra.\nA un barranco cerca de las baterías, lo llamaban el valle de la sombra de la muerte, porque ahí caían los tiros rusos que pasaban de largo. El 23, Fenton pidió dos mulas y bajó con el carro. Un proyectil rebotó hacia ellos. El lugar que había elegido estaba en la línea de fuego y se conformó con otro, unos cien metros antes.\nMientras nivelaba la cámara, otra bala rodó hasta sus pies. La guardó en el carro para regalársela a su mujer, Grace, y siguió trabajando.",
                         "ex": [
                             ["«Estuvimos ahí una hora y media y conseguimos dos buenas fotos».", "Roger Fenton, carta a Grace del 24 de abril de 1855. La traducción es nuestra"],
                         ],
@@ -35,7 +35,7 @@ WEEK = {
                     },
                     {
                         "h": "La bandera del segundo intento",
-                        "r": "Noventa años después, otro fotógrafo llegó tarde. El 30 de abril de 1945, de noche, soldados soviéticos levantaron una bandera en el **Reichstag**, el parlamento de Berlín. Nadie les sacó una foto.\n**Yevgueni Jaldéi**, de la agencia soviética TASS, subió el 2 de mayo con unos soldados y una bandera hecha con manteles rojos. Armó la escena de nuevo y disparó. Después le agregó humo al fondo, para que pareciera que se seguía peleando. Como a un soldado se le veían dos relojes, y eso olía a saqueo, le borró uno.\nLa batalla de Berlín ocurrió y los soviéticos tomaron el edificio. Lo armado es ese instante. Por eso conviene preguntar de qué es prueba una foto: de una victoria, de un gesto repetido para la cámara, o de lo que un gobierno quería que se recordara.",
+                        "r": "Noventa años después, otro fotógrafo llegó tarde. El 30 de abril de 1945, de noche, soldados soviéticos levantaron una bandera en el **Reichstag**, el parlamento de Berlín. Nadie les sacó una foto.\n**Yevgueni Jaldéi**, de la agencia soviética TASS, subió el 2 de mayo con unos soldados y una bandera que le había cosido un sastre. Armó la escena de nuevo y disparó. Después le agregó humo al fondo, para que pareciera que se seguía peleando. Como a un soldado se le veían dos relojes, y eso olía a saqueo, le borró uno.\nLa batalla de Berlín ocurrió y los soviéticos tomaron el edificio. Lo armado es ese instante. Por eso conviene preguntar de qué es prueba una foto: de una victoria, de un gesto repetido para la cámara, o de lo que un gobierno quería que se recordara.",
                         "warn": "«Está armada» y «es falsa» son cosas distintas. En una foto armada hubo gente, lugar y luz reales. Lo que hay que averiguar es qué parte se acomodó, quién lo hizo y si el público lo sabía.",
                     },
                     {
@@ -59,7 +59,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Por qué Fenton no mostró muertos",
-                        "r": "En la foto del valle no hay una sola persona. Fenton hizo unas 360 imágenes en menos de cuatro meses, y en ellas casi no aparece lo peor de la guerra.\nUna parte es técnica. Usaba placas de vidrio bañadas en **colodión**, un líquido pegajoso que había que exponer y revelar antes de que se secara. Con el calor y las moscas de Crimea se arruinaban. Una batalla en movimiento era imposible.\nLa otra parte es el negocio. Lo mandaba una casa editora, Agnew, que quería vender las copias, y el gusto de la época no admitía cadáveres. Los jefes que le abrían las puertas eran también sus clientes y sus retratados. Nadie tuvo que prohibirle nada.",
+                        "r": "En la foto del valle no hay una sola persona. Fenton hizo unas 360 imágenes en menos de cuatro meses, y en ellas casi no aparece lo peor de la guerra.\nUna parte es técnica. Usaba placas de vidrio bañadas en **colodión**, un líquido pegajoso que había que exponer y revelar antes de que se secara. Con el calor y las moscas de Crimea se arruinaban. Una batalla en movimiento era imposible.\nLa otra parte es el negocio. Lo mandaba una casa editora, Agnew, que quería vender las copias, y el gusto de la época no admitía cadáveres. Además, el gobierno británico apoyó el viaje, y los jefes que le abrían las puertas eran también sus retratados. Sontag escribió que el Ministerio de Guerra le había ordenado no fotografiar muertos ni heridos, pero no dijo de dónde lo sacaba.",
                         "tip": "Ante cualquier foto, probá con cuatro preguntas: qué podía captar esa cámara, quién la pagó, qué quedó fuera del cuadro y quién escribió el título.",
                     },
                     {
@@ -78,27 +78,29 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: los muertos empezaron a volver",
-                        "r": "En abril de 1994, los huesos de Inacayal viajaron a Tecka, en el Chubut. Fue la primera devolución de este tipo en el país. Hizo falta una ley del Congreso. Desde 2001 hay una ley general, la 25.517, que pone los restos indígenas a disposición de las comunidades que los reclamen.\nEn 2006 el museo resolvió sacar los restos humanos de las vitrinas. Unos estudiantes que empezaron ese año a ayudar en los depósitos hicieron público que la entrega de 1994 había sido incompleta. El cerebro y el cuero cabelludo de Inacayal seguían ahí. Salieron en diciembre de 2014, junto con los restos de su mujer y de Margarita Foyel.\nEl esqueleto de Kryýgi volvió con los aché del Paraguay en 2010. Su cráneo estaba en Berlín y volvió en 2012.",
+                        "r": "En abril de 1994, los huesos de Inacayal viajaron a Tecka, en el Chubut. Fue la primera devolución de este tipo en el país. Hizo falta una ley del Congreso. Desde 2001 hay una ley general, la 25.517, que pone los restos indígenas a disposición de las comunidades que los reclamen.\nEn 2006 el museo resolvió sacar los restos humanos de las vitrinas. Unos estudiantes que empezaron ese año a ayudar en los depósitos hicieron público que la entrega de 1994 había sido incompleta. El cerebro y el cuero cabelludo de Inacayal seguían ahí. Salieron en diciembre de 2014, junto con los restos de su mujer y de su sobrina, Margarita Foyel, que también habían muerto en el museo.\nEl esqueleto de Kryýgi volvió con los aché del Paraguay en 2010. Su cráneo estaba en Berlín y volvió en 2012.",
                         "ex": [
                             ["«Finalmente daremos sepultura completa a Inacayal, lo llevaremos a Tecka, donde alguna vez fue feliz con los suyos».", "Lucas Antieco, de la comunidad Newentua Inichiñ, en el diario *Jornada*, diciembre de 2014"],
                         ],
                     },
                     {
                         "h": "Cambió: los bronces se mueven",
-                        "r": "En 2022, Alemania aceptó traspasarle a Nigeria la propiedad de unas 1.100 piezas, y el museo Horniman, de Londres, la de 72. Los Países Bajos devolvieron 119 en junio de 2025. En febrero de 2026, la Universidad de Cambridge anunció el envío de unas cien.\nDel otro lado tampoco hay una sola voz. En 2023, el presidente de Nigeria reconoció al oba actual, Ewuare II, como dueño de lo que vuelve. En noviembre de 2025 un grupo de manifestantes interrumpió la apertura de un museo nuevo en la ciudad de Benín, el MOWAA, al que acusaban de pasar por encima del oba. El museo dijo que no tiene bronces ni los reclama.\nEsto es lo que se sabía en octubre de 2026.",
+                        "r": "En 2022, Alemania aceptó traspasarle a Nigeria la propiedad de unas 1.100 piezas, y el museo Horniman, de Londres, la de 72. Los Países Bajos devolvieron 119 en junio de 2025. En febrero de 2026, la Universidad de Cambridge traspasó la propiedad de 116, y en junio tres museos suizos entregaron 18. Traspasar la propiedad no siempre es mandar las piezas: algunas pasan a ser de Nigeria en los papeles y siguen un tiempo donde estaban.\nDel otro lado tampoco hay una sola voz. En 2023, el presidente de Nigeria reconoció al oba actual, Ewuare II, como dueño de lo que vuelve. En noviembre de 2025 un grupo de manifestantes interrumpió la apertura de un museo nuevo en la ciudad de Benín, el MOWAA, al que acusaban de pasar por encima del oba. El museo dijo que no tiene bronces ni los reclama, y sigue sin abrir al público general.\nEsto es lo que se sabía en octubre de 2026.",
                         "table": {
                             "head": ["Quién", "Qué", "Cuándo"],
                             "rows": [
                                 ["Alemania", "traspaso de unas 1.100 piezas", "2022"],
                                 ["Museo Horniman", "72 piezas", "2022"],
                                 ["Países Bajos", "119 piezas", "2025"],
+                                ["Universidad de Cambridge", "traspaso de 116 piezas", "2026"],
+                                ["Tres museos suizos", "18 piezas", "2026"],
                                 ["Museo Británico", "conserva unas 900", "hasta hoy"],
                             ],
                         },
                     },
                     {
                         "h": "Siguió igual: los depósitos llenos",
-                        "r": "El **Museo Británico** conserva unas 900 piezas de Benín. El museo dice que una ley de 1963 le prohíbe desprenderse de sus colecciones, salvo excepciones.\nEn La Plata, hacia 2016, la prensa contaba más de 10.000 restos de personas indígenas, con unos 6.000 cráneos. Muchos no tienen nombre ni lugar de origen seguro, así que no hay a quién llamar. Parte de la piel y del pelo de Kryýgi se encontró en el museo recién ese año.\nSiguen también las fotos sin contexto. Una imagen circula en el teléfono con un título que le puso cualquiera. Las preguntas de esta semana sirven igual para ella: quién la hizo, cuándo, qué dejó afuera y si existe otra, del mismo lugar, con el camino vacío.",
+                        "r": "El **Museo Británico** conserva unas 900 piezas de Benín. El museo dice que una ley de 1963 le prohíbe desprenderse de sus colecciones, salvo excepciones.\nEn La Plata, hacia 2016, la prensa contaba más de 10.000 restos de personas indígenas, con unos 6.000 cráneos. Muchos no tienen nombre ni lugar de origen seguro, así que no hay a quién llamar.\nSiguen también las fotos sin contexto. Una imagen circula en el teléfono con un título que le puso cualquiera. Las preguntas de esta semana sirven igual para ella: quién la hizo, cuándo, qué dejó afuera y si existe otra, del mismo lugar, con el camino vacío.",
                     },
                 ],
             },
@@ -143,7 +145,7 @@ WEEK = {
             voz(
                 "James Cuno", "*Who Owns Antiquity?* (2008)",
                 "Las obras antiguas son de la humanidad, y los grandes museos que juntan piezas de todas partes ayudan a entender que las culturas siempre se mezclaron. Un Estado actual no es dueño de todo lo que se hizo hace siglos en su suelo.",
-                "Cuno dirigía el Instituto de Arte de Chicago. Señala que las fronteras de hoy son recientes y que los gobiernos usan el pasado para hacer política. Ver en un mismo edificio Egipto, China y Benín ayuda a desconfiar de la idea de culturas puras. En vez de devoluciones propone repartir hallazgos, prestar más y crear museos así donde no los hay.",
+                "Cuno dirigía el Instituto de Arte de Chicago. Señala que las fronteras de hoy son recientes y que los gobiernos usan el pasado para hacer política. Ver juntas piezas de todo el mundo ayuda a desconfiar de la idea de culturas puras. En vez de devoluciones propone volver a un sistema viejo: que el país donde se excava y los que excavan se repartan lo que aparece.",
                 "Casi todos esos museos están en Europa y Estados Unidos, así que el mundo entero queda a mano de unos pocos. También ellos nacieron para mostrar el poder de un imperio. Además, habla sobre todo de antigüedades y Estados: el oba reclama cosas que le sacaron a su propia familia.",
                 postura="Las colecciones son de todos",
             ),
@@ -170,7 +172,7 @@ WEEK = {
             ),
         ],
         acuerdo="Las piezas de Benín salieron de un saqueo militar. A Inacayal y a los suyos los llevaron al museo como prisioneros, y nadie les pidió permiso para quedarse con sus cuerpos. En la Argentina, desde 2001, poner los restos indígenas a disposición de la comunidad que los reclama es una obligación legal.",
-        abierto="Cuántos objetos se llevaron de Benín: las cuentas van de unos 3.000 a más de 10.000, y un catálogo digital reunía 5.285 en museos públicos. También, qué se hace con lo que se compró de buena fe más tarde, con los restos sin nombre y con las piezas que reclaman a la vez un Estado y una comunidad.",
+        abierto="Cuántos objetos se llevaron de Benín: un especialista, Philip Dark, calculó unos 4.000 o algo más, Hicks habla de 10.000, y un catálogo digital reunía 5.285 en colecciones públicas. También, qué se hace con lo que se compró de buena fe más tarde, con los restos sin nombre y con las piezas que reclaman a la vez un Estado y una comunidad.",
     ),
     "decision": decision(
         cuando="junio de 1990", lugar="La Plata",
@@ -185,7 +187,7 @@ WEEK = {
                    "Lo que se haga ahora va a servir de ejemplo. Conviene pedir documentos que acrediten a los reclamantes y escribir un criterio que valga para toda la colección, que es un bien público.",
                    "Pedirle papeles a un pueblo que fue desarmado a la fuerza es cargarle la prueba a la víctima. Y una regla sin plazo puede ser una manera de no contestar."),
             opcion("Rechazar el pedido por razones legales.", "el propio Consejo Superior, al resolver",
-                   "El derecho sobre los restos de un muerto le corresponde al cónyuge que lo sobrevive. Los que firman no lo son. Un cuerpo de la universidad no puede entregar bienes públicos a quien la ley no reconoce.",
+                   "El derecho a custodiar los restos de un muerto le corresponde al cónyuge que lo sobrevive, y los que firman no lo son. Es un criterio legal conocido, que evita decidir a ojo entre reclamantes.",
                    "Pasó un siglo: no puede haber cónyuge vivo. Usar esa regla es decir que no de antemano, y la mujer de Inacayal también había muerto en el museo."),
         ],
         que_paso="El Consejo no hizo lugar al pedido. En julio, el senador Hipólito Solari Yrigoyen presentó un proyecto, y en mayo de 1991 salió la ley 23.940, que ordenaba el traslado a Tecka. Se reglamentó en 1993. El 19 de abril de 1994 hubo un acto en el museo, con la urna abierta, y los huesos volaron al Chubut con honores militares.\nEl cerebro y el cuero cabelludo se quedaron en La Plata. Los papeles de la entrega no explican por qué. Volvieron en diciembre de 2014. El museo cambió su política en 2006 y desde entonces atiende los reclamos que le llegan.",
@@ -272,10 +274,15 @@ WEEK = {
         ["Al Jazeera, 21 de junio de 2025: las 119 piezas de los Países Bajos", "https://www.aljazeera.com/news/2025/6/21/the-netherlands-returns-119-stolen-sculptures-to-nigeria"],
         ["*The New York Review of Books*, «A Delicate Repair», octubre de 2026: la situación en la ciudad de Benín", "https://www.nybooks.com/online/2026/10/04/a-delicate-repair-benin-bronzes/"],
         ["*Smithsonian Magazine*, sobre el museo Horniman y las placas del palacio", "https://www.smithsonianmag.com/smart-news/london-horniman-museum-return-stolen-benin-bronzes-nigeria-180980541/"],
+        ["Universidad de Cambridge, febrero de 2026: el traspaso de la propiedad de 116 piezas", "https://www.cam.ac.uk/stories/benin-artefacts-return"],
+        ["Euronews, 30 de junio de 2026: las 18 piezas que entregaron tres museos suizos", "https://www.euronews.com/2026/06/30/switzerland-returns-18-looted-benin-bronzes-to-nigeria"],
+        ["John P. Snyder, *Map Projections: A Working Manual*, Servicio Geológico de los Estados Unidos (1987): la proyección de Mercator", "https://pubs.usgs.gov/pp/1395/report.pdf"],
         ["Museo Penn, reseña de *Who Owns Antiquity?*, de James Cuno", "https://www.penn.museum/sites/expedition/who-owns-antiquity/"],
         ["Wikipedia, sobre el informe de Sarr y Savoy: el 90 %, las críticas y las respuestas", "https://en.wikipedia.org/wiki/Report_on_the_restitution_of_African_cultural_heritage"],
     ],
     "dudas": [
+        "Susan Sontag dice que el Ministerio de Guerra británico le prohibió a Fenton fotografiar muertos. La Biblioteca del Congreso y la Tate lo explican por el gusto de la época, y no encontramos la orden.",
+        "El 90 % de Sarr y Savoy lo tomamos de una enciclopedia que cita la página 11 del informe: no pudimos abrir el documento.",
         "No pudimos abrir los libros de Cuno y de Hicks ni el informe de Sarr y Savoy: los contamos por reseñas, por un artículo que los discute y por una enciclopedia.",
         "Ninguna fuente dice quién movió las balas de Fenton ni para qué. El orden de las fotos sale de las piedras, según la comparación de Dennis Purcell.",
         "La muerte de Inacayal se fecha en septiembre de 1888 o en septiembre de 1887, según qué documento se siga.",
