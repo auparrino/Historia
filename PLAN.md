@@ -1,9 +1,9 @@
 # Plan de Clío
 
 Para retomar: leé este archivo, `CONTENIDO.md` y `ARQUITECTURA.md`, y seguí por
-el primer paso pendiente. Lo que falta escribir lo dice
-`python3 tools/curso/build_course.py`; lo que no tuvo segunda lectura,
-`python3 tools/curso/hacer_revisar.py`.
+el primer paso pendiente. Qué semanas faltan escribir, arreglar o revisar lo dice
+`python3 tools/curso/pendientes.py`. Cada semana la escribe un agente (esfuerzo
+medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 
 ## Estado
 
@@ -13,7 +13,7 @@ el primer paso pendiente. Lo que falta escribir lo dice
 | 2 | El motor, tomado de Ágora y adaptado: fuente, debate, decisión, mapa, línea de tiempo, voces | hecho |
 | 3 | La semana modelo (51, Potosí) con su paisaje y su lámina, mirada en el celular | hecho |
 | 4 | Escribir las otras 125 semanas y leerlas de nuevo con otro agente | **en curso** |
-| 5 | Los 21 paisajes y las 126 láminas | en curso |
+| 5 | Los 21 paisajes y las 126 láminas | hecho (los pies de las estaciones 7 y 10 a 14 los escribe cada semana, en `lamina`) |
 | 6 | Los hilos, las 14 historias por entregas y los recorridos | pendiente |
 | 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | pendiente |
 

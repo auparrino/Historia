@@ -9,7 +9,7 @@ var DOCS = path.join(__dirname, "..", "..", "docs"), out = process.argv[2], est 
   fs.mkdirSync(out, { recursive: true });
   var b = await pw.chromium.launch();
   for (var e of est) {
-    var p = await b.newPage({ viewport: { width: 1180, height: 1120 } });
+    var p = await b.newPage({ viewport: { width: 1180, height: 720 } });
     p.on("pageerror", function (x) { console.log("est" + e + ": " + x.message); process.exitCode = 1; });
     await p.setContent("<html><body></body></html>");
     for (var f of ["js/iconos.js", "js/camino.js", "laminas/est" + e + ".js"]) await p.addScriptTag({ path: path.join(DOCS, f) });

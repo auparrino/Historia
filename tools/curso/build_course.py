@@ -70,7 +70,7 @@ def semana_json(w, t, HILOS, HISTORIAS, PIES, IMGS):
            "fuente": f, "debate": w["debate"], "decision": w["decision"], "vocab": w["vocab"],
            "mapas": [mapas.dibujar(m) for m in mapas.lista(w["mapa"])], "linea": sorted(w["linea"], key=lambda h: h["a"]), "seguir": w["seguir"],
            "fuentes": w["fuentes"], "dudas": [d for d in w.get("dudas", [])],
-           "lamina": PIES.get(t["n"], ""), "historia": historias.de_semana(HISTORIAS, t["n"]),
+           "lamina": PIES.get(t["n"]) or w.get("lamina", ""), "historia": historias.de_semana(HISTORIAS, t["n"]),
            "hilos": [[h["id"], h["titulo"]] for h in HILOS if any(t["n"] in p["semanas"] for p in h["pasos"])]}
     if t.get("rot"):
         out["rot"] = t["rot"]

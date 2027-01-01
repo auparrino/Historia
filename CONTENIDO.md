@@ -96,6 +96,9 @@ Los largos los controla `python3 tools/curso/validar_semana.py NN`.
 - **`seguir`** (4 a 8): libros de historia, ficción y algo para ver, que
   existan, con autor, título y año comprobados y una razón para elegirlos. Los
   que se consiguen en castellano, primero; si no hay traducción, avisalo.
+- **`lamina`** (15 a 50 palabras): el pie del dibujo de la semana, solo si no está en
+  `tools/curso/laminas/`. El dibujo ya está hecho: mirá qué muestra en `L[NN].que`, en
+  `docs/laminas/estN.js`, y que la semana lo explique.
 - **`fuentes`** (5 a 30): lo que consultaste de verdad, con su dirección.
 
 ## Cómo suena

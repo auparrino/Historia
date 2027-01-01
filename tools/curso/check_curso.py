@@ -94,8 +94,9 @@ for e in curso.ESTACIONES:
             continue
         if not re.search(r"\bL\[%d\]\s*=" % s["n"], js):
             err("láminas", "la semana %d no tiene dibujo en docs/laminas/est%d.js" % (s["n"], e["n"]))
-        if not 8 <= len(PIES.get(s["n"], "").split()) <= 60:
-            err("láminas", "la semana %d: el pie tiene %d palabras" % (s["n"], len(PIES.get(s["n"], "").split())))
+        pie = PIES.get(s["n"]) or curso.ESCRITAS.get(s["n"], {}).get("lamina", "")
+        if not 8 <= len(pie.split()) <= 60:
+            err("láminas", "la semana %d: el pie tiene %d palabras" % (s["n"], len(pie.split())))
 for e in temario.ERAS:
     if not os.path.exists(os.path.join(ROOT, "docs", "escenas", "e%d.js" % e["n"])) and not PARCIAL:
         err("paisajes", "falta docs/escenas/e%d.js (%s)" % (e["n"], e["nombre"]))
