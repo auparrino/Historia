@@ -51,6 +51,9 @@ creemos que pasó así, quién lo cuenta y qué se discute.
 - Con `curl` andan Project Gutenberg, archive.org, Fordham (sourcebooks),
   Avalon (Yale), Cervantes Virtual, Cambridge Core y PMC (lo abierto), SciELO,
   Redalyc, memoria.fahce, museos, argentina.gob.ar.
+- **Nada de copias no autorizadas** de libros o artículos (dokumen.pub, vdoc.pub,
+  Scribd, Sci-Hub, LibGen y parecidos) ni de esquivar muros de pago: lo que no
+  está abierto en un sitio legítimo queda como no visto.
 - **No uses Firecrawl** ni generadores de imágenes ni nada que gaste créditos.
 - Las páginas bajadas van a tu carpeta temporal, no al repo.
 
