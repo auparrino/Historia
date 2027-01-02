@@ -16,7 +16,7 @@ WEEK = {
         "El noroeste argentino y el oeste de **Cuyo** fueron parte del imperio. Hubo allí colonos, caminos, depósitos y santuarios a más de 5.000 metros.",
     ],
     "lesson": {
-        "intro": "Hacia el año 1500, el Estado más grande de América se gobernaba desde una ciudad a 3.400 metros de altura. Tenía entre seis y doce millones de habitantes, según quién haga la cuenta. Alimentaba ejércitos en marcha, levantaba terrazas en laderas empinadas y sabía cuántas viudas había en cada provincia.\nNo usaba moneda. Tampoco letras, ruedas de carro ni caballos. El «sin plata» del título va por el dinero: del metal, plata y oro, había muchísimo, y servía para los dioses, los regalos y el lujo de los señores.\nEsta semana seguimos una bolsa de papas heladas, un regalo de ropa fina y un manojo de hilos. Con esas tres cosas se entiende bastante bien cómo funcionaba. Después miramos lo que costaba, y quién lo pagaba.",
+        "intro": "Hacia el año 1500, el Estado más grande de América se gobernaba desde una ciudad a 3.400 metros de altura. Los cálculos más usados le dan entre seis y doce millones de habitantes, y los hay bastante más bajos y más altos. Alimentaba ejércitos en marcha, levantaba terrazas en laderas empinadas y sabía cuántas viudas había en cada provincia.\nNo usaba moneda. Tampoco letras, ruedas de carro ni caballos. El «sin plata» del título va por el dinero: del metal, plata y oro, había muchísimo, y servía para los dioses, los regalos y el lujo de los señores.\nEsta semana seguimos una bolsa de papas heladas, un regalo de ropa fina y un manojo de hilos. Con esas tres cosas se entiende bastante bien cómo funcionaba. Después miramos lo que costaba, y quién lo pagaba.",
         "parts": [
             {
                 "h": "De un valle a los cuatro rumbos",
@@ -45,12 +45,12 @@ WEEK = {
                     },
                     {
                         "h": "Papas que duran años",
-                        "r": "En el altiplano hiela de noche casi todo el invierno y al mediodía el sol quema. La gente aprovechó las dos cosas. Se extienden papas chicas en el suelo, se congelan a la noche, al otro día se las pisa descalzo para sacarles el agua y se las seca al sol. Queda el **chuño**: liviano, oscuro y capaz de durar años.\nEs un invento muy anterior a los incas, y se sigue haciendo. Ellos lo guardaron a escala de imperio. En las laderas ventosas levantaron depósitos en fila, las **colcas**, de piedra y techo de paja. En Huánuco Pampa quedan los restos de 497. Cerca de la ciudad de Salta, en el Campo del Pucará, hay más de 1.700.\nAdentro había también maíz, carne seca, ropa, armas y sandalias.",
+                        "r": "En el altiplano hiela de noche casi todo el invierno y al mediodía el sol quema. La gente aprovechó las dos cosas. Se extienden papas chicas en el suelo, se congelan a la noche, al otro día se las pisa descalzo para sacarles el agua y se las seca al sol. Queda el **chuño**: liviano, oscuro y capaz de durar años.\nEs un invento muy anterior a los incas, y se sigue haciendo. Ellos lo guardaron a escala de imperio. En las laderas ventosas levantaron depósitos en fila, las **colcas**, de piedra y techo de paja. En una sola ladera de Huánuco Pampa se contaron 497. Cerca de la ciudad de Salta, en el Campo del Pucará, hay más de 1.700.\nAdentro había también maíz, carne seca, ropa, armas y sandalias.",
                         "tip": "La palabra «charqui», la carne seca, es quechua. También lo son «papa», «cancha», «carpa», «choclo» y «poroto».",
                     },
                     {
                         "h": "El camino y los hilos",
-                        "r": "El *Qhapaq Ñan*, el camino principal, sumaba con sus ramales unos 30.000 kilómetros. Cada jornada de marcha había un **tambo**: una posada del Estado con techo, leña y comida. Cada dos o tres kilómetros, una casilla con dos corredores. Uno salía corriendo, le gritaba el mensaje al siguiente y descansaba. Hoy les decimos chasquis.\nPara contar usaban el **quipu**: un cordón del que cuelgan hilos de colores con nudos. La altura del nudo dice si son unidades, decenas o centenas. Para escribir 243 hacés dos nudos arriba, cuatro en el medio y, abajo, un nudo largo de tres vueltas.\nEn el dibujo de esta semana, dos manos sostienen uno. En cada hilo, los nudos de arriba son las decenas y el de abajo, las unidades.",
+                        "r": "El *Qhapaq Ñan*, el camino principal, sumaba con sus ramales al menos 30.000 kilómetros; hay quien calcula bastante más. Cada jornada de marcha había un **tambo**: una posada del Estado con techo, leña y comida. Cada dos o tres kilómetros, una casilla con dos corredores. Uno salía corriendo, le gritaba el mensaje al siguiente y descansaba. Hoy les decimos chasquis.\nPara contar usaban el **quipu**: un cordón del que cuelgan hilos de colores con nudos. La altura del nudo dice si son unidades, decenas o centenas. Para escribir 243 hacés dos nudos arriba, cuatro en el medio y, abajo, un nudo largo de tres vueltas.\nEn el dibujo de esta semana, dos manos sostienen uno. En cada hilo, los nudos de arriba son las decenas y el de abajo, las unidades.",
                     },
                     {
                         "h": "Las que se llevaban",
@@ -73,7 +73,7 @@ WEEK = {
                     },
                     {
                         "h": "Mover pueblos para que no se alcen",
-                        "r": "A los trasladados se los llamaba ***mitmaqkuna***; los españoles escribían «mitimaes». Algunos iban como colonos, con semillas, ropa y unos años sin obligaciones. Otros, porque su tierra se había rebelado, y en su lugar llegaba gente leal.\nCieza, que lo preguntó en el Cusco unos veinte años después de la conquista, entendió el truco: cada grupo vigilaba al otro. Las estimaciones modernas dicen que movieron hasta un tercio de la población. Es un cálculo grueso, hecho con listas coloniales y con el mapa de las lenguas.\nEl idioma del Estado, el quechua, viajó con ellos.",
+                        "r": "A los trasladados se los llamaba ***mitmaqkuna***; los españoles escribían «mitimaes». Algunos iban como colonos, con semillas, ropa y unos años sin obligaciones. Otros, porque su tierra se había rebelado, y en su lugar llegaba gente leal.\nCieza, que lo preguntó en el Cusco unos veinte años después de la conquista, entendió el truco: cada grupo vigilaba al otro. Muchos historiadores aceptan que movieron entre un cuarto y un tercio de la población. Es un cálculo grueso: sale de lo que escribieron los cronistas, y nadie sabe cuánta gente había en total.\nEl idioma del Estado, el quechua, viajó con ellos.",
                         "ex": [["«los mitimaes temian á los naturales y los naturales á los mitimaes»", "Pedro Cieza de León, *Segunda parte de la crónica del Perú* (hacia 1550), cap. XXII, edición de 1880"]],
                     },
                     {
@@ -104,7 +104,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió: la fiesta y el puente",
-                        "r": "Cada año, en Canas, cerca del Cusco, cuatro comunidades quechuas trenzan paja, tienden sogas gruesas de lado a lado del río Apurímac y arman de nuevo el puente colgante de **Q'eswachaka**. Les lleva tres días. Cada familia aporta su parte de cuerda, y al terminar hay fiesta.\nDebajo del imperio estaban los ayllus, mucho más viejos que él. Cuando el imperio cayó, siguieron. Perdieron tierras y gente, cambiaron de santos y de patrones, y conservaron la costumbre de devolver un día de trabajo con otro.\nEl quechua lo hablan hoy millones de personas, también en Santiago del Estero. Buena parte de su expansión vino después, con los misioneros.",
+                        "r": "Cada año, en Canas, cerca del Cusco, cuatro comunidades quechuas trenzan paja, tienden sogas gruesas de lado a lado del río Apurímac y arman de nuevo el puente colgante de **Q'eswachaka**. Les lleva tres días. Cada familia aporta su parte de cuerda, y al terminar hay fiesta.\nDebajo del imperio estaban los ayllus, mucho más viejos que él. Cuando el imperio cayó, siguieron. Perdieron tierras y gente, cambiaron de santos y de patrones, y conservaron la costumbre de devolver un día de trabajo con otro.\nEl quechua lo hablan hoy millones de personas, también en Santiago del Estero. Ya se hablaba en buena parte de los Andes antes de los incas; ellos lo llevaron más lejos, y siguió creciendo en la colonia, cuando los misioneros lo usaron para predicar. Si a Santiago llegó con los incas o con los españoles, se discute.",
                     },
                 ],
             },
@@ -122,7 +122,7 @@ WEEK = {
                ["la página 361, sobre los secretarios del Inca", "https://poma.kb.dk/permalink/2006/poma/361/es/text/?open=idm1"],
                ["el dibujo de los depósitos, página 337", "https://poma.kb.dk/permalink/2006/poma/337/es/text/?open=idm1"]],
         contexto="Más de ochenta años después de la conquista, un hombre de Huamanga terminó una carta de casi 1.200 páginas para el rey Felipe III, con unos 400 dibujos. Mostraba cómo se vivía con los incas y denunciaba lo que hacían los curas, los mineros y los corregidores. El manuscrito apareció en Copenhague en 1908. El castellano va como él lo escribía.",
-        quien="Hablaba quechua, había sido intérprete de la Iglesia y perdió un pleito por sus tierras, después del cual lo desterraron. Decía descender de señores más antiguos que los incas. Por eso admira el orden de antes y a la vez acomoda la historia: los secretarios que elogia son, según él, de la familia de Guamán Chaua, el antepasado que dice tener.",
+        quien="Hablaba quechua y había trabajado para la Iglesia. En 1600 perdió un pleito por unas tierras cerca de Huamanga: lo condenaron a azotes y al destierro. Decía descender de señores más antiguos que los incas; sus rivales sostuvieron que era un indio común llamado Lázaro que se hacía pasar por señor, y los historiadores todavía discuten cuánto había de cierto. Por eso admira el orden de antes y a la vez acomoda la historia: los secretarios que elogia son, según él, de la familia de Guamán Chaua, el antepasado que dice tener.",
         para_quien="Para el rey de España. Quería convencerlo de que los andinos sabían gobernarse y de que había que devolverles el mando. Cuando escribe que los contadores eran muy cristianos, antes de que llegara el cristianismo, le está hablando a ese lector.",
         tramos=[
             tramo(
@@ -165,7 +165,7 @@ WEEK = {
             ),
         ],
         acuerdo="Había censos, turnos de trabajo obligatorio, traslados forzosos y depósitos enormes, y no había moneda de uso general. Había también nobles y servidores, así que igualitario no era. Las comunidades existían antes y tenían su propia vida. Casi todo lo escrito pasó por manos españolas o por nobles con intereses propios.",
-        abierto="Cuánto de los depósitos llegaba a la gente en un mal año. Cuánto comercio hubo, sobre todo en la costa y en el norte. Y qué vamos a encontrar si un día se leen los quipus: serían las primeras cuentas del imperio hechas por el imperio. Un estudio de 2025 encontró uno con pelo de una persona que comía como la gente común, lo que hace pensar que no solo los nobles los hacían.",
+        abierto="Cuánto de los depósitos llegaba a la gente en un mal año. Cuánto comercio hubo, sobre todo en la costa y en el norte. Y qué vamos a encontrar si un día se leen los quipus: serían las primeras cuentas del imperio hechas por el imperio. Un estudio de 2025 analizó uno de hacia 1500, hecho en parte con pelo humano. La persona había comido poca carne y poco maíz, como la gente común: quizás no solo los nobles los hacían. Es un solo quipu.",
     ),
     "decision": decision(
         cuando="segunda mitad del siglo XV, en una fecha que no se conoce", lugar="valle de Chincha, costa sur del Perú",
@@ -203,7 +203,7 @@ WEEK = {
         ["Tambo", "Posada y depósito del Estado al costado del camino inca, separado del siguiente por una jornada de marcha.",
          "En Ranchillos, en el valle de Uspallata, quedan los muros de uno.", "Un pueblo: en el tambo paraban viajeros con permiso, tropas y caravanas, y lo atendía gente por turnos."],
         ["Colca", "Depósito de piedra o adobe para comida, ropa y armas, casi siempre en filas y en laderas frescas con viento.",
-         "En las laderas de Huánuco Pampa se contaron 497, en hileras.", "Un silo moderno de un solo grano: cada colca guardaba algo distinto, y las había del Estado y de los campesinos."],
+         "En una ladera de Huánuco Pampa se contaron 497, en hileras.", "Un silo moderno de un solo grano: cada colca guardaba algo distinto, y las había del Estado y de los campesinos."],
         ["Quipu", "Conjunto de hilos con nudos para registrar información. El tipo de nudo y su altura indican números.",
          "El señor de Jauja leyó en quipus todo lo entregado a los españoles desde 1533.", "Un ábaco: el ábaco sirve para hacer la cuenta y se borra; el quipu la guarda."],
         ["Chuño", "Papa congelada de noche, pisada y secada al sol hasta que pierde casi toda el agua.",
@@ -266,20 +266,26 @@ WEEK = {
         ["*El Heraldo* (Entre Ríos), 4 de julio de 2022: el debate sobre la restitución de los niños del Llullaillaco", "https://www.elheraldo.com.ar/noticias/interes-general/salta-reabre-el-debate-sobre-la-restitucion-de-los-ninos-del-llullaillaco"],
         ["*La Capital* (Mar del Plata), sobre el mismo debate: las posturas de los dirigentes indígenas", "https://www.lacapitalmdp.com/reabren-el-debate-sobre-la-restitucion-de-los-ninos-del-llullaillaco/"],
         ["*Harvard Gazette* (2017), sobre el trabajo de Manuel Medrano y Gary Urton con los quipus del valle del Santa", "https://news.harvard.edu/gazette/story/2017/08/a-students-mines-voices-from-the-incan-past/"],
-        ["*National Geographic* (2017), sobre los quipus de Collata y Sabine Hyland", "https://www.nationalgeographic.com/history/article/inca-khipus-code-discovery-peru"],
-        ["NPR, 13 de agosto de 2025: el quipu con pelo humano, estudiado por Hyland y otros en *Science Advances*", "https://www.npr.org/2025/08/13/nx-s1-5500316/khipu-quipu-inca-empire-knots-record-keeping"],
+        ["Universidad de St Andrews (2017), sobre los quipus de Collata y el trabajo de Sabine Hyland", "https://news.st-andrews.ac.uk/archive/lost-writing-of-the-inkas-discovered/"],
+        ["Sabine Hyland y otros, «Stable isotope evidence for the participation of commoners in Inka khipu production», *Science Advances* 11 (2025): el quipu con pelo humano", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346260/"],
         ["PBS Nova, entrevista con Terence D'Altroy: la población del imperio", "https://www.pbs.org/wgbh/nova/article/inca-empire/"],
-        ["*Antiquity*, sobre un asentamiento de mitmaqkuna en Vilcas Huamán: hasta un tercio de la población trasladada", "https://resolve.cambridge.org/core/journals/antiquity/article/abs/making-space-under-the-inca-a-space-syntax-analysis-of-a-mitmaq-settlement-in-vilcas-huaman-province-peru/CBAABD3E9FB84194254E0879ACD54FD1"],
+        ["Roberta Davidson y otros, «A Multidisciplinary Review of the Inka Imperial Resettlement Policy», *Genes* 12 (2021): la población y los traslados", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913103/"],
         ["UNESCO, *Qhapaq Ñan*, sistema vial andino", "https://whc.unesco.org/es/list/1459"],
         ["UNESCO, la renovación anual del puente Q'eswachaka", "https://ich.unesco.org/es/RL/conocimientos-tecnicas-y-rituales-vinculados-a-la-renovacion-anual-del-puente-q-eswachaka-00594"],
-        ["Wikipedia, «Qullqa», «Huánuco Pampa», «Quipu», «Chuño», «Shincal» y «Felipe Guaman Poma de Ayala», como orientación", "https://en.wikipedia.org/wiki/Qullqa"],
+        ["«Nuevos centros de almacenamiento inca en Huánuco Pampa», Proyecto Qhapaq Ñan, Ministerio de Cultura del Perú: los 497 depósitos", "https://qhapaqnan.cultura.pe/sites/default/files/articulos/179094598-Nuevos-Centros-de-Almacenamiento-Inca-en-Huanuco-Pampa.pdf"],
+        ["*Anales de Arqueología y Etnología* 81-1 (2026), sobre la conservación de El Shincal de Quimivil", "https://revistas.uncu.edu.ar/ojs3/index.php/analarqueyetno/article/download/9365/8927/57358"],
+        ["Universidad de California en Santa Bárbara (2021), sobre cómo reconocer el chuño en la arqueología", "https://news.ucsb.edu/2021/020140/microscopic-map-past"],
+        ["José Carlos de la Puente Luna, «Recentering the Commoner: Why it Matters», *The Americas* 82 (2025): el pleito de Guamán Poma", "https://www.cambridge.org/core/product/DBB6ADDE01F5AFF8CE2680696FB06A68/core-reader"],
+        ["«From Poor Indian Lázaro to Don Felipe Guaman Poma de Ayala», *The Americas*: la condena de 1600", "https://www.cambridge.org/core/product/DEEDAF68B4DE2D01898F8C3EC0680045/core-reader"],
+        ["Zarco, *Habitando un mismo suelo. Quechua santiagueño y español*, cap. 1 (Edizioni Ca’ Foscari): la expansión del quechua", "https://edizionicafoscari.it/media/pdf/books/978-88-6969-721-0/978-88-6969-721-0-ch-01_bdtA0uM.pdf"],
+        ["Raúl Banegas, «Análisis de la variedad quichua santiagueño», *Puriq* 3 (2021): las hipótesis sobre su llegada", "https://dialnet.unirioja.es/descarga/articulo/8097820.pdf"],
     ],
     "dudas": [
         "Las fechas de los reyes incas salen de crónicas tardías. El carbono 14 indica que la expansión empezó antes de 1438, aunque no todos los estudios coinciden en cuánto.",
         "No se sabe en qué año llegó Túpac Yupanqui a Chincha, y Cieza y la relación de 1558 no cuentan igual la primera visita de un general inca.",
-        "El artículo de Hyland sobre los quipus de Collata y el de Medrano y Urton los conocemos por notas de prensa y resúmenes, no por el texto completo.",
+        "El artículo de Hyland sobre los quipus de Collata y el de Medrano y Urton los conocemos por notas de sus universidades y resúmenes, no por el texto completo.",
         "La trampa de la fiesta en el mar, en Guarco, la cuentan Acosta y Cobo; la leímos en Rostworowski. Cieza, que es anterior, cuenta otra trampa y no nombra a ninguna jefa. Puede ser una leyenda.",
-        "No pudimos confirmar si después de 2022 hubo una decisión sobre el pedido de restitución de los niños del Llullaillaco.",
+        "Buscamos hasta enero de 2027 y no encontramos si después de 2022 hubo una decisión sobre el pedido de restitución de los niños del Llullaillaco.",
         "No leímos la relación de Chincha de 1558 directamente: la conocemos por Rostworowski.",
     ],
 }

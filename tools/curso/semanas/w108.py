@@ -6,7 +6,7 @@ WEEK = {
     "week": 108,
     "title": "La píldora, la tele y el Estado de bienestar",
     "tema": "Hospitales y heladeras, el ensayo de la píldora en Puerto Rico, 1968, el aborto en Francia, el día libre de las islandesas y el petróleo caro",
-    "focus": "El 24 de octubre de 1975, en Islandia, se agotaron las salchichas. Nueve de cada diez mujeres habían dejado por un día la fábrica, el mostrador y la cocina, y los padres salieron a buscar algo fácil de hervir. ¿Cómo se llegó a esa tarde en un mundo que tenía más lavarropas, más hospitales y más televisores que nunca?",
+    "focus": "El 24 de octubre de 1975, en Islandia, se agotaron las salchichas. Casi todas las mujeres del país habían dejado por un día la fábrica, el mostrador y la cocina, y los padres salieron a buscar algo fácil de hervir. ¿Cómo se llegó a esa tarde en un mundo que tenía más lavarropas, más hospitales y más televisores que nunca?",
     "keys": [
         "Después de 1945, muchos países de Europa armaron un **Estado de bienestar**: salud, jubilación y subsidios como derecho. El plano británico fue el **informe Beveridge** (1942).",
         "Entre 1950 y 1973, Europa occidental creció casi al doble de velocidad que en cualquier otro período parecido. La heladera, el lavarropas y la tele entraron en las casas, primero en las ciudades.",
@@ -31,7 +31,7 @@ WEEK = {
                     },
                     {
                         "h": "La heladera llega por partes",
-                        "r": "Los años que siguieron fueron los de mayor crecimiento que Europa occidental había conocido. En Francia los llaman los **Treinta Gloriosos**, por un libro de Jean Fourastié de 1979. Entre 1950 y 1973, lo que producía el país por habitante se multiplicó por dos y medio, y casi no había desempleo.\nEn las casas se notaba en los enchufes. En 1963, cuatro de cada diez hogares franceses tenían heladera, uno de cada tres tenía lavarropas y la tele era lo que más rápido se vendía: la proporción de hogares con televisor casi se había triplicado en cuatro años.\nEl promedio esconde mucho. Ese año había heladera en la mitad de las casas de ciudad y en una de cada cuatro del campo. Entre los agricultores, apenas uno de cada ocho tenía tele: en varias regiones la señal había tardado años en llegar.",
+                        "r": "Los años que siguieron fueron los de mayor crecimiento que Europa occidental había conocido. En Francia los llaman los **Treinta Gloriosos**, por un libro de Jean Fourastié de 1979. Entre 1950 y 1973 la economía francesa creció más de un 5 % por año en promedio, más del doble que en las décadas siguientes, y casi no había desempleo.\nEn las casas se notaba en los enchufes. En 1963, cuatro de cada diez hogares franceses tenían heladera, uno de cada tres tenía lavarropas y la tele era lo que más rápido se vendía: la proporción de hogares con televisor casi se había triplicado en cuatro años.\nEl promedio esconde mucho. Ese año había heladera en la mitad de las casas de ciudad y en una de cada cuatro del campo. Entre los agricultores, apenas uno de cada ocho tenía tele: en varias regiones la señal había tardado años en llegar.",
                         "table": {
                             "head": ["Hogares con lavarropas en 1961", "De cada 100"],
                             "rows": [
@@ -44,8 +44,8 @@ WEEK = {
                     },
                     {
                         "h": "Una pastilla probada en Río Piedras",
-                        "r": "En 1956, en un barrio de departamentos nuevos de Río Piedras, al lado de San Juan de Puerto Rico, un equipo médico empezó a repartir una pastilla que evitaba el embarazo. El ensayo era de dos investigadores de Estados Unidos, Gregory Pincus y John Rock. Habían elegido la isla porque ahí los anticonceptivos eran legales y había 67 clínicas que ya los daban.\nLa pastilla funcionaba. Pero el 17 % de las mujeres tenía náuseas, mareos o dolores de cabeza, y la directora del ensayo, **Edris Rice-Wray**, avisó que esa dosis daba demasiadas reacciones. Pincus y Rock lo atribuyeron a los nervios.\nTres mujeres murieron durante las pruebas y nadie investigó si había sido por la pastilla. A las participantes les habían dicho que evitaba el embarazo. No les dijeron que era un experimento.",
-                        "warn": "No sabemos de qué murieron esas tres mujeres: no se hicieron autopsias. Lo probado es que no se investigó. La dosis era muchísimo más alta que la de las píldoras de hoy.",
+                        "r": "En 1956, en un barrio de departamentos nuevos de Río Piedras, al lado de San Juan de Puerto Rico, un equipo médico empezó a repartir una pastilla que evitaba el embarazo. El ensayo era de dos investigadores de Estados Unidos, Gregory Pincus y John Rock. Habían elegido la isla porque ahí los anticonceptivos eran legales y había 67 clínicas que ya los daban.\nLa pastilla funcionaba. Pero el 17 % de las mujeres tenía náuseas, mareos o dolores de cabeza, y la directora del ensayo, **Edris Rice-Wray**, avisó que esa dosis daba demasiadas reacciones. Pincus y Rock lo atribuyeron a los nervios.\nSegún la investigación de la televisión pública de Estados Unidos, tres mujeres murieron durante las pruebas y nadie averiguó si había sido por la pastilla. A las participantes les habían dicho que evitaba el embarazo. No les dijeron que era un experimento.",
+                        "warn": "No sabemos de qué murieron: varios relatos dicen que no hubo autopsias. Otro habla de una sola muerte, del corazón, que los médicos no relacionaron con la pastilla. La dosis era mucho más alta de lo necesario: después se vio que alcanzaba con la cuarta parte.",
                     },
                     {
                         "h": "1968, tres ciudades",
@@ -54,7 +54,7 @@ WEEK = {
                     },
                     {
                         "h": "El cuerpo entra en la política",
-                        "r": "En 1963 la estadounidense Betty Friedan publicó *La mística de la feminidad*, sobre el malestar sin nombre de las amas de casa de clase media. Fue uno de los libros que empujaron la **segunda ola** del feminismo. La primera había peleado por el voto; esta discutía el sueldo, los platos, la violencia y el cuerpo.\nEn Francia los anticonceptivos eran legales desde 1967, pero abortar seguía siendo delito. En abril de 1971, 343 mujeres firmaron que lo habían hecho. Es la fuente de esta semana.\nTres años después, la ministra de Salud, **Simone Veil**, defendió ante el parlamento una ley que lo permitía. Dijo que cada año había unos 300.000 abortos clandestinos. Jean Foyer, que había sido ministro de Justicia, comparó las futuras clínicas con mataderos. La Asamblea la aprobó el 29 de noviembre de 1974, a las 3.40 de la mañana, por 284 votos contra 189, y al principio por cinco años, a prueba.",
+                        "r": "En 1963 la estadounidense Betty Friedan publicó *La mística de la feminidad*, sobre el malestar sin nombre de las amas de casa de clase media. Fue uno de los libros que empujaron la **segunda ola** del feminismo. La primera había peleado por el voto; esta discutía el sueldo, los platos, la violencia y el cuerpo.\nEn Francia los anticonceptivos eran legales desde 1967, pero abortar seguía siendo delito. En abril de 1971, 343 mujeres firmaron que lo habían hecho. Es la fuente de esta semana.\nTres años después, la ministra de Salud, **Simone Veil**, defendió ante el parlamento una ley que lo permitía. Dijo que cada año había unos 300.000 abortos clandestinos. Jean Foyer, que había sido ministro de Justicia, comparó las futuras clínicas con mataderos. La Asamblea la aprobó el 29 de noviembre de 1974, en plena madrugada, por 284 votos contra 189, y al principio por cinco años, a prueba.",
                     },
                     {
                         "h": "Colas en la estación de servicio",
@@ -67,7 +67,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Había mucho para reconstruir",
-                        "r": "Una parte del crecimiento fue ponerse al día. Las ciudades estaban rotas y las fábricas, atrasadas: copiar las máquinas que ya existían en Estados Unidos rendía mucho. Los economistas Nicholas Crafts y Gianni Toniolo calcularon que eso explica solo una parte. En los cincuenta y los sesenta también se invirtió casi el doble que en otras épocas.\nEl bienestar y el crecimiento se alimentaban. Con pleno empleo, muchos sueldos pagaban contribuciones, y pocos desocupados cobraban. Con sueldo seguro, una familia se animaba a comprar la heladera.\nPor eso el golpe de los setenta fue doble: cuando falta trabajo, el Estado recauda menos justo cuando más gente lo necesita.",
+                        "r": "Una parte del crecimiento fue ponerse al día. Las ciudades estaban rotas y las fábricas, atrasadas: copiar las máquinas que ya existían en Estados Unidos rendía mucho. El historiador de la economía Barry Eichengreen calculó que eso explica solo una parte: en los cincuenta y los sesenta también se invirtió casi el doble que antes o después.\nEl bienestar y el crecimiento se alimentaban. Con pleno empleo, muchos sueldos pagaban contribuciones, y pocos desocupados cobraban. Con sueldo seguro, una familia se animaba a comprar la heladera.\nPor eso el golpe de los setenta fue doble: cuando falta trabajo, el Estado recauda menos justo cuando más gente lo necesita.",
                     },
                     {
                         "h": "Más bebés de los que nadie esperaba",
@@ -77,7 +77,7 @@ WEEK = {
                         "h": "Por qué Puerto Rico",
                         "r": "En Estados Unidos, en los años cincuenta, varias leyes y las iglesias trababan los anticonceptivos. Un ensayo grande ahí parecía imposible. Puerto Rico era territorio estadounidense, estaba muy poblado y sus funcionarios veían en tener menos hijos un remedio para la pobreza.\nPincus buscaba además una demostración. Si mujeres pobres y con poca escuela podían seguir el tratamiento, nadie iba a decir que era complicado.\nEllas tenían sus propias razones. Hasta entonces, para no tener más hijos, la mayoría recurría al aborto o a una operación que las dejaba estériles para siempre. El ensayo se llenó enseguida. Querer la pastilla y no saber que se estaba en un experimento son dos cosas que pasaron juntas.",
                         "ex": [
-                            ["Delia Mestre, una de las participantes, contó años después que aquello había sido bueno y malo a la vez, y se preguntaba por qué nadie las había dejado decidir.", "Resumido de una entrevista que cita la entrada de Wikipedia sobre los ensayos"],
+                            ["Delia Mestre, una de las participantes, contó años después que aquello había sido bueno y malo a la vez, y se preguntaba por qué nadie las había dejado decidir.", "Resumido de una entrevista de 2004 con el diario *Orlando Sentinel*, citada por la revista *Remezcla*"],
                         ],
                     },
                 ],
@@ -141,14 +141,14 @@ WEEK = {
                 "Claudia Goldin y Lawrence Katz", "«The Power of the Pill» (2002)",
                 "La píldora fue decisiva para las universitarias. Una carrera larga, como Medicina o Derecho, dejó de exigir abstinencia o jugarse a un embarazo. Y como muchas parejas postergaron el casamiento, la que estudiaba ya no quedaba sola por esperar.",
                 "Los tiempos coinciden. El salto en las facultades y en la edad de casarse llega hacia 1970, cuando las solteras jóvenes consiguen la receta, y no en 1960, cuando la píldora sale a la venta. Comparan además estados donde una chica de 18 podía pedirla con otros donde no.",
-                "En esos mismos años cambió todo a la vez: el aborto legal, las leyes contra la discriminación, el propio feminismo. Separar un hilo de la madeja es difícil, y mirar universitarias deja afuera a la mayoría.",
+                "En esos mismos años cambió todo a la vez: el aborto legal, las leyes contra la discriminación, el propio feminismo. Separar un hilo de la madeja es difícil, y mirar universitarias deja afuera a la mayoría. Además, la economista que sigue rehízo la comparación con otros datos, y el efecto de la píldora casi desapareció.",
                 postura="La pastilla cambió los planes",
             ),
             voz(
                 "Caitlin Knowles Myers", "«The Power of Abortion Policy» (2017)",
                 "Pesó más la ley. El acceso a la píldora ayudó a la revolución sexual, pero no cambió de manera importante cuándo se casaban y tenían hijos las jóvenes. Lo que les permitió a muchas postergarlo fue el aborto legal.",
                 "Vuelve a la misma comparación entre estados, mirando por separado las leyes sobre la píldora y las leyes sobre el aborto. Con las dos en la cuenta, el efecto de la primera sobre las familias no aparece y el de la segunda se mantiene firme.",
-                "Mide casamientos y nacimientos, que no son todo. Una ley tampoco cae del cielo: la empujaron mujeres organizadas, y eso no entra en la cuenta.",
+                "Mide casamientos y nacimientos de mujeres jóvenes, que no son todo: ella misma aclara que la píldora pudo pesar en otras cosas y en las casadas. Una ley tampoco cae del cielo: la empujaron mujeres organizadas, y eso no entra en la cuenta.",
                 postura="Importó más la ley",
             ),
             voz(
@@ -162,7 +162,7 @@ WEEK = {
                 "Angela Davis", "*Women, Race and Class* (1981), en castellano *Mujeres, raza y clase*",
                 "Hay que preguntar a cuáles mujeres. Mientras las blancas de clase media pedían anticonceptivos para decidir, a muchas negras, puertorriqueñas, mexicanas e indígenas las esterilizaban. El derecho a no tener hijos vale si también se respeta el de tenerlos.",
                 "Reúne datos: en los años setenta, más del 35 % de las puertorriqueñas en edad de tener hijos estaba esterilizada, y el 43 % de las operadas por programas federales eran negras. En Nueva York, antes de la ley, negras y puertorriqueñas eran el 80 % de las muertas por abortos clandestinos. Por eso defiende la ley y critica al movimiento que no las escuchó.",
-                "Su libro es también un texto de combate. La historiadora Laura Briggs, en *Reproducing Empire* (2003), pide no contar a las puertorriqueñas solo como víctimas: muchas buscaron la operación, y hubo feministas de la isla que la defendieron.",
+                "Su libro es también un texto de combate. La historiadora Laura Briggs, en un artículo de 1998 y en *Reproducing Empire* (2002), revisa esa denuncia: hubo feministas de la isla que defendían la operación como una manera aceptable de no tener más hijos, y quienes hablaban de esterilización forzada quedaron, sin buscarlo, cerca de grupos contrarios al feminismo.",
                 postura="¿Cuáles mujeres?",
             ),
         ],
@@ -171,7 +171,7 @@ WEEK = {
     ),
     "decision": decision(
         cuando="de junio a octubre de 1975", lugar="Reikiavik, Islandia",
-        situacion="Sos una de las organizadoras del Año Internacional de la Mujer. En junio, más de doscientas delegadas de todos los partidos votaron que las mujeres dejen de trabajar el 24 de octubre, para que se vea cuánto hacen. Ahora hay que ponerle nombre y duración.\nEn la mesa hay una obrera, una empresaria, un ama de casa, militantes de izquierda y señoras conservadoras. La palabra «huelga» entusiasma a unas y espanta a otras. Un paro fuera de los sindicatos es ilegal. Si sale a medias, todo el país va a decir que las mujeres no eran tan necesarias.",
+        situacion="Sos una de las organizadoras del Año Internacional de la Mujer. En junio, un congreso de mujeres de todos los partidos pidió, por 72 votos contra 28, que las mujeres dejen de trabajar el 24 de octubre, para que se vea cuánto hacen. Ahora hay que ponerle nombre y duración.\nEn la mesa hay una obrera, una empresaria, un ama de casa, militantes de izquierda y señoras conservadoras. La palabra «huelga» entusiasma a unas y espanta a otras. Un paro fuera de los sindicatos es ilegal. Si sale a medias, todo el país va a decir que las mujeres no eran tan necesarias.",
         sabian="Que las mujeres ganaban mucho menos que los hombres. Que las más jóvenes, las Medias Rojas, proponían una huelga desde 1970. Que una encuesta en lugares de trabajo mostraba un apoyo altísimo.",
         no_sabian="Cuántas iban a cumplir ese día. Si los patrones iban a descontarlo o a echar gente. Si al día siguiente iba a cambiar algo.",
         opciones=[
@@ -185,7 +185,7 @@ WEEK = {
                    "Alcanza para el acto en la plaza y es menos riesgo para la que cobra por hora o tiene chicos. Es preferible algo corto que salga bien.",
                    "En dos horas la casa aguanta y la fábrica también. Nadie llega a sentir la falta."),
         ],
-        que_paso="Ganó el día libre, entero: *kvennafrí*. El 24 de octubre paró alrededor del 90 % de las mujeres. Cerraron escuelas, guarderías, bancos y plantas de pescado. Los padres llevaron a los chicos a la oficina y, mientras se leían las noticias por radio, se los oía jugar de fondo. En la plaza de Reikiavik se juntaron unas 25.000 mujeres, en un país de 220.000 habitantes. Mucha gente y muchos diarios usaron las dos palabras, «huelga» y «día libre», como si fueran la misma.\nAl año siguiente, el parlamento aprobó una ley de igualdad. En 1980, Vigdís Finnbogadóttir ganó la presidencia, la primera mujer del mundo elegida para ese cargo por el voto, y dijo que sin aquel día no lo habría sido. Al menos una de las Medias Rojas lo vio de otra forma: una linda fiesta que no cambió mucho. La brecha de sueldos siguió, y las islandesas volvieron a parar en 1985, 2005, 2010, 2016, 2018, 2023 y 2025.",
+        que_paso="Ganó el día libre, entero: *kvennafrí*. El 24 de octubre el país quedó casi parado. Suele decirse que participó el 90 % de las mujeres; ese número se parece al de una encuesta anterior, que preguntó cuántas pensaban hacerlo. No dimos con un recuento. Cerraron escuelas, guarderías, bancos y plantas de pescado. Los padres llevaron a los chicos a la oficina y, mientras se leían las noticias por radio, se los oía jugar de fondo. En la plaza de Reikiavik se juntaron unas 25.000 mujeres (los cálculos van de 13.000 a 30.000), en un país de 220.000 habitantes. Mucha gente y muchos diarios usaron las dos palabras, «huelga» y «día libre», como si fueran la misma.\nAl año siguiente, el parlamento aprobó una ley de igualdad. En 1980, Vigdís Finnbogadóttir ganó la presidencia, la primera mujer del mundo elegida para ese cargo por el voto, y dijo que sin aquel día no lo habría sido. Algunas de las Medias Rojas lo vieron de otra forma: fue lindo ver a tantas juntas, pero como golpe político no alcanzó. La brecha de sueldos siguió, y las islandesas volvieron a parar en 1985, 2005, 2010, 2016, 2018, 2023 y 2025.",
     ),
     "vocab": [
         ["Estado de bienestar", "El Estado que garantiza a toda la población salud, jubilación y ayuda en la enfermedad o el desempleo, pagadas con impuestos y contribuciones.",
@@ -245,27 +245,27 @@ WEEK = {
         ["Public Sénat: el debate de la ley Veil, los 300.000 abortos que dio la ministra, la frase de Jean Foyer y la votación", "https://www.publicsenat.fr/actualites/politique/il-y-a-un-peu-plus-de-40-ans-le-rude-combat-de-simone-veil-en-faveur-de-l-ivg"],
         ["Xavier Vigna, *L'insubordination ouvrière dans les années 68*, cap. 1: el informe sindical que habla de casi diez millones de huelguistas", "https://books.openedition.org/pur/5965"],
         ["Bruno Astarian, *The French Strikes of May-June 1968*: el cálculo de siete millones y el aumento del salario mínimo", "https://files.libcom.org/files/Bruno%20Astarian-%20The%20French%20strikes%20of%20May-June%201968.pdf"],
-        ["El manifiesto de las 343 y el texto que lo acompaña, en la página de *Le Nouvel Obs*", "https://www.nouvelobs.com/societe/20071127.OBS7018/le-manifeste-des-343-salopes-paru-dans-le-nouvel-obs-en-1971.html"],
         ["«Manifeste des 343», Wikipedia en francés: cómo surgió la idea y el proyecto Peyret", "https://fr.wikipedia.org/wiki/Manifeste_des_343"],
-        ["«Loi Veil», Wikipedia en francés: el debate, la votación y la ley de 1967 sobre anticonceptivos", "https://fr.wikipedia.org/wiki/Loi_Veil"],
+        ["Vie publique, *L'essentiel* n.º 7 (2024), sobre los cincuenta años de la ley Veil: anticonceptivos desde 1967, el discurso, la votación y los cinco años a prueba", "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_7_Les_50_ans_de_la_loi_Veil.pdf"],
         ["William Beveridge, *Social Insurance and Allied Services* (1942), en Fordham", "https://sourcebooks.web.fordham.edu/mod/1942beveridge.asp"],
-        ["Gobierno británico, Clement Attlee: la ley del Servicio Nacional de Salud", "https://www.gov.uk/government/history/past-prime-ministers/clement-attlee"],
+        ["Archivos Nacionales británicos: la fundación del Servicio Nacional de Salud", "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs"],
         ["CREDOC, informe de 1964 sobre heladeras, lavarropas, autos y televisores en los hogares franceses", "https://www.credoc.fr/download/pdf/Sou/Sou1964-3076.pdf"],
-        ["Nicholas Crafts y Gianni Toniolo, «Postwar Growth: An Overview», resumen", "https://cepr.org/chapters/postwar-growth-overview"],
-        ["«Trente Glorieuses», Wikipedia en francés: el crecimiento por habitante y el desempleo", "https://fr.wikipedia.org/wiki/Trente_Glorieuses"],
+        ["Barry Eichengreen, «Institutions and economic growth: Europe after World War II», en *Economic Growth in Europe since 1945* (Cambridge, 1996), resumen", "https://www.cambridge.org/core/product/identifier/CBO9780511758683A020/type/BOOK_PART"],
+        ["Larousse, «Trente Glorieuses»: el crecimiento y el pleno empleo", "https://www.larousse.fr/encyclopedie/divers/Trente_Glorieuses/185974"],
         ["PBS, *American Experience*, «The Puerto Rico Pill Trials»", "https://www.pbs.org/wgbh/americanexperience/features/pill-puerto-rico-pill-trials"],
-        ["«Contraceptive trials in Puerto Rico», Wikipedia en inglés: las muertes sin autopsia y Delia Mestre", "https://en.wikipedia.org/wiki/Contraceptive_trials_in_Puerto_Rico"],
-        ["«Combined oral contraceptive pill», Wikipedia en inglés: las fechas de autorización", "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill"],
+        ["*Remezcla*, sobre los ensayos en Puerto Rico: la entrevista a Delia Mestre y las muertes sin autopsia", "https://remezcla.com/culture/birth-control-testing-puerto-rico/"],
+        ["Suzanne White Junod y Lara Marks, «Women’s Trials», *Journal of the History of Medicine* (2002): la autorización de 1960 y las dosis", "https://www.muvs.org/media/pdf/womens-trials-the-approval-of-the-first-oral-contraceptive-pill-in-the-united-states_VfTAARr.pdf"],
         ["Our World in Data, el *baby boom* en siete gráficos", "https://ourworldindata.org/baby-boom-seven-charts"],
         ["Pew Research Center: los 76 millones de nacimientos", "https://www.pewresearch.org/chart/the-baby-boom-generation-76-million-births-occurred-in-u-s-from-1946-to-1964/"],
         ["Claudia Goldin y Lawrence Katz, «The Power of the Pill», versión de trabajo del NBER (2000)", "https://www.nber.org/system/files/working_papers/w7527/w7527.pdf"],
-        ["Caitlin Knowles Myers, «The Power of Abortion Policy», *Journal of Political Economy* 125 (2017), resumen", "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-694293.html"],
+        ["Caitlin Knowles Myers, «Power of the Pill or Power of Abortion?», IZA 6661 (2012), la versión previa y completa del artículo de 2017", "https://docs.iza.org/dp6661.pdf"],
         ["Ruth Schwartz Cowan, «The “Industrial Revolution” in the Home», *Technology and Culture* (1976)", "https://hss.sas.upenn.edu/sites/default/files/Industrial%20Revolution%20in%20the%20Home.pdf"],
         ["Valerie Ramey, «Time Spent in Home Production in the 20th Century», NBER (2008)", "https://www.nber.org/papers/w13985.pdf"],
         ["Angela Davis, *Women, Race and Class* (1981), caps. 12 y 13", "https://archive.org/stream/WomenRaceClassAngelaDavis/Women%2C%20Race%2C%20%26%20Class%20-%20Angela%20Y.%20Davis_djvu.txt"],
         ["Archivo de Historia de las Mujeres de Islandia: el artículo de Else Mia Einarsdóttir y Gerður Steinþórsdóttir (1977), organizadoras", "https://kvennasogusafn.is/index.php?page=womens-day-off-1975"],
         ["BBC, «The day Iceland's women went on strike» (2015)", "https://www.bbc.com/news/magazine-34602822"],
         ["*National Geographic*, sobre los cincuenta años del día libre (2025)", "https://www.nationalgeographic.com/history/article/icelandic-womens-strike"],
+        ["M. E. Johnson, *Women in Iceland*, tesis doctoral, Universidad de Durham (1984), cap. 6: el día libre, la votación y la encuesta previa", "https://etheses.durham.ac.uk/id/eprint/1211/1/1211.pdf"],
         ["Kate Doyle, «The Dead of Tlatelolco», Archivo de Seguridad Nacional (2006)", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB201/"],
         ["Oficina del Historiador, Departamento de Estado: la invasión de Checoslovaquia", "https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia"],
         ["Oficina del Historiador, Departamento de Estado: el embargo petrolero de 1973", "https://history.state.gov/milestones/1969-1976/oil-embargo"],
@@ -275,8 +275,9 @@ WEEK = {
     ],
     "dudas": [
         "Nadie sabe bien cuántos abortos clandestinos había en Francia: el manifiesto dice un millón por año y Simone Veil, en 1974, dijo 300.000. No dimos con el estudio detrás de ninguna de las dos cifras, ni de las 5.000 muertes que menciona la revista.",
-        "El 90 % de Islandia lo repiten las organizadoras y la prensa, pero no dimos con el recuento. Para la plaza, unas fuentes dicen 25.000 y las organizadoras, 30.000.",
+        "No dimos con un recuento detrás del 90 % de Islandia. Una tesis de 1984 cita una encuesta previa: pensaban sumarse el 90 % de las mujeres de Reikiavik y el 99 % de las de afuera. Para la plaza, los cálculos van de 13.000 a 30.000.",
         "Los huelguistas del mayo francés no se contaron bien: los sindicatos hablaron de casi diez millones y un trabajo de 1998 calcula siete, más otros tres que no pudieron llegar al trabajo por falta de transporte.",
-        "El libro de Laura Briggs lo contamos por la presentación de su editorial (University of California Press) y por comentarios ajenos.",
+        "El trabajo de Laura Briggs lo contamos por el resumen de su artículo de 1998 en una bibliografía de la Universidad de Wisconsin y por la presentación del libro: no pudimos leerlos enteros.",
+        "Sobre las muertes en el ensayo de Puerto Rico, la televisión pública de Estados Unidos dice tres y una enciclopedia, una sola. No pudimos leer un estudio académico que lo aclare.",
     ],
 }

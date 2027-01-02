@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "Una ciudad que vivía de traer todo",
-                        "r": "Nada crecía ahí arriba y no faltaba nada. Una descripción de 1603 cuenta unos 58.800 indígenas trabajando en la ciudad. Solo 5.100 eran mitayos en su turno. El resto eran jornaleros contratados, los ***mingas***, chicos que limpiaban el mineral, y hombres y mujeres que traían leña, sal, carbón, comida o bosta de llama para el fuego. También hubo africanos esclavizados: unos 5.000 a comienzos del siglo XVII, según un cálculo.\nLas mujeres indígenas manejaban buena parte del mercado. Vendían mineral, hoja de coca y comida, y casi toda la chicha la hacían ellas. Algunas tenían pulpería, y muchas prestaban plata o tomaban cosas en empeño. Jane Mangan, que leyó sus testamentos y sus pleitos, las pone en el centro de la economía de la ciudad.",
+                        "r": "Nada crecía ahí arriba y no faltaba nada. Una descripción de 1603 cuenta unos 58.800 indígenas trabajando en la ciudad. Solo 5.100 eran mitayos en su turno. El resto eran jornaleros contratados, los ***mingas***, chicos que limpiaban el mineral, y hombres y mujeres que traían leña, sal, carbón, comida o bosta de llama para el fuego. También hubo africanos esclavizados, aunque no hay una cuenta segura de cuántos.\nLas mujeres indígenas manejaban buena parte del mercado. Vendían mineral, hoja de coca y comida, y casi toda la chicha la hacían ellas. Algunas tenían pulpería, y muchas prestaban plata o tomaban cosas en empeño. Jane Mangan, que leyó sus testamentos y sus pleitos, las pone en el centro de la economía de la ciudad.",
                         "ex": [
                             ["«…están las plazas llenas de frutas, conservas, regalos, vinos excesivos, sedas y galas, tanto como donde más».", "José de Acosta, *Historia natural y moral de las Indias* (1590), IV, 6"],
                         ],
@@ -63,8 +63,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un rey endeudado y un imperio que quería plata",
-                        "r": "La Corona española se quedaba con el **quinto**: de cada cinco partes de plata, una. Con eso pagaba soldados e intereses. Felipe II dejó de pagar sus deudas varias veces, aunque le llegaba más plata que a ningún rey anterior: los banqueros prestaban contra la flota del año siguiente.\nDel otro lado del mundo, los Ming iban pasando sus impuestos a la plata, y la economía china, una de las más grandes de la época, la absorbía. En China una onza de plata compraba más oro que en Europa, así que llevarla hasta allá dejaba ganancia en el viaje mismo. En 1571 los españoles se instalaron en Manila y el círculo se cerró.",
-                        "tip": "Una parte de la ganancia estaba en mover la plata de donde valía menos a donde valía más. Ese negocio se llama *arbitraje* y sigue existiendo.",
+                        "r": "La Corona española se quedaba con el **quinto**: de cada cinco partes de plata, una. Con eso pagaba soldados e intereses. Felipe II dejó de pagar sus deudas varias veces, aunque le llegaba más plata que a ningún rey anterior: los banqueros prestaban contra la flota del año siguiente.\nDel otro lado del mundo, los Ming iban pasando sus impuestos a la plata, y la economía china, una de las más grandes de la época, la absorbía. En China la plata valía más que en Europa: por la misma cantidad se conseguía más seda, más porcelana y también más oro. En 1571 los españoles se instalaron en Manila y el círculo se cerró.",
+                        "tip": "Comprar algo donde vale menos y venderlo donde vale más se llama *arbitraje*, y sigue existiendo. Flynn y Giráldez creen que con la plata y el oro fue un gran motor de este comercio. El economista Jacques Melitz contesta que, con Europa, casi siempre pesó poco: lo que dejaba plata era la seda.",
                     },
                     {
                         "h": "¿Por qué no pagar mejor y listo?",
@@ -129,7 +129,7 @@ WEEK = {
     ),
     "debate": debate(
         pregunta="¿Fue Potosí una tumba de indios?",
-        contexto="Buscá «Potosí» en internet y vas a encontrar la misma frase: en el cerro murieron ocho millones de personas. Está en documentales, en guías de turismo y en discursos. El rastro más viejo que encontramos es de las memorias del general William Miller, un inglés que peleó en la independencia del Perú: en 1829 hablaba de 8.285.000 muertos, pero en todas las minas del Perú, y sin decir quién los había contado. Los hechos de base son firmes, y la discusión pasa por otro lado: cuántos murieron, de qué, y si la palabra «tumba» ayuda a entender lo que fue la ciudad.",
+        contexto="Buscá «Potosí» en internet y vas a encontrar la misma frase: en el cerro murieron ocho millones de personas. Está en documentales y en discursos. El historiador Kris Lane cuenta que los guías de la ciudad la repiten apoyados en Galeano. El rastro más viejo que encontramos es de las memorias del general William Miller, un inglés que peleó en la independencia del Perú: en 1829 hablaba de 8.285.000 muertos, pero en todas las minas del Perú, y sin decir quién los había contado. Los hechos de base son firmes, y la discusión pasa por otro lado: cuántos murieron, de qué, y si la palabra «tumba» ayuda a entender lo que fue la ciudad.",
         voces=[
             voz(
                 "Eduardo Galeano", "*Las venas abiertas de América Latina* (1971)",
@@ -140,7 +140,7 @@ WEEK = {
             ),
             voz(
                 "Peter Bakewell", "*Miners of the Red Mountain* (1984), en castellano *Mineros de la Montaña Roja* (1989)",
-                "El trabajo forzado fue real y brutal, pero no explica solo la ciudad. Desde el comienzo hubo mucha gente que trabajaba ahí por decisión propia, y hacia 1600 los contratados eran más de la mitad. Muchos indígenas llegaron por su cuenta, se quedaron y usaron la ciudad para vivir mejor o para escapar de otras obligaciones.",
+                "El trabajo forzado fue real y brutal, pero no explica solo la ciudad. Desde el comienzo hubo mucha gente que trabajaba ahí por decisión propia, y hacia 1600 los contratados eran cerca de la mitad de los que trabajaban en minas e ingenios. A los andinos, dice, los mataron sobre todo las enfermedades, mucho más que la mita. Muchos indígenas llegaron por su cuenta, se quedaron y usaron la ciudad para vivir mejor o para escapar de otras obligaciones.",
                 "Va a los archivos de España, Bolivia, Argentina y Perú y pregunta cuánta obligación había, en vez de darla por sabida. Encuentra a los contratados en las tareas que pedían oficio y a los mitayos acarreando el mineral. En 1983, Thierry Saignes pidió revisar el lugar común de Potosí como «tumba de indios»: la ciudad también atraía gente que venía a buscarse la vida.",
                 "«Contratado» no siempre quiere decir «libre». Muchos mingas eran mitayos en su semana de descanso, que aceptaban porque el sueldo de la mita no alcanzaba. Y, aunque fueran pocos, sin el trabajo barato de los mitayos el negocio no cerraba: lo decían los propios dueños.",
                 postura="Más trabajo pagado del que se cree",
@@ -235,7 +235,7 @@ WEEK = {
     "seguir": [
         obra("historia", "Kris Lane", "Potosí: The Silver City That Changed the World", 2019, "La mejor puerta de entrada de hoy: una historia de la ciudad entera, con falsificadores, duelos y mercados. Está en inglés."),
         obra("historia", "Enrique Tandeter", "Coacción y mercado. La minería de la plata en el Potosí colonial, 1692-1826", 1992, "Un historiador argentino explica con números por qué a los dueños les convenía el trabajo forzado."),
-        obra("crónica", "Bartolomé Arzáns de Orsúa y Vela", "Relatos de la Villa Imperial de Potosí", 1736, "Una selección de la enorme *Historia* que este potosino escribió entre 1705 y 1736, con chismes, milagros y crímenes de su ciudad. Mezcla lo que pasó con lo que se contaba, y es un placer.", dp=True),
+        obra("crónica", "Bartolomé Arzáns de Orsúa y Vela", "Relatos de la Villa Imperial de Potosí", 1736, "Una selección, hecha por Leonardo García Pabón (Plural, 2000), de la enorme *Historia* que este potosino escribió entre 1705 y 1736, con chismes, milagros y crímenes de su ciudad. Mezcla lo que pasó con lo que se contaba, y es un placer.", dp=True),
         obra("ensayo", "Eduardo Galeano", "Las venas abiertas de América Latina", 1971, "El libro que puso a Potosí en la cabeza de medio continente. Leelo ahora que sabés qué preguntarle a sus números."),
         obra("novela", "Augusto Céspedes", "Metal del diablo", 1946, "La vida de un magnate del estaño calcado de Simón Patiño, y la de los mineros que lo hicieron rico. El mismo problema con otro metal, en el siglo XX."),
         obra("documental", "Jorge Ruiz y Augusto Roca", "Vuelve Sebastiana", 1953, "Un clásico del cine boliviano, de media hora: una nena chipaya se va de su pueblo, en el altiplano, y su abuelo sale a buscarla. Muestra el paisaje y la vida de las comunidades andinas."),
@@ -256,12 +256,17 @@ WEEK = {
         ["Nicholas Robins, notas para la Universidad Estatal de Carolina del Norte sobre su libro: el modelo del aire y los síntomas", "https://news.ncsu.edu/?p=1112"],
         ["John Miller, *Memoirs of General Miller* (2.ª ed., 1829), tomo I, p. 5: los 8.285.000 muertos", "https://archive.org/details/memoirsofgeneral01mill"],
         ["Josiah Conder, *The Modern Traveller*, tomo 28 (1830), p. 27: repite la cifra de Miller y la cree exagerada", "https://archive.org/details/moderntraveller28condiala"],
+        ["Peter Bakewell, dos entradas «Potosí» escritas por él (*History of World Trade Since 1450* y *Encyclopedia of Latin American History and Culture*): los contratados, las enfermedades, el pico de 1592", "https://www.encyclopedia.com/places/latin-america-and-caribbean/south-american-political-geography/potosi"],
+        ["Kris Lane, «Justice and Inclusion in Global Latin America: The Case of Potosí», blog de University of California Press: los ocho millones y Galeano, los africanos, el fin de la mita", "https://www.ucpress.edu/blog-posts/43518-justice-and-inclusion-in-global-latin-america-the-case-of-potosi"],
+        ["Jacques Melitz, sobre la plata que entró en China entre 1550 y 1820, *Open Economies Review* (2018): discute el arbitraje de Flynn y Giráldez", "https://link.springer.com/article/10.1007/s11079-018-9506-z"],
+        ["Thierry Saignes, *Caciques, Tribute and Migration in the Southern Andes* (Universidad de Londres, 1985): los caciques y los que se quedaban en Potosí", "https://hdl.handle.net/10779/london.34836291.v1"],
+        ["«*Vuelve Sebastiana* and the Reconfiguration of Space-Time Coordinates to Think the Nation», *Bolivian Studies Journal* 23-24 (2017-2018)", "https://bsj.pitt.edu/ojs/bsj/article/view/176"],
         ["Reseña de *Miners of the Red Mountain*, de Peter Bakewell, *Histórica* X, 2 (1986): los contratados, la junta de 1570", "https://revistas.pucp.edu.pe/index.php/historica/article/download/8259/8563"],
         ["Reseña de *Mujeres indias y señores de la coca*, de Paulina Numhauser, *Illes i Imperis* 8 (2006): Saignes y la «tumba de indios»", "https://ddd.uab.cat/pub/artpub/2005/142812/illimp_a2006n8p153.pdf"],
         ["Maria Marsilli, reseña de *Trading Roles*, *E.I.A.L.* 18, 2: la chicha, las pulperías y el crédito", "https://eialonline.org/index.php/eial/article/download/1782/1916/7080"],
         ["Lioba Rossbach de Olmos, sobre los afrobolivianos, *Indiana* (Berlín): los africanos esclavizados en Potosí", "https://journals.iai.spk-berlin.de/index.php/indiana/article/download/1949/1587/3907"],
         ["*Correo del Sur*, 26 de febrero de 2026: los 144 hundimientos del Cerro Rico", "https://correodelsur.com/sociedad/20260226/comibol-hay-144-hundimientos-en-el-cerro-rico-de-potosi.html"],
-        ["*El Heraldo* (Entre Ríos), «La Asamblea de la libertad de los iguales»: la derogación de la mita, el 12 de marzo de 1813", "https://www.elheraldo.com.ar/noticias/interes-general/la-asamblea-de-la-libertad-de-los-iguales"],
+        ["Decreto de la Asamblea General Constituyente, Buenos Aires, 12 de marzo de 1813, en guaraní y castellano (transcripción en Wikisource): la derogación de la mita", "https://wikisource.org/wiki/Ratificaci%C3%B3n_del_decreto_que_libert%C3%B3_a_los_Ind%C3%ADgenas_del_tributo,_abolici%C3%B3n_de_la_mita,_encomiendas,_etc."],
         ["Miguel de Cervantes, *Don Quijote de la Mancha*, segunda parte (1615), capítulo 71", "https://www.gutenberg.org/ebooks/2000"],
     ],
     "dudas": [

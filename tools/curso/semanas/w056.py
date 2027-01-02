@@ -29,7 +29,7 @@ WEEK = {
                     },
                     {
                         "h": "La caña va de isla en isla",
-                        "r": "Los portugueses plantaron caña en el Brasil en el siglo XVI. A mediados del XVII el modelo saltó a **Barbados**, una isla inglesa más chica que muchos partidos de la provincia de Buenos Aires. En 1644 tenía unos 30.000 habitantes y menos de mil eran africanos. En 1680 había unos 20.000 ingleses y 46.000 africanos esclavizados.\nEn 1661 la asamblea de la isla, formada por dueños de plantaciones, escribió una ley para gobernarlos. Jamaica y otras colonias inglesas la copiaron.\nDespués le tocó a los franceses. **Saint-Domingue**, el actual Haití, era la colonia más rica del siglo XVIII: hacia 1780 daba cerca del 40 % del azúcar que se consumía en Europa.",
+                        "r": "Los portugueses plantaron caña en el Brasil en el siglo XVI. A mediados del XVII el modelo saltó a **Barbados**, una isla inglesa más chica que muchos partidos de la provincia de Buenos Aires. Hacia 1640 la mayoría de sus habitantes eran blancos. En 1680 había unos 20.000 blancos y entre 30.000 y 38.000 africanos esclavizados, según qué cuenta se use. El número alto sale del recuento que el gobernador mandó a Londres ese año.\nEn 1661 la asamblea de la isla, formada por dueños de plantaciones, escribió una ley para gobernarlos. Jamaica y otras colonias inglesas la tomaron de modelo.\nDespués le tocó a los franceses. **Saint-Domingue**, el actual Haití, era la colonia más rica del siglo XVIII: en la década de 1780 daba cerca del 40 % del azúcar que importaba Europa.",
                         "table": {
                             "head": ["Dónde", "Su gran momento azucarero"],
                             "rows": [
@@ -42,7 +42,7 @@ WEEK = {
                     },
                     {
                         "h": "Cuánto se vivía",
-                        "r": "El historiador David Geggus reunió las cuentas de Saint-Domingue. En un año común moría el 5 % de los esclavizados y nacía el 1 %. Para los recién llegados era peor: según los cálculos modernos, uno de cada cuatro moría en los primeros dieciocho meses, y la mitad, en un plazo de tres a ocho años. En 1784, quince de cada cien murieron en el puerto, antes de que los vendieran.\nMirá el resultado. Entre 1681 y 1791 desembarcaron ahí unas 800.000 personas. En 1791 vivían en la colonia alrededor de medio millón, contando a los hijos y nietos nacidos en la isla.\nMataban el trabajo, el hambre de los meses malos, las enfermedades y el castigo.",
+                        "r": "El historiador David Geggus reunió las cuentas de Saint-Domingue. En un año común moría el 5 % de los esclavizados y nacía el 1 %. Para los recién llegados era peor: según los cálculos modernos, uno de cada cuatro moría en los primeros dieciocho meses, y la mitad, en un plazo de tres a ocho años. En 1784, quince de cada cien murieron en el puerto, antes de que los vendieran.\nMirá el resultado. En poco más de un siglo los franceses llevaron ahí a casi 800.000 personas. En 1791 vivían en la colonia alrededor de medio millón, contando a los hijos y nietos nacidos en la isla.\nMataban el trabajo, el hambre de los meses malos, las enfermedades y el castigo.",
                         "warn": "Vas a leer que «un esclavo duraba siete años». Es una frase vieja y sin una cuenta firme detrás. Los que sobrevivían a los primeros años podían vivir bastante más, y los nacidos en América morían menos que los recién llegados. Lo probado es que la población no se sostenía sola.",
                     },
                     {
@@ -55,7 +55,7 @@ WEEK = {
                     {
                         "h": "Palmares, una red de pueblos en el monte",
                         "r": "Desde 1602, por lo menos, los colonos de Pernambuco se quejaban de que la gente se les iba a la sierra, a una zona llena de palmeras. Ahí los fugitivos levantaron *mocambos*, poblados con empalizadas, huertas y herrerías. En 1645 una tropa holandesa encontró uno vacío, con 220 casas, una iglesia y una casa de reunión. Los vecinos se habían ido antes.\nVivían de la mandioca, el maíz y los frijoles, y comerciaban con colonos de la zona. La mayoría venía de Angola. También había indígenas y algunos blancos pobres. Hacia 1670 eran una red de por lo menos nueve poblados, con un jefe al que los portugueses llamaban rey: **Gana Zumba**.\nHubo decenas de expediciones en su contra. En 1694 cayó el fuerte principal, tras un sitio con artillería. El último gran jefe, **Zumbi**, fue muerto el 20 de noviembre de 1695.",
-                        "warn": "¿Cuántos eran? Las fuentes de la época dan 11.000, 20.000 y hasta 30.000. El número alto les servía a los gobernadores: cuanto más grande el enemigo, más gloria. Stuart Schwartz se inclina por unos 11.000. Aun así, sería la comunidad de fugitivos más grande del Brasil.",
+                        "warn": "¿Cuántos eran? Las fuentes de la época dan 11.000, 20.000 y hasta 30.000. El número alto les servía a los gobernadores: cuanto más grande el enemigo, más gloria. El historiador Stuart Schwartz cita un relato de mediados del siglo XVII que daba 11.000. Los 30.000 le parecen exagerados: serían tantos como todos los esclavizados de los ingenios de la región. Aun con el número bajo, fue la comunidad de fugitivos más grande del Brasil.",
                     },
                     {
                         "h": "Jamaica: el cuerno y el tratado",
@@ -82,7 +82,7 @@ WEEK = {
                         "h": "Comprar salía más barato que cuidar",
                         "r": "Al principio en el Brasil cortaban la caña indígenas esclavizados, y en Barbados, ingleses pobres contratados por años para pagar el pasaje. Los indígenas morían por las epidemias (semana 49) o se iban a un monte que conocían. Los contratados, al terminar, pedían tierra.\nLa trata, en cambio, traía todos los años a gente que no podía volver a su casa. Muchos dueños sacaban una cuenta fría: un adulto comprado devolvía lo que había costado en pocos años de trabajo, y criar a un chico llevaba más de diez. Compraban más hombres que mujeres. Así nacían pocos.\nLas mujeres, además, cortaban caña embarazadas. Algunas abortaban para no darle otro esclavo al amo. Antonil lo escribió en 1711.",
                         "ex": [
-                            ["«Sin negros no hay Pernambuco, y sin Angola no hay negros».", "El jesuita António Vieira, en 1648, sobre por qué Portugal tenía que recuperar Luanda de los holandeses. Traducción propia"],
+                            ["«Sin negros no hay Pernambuco, y sin Angola no hay negros».", "El jesuita António Vieira, en una carta del 12 de agosto de 1648. Estaba en La Haya, donde Portugal negociaba la paz, y explicaba por qué los holandeses no iban a ceder en Angola. Traducción propia"],
                         ],
                     },
                     {
@@ -97,7 +97,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió la comida de los pobres ingleses",
-                        "r": "En la Edad Media el azúcar se guardaba con las especias y los remedios. Hacia 1700, según una cuenta muy citada, un habitante de Gran Bretaña consumía en promedio unas cuatro libras por año, menos de dos kilos. Hacia 1800 eran dieciocho libras, algo más de ocho kilos. Otro historiador calculó treinta para esa fecha, casi catorce kilos. La subida no la discute nadie.\nIba en el té, que es amargo, y en la melaza sobre el pan. Era caliente, rápida y daba energía para aguantar la jornada. Mintz vio ahí un círculo: los esclavizados del Caribe producían calorías baratas para los primeros obreros de Inglaterra. Unos y otros trabajaban al ritmo de una máquina. La diferencia es que el obrero, aunque pobre, no podía ser vendido.",
+                        "r": "En la Edad Media el azúcar se guardaba con las especias y los remedios. Hacia 1700 un inglés consumía en promedio entre cuatro y siete libras por año, según quién haga la cuenta: de dos a tres kilos, más o menos. Hacia 1800, según una cifra muy citada, eran dieciocho libras, algo más de ocho kilos. Otro historiador calculó treinta para esa fecha, casi catorce kilos. La subida no la discute nadie.\nIba en el té, que es amargo, y en la melaza sobre el pan. Era caliente, rápida y daba energía para aguantar la jornada. Mintz vio ahí un círculo: los esclavizados del Caribe producían calorías baratas para los primeros obreros de Inglaterra. Unos y otros trabajaban al ritmo de una máquina. La diferencia es que el obrero, aunque pobre, no podía ser vendido.",
                     },
                     {
                         "h": "Nacieron religiones nuevas",
@@ -110,7 +110,7 @@ WEEK = {
                     },
                     {
                         "h": "La «democracia racial» y los que la discutieron",
-                        "r": "En 1933 el brasileño Gilberto Freyre publicó *Casa-grande y senzala*. La *casa-grande* era la del amo, y la *senzala*, el lugar donde dormían los esclavizados. Contra el racismo de su época, dijo que lo africano y lo indígena habían hecho al Brasil tanto como lo portugués. También pintó la mezcla como un roce que suavizaba los conflictos. De ahí salió la idea de una «democracia racial»: un país sin racismo.\nEl sociólogo Florestan Fernandes la revisó en 1964. Mostró que después de la abolición los negros quedaron librados a su suerte, y que la «democracia racial» era un mito que le convenía a la mayoría blanca: si el racismo se niega, nadie tiene que corregirlo. Abdias do Nascimento, artista, militante y senador negro, fue más duro: la mezcla contada como dulzura tapaba la violación y la pobreza.",
+                        "r": "En 1933 el brasileño Gilberto Freyre publicó *Casa-grande y senzala*. La *casa-grande* era la del amo, y la *senzala*, el lugar donde dormían los esclavizados. Contra el racismo de su época, dijo que lo africano y lo indígena habían hecho al Brasil tanto como lo portugués. También pintó la mezcla como un roce que suavizaba los conflictos. De ahí se alimentó la idea de una «democracia racial»: un país sin racismo. La expresión no está en sus libros más importantes; se hizo común recién en los años cincuenta.\nEl sociólogo Florestan Fernandes la revisó en 1964. Mostró que después de la abolición los negros quedaron librados a su suerte, y que la «democracia racial» era un mito que les convenía a los blancos que mandaban: si el racismo se niega, nadie tiene que corregirlo. Abdias do Nascimento, artista, militante y senador negro, fue más duro: la mezcla contada como dulzura tapaba la violación y la pobreza.",
                     },
                     {
                         "h": "Siguió igual: la plantación",
@@ -163,9 +163,9 @@ WEEK = {
             ),
             voz(
                 "Stuart Schwartz", "«Rethinking Palmares», en *Slaves, Peasants, and Rebels* (1992)",
-                "Palmares fue una creación nueva. Juntó gente de muchos pueblos de África, nacidos en el Brasil e indígenas, y combinó tradiciones africanas con cosas europeas y soluciones locales. No trasplantó un reino entero.",
-                "Advierte que «Congo» o «Angola» eran muchas veces etiquetas de los traficantes, que juntaban a personas sin una identidad común. Señala que la palabra *quilombo* viene de un campamento de guerreros del África central donde se entraba por iniciación, sin importar la familia: una buena herramienta para unir a desconocidos. Recuerda además que había jerarquías, y que los cautivos tomados en los asaltos podían seguir siendo cautivos.",
-                "La palabra *quilombo* se aplicó a Palmares recién hacia 1680, así que no prueba cómo se organizaban antes. Y la gran mayoría de los africanos que llegaban a Pernambuco venía de una misma región, con lenguas parecidas: la mezcla pudo ser menor de lo que él supone.",
+                "Palmares fue una creación nueva. Juntó gente de muchos pueblos de África, nacidos en el Brasil e indígenas, y combinó tradiciones africanas con cosas europeas y soluciones locales. Las tradiciones de Angola pesaron más que las otras, pero nadie trasplantó un reino entero.",
+                "Advierte que «Congo» o «Angola» eran muchas veces etiquetas de los traficantes, que juntaban a personas sin una identidad común. Señala que la palabra *quilombo* viene de un campamento de guerreros del África central donde se entraba por iniciación, sin importar la familia: una buena herramienta para unir a desconocidos. Recuerda además que había jerarquías, y que a los capturados en los asaltos los tenían como esclavos; los que llegaban por su cuenta eran libres.",
+                "La palabra *quilombo* se aplicó a Palmares recién hacia 1680, así que no prueba cómo se organizaban antes. Y la gran mayoría de los africanos que llegaban a Pernambuco venía de una misma región, con lenguas parecidas: la mezcla pudo ser menor de lo que él supone. Él mismo avisa que, con tan pocos papeles, varias de sus hipótesis son frágiles.",
                 postura="Una mezcla nueva, hecha en el monte",
             ),
             voz(
@@ -247,7 +247,7 @@ WEEK = {
     ],
     "linea": [
         hito(1602, "1602", "Colonos de Pernambuco se quejan de que los esclavizados se escapan a la zona de los palmares."),
-        hito(1644, "década de 1640", "El azúcar transforma Barbados: de casi sin africanos a mayoría esclavizada en menos de cuarenta años.", clave=True),
+        hito(1644, "década de 1640", "El azúcar transforma Barbados: en unos veinte años pasa de una mayoría blanca a una mayoría africana y esclavizada.", clave=True),
         hito(1644.3, "1644", "Cae la dinastía Ming y los manchúes toman Pekín.", mientras="en China"),
         hito(1661, "1661", "Barbados aprueba su ley sobre los esclavizados, que otras colonias inglesas copian."),
         hito(1678.5, "junio de 1678", "Gana Zumba acepta la paz con el gobierno de Pernambuco. Zumbi la rechaza."),
@@ -275,8 +275,10 @@ WEEK = {
         ["David Geggus, «Kongomania and the Haitian Revolution», *The Americas* (2023): mortalidad y población de Saint-Domingue", "https://doi.org/10.1017/tam.2023.85"],
         ["Edicto de marzo de 1685 (Código Negro), texto francés con notas", "https://lycee.clionautes.org/wp-content/uploads/lycee/IMG/pdf/codenoirtxt.pdf"],
         ["Biblioteca Nacional de Francia, «Code Noir»: cómo se redactó y qué pasó después", "https://heritage.bnf.fr/france-ameriques/en/code-noir-black-code"],
-        ["*The American Promise* (Macmillan), «The West Indies»: la población de Barbados en 1644 y 1680", "https://digfir-published.macmillanusa.com/tap6e/tap6e_ch3_22.html"],
-        ["Wikipedia en inglés, «Barbados Slave Code» y «Saint-Domingue»: la ley de 1661 y las cifras de la trata y del azúcar", "https://en.wikipedia.org/wiki/Saint-Domingue"],
+        ["Trevor Burnard, «Plantation Slavery in the British Caribbean», en *The Palgrave Handbook of Global Slavery* (2023), acceso abierto: el cambio de Barbados y su población en 1680", "https://link.springer.com/chapter/10.1007/978-3-031-13260-5_22"],
+        ["*Calendar of State Papers, Colonial*, abril de 1680: el recuento de tierras y esclavizados de Barbados, 38.352 personas", "https://www.british-history.ac.uk/node/60738"],
+        ["«English Societal Laws as the Origins of the Comprehensive Slave Laws of the British West Indies», capítulo 12 de *Common Law, Civil Law, and Colonial Law* (Cambridge): la ley de Barbados de 1661 y su copia en Jamaica", "https://www.cambridge.org/core/product/0F85444AE842C18FA1752CC4B8AA1A7A/core-reader"],
+        ["Slavery and Remembrance, guía de sitios y museos, «Saint-Domingue»: las casi 800.000 personas y el 40 % del azúcar", "https://slaveryandremembrance.org/articles/article/?id=A0111"],
         ["Ana Paula Orlandi, «Documentos originais revelam novos aspectos da história de Palmares», *Pesquisa FAPESP* 323 (2023): el acuerdo, los nombres, la palabra quilombo, el 20 de noviembre", "https://revistapesquisa.fapesp.br/documentos-originais-revelam-novos-aspectos-da-historia-de-palmares/"],
         ["Isadora Moura Mota, «As muitas vidas de Palmares», *Pesquisa FAPESP* 320 (2022): el papel de 1678 y el sargento que lo escribió", "https://revistapesquisa.fapesp.br/as-muitas-vidas-de-palmares/"],
         ["Guida Marques, reseña de *Palmares & Cucaú*, *Brésil(s)* 23 (2023)", "https://journals.openedition.org/bresils/14195"],
@@ -285,26 +287,27 @@ WEEK = {
         ["Silvia Hunold Lara, «Palmares & Cucaú: um livro e suas histórias», *Mundos do Trabalho* 16 (2024)", "https://doi.org/10.5007/1984-9222.2024.e103909"],
         ["Flávia Maria de Carvalho, «Vistas e horizontes da Serra da Barriga», *Mundos do Trabalho* 16 (2024): Angola, los pactos y la frase de Vieira", "https://doi.org/10.5007/1984-9222.2024.e103415"],
         ["R. K. Kent, «Palmares: An African State in Brazil», *Journal of African History* (1965), comienzo del artículo", "https://doi.org/10.1017/S0021853700005582"],
-        ["Robert N. Anderson, «The Quilombo of Palmares», *Journal of Latin American Studies* 28 (1996), resumen y notas", "https://doi.org/10.1017/S0022216X00023889"],
-        ["Wikipedia en inglés, «Palmares (quilombo)»: el argumento y las citas de Schwartz, la expedición de 1645", "https://en.wikipedia.org/wiki/Palmares_(quilombo)"],
+        ["Stuart B. Schwartz, «Mocambos, Quilombos e Palmares: a resistência escrava no Brasil colonial», *Estudos Econômicos* 17 (1987): una versión anterior de «Rethinking Palmares», con el mismo argumento", "https://revistas.usp.br/ee/article/view/157408"],
+        ["Wikipedia en inglés, «Palmares (quilombo)»: la expedición holandesa de 1645", "https://en.wikipedia.org/wiki/Palmares_(quilombo)"],
         ["Abdias Nascimento, discurso en el Senado del Brasil, 18 de noviembre de 1998", "https://selvagemciclo.org.br/wp-content/uploads/2023/10/CADERNO71_NASCIMENTO.pdf"],
         ["Tratado con los cimarrones de Trelawny Town, 1.º de marzo de 1739, texto de la biblioteca Kress de Harvard", "https://cyber.harvard.edu/eon/marroon/treaty.html"],
         ["Servicio de Información de Jamaica, «The Maroons and the Abeng»", "https://jis.gov.jm/information/get-the-facts/the-maroons-and-the-abeng/"],
         ["UNESCO, el espacio cultural de Palenque de San Basilio", "https://ich.unesco.org/en/RL/cultural-space-of-palenque-de-san-basilio-00102"],
         ["María Cristina Navarrete, informe final sobre la historia de San Basilio de Palenque, ICANH (2007), con documentos del Archivo de Indias: Biohó, el obispo Cassiani y las condiciones de 1714", "https://www.icanh.gov.co/wp-content/uploads/2024/11/INFO_FINALNavarrete2007.pdf"],
-        ["Florestan Fernandes, entrevista recogida en *Revista USP* 68 (2005-2006): la «democracia racial» como mito", "https://revistas.usp.br/revusp/article/download/13491/15309/16465"],
+        ["Antonio Sérgio Guimarães, «Democracia racial: o ideal, o pacto e o mito», *Novos Estudos* 61 (2001): de dónde viene la expresión y qué escribió Florestan Fernandes en 1964", "https://arquivo.ibccrim.org.br/docs/humano_2014/guimaraes.pdf"],
         ["«Chica da Silva sem X», *Pesquisa FAPESP* 93 (2003): la investigación de Júnia Furtado", "https://revistapesquisa.fapesp.br/chica-da-silva-sem-x/"],
         ["J. H. Elliott, reseña de *Sweetness and Power*, *The New York Review of Books* (1985): el consumo de azúcar en 1700 y 1800", "https://www.nybooks.com/articles/1985/10/24/conspicuous-consumption/"],
         ["*The Conversation*, «How England became the sweetshop of Europe»: el cálculo de John Burnett para 1801", "https://theconversation.com/how-england-became-the-sweetshop-of-europe-137010"],
-        ["Wikipedia en inglés, «Racial democracy»: Freyre, Florestan Fernandes y sus críticos", "https://en.wikipedia.org/wiki/Racial_democracy"],
+        ["Mimi Goodall, *Consumption of Sugar in the British Atlantic World, 1650-1720*, tesis de Oxford (2022): el consumo por persona hacia 1700", "https://ora.ox.ac.uk/objects/uuid:3f9fa73b-7fdf-4e68-b92a-02938b328dc3"],
+        ["*Cartas do Padre António Vieira*, edición de J. Lúcio de Azevedo, tomo I (Coimbra, 1925): la carta XLVI, al marqués de Niza", "https://digital.bbm.usp.br/handle/bbm/4153"],
     ],
     "dudas": [
         "El acuerdo de 1678 lo empezó a negociar el gobernador Pedro de Almeida y lo cerró Aires de Sousa de Castro, su reemplazante. Las reseñas no coinciden en quién lo firmó, y no vimos el documento mismo.",
-        "Se cuenta que Zumbi fue criado por un cura que lo bautizó Francisco y le enseñó latín. Lo repiten muchos libros, pero no pudimos llegar al documento, así que no lo pusimos.",
-        "Cómo murió Gana Zumba no está claro: unas fuentes dicen que lo asesinaron, otras que lo envenenaron y otras acusan a Zumbi.",
+        "Se cuenta que Zumbi fue criado por un cura que lo bautizó Francisco y le enseñó latín. Viene de la biografía que escribió Décio Freitas, y Stuart Schwartz advirtió que ahí no queda claro de qué papeles salió. Por eso no lo pusimos.",
+        "Cómo murió Gana Zumba no está claro: unas fuentes dicen que lo asesinaron, otras que lo envenenaron, y Schwartz cuenta que lo mató Zumbi, su sobrino.",
         "La muerte de Benkos Biohó suele fecharse en 1621. La historiadora María Cristina Navarrete, que trabajó con los papeles del gobernador, la cuenta entre 1618 y 1619. Por eso pusimos «hacia 1620».",
-        "Leímos a Mintz, a Schwartz, a Kent y *O quilombismo* de Abdias do Nascimento por reseñas, resúmenes y citas de otros, sin el libro completo delante.",
+        "Leímos a Mintz, a Kent y *O quilombismo* de Abdias do Nascimento por reseñas, resúmenes y citas de otros, sin el libro completo delante. De Schwartz leímos el artículo de 1987, anterior al libro de 1992.",
         "La fecha del acuerdo con los cimarrones del este de Jamaica cambia según la fuente: junio de 1739, diciembre de 1739 o 1740. También se discute cuándo se reconoció el pueblo de Yanga, en México: 1618 es lo más aceptado.",
-        "La población de Barbados y las cifras de la trata a Saint-Domingue vienen de obras generales; otros autores dan números algo distintos.",
+        "La población de Barbados en 1680 cambia según la cuenta: el recuento oficial dio unos 38.000 esclavizados y el historiador Trevor Burnard escribe 30.000. Los propios papeles de ese año no coinciden del todo entre sí.",
     ],
 }
