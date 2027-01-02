@@ -64,7 +64,7 @@ WEEK = {
                     {
                         "h": "Un rey endeudado y un imperio que quería plata",
                         "r": "La Corona española se quedaba con el **quinto**: de cada cinco partes de plata, una. Con eso pagaba soldados e intereses. Felipe II dejó de pagar sus deudas varias veces, aunque le llegaba más plata que a ningún rey anterior: los banqueros prestaban contra la flota del año siguiente.\nDel otro lado del mundo, los Ming iban pasando sus impuestos a la plata, y la economía china, una de las más grandes de la época, la absorbía. En China la plata valía más que en Europa: por la misma cantidad se conseguía más seda, más porcelana y también más oro. En 1571 los españoles se instalaron en Manila y el círculo se cerró.",
-                        "tip": "Comprar algo donde vale menos y venderlo donde vale más se llama *arbitraje*, y sigue existiendo. Flynn y Giráldez creen que con la plata y el oro fue un gran motor de este comercio. El economista Jacques Melitz contesta que, con Europa, casi siempre pesó poco: lo que dejaba plata era la seda.",
+                        "tip": "Comprar algo donde vale menos y venderlo donde vale más se llama *arbitraje*, y sigue existiendo. Flynn y Giráldez creen que con la plata y el oro fue un gran motor de este comercio. El economista Jacques Melitz contesta que, con Europa, casi siempre pesó poco: el gran negocio era la seda.",
                     },
                     {
                         "h": "¿Por qué no pagar mejor y listo?",
@@ -148,7 +148,7 @@ WEEK = {
             voz(
                 "Nicholas Robins", "*Mercury, Mining, and Empire* (2011)",
                 "El peor asesino fue invisible. Además de los derrumbes y el polvo, el mercurio envenenó el aire, el agua y el suelo de Huancavelica y de Potosí. Enfermó a los mineros, a sus familias y a vecinos que nunca entraron a una mina.",
-                "Usa los registros de mercurio y los modelos con que hoy se mide la contaminación del aire. Con Nicole Hagan calculó que en la época colonial se escaparon como vapor unas 39.000 toneladas en Potosí y 17.000 en Huancavelica. En Potosí, el aire pudo superar más de 300 veces los límites actuales. Lo cruza con descripciones de la época: temblores, dientes que se caen, gente que babea. Según las reseñas, lo llama genocidio.",
+                "Usa los registros de mercurio y los modelos con que hoy se mide la contaminación del aire. Con Nicole Hagan calculó que en la época colonial se escaparon como vapor unas 39.000 toneladas en Potosí y 17.000 en Huancavelica. En Potosí, el aire pudo superar más de 300 veces los límites actuales. Lo cruza con descripciones de la época: temblores, dientes que se caen, gente que babea. Lo llama genocidio, según la presentación del libro: primero las epidemias, después el veneno de las minas.",
                 "Son órdenes de magnitud y no una cuenta. Un modelo depende de lo que se le carga, y separar una muerte por mercurio de una por sarampión, hambre o frío, cuatro siglos después, casi nunca se puede.",
                 postura="Hay que contar el veneno",
             ),
@@ -248,7 +248,8 @@ WEEK = {
         ["Rossana Barragán, «Dynamics of Continuity and Change: Shifts in Labour Relations in the Potosí Mines (1680-1812)», *IRSH* 61 (2016): mingas, kajchas, el quinto y la abolición", "https://doi.org/10.1017/S0020859016000511"],
         ["Isabel Povea Moreno, «La mita minera a debate en el contexto de las Cortes de Cádiz», *Naveg@mérica* 5 (2010): la junta de 1570 y la retractación de Loayza", "https://revistas.um.es/navegamerica/article/download/111381/105731"],
         ["Fragmentos de Galeano sobre Potosí (UNAM, Portal Académico): la frase de los ocho millones", "https://portalacademico.cch.unam.mx/materiales/al/cont/hist/univ/univ1/acumulacionOriginaria/docs/eduardo_galeano.pdf"],
-        ["Jane Mangan, *Trading Roles* (Duke, 2005), presentación de la editorial", "https://www.dukeupress.edu/trading-roles"],
+        ["Rossana Barragán, «Women in the Silver Mines of Potosí», *International Review of Social History*: las mujeres que fundían y vendían mineral", "https://www.cambridge.org/core/product/DDD6EAB29255C2C34F189A6A83129200/core-reader"],
+        ["Nicholas Robins, *Mercury, Mining, and Empire*, página de Indiana University Press, con la reseña del *Journal of Genocide Research*", "https://iupress.org/9780253356512/mercury-mining-and-empire/"],
         ["Tristan Platt y Pablo Quisbert, «Tras las huellas del silencio: Potosí, los incas y Toledo», *Runa* XXXI (2010): las versiones del hallazgo", "https://dialnet.unirioja.es/descarga/articulo/3866492.pdf"],
         ["Felipe Guaman Poma de Ayala, *Nueva corónica y buen gobierno* (hacia 1615), capítulo de los mineros, Biblioteca Real de Dinamarca", "https://poma.kb.dk/permalink/2006/poma/530/es/text/"],
         ["Gregorio Martínez, sobre el memorial de Rodrigo de Loayza (1586), *Archivo Agustiniano* (1992)", "https://www.agustinosvalladolid.es/estudio/investigacion/archivoagustiniano/archivofondos/archivo1992/archivo_1992_11.pdf"],
@@ -258,7 +259,7 @@ WEEK = {
         ["Josiah Conder, *The Modern Traveller*, tomo 28 (1830), p. 27: repite la cifra de Miller y la cree exagerada", "https://archive.org/details/moderntraveller28condiala"],
         ["Peter Bakewell, dos entradas «Potosí» escritas por él (*History of World Trade Since 1450* y *Encyclopedia of Latin American History and Culture*): los contratados, las enfermedades, el pico de 1592", "https://www.encyclopedia.com/places/latin-america-and-caribbean/south-american-political-geography/potosi"],
         ["Kris Lane, «Justice and Inclusion in Global Latin America: The Case of Potosí», blog de University of California Press: los ocho millones y Galeano, los africanos, el fin de la mita", "https://www.ucpress.edu/blog-posts/43518-justice-and-inclusion-in-global-latin-america-the-case-of-potosi"],
-        ["Jacques Melitz, sobre la plata que entró en China entre 1550 y 1820, *Open Economies Review* (2018): discute el arbitraje de Flynn y Giráldez", "https://link.springer.com/article/10.1007/s11079-018-9506-z"],
+        ["Jacques Melitz, «Some Doubts about the Economic Analysis of the Flow of Silver to China in 1550-1820», *Open Economies Review* (2019): discute el arbitraje de Flynn y Giráldez", "https://link.springer.com/article/10.1007/s11079-018-9506-z"],
         ["Thierry Saignes, *Caciques, Tribute and Migration in the Southern Andes* (Universidad de Londres, 1985): los caciques y los que se quedaban en Potosí", "https://hdl.handle.net/10779/london.34836291.v1"],
         ["«*Vuelve Sebastiana* and the Reconfiguration of Space-Time Coordinates to Think the Nation», *Bolivian Studies Journal* 23-24 (2017-2018)", "https://bsj.pitt.edu/ojs/bsj/article/view/176"],
         ["Reseña de *Miners of the Red Mountain*, de Peter Bakewell, *Histórica* X, 2 (1986): los contratados, la junta de 1570", "https://revistas.pucp.edu.pe/index.php/historica/article/download/8259/8563"],
@@ -270,7 +271,8 @@ WEEK = {
         ["Miguel de Cervantes, *Don Quijote de la Mancha*, segunda parte (1615), capítulo 71", "https://www.gutenberg.org/ebooks/2000"],
     ],
     "dudas": [
-        "No pudimos abrir el libro de Robins: lo contamos por un artículo y unas notas suyas y por reseñas. Circula que calcula cientos de miles de muertos, pero no encontramos la página.",
+        "No pudimos abrir el libro de Robins: lo contamos por un artículo y unas notas suyas y por la página de la editorial. Circula que calcula cientos de miles de muertos, pero no encontramos la página.",
         "Encontramos los «ocho millones» en un libro inglés de 1829, pero no de dónde los sacó su autor ni cómo llegaron a Galeano.",
+        "No hay una cuenta segura de los africanos esclavizados que vivieron en Potosí: circula la cifra de 5.000, pero no encontramos de dónde sale.",
     ],
 }

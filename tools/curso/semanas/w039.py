@@ -94,7 +94,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: están",
-                        "r": "El consejo haudenosaunee se sigue reuniendo en Onondaga, cerca de Siracusa, en el estado de Nueva York. Son seis naciones desde 1722, cuando entraron los tuscaroras. Las madres de clan siguen eligiendo jefes. En octubre de 1989 el museo del estado les devolvió doce cinturones de cuentas, después de décadas de reclamos.\nLos hopis y los zuñis viven en el sudoeste de los Estados Unidos. Los kuikuros viven en el Xingú, pescan con diques y firman artículos en *Science*.\nEn la selva quedó lo que plantaron. Alrededor de muchos pueblos antiguos hay más árboles de castaña, los de la «nuez de Brasil», que en otras partes, y los campesinos todavía buscan las manchas de tierra negra para sembrar.",
+                        "r": "El consejo haudenosaunee se sigue reuniendo en Onondaga, cerca de Siracusa, en el estado de Nueva York. Son seis naciones desde 1722, cuando entraron los tuscaroras. Las madres de clan siguen eligiendo jefes. En octubre de 1989 el museo del estado les devolvió doce cinturones de cuentas, después de décadas de reclamos.\nLos hopis y los zuñis viven en el sudoeste de los Estados Unidos. Los kuikuros viven en el Xingú, pescan con diques y firman artículos en *Science*.\nEn la selva quedó lo que plantaron. Cerca de los pueblos antiguos suele haber más árboles útiles que en otras partes, como el de la castaña o «nuez de Brasil», y los campesinos todavía buscan las manchas de tierra negra para sembrar.",
                     },
                 ],
             },
@@ -136,8 +136,8 @@ WEEK = {
             voz(
                 "Betty Meggers", "*Amazonia: Man and Culture in a Counterfeit Paradise* (1971)",
                 "La selva es un «paraíso falso»: parece riquísima y su suelo es pobre. Eso le puso un techo a la cantidad de gente y a la complejidad de las sociedades. Los pueblos que duraron fueron los que se adaptaron a vivir en grupos chicos y a mudarse.",
-                "Trabajó décadas en el terreno, cuando casi nadie lo hacía. Distinguió las orillas que el río abona con sus crecidas, con más gente, de la tierra firme, mucho más pobre. Sostuvo que un sitio grande puede ser la suma de muchas aldeas chicas que volvieron al mismo lugar. Y advirtió en 2001 que resucitar El Dorado alienta la idea de que la selva se puede explotar sin límite.",
-                "Tomó el suelo como un dato fijo, y la gente lo cambiaba. La tierra negra, los canales y los caminos aparecieron donde su modelo no los esperaba. También usó a los pueblos actuales para imaginar los de antes, sin darle bastante peso a las epidemias.",
+                "Trabajó décadas en el terreno, cuando casi nadie lo hacía. Distinguió las orillas que el río abona con sus crecidas de la tierra firme, mucho más pobre. Sostuvo que un sitio grande puede ser la suma de muchas vueltas de una aldea chica al mismo lugar, y que ninguna excavación mostraba los pueblos enormes de las crónicas. En 2001 advirtió que creer en una Amazonia llena de gente les da argumentos a los que quieren talarla sin freno.",
+                "Tomó el suelo como un dato fijo, y la gente lo cambiaba. La tierra negra, los canales y los caminos aparecieron donde su modelo no los esperaba. También usó a los pueblos actuales para imaginar los de antes, sin darle bastante peso a las epidemias. Heckenberger y otros le contestaron que mezclaba la manera indígena de cuidar la selva con las topadoras de hoy.",
                 postura="El suelo ponía un techo",
             ),
             voz(
@@ -273,8 +273,8 @@ WEEK = {
         ["Universidad de Florida, sobre el trabajo de Heckenberger y los kuikuros en *Science* (2003)", "https://archive.news.ufl.edu/articles/2003/09/uf-researchers-find-amazon-once-home-to-large-complex-settlements.html"],
         ["Crystal McMichael y otros, «Sparse Pre-Columbian Human Habitation in Western Amazonia», *Science* 336 (2012)", "https://people.clas.ufl.edu/azimmer/files/Publication-pdf/McMichael12_Science-Sparse-Pre-Columbian-Human-Habitation-in-Western-Amazonia.pdf"],
         ["Charles Clement y otros, «The domestication of Amazonia before European conquest», *Proceedings of the Royal Society B* (2015)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528512"],
-        ["MIT, sobre la tierra negra y los kuikuros (Schmidt y otros, *Science Advances*, 2023)", "https://news.mit.edu/2023/ancient-amazonians-intentionally-created-fertile-dark-earth-0920"],
-        ["*Pesquisa FAPESP*, «El Dorado, un sueño amazónico»: la posición de Meggers y la polémica", "https://revistapesquisa.fapesp.br/es/el-dorado-un-sueno-amazonico/"],
+        ["Morgan Schmidt y otros, «Intentional creation of carbon-rich dark earth soils in the Amazon», *Science Advances* (2023): la tierra negra y los kuikuros", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320335"],
+        ["Betty Meggers, «O paraíso ilusório revisitado», *Revista do Museu de Arqueologia e Etnologia* (1998): el epílogo que le agregó a su libro de 1971. También, el resumen de su artículo de 2001 en *Latin American Antiquity*", "https://revistas.usp.br/revmae/article/download/109520/107998/196555"],
         ["Pierre Clastres, «Pouvoir et sociétés primitives»: los jefes sin poder y el rechazo del Estado", "https://www.acontretemps.org/IMG/pdf/pouvoir_et_societes_primitives_clastres_.pdf"],
         ["Estudio de 102 fechados de Tiwanaku, *PLOS One* (2023): el abandono fue anterior a la sequía", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664893"],
         ["World History Encyclopedia, «Wari Civilization»", "https://www.worldhistory.org/Wari_Civilization"],
@@ -285,7 +285,7 @@ WEEK = {
     "dudas": [
         "Cuántos wendat fueron adoptados por los haudenosaunee no está claro: las cuentas van de unos mil a más de tres mil.",
         "No se puede saber a qué se refería Carvajal con los pueblos que «estaban blanqueando», ni dónde quedaban exactamente las tierras de Machiparo: en el mapa van en un lugar aproximado.",
-        "No pudimos abrir el libro de Betty Meggers de 1971 ni su respuesta a Heckenberger: las contamos por lo que otros dicen de ellas: un artículo periodístico y los trabajos que discuten con ella.",
+        "Del libro de Betty Meggers de 1971 leímos solo el epílogo que le agregó en 1996, en portugués. De su discusión de 2001 con Heckenberger pudimos ver los resúmenes de los dos artículos, no los textos completos.",
         "El relato de Hiawatha tiene muchas versiones, que cambian la nación del protagonista, el número de hijas y la causa de las muertes. Seguimos una sola, la de 1916.",
         "Cuánta gente vivió en el valle del Upano no está calculado: en la prensa aparecen cifras de diez mil a cien mil, y sus propios descubridores dicen que todavía lo están estimando.",
     ],

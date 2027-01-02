@@ -41,7 +41,7 @@ WEEK = {
                     },
                     {
                         "h": "El crimen del pozo envenenado",
-                        "r": "En abril de 1348, en Tolón, en el sur de Francia, una multitud entró en el barrio judío y mató a unas cuarenta personas. Ese verano, en Tàrrega, Cataluña, los vecinos atacaron a los judíos del pueblo. Los arqueólogos encontraron seis fosas comunes con al menos 69 cuerpos.\nFaltaba un cuento que lo justificara, y se fabricó con tortura. En el otoño, en Saboya, al pie de los Alpes, obligaron a varios judíos a «confesar» que habían envenenado los pozos. Uno se llamaba Agimet, vivía en Ginebra y compraba seda en Venecia. Las actas dicen que lo torturaron «un poco», dos veces. Las copias de esas confesiones viajaron de ciudad en ciudad por el valle del Rin.\nEntre 1348 y 1351 fueron destruidas cientos de comunidades judías, sobre todo en tierras alemanas. Las quemaron vecinos, gremios, nobles y gobiernos. El papa Clemente VI lo había condenado en 1348 con un argumento muy simple: la peste mataba también a los judíos, y mataba en lugares donde no vivía ninguno.",
+                        "r": "En abril de 1348, en Tolón, en el sur de Francia, una multitud entró en el barrio judío y mató a unas cuarenta personas. Ese verano, en Tàrrega, Cataluña, los vecinos atacaron a los judíos del pueblo. Los arqueólogos encontraron seis fosas comunes con al menos 69 cuerpos.\nFaltaba un cuento que lo justificara, y se fabricó con tortura. En el otoño, en Saboya, al pie de los Alpes, obligaron a varios judíos a «confesar» que habían envenenado los pozos. Uno se llamaba Agimet, vivía en Ginebra y compraba seda en Venecia. Las actas dicen que lo torturaron «un poco», dos veces. Las copias de esas confesiones viajaron de ciudad en ciudad por el valle del Rin.\nEntre 1348 y 1351 fueron destruidas cientos de comunidades judías, sobre todo en tierras alemanas. Un estudio que revisó 293 localidades alemanas con población judía encontró matanzas en casi tres de cada cuatro. Las quemaron vecinos, gremios, nobles y gobiernos. El papa Clemente VI lo había condenado en 1348 con un argumento muy simple: la peste mataba también a los judíos, y mataba en lugares donde no vivía ninguno.",
                         "warn": "La acusación era falsa de punta a punta. La peste es una bacteria que llevan las pulgas, y no se transmite echando algo en un pozo.",
                     },
                     {
@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "Contar muertos sin un censo",
-                        "r": "Nadie contó a los muertos de la Peste Negra. Los historiadores los calculan con lo que quedó: listas de impuestos, curas que hubo que reemplazar, tierras sin heredero, testamentos, fosas.\nPara Inglaterra, que tiene muy buenos papeles, los cálculos van desde cerca de un tercio hasta un 60 %. Para toda Europa, el noruego Ole Benedictow defiende más del 60 %. Otros piensan que es demasiado, porque toma los lugares más golpeados y los extiende a los demás.\nEn 2022 un grupo internacional miró el polen guardado en el fondo de lagos y pantanos de 19 países. Si mueren los campesinos, el trigo retrocede y vuelve el bosque. Eso se ve en partes de Escandinavia, Francia, el oeste de Alemania, Grecia y el centro de Italia. En Irlanda, en buena parte de la península ibérica y del centro y este de Europa, los cultivos siguieron o crecieron.",
+                        "r": "Nadie contó a los muertos de la Peste Negra. Los historiadores los calculan con lo que quedó: listas de impuestos, curas que hubo que reemplazar, tierras sin heredero, testamentos, fosas.\nPara Inglaterra, que tiene muy buenos papeles, el historiador Mark Bailey da alrededor de la mitad. Para toda Europa las cuentas van de un 30 o 40 % a más del 60 % que defiende el noruego Ole Benedictow. Otros piensan que es demasiado, porque toma los lugares más golpeados y los extiende a los demás.\nEn 2022 un grupo internacional miró el polen guardado en el fondo de lagos y pantanos de 19 países. Si mueren los campesinos, el trigo retrocede y vuelve el bosque. Eso se ve en partes de Escandinavia, Francia, el oeste de Alemania, Grecia y el centro de Italia. En Irlanda, en buena parte de la península ibérica y del centro y este de Europa, los cultivos siguieron o crecieron.",
                         "table": {
                             "head": ["De dónde sale el número", "Qué problema tiene"],
                             "rows": [
@@ -72,12 +72,12 @@ WEEK = {
                     },
                     {
                         "h": "Por qué a los judíos, y por qué ahí",
-                        "r": "En las ciudades del Rin había odio religioso de mucho antes: vimos las matanzas de 1096 en la semana 34. Había también deudas. Como a los judíos les cerraban muchos oficios, varias familias prestaban dinero, y entre sus deudores había artesanos y nobles. Matar al prestamista borraba la deuda.\nY había peleas por el poder. Los consejos que protegían a los judíos eran los mismos que los gremios y los nobles querían voltear. Por eso en unas ciudades se los quemó y en otras no: dependió de quién gobernaba y de qué ganaba con cada cosa.\nClosener, que era de la ciudad y no los quería, escribió sobre la plata que les sacaron una frase tremenda: «Ese fue también el veneno que mató a los judíos».",
+                        "r": "En las ciudades del Rin había odio religioso de mucho antes: vimos las matanzas de 1096 en la semana 34. Había también deudas. Como a los judíos les cerraban muchos oficios, varias familias prestaban dinero, y entre sus deudores había artesanos y nobles. Matar al prestamista borraba la deuda. Cuánto pesó ese motivo, y cuánto hicieron los vecinos y cuánto los que mandaban, se discute todavía.\nY había peleas por el poder. Los consejos que protegían a los judíos eran los mismos que los gremios y los nobles querían voltear. Por eso en unas ciudades se los quemó y en otras no: dependió de quién gobernaba y de qué ganaba con cada cosa.\nClosener, que era de la ciudad y no los quería, escribió sobre la plata que les sacaron una frase tremenda: «Ese fue también el veneno que mató a los judíos».",
                         "tip": "En las tierras del islam los judíos y los cristianos también tenían menos derechos. Pero la peste no trajo allí matanzas contra ellos. Según el historiador Michael Dols, faltaba la idea de que una minoría podía ser culpable del castigo de Dios.",
                     },
                     {
                         "h": "Menos brazos y las mismas tierras",
-                        "r": "Pensá en una aldea inglesa de cien familias donde en un verano mueren cuarenta. Las parcelas, los bueyes y el molino siguen ahí. Falta quien are. El segador que antes aceptaba lo que le daban ahora puede pedir más, y si no se lo dan, irse a la aldea de al lado.\nEl rey Eduardo III reaccionó enseguida. Una ordenanza de junio de 1349 obligó a trabajar a todo hombre o mujer sano de menos de sesenta años que no tuviera de qué vivir, y por el sueldo de antes de la peste. El que se negaba iba preso. En 1351 el Parlamento la reforzó: fue el **Estatuto de los Trabajadores**.\nEl texto se queja de que algunos no quieren servir si no les pagan «salarios excesivos», y de que otros prefieren mendigar. Es la voz de los que pagaban. Por ella sabemos que los de abajo estaban regateando.",
+                        "r": "Pensá en una aldea inglesa de cien familias donde en un verano mueren cuarenta. Las parcelas, los bueyes y el molino siguen ahí. Falta quien are. El segador que antes aceptaba lo que le daban ahora puede pedir más, y si no se lo dan, irse a la aldea de al lado.\nEl rey Eduardo III reaccionó enseguida. Una ordenanza de junio de 1349 obligó a trabajar a todo hombre o mujer sano de menos de sesenta años que no tuviera de qué vivir, y por el sueldo de antes de la peste. El que se negaba iba preso. En 1351 el Parlamento la reforzó: fue el **Estatuto de los Trabajadores**.\nEl texto se queja de que algunos no quieren servir si no les pagan «salarios excesivos», y de que otros prefieren mendigar. Es la voz de los que pagaban. Por ella sabemos que los de abajo estaban regateando. Y la ley sirvió poco: según el historiador Mark Bailey, a fines de esa década ya no frenaba ni los sueldos ni las mudanzas.",
                     },
                 ],
             },
@@ -86,8 +86,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Inglaterra: ganar la pulseada, de a poco",
-                        "r": "Los salarios en monedas subieron rápido. Los precios también. El historiador John Munro calculó que un albañil inglés podía comprar menos en la década de 1360 que en la de 1330, antes de la peste. Recién a fines de la de 1370, casi treinta años después, su sueldo alcanzó para más. Después siguió mejorando durante un siglo.\nLa **servidumbre**, que ataba al campesino a la tierra de un señor, se fue vaciando. Los siervos se iban a otra aldea donde los tomaban sin preguntar, y el señor prefería alquilar la tierra antes que tenerla vacía. En 1381 una rebelión enorme llegó a Londres y le pidió al rey el fin de la servidumbre. La aplastaron. Ninguna ley abolió la servidumbre: se fue muriendo sola.",
-                        "warn": "«La peste trajo una época de oro para los trabajadores» es verdad a medias. Tardó una generación, y las sirvientas contratadas por año casi no la vieron: ganaban menos que las que trabajaban por día, y la ley las empujaba a los contratos largos.",
+                        "r": "Los salarios en monedas subieron rápido. Los precios también. El historiador John Munro calculó que un albañil inglés podía comprar menos en la década de 1360 que en la de 1330, antes de la peste. Recién a fines de la de 1370, casi treinta años después, su sueldo alcanzó para más. Después siguió mejorando durante un siglo. No todos lo ven igual: Mark Bailey cree que los ingresos de la gente común subieron enseguida.\nLa **servidumbre**, que ataba al campesino a la tierra de un señor, se fue vaciando. Los siervos se iban a otra aldea donde los tomaban sin preguntar, y el señor prefería alquilar la tierra antes que tenerla vacía. En 1381 una rebelión enorme llegó a Londres y le pidió al rey, entre otras cosas, el fin de la servidumbre. La aplastaron. Ninguna ley abolió la servidumbre: se fue muriendo sola.",
+                        "warn": "«La peste trajo una época de oro para los trabajadores» es verdad a medias. Según Munro tardó una generación, y las sirvientas contratadas por año casi no la vieron: ganaban menos que las que trabajaban por día, y la ley las empujaba a los contratos largos.",
                     },
                     {
                         "h": "Egipto: el mismo golpe, otro final",
@@ -100,7 +100,7 @@ WEEK = {
                     {
                         "h": "Una enfermedad que se quedó",
                         "r": "La peste volvió en la década de 1360 y después cada diez o veinte años, durante siglos. Una familia podía enterrar a los abuelos en una oleada y a los chicos en la siguiente. Por eso la población tardó tanto en recuperarse.\nAlgunas ciudades aprendieron a defenderse. En 1377 Ragusa, la actual Dubrovnik, ordenó que quien llegara de un lugar con peste esperara un mes en un islote o en un pueblo cercano antes de entrar. Después fueron cuarenta días, y de ahí viene **cuarentena**.\nSiguió igual casi todo lo demás: los reyes, la Iglesia, los mamelucos en El Cairo, la ley que ponía a la mujer bajo el marido. Y el prejuicio. Los judíos volvieron a Estrasburgo veinte años más tarde, con permisos que se podían revocar.",
-                        "more": "Y al sur del Sahara, ¿llegó? La historiadora Monica Green cree que sí, tarde o temprano: una rama africana de la bacteria desciende de la del siglo XIV. En Ghana, el pueblo amurallado de Akrokrowa quedó vacío a fines de ese siglo, y el arqueólogo Gérard Chouin sospecha de la peste. Todavía nadie encontró allí el ADN que lo pruebe.",
+                        "more": "Y al sur del Sahara, ¿llegó? La historiadora Monica Green cree que sí, a más tardar en el siglo XVI: una rama africana de la bacteria desciende de la del siglo XIV. En Ghana, el pueblo amurallado de Akrokrowa quedó vacío hacia el siglo XIV, después de más de quinientos años habitado, y el arqueólogo Gérard Chouin sospecha de la peste. Él mismo lo llama una hipótesis de trabajo. Todavía nadie encontró allí el ADN que lo pruebe.",
                     },
                     {
                         "h": "El chico de Túnez que quiso entenderlo todo",
@@ -158,7 +158,7 @@ WEEK = {
                 "Robert Brenner", "«Agrarian Class Structure and Economic Development in Pre-Industrial Europe» (1976)",
                 "La falta de gente abrió una pelea, y el resultado dependió de la fuerza de cada lado. Los señores de todas partes quisieron atar más a los campesinos. En el oeste los campesinos pudieron resistir. En el este perdieron.",
                 "Después de 1349, los señores ingleses cobraron multas para dejar salir a los siervos y fijaron sueldos por ley: menos gente también puede significar más presión. La diferencia la hicieron las aldeas. En el oeste llevaban siglos manejando juntas los campos y defendiendo derechos. En el este, pobladas por colonos hacía poco, tenían menos costumbre de organizarse. La servidumbre empezó allí justo cuando en el oeste se terminaba, con poca gente en los dos lados.",
-                "Heide Wunder, especialista en la Alemania del este, discutió que sus aldeas fueran tan débiles. Y Mark Bailey, con documentos de muchos señoríos ingleses, sostiene que la servidumbre se desarmó enseguida, hacia 1380, sin la gran reacción de los señores que Brenner imaginaba.",
+                "La historiadora alemana Heide Wunder le contestó que su retrato de las aldeas del este repetía un mito prusiano: proyectaba sobre la Edad Media cosas de una historia más nueva. Y Mark Bailey, con documentos de señoríos ingleses, sostiene que la servidumbre ya era débil antes de la peste, que la reacción de los señores duró poco y que hacia 1400 casi no quedaban siervos.",
                 postura="Decidió la pulseada entre señores y campesinos",
             ),
             voz(
@@ -208,7 +208,7 @@ WEEK = {
         ["Salario real", "Lo que se puede comprar con un sueldo, una vez que se tienen en cuenta los precios.",
          "Hacia 1353 un albañil inglés cobraba más monedas que diez años antes, pero todo había subido tanto que compraba menos.", "El salario nominal, que es la cantidad de monedas."],
         ["Estatuto de los Trabajadores", "Ley inglesa de 1351 que fijaba los sueldos en lo que se pagaba antes de la peste y castigaba al que pidiera más.",
-         "En una lista de multados de Wiltshire, en el sur, aparecen muchas mujeres.", "Una ley que proteja al que trabaja: esta protegía al que pagaba."],
+         "En junio de 1352, en Halifax, en el norte, denunciaron a nueve hombres y ocho mujeres por irse a trabajar a otro lado.", "Una ley que proteja al que trabaja: esta protegía al que pagaba."],
         ["Segunda servidumbre", "El avance de la servidumbre en Europa central y oriental, entre los siglos XV y XVIII.",
          "En Prusia, el campesino terminó debiendo varios días de trabajo por semana y no podía irse sin permiso.", "La servidumbre de Europa occidental, más vieja, que por esos años se estaba terminando."],
         ["Cuarentena", "El tiempo que una persona o un barco espera aislado antes de entrar, por si trae una enfermedad.",
@@ -260,7 +260,6 @@ WEEK = {
         obra("película", "Pier Paolo Pasolini", "El Decamerón", 1971, "Varios cuentos de Boccaccio, con caras de la calle y mucho desparpajo. Es para adultos, y muestra la otra mitad del libro."),
     ],
     "fuentes": [
-        ["Giovanni Boccaccio, *Decameron*, introducción a la primera jornada (texto italiano)", "https://it.wikisource.org/wiki/Decameron/Giornata_prima/Introduzione"],
         ["*Strassburgische Chronik von Fritsche Closener* (ed. de 1842), pp. 83-84, 95-99 y 104-108: la caída del consejo, la matanza, los flagelantes y la peste", "https://archive.org/details/bub_gb_wUmpz8zqaFQC"],
         ["«The Black Death and the Jews, 1348-1349», Internet Jewish History Sourcebook (Fordham): la confesión de Agimet y la crónica de Königshofen", "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp"],
         ["Maria Spyrou y otros, «The source of the Black Death in fourteenth-century central Eurasia», *Nature* 606 (2022)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/"],
@@ -277,16 +276,19 @@ WEEK = {
         ["M. M. Postan y John Hatcher, «Population and Class Relations in Feudal Society», en *The Brenner Debate*, comienzo del capítulo", "https://www.cambridge.org/core/product/identifier/CBO9780511562358A009/type/BOOK_PART"],
         ["Monica Green, «Black as Death», reseña de Campbell, *Inference*", "https://inference-review.com/article/black-as-death"],
         ["Eric Jones, reseña de *The Great Transition*, EH.Net (2017)", "https://www.mail-archive.com/p2p-foundation@lists.ourproject.org/msg04159.html"],
-        ["Reseña de *The Decline of Serfdom in Late Medieval England*, de Mark Bailey, *The Medieval Review*", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/18732"],
+        ["Mark Bailey, resumen de sus Ford Lectures sobre la sociedad, la economía y la ley en la Inglaterra del siglo XIV, Universidad de Oxford (2019)", "https://www.history.ox.ac.uk/society-economy-and-law-fourteenth-century-england"],
+        ["Mark Bailey, «The regulation of the rural market in waged labour in fourteenth-century England», *Continuity and Change* 38 (2023)", "https://doi.org/10.1017/S0268416023000188"],
         ["John Munro, sobre los salarios reales ingleses después de la Peste Negra, MPRA 15748", "https://mpra.ub.uni-muenchen.de/15748/"],
         ["Jane Humphries y Jacob Weisdorf, «The Wages of Women in England, 1260-1850», *Journal of Economic History* 75 (2015)", "https://doi.org/10.1017/S0022050715000662"],
-        ["Erik Loomis, sobre los juicios de 1352 a trabajadores de Wiltshire, *Lawyers, Guns & Money* (2019)", "https://www.lawyersgunsmoneyblog.com/2019/06/this-day-in-labor-history-june-11-1352"],
+        ["Heide Wunder, «Peasant organization and class conflict in eastern and western Germany», en *The Brenner Debate*, comienzo del capítulo", "https://www.cambridge.org/core/product/identifier/CBO9780511562358A011/type/BOOK_PART"],
         ["Ordenanza de los Trabajadores (1349), traducción inglesa", "https://avalon.law.yale.edu/medieval/statlab.asp"],
         ["Piotr Guzowski, «Did the Black Death reach the Kingdom of Poland in the middle of the 14th century?»", "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/11913/1/P_Guzowski_Black_Death_Kingdom_of_Poland.pdf"],
         ["Anna Colet y otros, sobre los judíos de Tàrrega, *The Medieval Globe* 1", "https://muse.jhu.edu/article/758489"],
-        ["«How many people died in the Black Death?», Medievalists.net (2023)", "https://www.medievalists.net/2023/11/how-many-people-died-black-death/"],
-        ["«The Medieval Origins of Quarantine», sobre Ragusa en 1377, Medievalists.net (2020)", "https://www.medievalists.net/2020/03/medieval-origins-quarantine/"],
-        ["Nota de la revista *Archaeology* sobre la peste al sur del Sahara: Akrokrowa y Kirikongo (2019)", "https://archaeology.org/news/2019/03/07/190307-africa-black-death/"],
+        ["François-Olivier Touati, reseña de *The Complete History of the Black Death*, de Ole Benedictow, *Medical History*", "https://www.cambridge.org/core/product/51CC09D66FAACFBEB6F3A2E797A4DB9C/core-reader"],
+        ["Noel Johnson y Mark Koyama, «The shock of the Black Death», en *Persecution and Toleration*, resumen del capítulo: Tolón y el cálculo de muertos", "https://www.cambridge.org/core/books/persecution-and-toleration/shock-of-the-black-death/F8E3957BC21A02DA40E0DDEB50696D77"],
+        ["Nico Voigtländer y Hans-Joachim Voth, «Persecution Perpetuated», versión de trabajo (2011): las matanzas de judíos en tierras alemanas", "https://econ-papers.upf.edu/papers/1269.pdf"],
+        ["Ana Marinković y Petar Strunje, «Between Plague and Trade», sobre los lazaretos de Dubrovnik y la norma de 1377 (2023)", "https://iris.unive.it/bitstream/10278/5041560/5/marinkovi%c4%87-strunje-2023-between-plague-and-trade-topography-and-typology-of-the-maritime-lazzarettos-in-dubrovnik%20%281%29.pdf"],
+        ["Gérard Chouin, «Reflections on plague in African history (14th-19th c.)», *Afriques* 9 (2018)", "https://journals.openedition.org/afriques/2228"],
         ["«Boccaccio, Giovanni», *Dizionario Biografico degli Italiani* (Treccani)", "https://www.treccani.it/enciclopedia/giovanni-boccaccio_%28Dizionario-Biografico%29/"],
     ],
     "dudas": [
@@ -294,7 +296,8 @@ WEEK = {
         "Algunas obras dicen que también el obispo de Estrasburgo les debía plata a los judíos. No encontramos el documento, y por eso no lo contamos como un hecho.",
         "La reunión de Benfeld figura en enero de 1349 en unas obras y el 8 de febrero en otras.",
         "El argumento del papa a favor de los judíos lo leímos en una cita moderna y no en el texto latino de la bula.",
-        "No pudimos leer enteros los libros de Campbell y de Bailey ni los artículos de Postan, Hatcher y Wunder: los contamos por sus resúmenes, por reseñas y por lo que dice Brenner.",
+        "No pudimos leer enteros el libro de Campbell ni los textos de Postan, Hatcher y Wunder: los contamos por sus resúmenes, por sus primeras páginas, por reseñas y por lo que dice Brenner.",
         "El estudio que lee a Ibn al-Wardi como literatura lo conocemos por su resumen y por notas de prensa.",
+        "Los historiadores no se ponen de acuerdo sobre cuánto participaron los gobernantes y cuánto los vecinos en las matanzas de judíos, ni sobre el peso de las deudas. De esa discusión leímos resúmenes y no los libros.",
     ],
 }

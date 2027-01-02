@@ -23,12 +23,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Se fue el recaudador",
-                        "r": "En la semana 22 viste cómo se apagó el Imperio romano en Occidente. Para un campesino de la Galia, lo que hoy es más o menos Francia, el cambio más grande fue que dejó de pasar el recaudador. El ejército ya no cobraba sueldo del Estado, y los reyes nuevos pagaban con tierra.\nEntre esos reyes estaban los **francos**, un pueblo del Rin que se adueñó de la Galia alrededor del año 500. Hablaban una lengua germánica, se hicieron católicos y gobernaron con obispos de familia romana. Con el tiempo, unos y otros se mezclaron.\nLas ciudades se achicaron y llegaron menos mercancías de lejos. Para mucha gente del campo no fue una catástrofe. El historiador Chris Wickham sostiene que, con nobles más pobres y sin impuestos regulares, los campesinos de varias regiones tuvieron más margen que antes y que después.",
+                        "r": "En la semana 22 viste cómo se apagó el Imperio romano en Occidente. Para un campesino de la Galia, lo que hoy es más o menos Francia, el cambio más grande fue que dejó de pasar el recaudador. El ejército ya no cobraba sueldo del Estado, y los reyes nuevos pagaban con tierra.\nEntre esos reyes estaban los **francos**, un pueblo del Rin que se adueñó de la Galia alrededor del año 500. Hablaban una lengua germánica, se hicieron católicos y gobernaron con obispos de familia romana. Con el tiempo, unos y otros se mezclaron.\nLas ciudades se achicaron y llegaron menos mercancías de lejos. Para mucha gente del campo no fue una catástrofe. El historiador Chris Wickham sostiene que, con nobles más pobres y sin impuestos regulares, los campesinos de varias regiones tuvieron más margen que antes y que después. Él mismo marca una excepción: alrededor de París los nobles siguieron siendo ricos y fuertes, y el campesino, más controlado.",
                     },
                     {
                         "h": "Un rey siempre de viaje",
                         "r": "**Carlomagno** fue rey de los francos desde 768 hasta su muerte, en 814. Peleó casi todos los años. Terminó mandando desde el norte de España hasta el Elba, en Alemania, y hasta el centro de Italia. En la Navidad del 800 el papa lo coronó emperador en Roma.\nEse poder costó sangre. Los sajones, que seguían a sus propios dioses, resistieron durante treinta años. Los anales de la corte dicen que en 782 Carlos hizo decapitar en Verden a 4.500 en un solo día.\nNo tenía sueldos ni una capital llena de oficinas. Viajaba con la corte de finca en finca y se comía lo que había en cada una. Por eso le importaban tanto los graneros: eran su tesoro.",
-                        "warn": "La cifra de 4.500 viene de una sola fuente, escrita por su propio lado. Algunos historiadores creen que está inflada; otros la ven posible. La ejecución casi nadie la niega hoy.",
+                        "warn": "La cifra de 4.500 viene de una sola fuente, escrita por su propio lado. Historiadores como Matthias Becher creen que está muy inflada, aunque ven ahí una muestra de la brutalidad de esa guerra. Alguno llegó a proponer que el copista escribió «decapitar» donde decía «trasladar».",
                     },
                     {
                         "h": "Bodo, Ermentrude y quince huevos",
@@ -83,7 +83,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: miles de libros y una letra",
-                        "r": "Carlomagno quería curas que supieran rezar sin errores y funcionarios que entendieran una orden. Los monasterios copiaron libros como nunca. De los siglos VIII y IX sobreviven unos siete mil manuscritos hechos con su letra, contando pedazos. En latín, de todos los siglos anteriores al año 800, quedan menos de dos mil.\nEsa letra era nueva, redonda y separada. Seis siglos más tarde, los humanistas italianos la imitaron creyendo que era romana, y de ellos pasó a la imprenta. Las minúsculas que estás leyendo descienden de esa letra.\nTambién escribieron mujeres. Entre 841 y 843, **Dhuoda**, una noble que vivía en Uzès, en el sur de Francia, redactó un libro de consejos para su hijo Guillermo, de unos quince años. El padre lo había mandado a la corte del rey como garantía de que sería leal. También se había llevado al menor, cuando era bebé.",
+                        "r": "Carlomagno quería curas que supieran rezar sin errores y funcionarios que entendieran una orden. Los monasterios copiaron libros como nunca. De los siglos VIII y IX sobreviven unos siete mil manuscritos hechos con su letra, contando pedazos. En latín, de todos los siglos anteriores al año 800, quedan menos de dos mil.\nEsa letra era nueva, redonda y separada. Seis siglos más tarde, los humanistas italianos la imitaron creyendo que era romana, y de ellos pasó a la imprenta. Las minúsculas que estás leyendo descienden de esa letra.\nTambién escribieron mujeres. Entre 841 y 843, **Dhuoda**, una noble que vivía en Uzès, en el sur de Francia, redactó un libro de consejos para su hijo Guillermo, de unos quince años. El muchacho estaba en la corte del rey Carlos el Calvo como rehén, para garantizar que el padre fuera leal. El padre también se había llevado al menor, un bebé: cuando ella terminó el libro, todavía no sabía qué nombre le habían puesto.",
                     },
                     {
                         "h": "Cambió: el castillo queda más cerca que el rey",
@@ -142,7 +142,7 @@ WEEK = {
         voces=[
             voz(
                 "Georges Duby", "*La sociedad en los siglos XI y XII en la región de Mâcon* (en francés, 1953)",
-                "Entre fines del siglo X y comienzos del XI se derrumbó la autoridad pública en esa región de Borgoña. Los dueños de castillos se independizaron del conde, se quedaron con la justicia y les exigieron pagos a todos los campesinos de la zona, fueran suyos o no.",
+                "Entre 980 y 1030, más o menos, se derrumbó la autoridad pública en esa región de Borgoña. Los dueños de castillos se independizaron del conde, se quedaron con la justicia y les exigieron pagos a todos los campesinos de la zona, fueran suyos o no.",
                 "Leyó los miles de documentos de la abadía de Cluny y de sus vecinos. Vio que los hombres importantes dejaban de ir al tribunal del conde, que aparecían señores con castillo propio y cobros antes desconocidos. Otros historiadores encontraron procesos parecidos en Cataluña y en otras regiones, y el modelo se extendió a media Europa.",
                 "Mâcon pudo ser un caso particular. Además, los documentos los escribían monjes en pleito con sus vecinos, y a cualquier rival lo describían como un violento. El propio Duby bajó el tono en los años ochenta.",
                 postura="Un quiebre rápido: caen los tribunales",
@@ -277,8 +277,8 @@ WEEK = {
         ["*La batalla de Maldon*, la respuesta de Byrhtnoth, traducida al inglés por la Universidad de Cambridge", "https://www.asnc.cam.ac.uk/spokenword/oe_maldon1.php?d=tt"],
         ["Kasper H. Andersen, «Havde vikingernes hjelme horn?», enciclopedia danesa *Lex*: los cascos y la ópera de Wagner", "https://lex.dk/MYTE_Havde_vikingernes_hjelme_horn%3F"],
         ["Charles West, *Reframing the Feudal Revolution* (2013), comienzo de la introducción", "https://assets.cambridge.org/97811070/28869/excerpt/9781107028869_excerpt.pdf"],
-        ["Jeremy Norman, *History of Information*: los manuscritos carolingios que se conservan", "https://historyofinformation.com/detail.php?id=1698"],
-        ["Jeremy Norman, *History of Information*: los manuscritos latinos anteriores al año 800", "https://historyofinformation.com/detail.php?entryid=240"],
+        ["*The New Cambridge Medieval History*, capítulo sobre los libros carolingios, comienzo: los siete mil manuscritos", "https://www.cambridge.org/core/books/new-cambridge-medieval-history/book-production-in-the-carolingian-empire-and-the-spread-of-caroline-minuscule/C4E2F06EF2D0E739B46A66B6CA814E97"],
+        ["Marios Costambeys y Matthew Innes, introducción a *Writing the Early Medieval West* (2018): los manuscritos anteriores al año 800", "https://assets.cambridge.org/97811071/98395/excerpt/9781107198395_excerpt.pdf"],
         ["*Saga de los groenlandeses*, en inglés, Fordham: el primer encuentro en Vinlandia", "https://sourcebooks.fordham.edu/mod/1000Vinland.asp"],
         ["Rimberto, *Vida de Anskar*, en inglés, Fordham: Frideburg y Catla en Birka", "https://sourcebooks.fordham.edu/basis/anskar.asp"],
         ["*The Works of Liudprand of Cremona*, trad. de F. A. Wright (1930): los mercaderes de Verdún", "https://archive.org/details/in.ernet.dli.2015.168391"],
@@ -290,17 +290,20 @@ WEEK = {
         ["UNESCO y Parks Canada, L'Anse aux Meadows", "https://whc.unesco.org/en/list/4"],
         ["Lorenzo Tabarrini, «The “Feudal Revolution”», *Storicamente*: Duby, Barthélemy, West y Fiore", "https://storicamente.org/tabarrini-the-feudal-revolution"],
         ["Peter Shoemaker, reseña de Guy Bois, *The Medieval Review* (1994)", "https://www.uni-muenster.de/Fruehmittelalter/en/Projekte/Cluny/BiblClun/bmr-002.html"],
-        ["Reseña de Dominique Barthélemy, *The Serf, the Knight, and the Historian*, *Medievally Speaking* (2013)", "https://medievallyspeaking.blogspot.com/2013/09/barthelemy-serf-knight-and-historian.html"],
         ["Dave Wilton, «Dark ages», *Wordorigins*: los textos de Petrarca y de Baronio", "https://www.wordorigins.org/big-list-entries/dark-ages"],
-        ["Wikipedia, «Massacre of Verden», «Rollo», «Dhuoda», «Carolingian Renaissance» y «Saga of the Greenlanders», como orientación", "https://en.wikipedia.org/wiki/Massacre_of_Verden"],
+        ["Janet L. Nelson, «Go away and learn», *London Review of Books* (2004): la matanza de Verden y sus historiadores", "https://www.lrb.co.uk/v26/n08/jl-nelson/go-away-and-learn"],
+        ["Dhuoda, *Libro manual*, fragmentos y presentación en castellano, Universidad de Barcelona (Duoda)", "https://www.ub.edu/duoda/diferencia/html/es/primario13.html"],
+        ["*Mondes normands*, sitio histórico de Caen: Rollón, 911 y el documento de 918", "https://mondes-normands.caen.fr/angleterre/histoires/1/histoireNorm1_3.htm"],
+        ["François Bougard, «Génesis y recepción del *Mâconnais* de Georges Duby», *Anales de Historia Antigua, Medieval y Moderna*, UBA (2011)", "https://dialnet.unirioja.es/descarga/articulo/4284112.pdf"],
+        ["Christian Lauranson-Rosaz, «Le débat sur la “mutation féodale”», *Scienza & Politica*: Duby, Bois y Barthélemy, con citas de sus textos", "https://scienzaepolitica.unibo.it/article/download/2886/2283"],
+        ["Andrew Roach, reseña de Chris Wickham, *Framing the Early Middle Ages*, *Reviews in History*", "https://reviews.history.ac.uk/review/567"],
     ],
     "dudas": [
-        "Las cuentas de manuscritos conservados son aproximadas y cambian según qué fechas y qué fragmentos se incluyan.",
-        "Las fechas exactas del cambio que describe Duby no las pudimos ver en su libro: las reseñas hablan de la segunda mitad del siglo X o de los alrededores del año 1000.",
+        "Las cuentas de manuscritos conservados son aproximadas: unos ponen los siete mil solo en el siglo IX y otros entre 750 y 900.",
         "Los libros de Duby, Bois, Barthélemy, West y Wickham los conocemos por reseñas y estados de la cuestión; no pudimos leerlos enteros.",
         "Los mercaderes de Verdún los cuenta un solo autor, Liutprando, en una frase. No hay restos ni documentos que confirmen la escala del negocio.",
         "El poema sobre la batalla de Maldon es literatura, y la respuesta de Byrhtnoth puede ser inventada. Leímos ese pasaje, no el poema entero.",
         "El pago de 991 se discute: hay un tratado con los vikingos que unos fechan en ese año y otros en 994. Las cifras de los pagos más grandes también, porque algunos historiadores creen que el reino no podía juntar tanto.",
-        "El acuerdo de 911 con Rollón se conoce sobre todo por un cronista que escribió un siglo después para sus descendientes.",
+        "El acuerdo con Rollón figura de pasada en un documento real de 918. La fecha de 911 y los detalles vienen de un cronista que escribió un siglo después para sus descendientes.",
     ],
 }

@@ -51,7 +51,7 @@ WEEK = {
                     },
                     {
                         "h": "Un correo para medio mundo",
-                        "r": "Ögödei ordenó la **posta**, que los mongoles llamaban *yam*. Cada tramo tenía una parada con caballos descansados, comida y gente a cargo. El mensajero cambiaba de animal y seguía. Colgada llevaba una **paiza**, una placa que mostraba en nombre de quién viajaba.\nMarco Polo, el mercader veneciano que sirvió a Kublai, cuenta que los jinetes más urgentes se vendaban el vientre, el pecho y la cabeza para aguantar el galope. Dice que hacían 200 millas o más por día. Polo exagera con los números, pero la red existió de verdad.\nEl correo no era gratis. Los pueblos cercanos ponían los caballos. A los que atendían las postas, en la estepa, los sacaban de las unidades de mil, y el que no cumplía perdía la mitad de sus bienes.",
+                        "r": "Ögödei ordenó la **posta**, que los mongoles llamaban *yam*. Cada tramo tenía una parada con caballos descansados, comida y gente a cargo. El mensajero cambiaba de animal y seguía. Colgada llevaba una **paiza**, una placa que mostraba en nombre de quién viajaba.\nMarco Polo, el mercader veneciano que sirvió a Kublai, cuenta que los jinetes más urgentes se vendaban el vientre, el pecho y la cabeza para aguantar el galope. Dice que hacían entre 200 y 250 millas de día, y otras tantas de noche. Polo exagera con los números, pero la red existió de verdad.\nEl correo no era gratis. Los pueblos cercanos ponían los caballos. A los que atendían las postas, en la estepa, los sacaban de las unidades de mil, y el que no cumplía perdía la mitad de sus bienes.",
                     },
                     {
                         "h": "Cuatro kanatos",
@@ -76,7 +76,7 @@ WEEK = {
                     },
                     {
                         "h": "1242: la vuelta desde Hungría",
-                        "r": "En abril de 1241, los ejércitos de Batu, nieto de Gengis, aplastaron a los polacos en Legnica y a los húngaros en Mohi, casi en los mismos días. En la primavera de 1242 se fueron. Ninguna fuente mongola explica por qué.\nLa respuesta clásica es que había muerto Ögödei y los príncipes tenían que elegir sucesor. Pero Batu no viajó a Mongolia. En 2016, Ulf Büntgen y Nicola Di Cosmo propusieron que una primavera fría y lluviosa convirtió la llanura húngara en barro, sin pasto para tantos caballos. Otros investigadores les contestaron que la lluvia mejoraba el pasto. Y otros creen que pesaron las dificultades de la guerra.\nMás tarde volvieron a atacar Polonia y Hungría, pero no se quedaron.",
+                        "r": "En abril de 1241, los ejércitos de Batu, nieto de Gengis, aplastaron a los polacos en Legnica y a los húngaros en Mohi, casi en los mismos días. En la primavera de 1242 se fueron. Ninguna fuente mongola explica por qué.\nLa respuesta clásica es que había muerto Ögödei y los príncipes tenían que elegir sucesor. Pero Batu no viajó a Mongolia. En 2016, Ulf Büntgen y Nicola Di Cosmo propusieron que una primavera fría y lluviosa convirtió la llanura húngara en barro, sin pasto para tantos caballos. Otros investigadores les contestaron que la lluvia mejoraba el pasto. Y Stephen Pow sostiene que los frenaron las fortalezas europeas: no tenían gente ni máquinas suficientes para tomarlas.\nMás tarde volvieron a atacar Polonia y Hungría, pero no se quedaron.",
                     },
                 ],
             },
@@ -94,7 +94,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: el que siembra, paga",
-                        "r": "Para un campesino del norte de China o de Irán, el imperio era un recaudador más. En el norte de China, el consejero Yelü Chucai había puesto impuestos fijos. Hacia 1239 un mercader, Abd al-Rahman, ofreció juntar el doble para quedarse con el negocio. Ganó el mercader, y Chucai lloró delante del kan.\nEl gobierno Yuan clasificó a la gente: mongoles arriba, después los de Asia Central y Occidental, los chinos del norte y los del sur. Contaba para los cargos y los juicios.\nEn el siglo XIV hubo inundaciones, hambre, epidemias y rebeliones. En **1368** los ejércitos de un campesino que había sido monje entraron en Pekín y empezó la dinastía Ming. La corte mongola se volvió a la estepa. Siguió ahí: los mongoles no desaparecieron.",
+                        "r": "Para un campesino del norte de China o de Irán, el imperio era un recaudador más. En el norte de China, el consejero Yelü Chucai había puesto impuestos fijos. Hacia 1239 un mercader, Abd al-Rahman, ofreció juntar el doble para quedarse con el negocio. Ganó el mercader, y Chucai lloró delante del kan.\nLos papeles de la época Yuan separan a la gente en mongoles, gente de Asia Central y Occidental, chinos del norte y chinos del sur. Muchos libros cuentan que era una escalera de cuatro clases, con los mongoles arriba. El historiador Yoshiyuki Funada lo discute: dice que la división la inventaron los funcionarios chinos, para ordenar el papeleo, y que los mongoles no pensaban así.\nEn el siglo XIV hubo inundaciones, hambre, epidemias y rebeliones. En **1368** los ejércitos de un campesino que había sido monje entraron en Pekín y empezó la dinastía Ming. La corte mongola se volvió a la estepa. Siguió ahí: los mongoles no desaparecieron.",
                     },
                 ],
             },
@@ -148,7 +148,7 @@ WEEK = {
             voz(
                 "Jack Weatherford", "*Genghis Khan y el inicio del mundo moderno* (2004)",
                 "El imperio mongol puso en contacto a mundos que se ignoraban y ayudó a formar el mundo moderno. La imagen del salvaje sanguinario dice más de los prejuicios de Occidente que de los mongoles.",
-                "Antropólogo, recorrió Mongolia con la *Historia secreta* en la mano y la tomó en serio como fuente. Destaca las rutas seguras, la protección a los mercaderes, la libertad para cada culto y los ascensos por mérito. También señala que los propios mongoles usaban el terror como propaganda: les convenía que se exageraran sus matanzas.",
+                "Antropólogo, recorrió Mongolia con la *Historia secreta* en la mano y la tomó en serio como fuente. Destaca las rutas seguras, la protección a los mercaderes, la libertad para cada culto y los ascensos por mérito. También señala que Gengis usaba el terror como propaganda: se ocupaba de que llegaran refugiados a la ciudad siguiente, con historias de horror.",
                 "Varios especialistas le reconocen que escribe muy bien y le marcan errores. Timothy May, que estudia a los mongoles, reseñó el libro en 2005: está de acuerdo en que influyeron en el mundo moderno, pero dice que Weatherford exagera y que no se puede sostener que sin ellos no habría habido Renacimiento. Y el brillo de los caminos puede tapar quién pagó por ellos.",
                 postura="Abrieron la puerta del mundo moderno",
             ),
@@ -285,13 +285,16 @@ WEEK = {
         ["Wikipedia, «Destruction under the Mongol Empire»: las cifras y sus críticas", "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire"],
         ["*Jin shi* (historia oficial de los Jin), libro 46: la población registrada en 1187 y 1207, en chino", "https://zh.wikisource.org/wiki/金史_(維基文庫點校本)/卷46"],
         ["Timothy May, reseña del libro de Weatherford, *World History Connected* 2.2 (2005)", "https://journals.gmu.edu/whc/article/view/5403"],
-        ["Wikipedia, «Mongol Empire», «Genghis Khan» y «Battle of Ain Jalut», como orientación", "https://en.wikipedia.org/wiki/Mongol_Empire"],
+        ["Yoshiyuki Funada, sobre las «cuatro clases» de la época Yuan, Universidad de Hiroshima", "https://www.hiroshima-u.ac.jp/node/54098"],
+        ["Lindsey Stephen Pow, *Deep Ditches and Well-built Walls*, tesis, Universidad de Calgary (2012): la retirada de 1242 y la población mongola", "https://prism.ucalgary.ca/handle/11023/232"],
+        ["Hamdallah Mustawfi, *Nuzhat al-Qulub* (1340), trad. de G. Le Strange (1919): lugares en ruinas desde la conquista", "https://archive.org/details/in.ernet.dli.2015.174144"],
+        ["Entrevista a Jack Weatherford, podcast de Lex Fridman, n.º 476, transcripción", "https://lexfridman.com/jack-weatherford-transcript"],
     ],
     "dudas": [
         "Los 700.000 muertos de Merv que se le atribuyen a Ibn al-Athir los tomamos de una obra de consulta; no vimos el pasaje.",
         "Para el norte de China en 1207, la historia oficial de los Jin da 45.816.079 personas. Pero también dice que eran 8.827.065 más que en 1187, y esa suma da 53.532.151. No sabemos cuál de los dos números está mal copiado.",
-        "Del trabajo de Petrushevski leímos el resumen de la editorial y lo que cuenta la *Encyclopaedia Iranica*, no el capítulo completo.",
-        "De Weatherford no pudimos ver el libro entero: sus ideas las tomamos de reseñas, sobre todo de la de Timothy May.",
+        "Del trabajo de Petrushevski leímos el resumen de la editorial y lo que cuenta la *Encyclopaedia Iranica*, no el capítulo completo. Las ruinas de Mustawfi sí las vimos en su propio libro. De Jackson y de Allsen leímos la presentación y la introducción, no los libros enteros.",
+        "De Weatherford no pudimos ver el libro entero: sus ideas las tomamos de una entrevista larga que le hicieron años después y de la reseña de Timothy May.",
         "La *Historia secreta* termina con «el año de la rata», que puede ser 1228, 1240 o 1252. Las palabras de Ögödei sobre sus faltas tienen que ser de un agregado posterior a 1228.",
         "Nuestra traducción sale del resumen chino de la época Ming. En el mongol, los insultos de Hö'elün son más largos (también en el resumen siguen un poco más: los cortamos donde dice […]) y el pescado no es dorado, sino brillante.",
     ],
