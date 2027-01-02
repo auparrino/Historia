@@ -210,7 +210,7 @@ WEEK = {
         mapa(
             "Manos, pinturas y tumbas en el mundo", [-85, -56, 135, 64],
             [punto("Cueva de las Manos", -70.66, -47.16, "manos y guanacos, desde hace unos 10.500 años", "fuerte"),
-             punto("Wilamaya Patjxa", -70.8, -16.2, "la joven enterrada con herramientas de caza, hace 9.000 años"),
+             punto("Wilamaya Patjxa", -69.7, -16.2, "la joven enterrada con herramientas de caza, hace 9.000 años"),
              punto("Altamira", -4.12, 43.38, "los bisontes que nadie creyó", "fuerte"),
              punto("Sunghir", 40.5, 56.18, "los dos chicos cubiertos de cuentas de marfil"),
              punto("Denisova", 84.68, 51.4, "una de las agujas con ojo más viejas que se conocen, en Siberia"),

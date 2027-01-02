@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Trenes, azúcar y pueblos sin agua",
-                        "r": "**Porfirio Díaz** llegó al poder con un golpe de Estado en 1876 y mandó, con una sola interrupción, hasta 1911. En esos años se tendieron miles de kilómetros de vías, entró capital extranjero y crecieron las minas y las exportaciones.\nMorelos, al sur de la capital, vivía del azúcar. Las **haciendas** eran grandes propiedades con cultivos, ingenio y peones. En 1909 tenían casi dos tercios del estado y, lo que más dolía, el 86 % de la tierra con riego. A los pueblos les quedaba un 13 % de esa tierra buena.\nEn Sonora, en el norte, el gobierno combatió a los **yaquis**, que defendían sus tierras, y deportó a muchos a las plantaciones de Yucatán. Trabajaban en condiciones de esclavitud.",
+                        "r": "**Porfirio Díaz** llegó al poder en 1876 con una rebelión armada y mandó hasta 1911. Solo dejó la presidencia entre 1880 y 1884, en manos de un aliado, Manuel González. En esos años se tendieron miles de kilómetros de vías, entró capital extranjero y crecieron las minas y las exportaciones.\nMorelos, al sur de la capital, vivía del azúcar. Las **haciendas** eran grandes propiedades con cultivos, ingenio y peones. En 1909 tenían casi dos tercios del estado y, lo que más dolía, el 86 % de la tierra con riego. A los pueblos les quedaba un 13 % de esa tierra buena.\nEn Sonora, en el norte, el gobierno combatió a los **yaquis**, que defendían sus tierras, y deportó a muchos a las plantaciones de Yucatán. Trabajaban en condiciones de esclavitud.",
                         "warn": "No todos los pueblos habían perdido todo. En Morelos conservaban casi un tercio de la superficie, aunque la mayor parte era monte, pasto o tierra que dependía de la lluvia. El conflicto pasaba por el agua y las mejores parcelas.",
                     },
                     {
@@ -42,14 +42,14 @@ WEEK = {
                     },
                     {
                         "h": "Una Constitución en medio de la guerra",
-                        "r": "Carranza reunió un congreso en Querétaro. La **Constitución del 5 de febrero de 1917** fue más lejos que muchos de sus hombres. El artículo 27 dice que tierras y aguas son en su origen de la Nación, que puede repartirlas, y le reserva el petróleo. El 123 fija ocho horas de trabajo y el mismo salario por el mismo trabajo. El 130 no les reconoce personalidad legal a las iglesias.\n**Hermila Galindo**, periodista y secretaria de Carranza, había pedido el voto para las mujeres. La comisión contestó que ellas no sentían la necesidad de participar. Como el texto decía «ciudadanos» sin aclarar, Galindo se presentó igual como candidata a diputada en 1917. No la dejaron llegar a la banca.",
+                        "r": "Carranza reunió un congreso en Querétaro. La **Constitución del 5 de febrero de 1917** fue más lejos que muchos de sus hombres. El artículo 27 dice que tierras y aguas son en su origen de la Nación, que puede repartirlas, y le reserva el petróleo. El 123 fija ocho horas de trabajo y el mismo salario por el mismo trabajo. El 130 no les reconoce personalidad legal a las iglesias.\n**Hermila Galindo**, periodista y secretaria de Carranza, había pedido el voto para las mujeres. La comisión contestó que ellas no sentían la necesidad de participar. Como el texto decía «ciudadanos» sin aclarar, Galindo se presentó igual como candidata a diputada en 1917. Según la historiadora Gabriela Cano, al parecer sacó más votos que nadie, pero el Colegio Electoral no le reconoció el triunfo.",
                         "ex": [
                             ["«El hecho de que algunas mujeres excepcionales tengan las condiciones para ejercer satisfactoriamente los derechos políticos no funda la conclusión de que éstos deban concederse a la mujer como clase».", "Respuesta de la comisión del Congreso Constituyente, 1917, citada por Rosa María Valles y Sergio González de León"],
                         ],
                     },
                     {
                         "h": "Los cristeros: otra guerra campesina",
-                        "r": "En 1926 el presidente **Plutarco Elías Calles** hizo cumplir con castigos las normas contra el poder de la Iglesia. Los obispos respondieron suspendiendo las misas desde el 31 de julio. Miles de católicos, muchos del campo, tomaron las armas. Se los llamó **cristeros**, por Cristo Rey.\nLa guerra duró hasta junio de 1929, cuando el presidente Emilio Portes Gil y los obispos llegaron a un arreglo: volvían las misas y las leyes quedaban como estaban. Muchas mujeres les llevaban municiones y comida a escondidas, en las Brigadas Juana de Arco. Los muertos pasaron de 250.000, según la cifra oficial que repite el historiador Jean Meyer. Entre 80.000 y 100.000 eran combatientes; los demás, civiles, muchos por hambre, frío y epidemias.\nA mediados de los años treinta hubo un rebrote. Grupos católicos atacaron a los maestros rurales de la escuela socialista: al menos cien fueron agredidos o asesinados.",
+                        "r": "En 1926 el presidente **Plutarco Elías Calles** hizo cumplir con castigos las normas contra el poder de la Iglesia. Los obispos respondieron suspendiendo las misas desde el 31 de julio. Miles de católicos, muchos del campo, tomaron las armas. Se los llamó **cristeros**, por Cristo Rey.\nLa guerra duró hasta junio de 1929, cuando el presidente Emilio Portes Gil y los obispos llegaron a un arreglo: volvían las misas y las leyes quedaban como estaban. Muchas mujeres les llevaban municiones y comida a escondidas, en las Brigadas Juana de Arco. Nadie sabe bien cuántos murieron. La cifra de 250.000 la dio en 1986 el presidente Miguel de la Madrid: era una estimación militar, con los dos bandos y los civiles. El historiador Jean Meyer la encontró muy alta, aunque después la citó. Según él, entre 80.000 y 100.000 eran combatientes; muchos civiles murieron de hambre, frío y epidemias.\nA mediados de los años treinta hubo un rebrote. Grupos católicos atacaron a los maestros rurales de la escuela socialista: al menos cien fueron agredidos o asesinados.",
                     },
                     {
                         "h": "Cárdenas: la tierra y el petróleo",
@@ -154,10 +154,10 @@ WEEK = {
                 postura="Una guerra para no cambiar",
             ),
             voz(
-                "Ramón Eduardo Ruiz", "*The Great Rebellion: Mexico, 1905-1924* (1980)",
+                "Ramón Eduardo Ruiz", "*México: la gran rebelión, 1905-1924* (1980; en castellano, 1984)",
                 "Lo de México fue una gran rebelión. Una revolución tendría que cambiar de raíz quién es dueño de qué y cómo se reparte la riqueza, y eso no pasó. En 1924 los jefes rebeldes ya tenían el control firme, y muchas de las viejas desigualdades seguían en su lugar.",
                 "Mide con una vara exigente, tomada del marxismo, y compara las promesas con los resultados. Otros revisionistas agregan que los campesinos terminaron manejados por caciques y por una burguesía que nacía. Jean Meyer, en su historia de 1973, también subrayó que los jefes revolucionarios llamaron a los trabajadores a pedir justicia y después los reprimieron.",
-                "Knight responde que puede haber revoluciones sin suerte: perder no borra lo que fue. Y cortar en 1924 deja afuera el reparto de Cárdenas, que se hizo con las herramientas legales de 1917 y bajo la presión de los campesinos.",
+                "Knight responde que muy pocas revoluciones pasarían un examen tan exigente, y que puede haberlas sin suerte: perder no borra lo que fue. Y cortar en 1924 deja afuera el reparto de Cárdenas, que se hizo con las herramientas legales de 1917 y bajo la presión de los campesinos.",
                 postura="Una gran rebelión",
             ),
             voz(
@@ -244,7 +244,7 @@ WEEK = {
         obra("historia", "John Womack", "Zapata y la Revolución mexicana", 1969, "El libro para entrar: un pueblo, un jefe y diez años de guerra, contados con detalle y con mucho cariño. Leelo sabiendo que ese cariño también se discute."),
         obra("novela", "Mariano Azuela", "Los de abajo", 1915, "La escribió un médico que había andado con los villistas. Es corta, seca y nada heroica: sus soldados pelean sin saber bien para qué."),
         obra("cuento", "Nellie Campobello", "Cartucho", 1931, "Relatos brevísimos de la guerra en el norte, desde los ojos de una nena. Una de las pocas voces de mujer entre los escritores de la Revolución."),
-        obra("crónica", "John Reed", "México insurgente", 1914, "Un periodista estadounidense pasó cuatro meses con la gente de Villa. Se encariñó con ellos y se nota, pero estuvo ahí. El original inglés es gratis en Project Gutenberg.", dp=True),
+        obra("crónica", "John Reed", "México insurgente", 1914, "Un periodista estadounidense viajó con la gente de Villa. Se encariñó con ellos y se nota, pero estuvo ahí. El original inglés es gratis en Project Gutenberg.", dp=True),
         obra("crónica", "Martín Luis Guzmán", "El águila y la serpiente", 1928, "Recuerdos novelados de un intelectual que trató a los jefes de cerca y estuvo en la capital con los convencionistas."),
         obra("película", "Fernando de Fuentes", "¡Vámonos con Pancho Villa!", 1935, "Un clásico del cine mexicano, hecho cuando la guerra todavía era un recuerdo cercano. Sale de una novela de Rafael F. Muñoz."),
         obra("película", "Paul Leduc", "Reed, México insurgente", 1970, "El libro de Reed hecho película. Sirve para pensar qué le pasa a un cronista cuando deja de mirar desde afuera."),
@@ -252,27 +252,27 @@ WEEK = {
     "lamina": "Soldados y soldaderas viajan en el techo de un tren. Adentro iban los caballos y la carga. Por las vías del Porfiriato se movieron ejércitos enteros, con las mujeres que conseguían la comida y la cocinaban en marcha.",
     "fuentes": [
         ["Sandra Kuntz Ficker, «Algunos efectos de la comunicación ferroviaria en el Porfiriato», *Sociológica* 26 (1994)", "https://sociologicamexico.azc.uam.mx/index.php/Sociologica/article/download/701/674"],
-        ["Plan de Ayala y sus reformas, en D. Cienfuegos Salgado y H. Santos Bautista, *Plan de Ayala: pensamiento y lucha campesina* (Congreso de Guerrero), anexos", "https://iepen.congresogro.gob.mx/libros/plan-de-ayala-pensamiento-y-lucha-campesina.pdf"],
         ["Robert McCaa, «Missing Millions: The Human Cost of the Mexican Revolution» (Universidad de Minnesota, 2001): los muertos, Morelos y la cronología de la guerra", "https://users.pop.umn.edu/~rmccaa/missmill/mxrev.htm"],
         ["Berta Ulloa, *Historia de la Revolución mexicana*, tomo 4 (El Colegio de México): Xochimilco, el desfile y el pacto fallido", "https://repositorio.colmex.mx/downloads/ns0646752?locale=en"],
         ["Romana Falcón, «El revisionismo revisado», *Estudios Sociológicos* V: 14 (1987): Knight, Ruiz y los clásicos", "https://repositorio.colmex.mx/downloads/bk128b36q?locale=en"],
         ["Alan Knight, «Frank Tannenbaum y la Revolución mexicana», *Estudios de Historia Moderna y Contemporánea de México* 19", "https://moderna.historicas.unam.mx/index.php/ehm/article/download/3016/2572/2968"],
+        ["Alan Knight, «¿Qué es una revolución?» (Universidad Andina Simón Bolívar, Ecuador): su respuesta a Ramón Ruiz", "https://repositorio.uasb.edu.ec/bitstream/10644/8570/1/13-En%20Prensa-Knigth.pdf"],
+        ["Jean Meyer, reseña de *The Mexican Revolution* de Alan Knight (El Colegio de México): 1968 y el revisionismo", "https://repositorio.colmex.mx/downloads/fn106z66s?locale=es"],
         ["Pedro L. San Miguel, «Mito e historia en la épica campesina: John Womack y la Revolución mexicana»", "https://www.redalyc.org/pdf/3191/319127434006.pdf"],
-        ["«Los orígenes del revisionismo», en *Aproximaciones a la historiografía de la Revolución mexicana* (UNAM)", "https://historicas.unam.mx/publicaciones/publicadigital/libros/449/449_04_05_OrigenesRevisionismo.pdf"],
         ["John Womack, «La economía de México durante la Revolución, 1910-1920», *Argumentos* 69 (2012): la lectura de Jean Meyer", "https://www.scielo.org.mx/pdf/argu/v25n69/v25n69a2.pdf"],
         ["Andrés Reséndez Fuentes, «Battleground Women: Soldaderas and Female Soldiers in the Mexican Revolution», *The Americas*", "https://doi.org/10.2307/1007679"],
-        ["Helga Baitenmann, reseña en *Signos Históricos* 49 (2023): las mujeres del zapatismo y los varios zapatismos", "https://doi.org/10.24275/shis.v25n49.16"],
+        ["BBC Mundo, sobre las guerras cristeras, con Jean Meyer: los 80.000 combatientes y las Brigadas Juana de Arco", "https://acento.com.do/bbc-news-mundo/que-fueron-las-guerras-cristeras-la-sangrienta-confrontacion-que-marco-la-relacion-entre-el-estado-y-la-iglesia-en-mexico-9730223.html"],
         ["Horacio Crespo, «Haciendas y recursos territoriales en la modernización agroindustrial azucarera», *Ulúa*: las tierras de Morelos en 1909", "https://ulua.uv.mx/index.php/ulua/article/download/1094/2025"],
         ["Documentos de Anenecuilco (El Colegio de México): la reunión del 12 de septiembre de 1909 y los títulos", "https://repositorio.colmex.mx/downloads/9880vv99t?locale=es"],
         ["*Desarrollo capitalista en el campo y rebeliones indígenas en el Porfiriato* (UNAM): los trenes y los yaquis", "https://libros.iiec.unam.mx/media/191/download"],
         ["Constitución de 1917, texto original (Cámara de Diputados de México)", "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum/CPEUM_orig_05feb1917.pdf"],
+        ["Gabriela Cano, «Las feministas en campaña: la primera mitad del siglo XX», *Debate Feminista*: la candidatura de Hermila Galindo", "https://debatefeminista.cieg.unam.mx/index.php/debate_feminista/article/download/1536/1373/2564"],
         ["Sergio González de León, «Hermila Galindo en el Congreso», *Reforma Siglo XXI* (UANL)", "https://reforma.uanl.mx/index.php/revista/article/download/851/780/1497"],
         ["Cámara de Diputados de México, sobre el voto femenino: la petición de 1916 y la reforma de 1953", "https://portalhcd.diputados.gob.mx/PortalWeb/PortalCiudadano/433ce6a7-f5f4-4ce9-8577-76b5df32a913.pdf"],
         ["Biblioteca del Congreso (EE. UU.), *The Mexican Revolution and the United States*: cronología", "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/timeline.html"],
         ["Biblioteca del Congreso (EE. UU.), las mujeres en la Revolución: «La Adelita» y Valentina Ramírez", "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/viewpoints-on-women.html"],
-        ["Comisión Nacional de los Derechos Humanos (México), ficha sobre Francisco Villa", "https://www.cndh.org.mx/sites/default/files/documentos/2025-07/FRN_JUL_20-1.pdf"],
         ["Artículo sobre el conflicto cristero, *Revista Mexicana de Sociología* 3/95: la suspensión del culto y los arreglos", "https://revistamexicanadesociologia.unam.mx/index.php/rms/article/download/60882/53706/172864"],
-        ["BBC Mundo, sobre las guerras cristeras: los 250.000 muertos, las Brigadas Juana de Arco y los arreglos de 1929", "https://acento.com.do/bbc-news-mundo/que-fueron-las-guerras-cristeras-la-sangrienta-confrontacion-que-marco-la-relacion-entre-el-estado-y-la-iglesia-en-mexico-9730223.html"],
+        ["Jean Meyer, «Pro domo mea: \"La Cristiada\" a la distancia» (CIDE, 2004): de dónde salen los 250.000 muertos", "https://cide.repositorioinstitucional.mx/jspui/bitstream/1011/166/1/000055649_documento.pdf"],
         ["*Diario de Yucatán*, crónica de una conferencia de Jean Meyer (2026): combatientes y civiles muertos", "https://www.yucatan.com.mx/imagen/2026/10/10/la-cristiada-dejo-heridas.html"],
         ["Comisión Nacional de los Derechos Humanos (México), ficha sobre el Plan de Ayala: Jumiltepec, Ayoxustla y Dolores Jiménez y Muro", "https://www.cndh.org.mx/sites/default/files/documentos/2025-11/FRN_NOV_28.pdf"],
         ["*Americas Quarterly*, sobre la guerra cristera: la cifra de Meyer y los ataques a maestros", "https://americasquarterly.org/article/the-long-shadow-of-mexicos-war-over-catholicism/"],
@@ -283,9 +283,9 @@ WEEK = {
         ["Filmoteca de la UNAM, «El cine y la Revolución mexicana»: películas, directores y años", "https://www.filmoteca.unam.mx/filmoteca-unam/nuestro-acervo/acervo-bibliografico-e-iconografico/galeria-virtual-acervo-grafico-del-centro-de-documentacion/el-cine-y-la-revolucion-mexicana/"],
     ],
     "dudas": [
-        "No pudimos abrir los libros de Ruiz, Knight, Tannenbaum ni Jean Meyer: los contamos por artículos académicos que los discuten.",
+        "No pudimos abrir los libros de Ruiz, Tannenbaum ni Knight. A Ruiz y a Tannenbaum los contamos por artículos que los discuten; a Knight, también por un ensayo suyo posterior.",
         "El Plan de Ayala lleva la fecha del 28 de noviembre de 1911 y dice «Ayala», pero se terminó de escribir el 25 en Jumiltepec y se proclamó el 28 en Ayoxustla. Hay varias versiones sobre quiénes ayudaron a redactarlo.",
-        "Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron.",
-        "No hay un total firme de muertos de la guerra cristera. Los 250.000 son la cifra oficial, y los conocemos por notas de prensa que citan a Jean Meyer. Una revista le atribuye a él unas 90.000 víctimas, un número parecido al de los combatientes muertos.",
+        "Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron. No encontramos el recuento, y Gabriela Cano, que cuenta lo segundo, pone «al parecer».",
+        "No hay un total firme de muertos de la guerra cristera. Jean Meyer reconoce que en su libro no dio una cifra fundada, y los 250.000 son una estimación oficial de 1986. El número de combatientes lo conocemos por notas de prensa que lo citan. Una revista le atribuye a él unas 90.000 víctimas.",
     ],
 }
