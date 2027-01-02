@@ -1,6 +1,6 @@
 {
   "name": "clio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Clío: la historia de todo el mundo para leer, semana por semana, con fuentes, debates, mapas, hilos, línea de tiempo y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
   "engines": {

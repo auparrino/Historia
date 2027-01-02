@@ -17,7 +17,8 @@ medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 | 6 | Los 12 hilos, las 14 historias por entregas y los 16 recorridos, cada uno leído por otro agente | hecho |
 | 7 | Pruebas, todas las semanas abiertas en un navegador, documentación y publicar en la rama | hecho |
 | 8 | Pasar a `main` | hecho |
-| 9 | Prender GitHub Pages (Settings → Pages → `main`, carpeta `/docs`) | lo hace el dueño |
+| 9 | Prender GitHub Pages | hecho |
+| 9b | Tercera lectura, con fuentes académicas, de 29 semanas: 53, 57, 58, 61, 69, 73, 75-77, 79, 81-89, 91, 94, 97, 102, 103, 112, 114, 116, 117 y 119 | hecho |
 | 10 | Leer a mano lo de `REVISAR.md`, empezando por la Argentina y los conflictos abiertos | pendiente |
 
 ## Decisiones
