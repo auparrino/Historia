@@ -611,16 +611,16 @@ De la segunda lectura:
 
 ### 43. Zheng He: el viaje que se cortó
 
-- Cuánto perdió de valor el papel moneda de los Ming hacia 1425: hay cifras que circulan y no las pudimos confirmar en un estudio.
 - El largo de los barcos del tesoro no está resuelto. Tampoco se encontró ninguno.
-- No se sabe con seguridad si Zheng He murió en 1433, en el viaje, o en 1435, en Nanjing.
+- Todavía se discute si en la tumba de Zheng He, en Nanjing, se enterró su cuerpo o solo su ropa.
 - Que Liu Daxia escondió los papeles de los viajes lo cuenta un autor de un siglo después, que también copia otra versión: que eran papeles de la guerra de Vietnam.
 
 De la segunda lectura:
 
-- La muralla de 1474, el número de *jinshi*, Ricci y la losa de Galle siguen apoyados sobre todo en Wikipedia.
-- El recuento de 26.800 sobre unos 27.400 hombres y la palabra somalí *geri* no se volvieron a controlar.
-- Cuánto se devaluó el papel moneda (está en `dudas`).
+- Que la jirafa de Bengala venía de Malindi y la respuesta del emperador: leídas en *Smithsonian*, que cita a Church; su artículo de 2004 no se pudo abrir.
+- El total de 250 a 317 barcos y las fechas finas de los viajes siguen apoyados en parte en Wikipedia (Dreyer 2007 no se pudo abrir). Church 2005 discute las dos cifras.
+- La tesis de Waldron se conoce por la presentación de su universidad, no por el libro.
+- El argumento de *Dragon Inn* no se pudo abrir en una fuente de cine.
 
 ### 44. Otomanos, safávidas y mogoles
 
@@ -662,47 +662,51 @@ De la segunda lectura:
 
 - El sermón de Montesinos se conoce por lo que Las Casas escribió décadas después. El sentido lo confirman las quejas que llegaron al rey; las palabras exactas, no.
 - No hay acuerdo sobre cuántos taínos vivían en La Española en 1492. Tampoco es seguro en qué isla desembarcó Colón.
-- No pudimos leer el artículo de León-Portilla de 1985: lo contamos por el resumen de Juan A. Ortega y Medina y por la crítica de O'Gorman, que discutían con él.
-- No leímos completo *La invención de América*: la resumimos por el artículo de O'Gorman de 1987, donde repite su tesis, y por reseñas.
-- Las crónicas y los historiadores no coinciden sobre cuántos castellanos pelearon en Acentejo ni cuántos murieron. Las estimaciones van de unos 800 muertos a cerca de 1.400.
-- No hay acuerdo sobre cuándo y quién propuso usar «Abya Yala» para todo el continente: unos dicen 1975 o 1977, otros los años ochenta.
-- Las cifras de Elmina, Madeira, Canarias, las Leyes de Burgos y los expulsados de 1492 las tomamos de obras de consulta generales, sin llegar a los documentos.
+- El artículo de León-Portilla de 1985 lo contamos por el resumen de Juan A. Ortega y Medina y por otro texto del propio León-Portilla, de 1992, donde explica la misma propuesta.
+- No leímos completo *La invención de América*: la resumimos por un artículo de O'Gorman de 1987, donde repite su tesis, y por un estudio de la UNAM sobre el libro.
+- No hay acuerdo sobre cuántos castellanos pelearon en Acentejo ni cuántos murieron. Espinosa habla de más de mil hombres y casi 900 muertos; otros cálculos suben a unos 1.650 hombres y hasta cerca de 1.400 muertos, y estos no pudimos verlos en los libros originales.
+- El activista aimara Takir Mamani propuso usar «Abya Yala» para todo el continente, pero las fuentes no coinciden en la fecha: unas dicen 1975 y otras, principios de los años ochenta.
+- Cuántos judíos se fueron en 1492 se discute: las cifras dependen de cuántos vivían en España y de cuántos se bautizaron para quedarse. Las más bajas, de 40.000 o 50.000, no las vimos en su fuente original.
 
 De la segunda lectura:
 
-- El artículo original de León-Portilla: solo por Ortega y Medina y O'Gorman.
-- Las cifras de Livi Bacci, por el resumen de una reseña; las de Acentejo, sin abrir a Rumeu de Armas ni a Aznar Vallejo.
-- No se volvieron a controlar Elmina, Madeira, el número de expulsados de 1492 ni el resto de las obras recomendadas.
+- El artículo de León-Portilla de 1985 en *Novedades*: no se vio el original.
+- Acentejo: los cálculos de Rumeu de Armas y Aznar Vallejo siguen solo por Wikipedia (los archivos de la ULPGC no abrieron).
+- Las estimaciones más bajas de expulsados de 1492, sin ver el libro que las propone.
+- Ceuta, las fechas generales de la conquista de Canarias y las cartas de Vespucio retocadas siguen con Wikipedia como orientación.
+- No se volvieron a controlar las novelas ni la película recomendadas.
 
 ### 47. La caída de Tenochtitlan
 
-- No pudimos abrir los libros de Todorov y de Restall: contamos sus ideas por el artículo de Townsend, por resúmenes y por un trabajo universitario.
-- El plan de Temilotécatl, en la decisión, lo conocemos por resúmenes de las crónicas de Herrera y de Cervantes de Salazar; no vimos los textos originales. Las razones que le damos a cada señor están resumidas con palabras nuestras.
-- Los totales de muertos del sitio, de 100.000 a 240.000, salen de obras de consulta. No encontramos un cálculo moderno que los respalde. Los más de 50.000 sí están en la tercera carta de Cortés, que también es una estimación.
-- Las medidas del *Lienzo de Tlaxcala* y el número de escenas salen de Wikipedia: no pudimos abrir un estudio que las confirme.
+- No pudimos abrir los libros de Todorov y de Restall. A Todorov lo contamos por reseñas y por el artículo de Townsend. A Restall, por dos textos suyos más cortos; que los indígenas negociaran más porque peleaban con sus familias al lado lo tomamos de un resumen del libro.
+- El discurso de Temilotécatl, en la decisión, lo escribió Cervantes de Salazar décadas después y sin haber estado: no sabemos si pasó así. Las razones que le damos a cada señor están resumidas con palabras nuestras.
+- Nadie contó los muertos del sitio. Los números de Torquemada y de Ixtlilxóchitl son tardíos, y el de Cortés es una estimación de parte. No encontramos un cálculo moderno.
+- No se sabe con certeza en qué pueblo nació Malintzin: los cronistas se contradicen, y Olutla es solo la propuesta más repetida.
 
 De la segunda lectura:
 
-- Los libros de Todorov y de Restall no se abrieron (está en `dudas`).
-- El plan de Temilotécatl no se vio en las crónicas mismas (está en `dudas`).
-- El total de muertos del sitio no tiene detrás un cálculo moderno que hayamos visto (está en `dudas`).
-- Las medidas del *Lienzo de Tlaxcala* y el número de escenas siguen apoyados en Wikipedia: el artículo del INAH no abrió (pasado a `dudas`).
+- Los libros de Todorov y de Restall no se abrieron (está en `dudas`). El argumento de las familias sigue apoyado en el resumen de Wikipedia.
+- No hay un cálculo moderno de los muertos del sitio que hayamos visto (está en `dudas`). Los artículos de Noticonquista (UNAM) dieron error 503.
+- El pueblo natal de Malintzin (está en `dudas`).
+- El artículo de Clendinnen no se pudo abrir.
 
 ### 48. Cajamarca y los incas que siguieron peleando
 
-- No pudimos abrir el libro de Gonzalo Lamana: lo contamos por la presentación de su editorial y por una historiadora que lo cita. La objeción que le hacemos es nuestra.
-- No leímos directamente las informaciones de los jefes huancas ni el libro de Espinoza Soriano: seguimos resúmenes y lo que Rostworowski toma de ellos. Él mismo contó que la primera edición trataba sobre todo de los huancas.
+- No pudimos abrir el libro de Gonzalo Lamana: lo contamos por un artículo suyo de 1997, la presentación de la editorial y una reseña larga. La última objeción, la del oro y los puertos, es nuestra.
+- No leímos enteras las informaciones de los jefes huancas: seguimos lo que toman de ellas Espinoza Soriano y Rostworowski.
 - Que Gonzalo Pizarro se quedó con Cura Ocllo antes del sitio lo vimos contado en obras de consulta. En el relato de Titu Cusi, el que acepta el engaño de Manco se va con la otra mujer, Inguill.
 - Que Contarhuacho mandó gente a defender Lima sale de papeles que su propia familia presentó para pedir premios; el historiador Rafael Varón avisa que pueden exagerar.
 - La edad de Túpac Amaru al morir no es segura: Guaman Poma dice quince años, y otros cálculos le dan unos veintisiete.
 - La muerte de Cura Ocllo la cuentan Titu Cusi y los cronistas españoles con detalles distintos: él dice que fue porque se resistió; ellos, que fue una represalia contra Manco.
 - Las fuentes consultadas no coinciden en cuánto duró el cerco de Lima de 1536: entre ocho y doce días.
+- Cuántos españoles resistieron en el Cusco no es seguro: Lavallé da unos 250 y otras obras, siguiendo a John Hemming, 190.
 
 De la segunda lectura:
 
-- Los libros de Lamana y de Espinoza Soriano no se leyeron: van por presentaciones, reseñas y resúmenes.
-- Los 840 pueblos de Toledo, los 190 españoles del sitio del Cusco y el día en que empezó siguen apoyados en Wikipedia, que cita a Mumford y a Hemming.
-- No se encontró otra ficha de la edición castellana de Shaffer; un artículo de la PUCP traduce el título como «La real cacería del sol».
+- El libro de Lamana no se leyó: va por un artículo suyo, la editorial y una reseña.
+- Los 190 españoles del sitio del Cusco y los diez meses de duración siguen apoyados en Wikipedia, que cita a Hemming.
+- Que Gonzalo Pizarro se quedó con Cura Ocllo antes del sitio: solo en obras de consulta.
+- El título castellano de Shaffer: «La cacería real del sol» sale de la ficha de una librería; un estudio de la Universidad de Córdoba usa «La caza real del sol», el título con que se pidió permiso para representarla en España, y la PUCP «La real cacería del sol».
 
 ### 49. Las grandes mortandades y el intercambio
 
@@ -772,7 +776,8 @@ De la segunda lectura:
 ### 54. La trata atlántica
 
 - De la segunda carta de Afonso, la de los tres hombres que debían revisar cada compra, leímos un fragmento en inglés. Suele fecharse el 18 de octubre de 1526, pero no pudimos confirmar el día.
-- Los 70.000 desembarcados en Buenos Aires y Montevideo entre 1777 y 1812 son la cuenta de Alex Borucki, que conocemos por otros textos. El censo de 1778 se transcribió de maneras distintas: para Catamarca y Tucumán los porcentajes cambian bastante según quién lo cite.
+- El censo de 1778 se transcribió de maneras distintas y mezcla categorías: para Catamarca y Tucumán los porcentajes cambian bastante según quién lo cite.
+- Que las primeras personas arrojadas del *Zong* fueron 54 mujeres y chicos lo tomamos de una enciclopedia que sigue a James Walvin; no vimos el libro ni los papeles del juicio.
 - No leímos enteros los libros de Williams, Inikori, Drescher ni Berg y Hudson: los contamos por reseñas, resúmenes y artículos.
 - La proporción de cautivos que fue al Brasil cambia según la fuente: cerca del 40 % en un texto de David Eltis y alrededor de la mitad en otros.
 - El lugar de nacimiento de Equiano sigue en discusión.
@@ -780,27 +785,28 @@ De la segunda lectura:
 De la segunda lectura:
 
 - El día exacto de la segunda carta de Afonso (18 de octubre de 1526).
-- Los 410 cautivos de 1512 y el atentado de 1540 descansan en Wikipedia.
-- Las 54 mujeres y chicos del *Zong* y los 58.000 cautivos de Gregson descansan en Wikipedia; los 58.000 no se volvieron a controlar.
-- No se abrieron los libros de Williams, Drescher, Eltis y Engerman ni Berg y Hudson. Tampoco se controlaron las ediciones en castellano de Rediker, Williams y Gyasi, ni los datos de la *Amistad*.
+- Las 54 mujeres y chicos y la lluvia del *Zong* siguen apoyados en Wikipedia: los artículos de Webster y Lewis no se pudieron abrir.
+- No se abrieron los libros de Williams, Drescher, Inikori ni Berg y Hudson.
+- Los porcentajes de Catamarca y Tucumán en 1778 cambian según la transcripción.
 
 ### 55. África frente a la trata
 
-- La escena de la silla la conocemos por Cavazzi, que llegó a Angola décadas después y la contó de dos maneras distintas. Que hubo embajada en 1622 es seguro. John Thornton, que editó el manuscrito, cree que la escena de la silla no hay que tomarla en serio, porque en esa región era común contar que un rey se sentaba sobre un súbdito. Y los términos del acuerdo los da solo Cavazzi.
+- La escena de la silla la conocemos por Cavazzi, que llegó a Angola décadas después y la contó de dos maneras distintas. Que hubo embajada en 1622 es seguro. John Thornton, que editó el manuscrito, cree que la escena de la silla no hay que tomarla en serio, porque en esa región era común contar que un rey se sentaba sobre un súbdito. El detalle del acuerdo viene sobre todo de Cavazzi, aunque las cartas del gobernador Fernão de Sousa también reclaman a los esclavizados que Njinga había prometido devolver.
 - No pudimos leer completas las cartas de Njinga de 1625 y de 1655, que se conservan en portugués: por eso no las citamos.
-- El número de personas entregadas por el rescate de Bárbara cambia según el texto: el manuscrito de Cavazzi dice 130 más 70, y el libro impreso habla de trescientas.
-- Las guerras de Njinga entre 1641 y 1648, las de Oyo contra Dahomey y el tamaño del cuerpo de las agojie los tomamos de artículos de Wikipedia que citan a Heywood, Alpern y Law; no pudimos abrir esos libros.
-- La fecha en que Dahomey empezó a pagarle tributo a Oyo cambia según el autor: 1730 o 1748.
+- El número de personas entregadas por el rescate de Bárbara cambia según el texto: el manuscrito de Cavazzi dice 130 más 70, y el libro impreso habla de trescientas. Linda Heywood da doscientas treinta.
+- Algunos resúmenes del libro de Linda Heywood dicen que en 1627, arrinconada, Njinga llegó a ofrecer tributo a Portugal. No pudimos ver el libro ni la carta, así que no lo contamos en el texto.
+- Cuántas eran las agojie lo sabemos por cálculos de viajeros europeos, que Stanley Alpern reunió. Leímos sus números en un artículo de divulgación, no en su libro.
+- La fecha en que Dahomey empezó a pagarle tributo a Oyo cambia según el autor: los dos tomos de la historia de África de la UNESCO que consultamos dan uno 1730 y el otro 1748.
 - No encontramos una edición en castellano de la novela *Ségou*, de Maryse Condé: la citamos por su título original.
 - No se sabe cuándo nacieron las agojie: unas tradiciones hablan de cazadoras de elefantes del siglo XVII y otras de la reina Hangbe, que algunos historiadores ponen en duda.
 - De Fage, Thornton y Lovejoy leímos los resúmenes y los comienzos de capítulo que están abiertos, no las obras enteras.
 
 De la segunda lectura:
 
-- El mercado de esclavos que habría fijado el tratado de 1656 y las campañas de 1644 a 1647 descansan en Wikipedia, que cita a Heywood.
-- El tamaño del cuerpo de las agojie (de mil a seis mil) viene de Wikipedia; Smithsonian confirma solo el máximo.
-- Los argumentos de Thornton y de Lovejoy se conocen por resúmenes y comienzos de capítulo.
-- La cifra de personas esclavizadas en Sokoto no se volvió a controlar.
+- La oferta de tributo de 1627: falta ver el libro de Heywood o la carta (en `dudas`).
+- El tamaño del cuerpo de las agojie sale de divulgación que resume a Alpern, no de su libro (en `dudas`).
+- Los argumentos de Fage, Thornton y Lovejoy se conocen por resúmenes y comienzos de capítulo (en `dudas`).
+- No apareció una edición en castellano de *Ségou* (en `dudas`).
 
 ### 56. Azúcar, plantación y fuga
 
@@ -891,17 +897,17 @@ De la segunda lectura:
 ### 62. La Ilustración y a quién dejó afuera
 
 - La escena de los papeles escondidos la cuenta solamente la hija de Diderot, muchos años después y sin fecha. La ponemos en 1759, pero otra fuente de la época dice que en 1752 también le habían secuestrado papeles.
-- No abrimos los libros de Israel, Muthu y Sala-Molins: los contamos por las presentaciones de sus editoriales y por reseñas. A Horkheimer, Adorno y Habermas los seguimos por una enciclopedia de filosofía.
+- No abrimos los libros de Israel, Muthu y Sala-Molins. A Israel lo seguimos por una conversación publicada y una reseña; a Sala-Molins, por una conferencia suya de 2017 y otra reseña; a Muthu, solo por la presentación de su editorial. A Horkheimer, Adorno y Habermas los seguimos por una enciclopedia de filosofía.
 - Del Discurso de Villava sobre la mita no vimos el original: lo contamos por el estudio del historiador José M. Portillo Valdés, que lo cita.
-- Sobre Amo quedan pocos documentos: se discute si llegó a Europa esclavizado, hay fuentes que fechan su primer trabajo en 1728 y no en 1729, y el año de su vuelta a África y el de su muerte son aproximados.
-- La cuenta de muertos del terremoto de Lisboa es del economista Álvaro Pereira. La tomamos de una enciclopedia: no pudimos abrir su artículo.
+- Sobre Amo quedan pocos documentos: se discute si llegó a Europa esclavizado, su primer trabajo aparece fechado en 1728 o en 1729, y no se sabe cuándo murió.
+- La cuenta de muertos de Álvaro Pereira para Lisboa la tomamos de Wikipedia: no pudimos abrir su artículo.
 
 De la segunda lectura:
 
-- Los muertos de Lisboa: la cifra de Pereira está tomada de Wikipedia; su artículo no se pudo abrir.
-- La vida de Amo descansa en Wikipedia y BlackPast, que no coinciden en el año de su primer trabajo (1728 o 1729).
+- Los muertos de Lisboa según Pereira: la cifra sigue tomada de Wikipedia; su artículo no se pudo abrir.
+- El año del primer trabajo de Amo (1728 o 1729) y el de su muerte.
 - La reseña de Gene Ogle sobre Sala-Molins la vimos solo en resumen.
-- Los libros de Israel, Muthu, Sala-Molins, Horkheimer y Adorno no los vimos enteros.
+- Los libros de Israel, Muthu, Sala-Molins, Horkheimer y Adorno no los vimos enteros; a Muthu lo seguimos solo por su editorial.
 
 ### 63. La máquina: por qué empezó en Inglaterra
 
@@ -939,21 +945,20 @@ De la segunda lectura:
 ### 65. Túpac Amaru y Túpac Katari
 
 - No vimos el original ni la edición completa de la carta de Micaela: leímos los fragmentos que copian dos investigadoras. Entre una edición y otra cambian algunas palabras.
-- Las cifras de muertos de Sahuaraura, Haenke, Mörner, Flores Galindo y Stern las tomamos de Wikipedia, que da las páginas. No pudimos abrir esos libros. Solo vimos directamente el artículo de 1978 en que Flores Galindo da 100.000.
+- Las cifras de Mörner y Stern, y que el informe de 1784 sea de Sahuaraura, las tomamos de Wikipedia, que da las páginas. No pudimos abrir esos textos.
 - En Sangarará se repite que murieron 578 hombres, pero las fuentes no coinciden ni en cuántos eran: una relación de la época habla de 600 y los libros, de más de mil.
-- Los libros de Lewin, Walker, Thomson y O'Phelan los contamos por artículos de sus autores, reseñas y citas de otros historiadores, sin haberlos leído completos.
+- El libro de Lewin lo contamos por lo que dicen otros historiadores, y el de Walker, por un artículo suyo y reseñas. De Thomson leímos un artículo con la misma tesis, y del libro de O'Phelan, solo partes.
 - La fecha de la muerte de Túpac Katari aparece como 13, 14 o 15 de noviembre. Seguimos a Del Valle de Siles: la sentencia se dictó la noche del 13 y se confirmó el 14.
 - Sobre el bando de la coronación seguimos a Antonio Gutiérrez Escudero, que lo publica y desconfía de él. No revisamos el resto de esa discusión.
-- Los catorce caciques con Túpac Amaru y dieciocho en contra, del artículo de O'Phelan, no los pudimos volver a controlar: la página de la revista no abrió en la segunda lectura.
-- No encontramos quién fue el primero en atribuirle a Katari «Volveré y seré millones». Se suele señalar al escritor boliviano Fausto Reinaga, en la década de 1970.
+- No encontramos quién fue el primero en atribuirle a Katari «Volveré y seré millones». Se suele señalar al escritor boliviano Fausto Reinaga.
 
 De la segunda lectura:
 
-- Las cifras de Sahuaraura, Haenke, Mörner y Stern, y los 50.000 de Flores Galindo, siguen apoyados en Wikipedia, que da las páginas (está en `dudas`).
-- Los catorce caciques a favor y dieciocho en contra: el artículo de O'Phelan no abrió (pasado a `dudas`).
+- Las cifras de Mörner y Stern, y que el informe de 1784 sea de Sahuaraura, siguen apoyados en Wikipedia, que da las páginas (está en `dudas`).
 - Los muertos de Sangarará: las fuentes no coinciden (está en `dudas`).
-- Los libros de Lewin, Walker, Thomson y O'Phelan no se leyeron completos (está en `dudas`).
-- No se controlaron el año de la película de García Hurtado ni la ley boliviana de 2005.
+- Los libros de Lewin, Walker y Thomson no se leyeron; el de O'Phelan, solo en partes (está en `dudas`).
+- Quién le atribuyó primero a Katari «Volveré y seré millones» (está en `dudas`).
+- Arriaga murió el 10 de noviembre según la mayoría; la cronología de O'Phelan pone el 9. Se dejó el 10.
 
 ### 66. La Revolución francesa
 
@@ -971,37 +976,39 @@ De la segunda lectura:
 
 ### 67. Haití: la revolución que nadie quiso ver
 
+- La carta de Leclerc sobre los mayores de doce años la leímos en un resumen general, no en la edición de sus cartas.
 - El artículo de John Thornton lo contamos por el resumen y la crítica que hace David Geggus: no pudimos abrir el original.
-- Los cálculos de muertos de la guerra, y los de la expedición francesa, salen de obras generales que no explican bien cómo cuentan.
-- El tope de 7.000 víctimas para la matanza de 1804 lo tomamos de un resumen general. La cifra de tres mil sí la leímos en Madiou.
-- Que Pétion le pidió a Bolívar la libertad de los esclavizados lo repiten todos los relatos. No llegamos a ver la carta original.
-- La historia de Catherine Flon, que habría cosido la bandera en Arcahaie, es una tradición: los rebeldes ya usaban banderas azules y rojas antes de esa fecha.
+- Los cálculos de muertos entre la población de la isla salen de obras generales que no explican bien cómo cuentan. Los de la expedición francesa los leímos en James, que tampoco lo detalla.
+- Los cálculos de más de tres mil víctimas para la matanza de 1804 los tomamos de un resumen general. La cifra de tres mil sí la leímos en Madiou.
+- Que Marie-Claire Heureuse, la esposa de Dessalines, escondió a franceses lo repiten muchos relatos. No encontramos un testimonio de la época.
+- La historia de Catherine Flon, que habría cosido la bandera en Arcahaie, es una tradición oral. No hay documentos de la época que la confirmen.
 - El programa de Moïse, con reparto de tierras, lo escribió Madiou unos cuarenta años después, y James avisa que su autenticidad se discute.
 
 De la segunda lectura:
 
-- El artículo de Thornton (1993) no se pudo abrir: su tesis va por Geggus.
-- El tope de 7.000 víctimas de 1804 y los totales de muertos de la guerra descansan en Wikipedia y obras generales.
-- El pedido de Pétion a Bolívar figura en artículos académicos, pero no se vio la carta.
-- La cuota equivalente a seis años de recaudación y el final de 1947 salen de *The New York Times* a través de Wikipedia.
-- La ayuda de Marie-Claire Heureuse a los perseguidos y la bandera de Catherine Flon: solo Wikipedia; la segunda va contada como tradición.
+- El artículo de Thornton (1993) no se pudo abrir: su tesis va por Geggus. Su respuesta de 2024 está detrás de un pago; solo se leyó el comienzo, donde rechaza el cargo de «Kongomania».
+- La carta de Leclerc sobre los mayores de doce años: solo Wikipedia. Está en la edición de Roussier (1937), en Manioc, pero la descarga llegó dañada.
+- Los cálculos de más de tres mil víctimas en 1804 y el total de muertos de la población de la isla: Wikipedia y obras generales.
+- Las «seis veces» de la primera cuota, atribuidas a *The New York Times*: solo por Wikipedia.
+- La ayuda de Marie-Claire Heureuse: ningún testimonio de la época.
 
 ### 68. Las independencias de la América española
 
 - Cuántos presos españoles hizo ejecutar Bolívar en febrero de 1814: él habla de cerca de mil detenidos y la cifra más repetida es 886, pero no vimos la lista original.
-- Los muertos de las guerras en México y en Venezuela salen de cálculos muy distintos entre sí, que tomamos de una recopilación y no de un estudio de población.
-- La carta de Leona Vicario la leímos copiada en tres sitios, con pequeñas diferencias entre sí y sin ver el diario donde salió. Casi todos la fechan en 1831; la Comisión de Derechos Humanos de México pone 1832.
-- Los libros de Lynch, Guerra, Halperin y Echeverri los contamos por artículos y reseñas de otros historiadores: no pudimos abrirlos enteros.
-- La vida familiar de Juana Azurduy viene sobre todo de biografías del siglo XX. Coinciden en que murieron cuatro hijos, pero unas hablan de enfermedad y otras de hambre.
-- Cuántos soldados del rey habían llegado de Europa: la décima parte, y los 500 a 900 de Ayacucho, los tomamos de Wikipedia, sin abrir los estudios militares.
+- Los muertos de las guerras en México salen de cálculos muy distintos entre sí, que tomamos de una recopilación. En Venezuela, la cifra más baja viene de promediar recuentos de la época, y su autor avisa que son imprecisos.
+- De Lynch leímos el primer capítulo y de Echeverri, el comienzo de la introducción y un capítulo sobre Agualongo. Los libros de Guerra y Halperin los contamos por artículos de otros historiadores.
+- La vida familiar de Juana Azurduy viene sobre todo de biografías del siglo XX, mezcladas con leyenda. Coinciden en que murieron cuatro hijos; unas hablan de enfermedad y otras de hambre.
+- Cuántos europeos pelearon en Ayacucho: los cálculos que vimos, de 500 a 900, están en Wikipedia, y no pudimos abrir un estudio militar que los confirme.
 
 De la segunda lectura:
 
-- El diario de 1831 con la carta de Leona Vicario y la lista de ejecutados de 1814 (en `dudas`).
-- La proporción de europeos en los ejércitos del rey: solo Wikipedia (en `dudas`).
-- Las fechas del tributo en Bolivia: el artículo de Irurozqui no abrió esta vez.
-- Los libros de Lynch, Guerra, Halperin y Echeverri no se abrieron (en `dudas`).
-- Las fechas de abolición y el artículo 1 de Cádiz no se volvieron a controlar.
+- Cuántos presos se ejecutaron en febrero de 1814: la cifra de 886 sigue sin fuente académica abierta (en `dudas`).
+- Cuántos europeos pelearon en Ayacucho: solo Wikipedia (en `dudas`).
+- Los muertos de México, 250.000 a 600.000: solo la recopilación de White (en `dudas`).
+- Los libros de Guerra y Halperin no se abrieron (en `dudas`).
+- El año de la abolición en el Perú (1854) y la fecha posterior en Buenos Aires no salen en lo que se abrió.
+- La toma de Guanajuato, el fin de Hidalgo y el pasaje de Pedro a emperador siguen apoyados en Wikipedia.
+- El artículo 1 de Cádiz no se volvió a controlar: las páginas oficiales no abrieron.
 
 ### 69. La fábrica, el hambre y 1848
 
@@ -1021,32 +1028,30 @@ De la segunda lectura:
 
 ### 71. El fin de la esclavitud
 
-- La cantidad de mujeres que firmaron el gran petitorio de 1833 cambia según la fuente: 179.000, unas 187.000 o casi 300.000. No pudimos ver el documento.
+- Los muertos de la represión en Jamaica cambian según la fuente: entre unos 200 y 307 en los combates, y entre 312 y más de 340 ejecutados. El misionero Bleby, que estuvo ahí, creía que los recuentos de la época se quedaban cortos.
 - No pudimos abrir los libros de Hilary Beckles: su idea de una «guerra de doscientos años» la contamos por trabajos de otros que lo citan.
-- Los muertos de la represión en Jamaica salen de una fuente de divulgación (unos 207 en los combates y entre 310 y 340 ejecutados). El misionero Bleby, que estuvo ahí, creía que los recuentos de la época se quedaban cortos.
-- No encontramos en una fuente académica abierta dos cifras: las setenta y tres asociaciones de mujeres y los más de setenta muertos de Salvador en 1835.
-- Cómo trabajaba la red de los caifazes lo tomamos de obras de referencia. Nos faltó un estudio especializado.
+- Las fuentes que pudimos abrir no coinciden en cómo terminó el juicio de Wood contra Pringle. Contamos la versión de que Pringle perdió, que es la de las obras de referencia que consultamos.
+- La carta de los oficiales del Club Militar a la princesa, de octubre de 1887, la tomamos de una obra de referencia: no pudimos leer el documento.
 
 De la segunda lectura:
 
-- Los muertos de Jamaica: 14 blancos, unos 200 en la represión y más de 300 ejecutados salen de Wikipedia, que cita a Mary Turner (1982) para los blancos. Queda en `dudas`.
+- Jamaica: el número exacto de muertos en la represión; las fuentes difieren. Queda en `dudas` con su rango.
 - Hilary Beckles: la idea de la guerra de doscientos años (1638-1838) aparece citada por otros; no se abrió su libro. Queda en `dudas`.
-- Las setenta y tres asociaciones de mujeres y los más de setenta muertos de 1835: no se encontró la cifra en las páginas abiertas.
-- Los caifazes: solo obras de referencia. Queda en `dudas`.
+- La carta del Club Militar de octubre de 1887: solo Wikipedia en portugués; el artículo de C. M. Bento no se pudo abrir. Queda en `dudas`.
+- Que Pringle perdió el juicio contra Wood: fuentes de divulgación no coinciden en cómo terminó, y el artículo de Sue Thomas (2005) no es abierto.
 
 ### 72. Los Estados Unidos: expansión, guerra y Jim Crow
 
-- No pudimos abrir el libro de Du Bois (1935) ni el de Foner (1988): los contamos por un artículo de Foner de 1982 y por páginas de referencia, sin citarlos entre comillas.
+- Para Alabama circula otra cifra: que en 1898 los presos alquilados daban el 73 % de los ingresos. Las cuentas del tesoro que reunieron los archivos del estado dan menos del 10 % para ese año, y por eso no la usamos.
+- No pudimos abrir el libro de Foner (1988): lo contamos por un artículo suyo de 1982, una entrevista y una reseña, sin citarlo entre comillas.
 - La frase de Stephens sobre la «piedra angular» viene del resumen de un periodista, que avisó que no era una transcripción perfecta.
 - Lo que dijo cada ministro el 22 de julio de 1862 sale de lo que Lincoln le contó después a un pintor, Francis Carpenter, y él mismo no recordaba bien el día.
-- Los votantes negros de Luisiana y los ingresos de Alabama por alquilar presos los vimos solo en Wikipedia.
 
 De la segunda lectura:
 
-- Luisiana (130.334 y 5.320 votantes negros) y Alabama (73 % de los ingresos en 1898): solo Wikipedia. Está en `dudas`.
-- Colfax (62 a 153 muertos), las 19 medallas de Wounded Knee y el total de 8.000 cheroquis: solo Wikipedia.
-- Du Bois (1935) y Foner (1988): no se abrieron los libros. La huelga general y el salario psicológico no se volvieron a controlar.
-- Los títulos en castellano de Zinn, Whitehead, Morrison y la película no se controlaron.
+- Foner (1988): no se abrió el libro. Está en `dudas`.
+- El resumen de Gregg y Wishart no da su cifra de muertos cheroquis.
+- El título en castellano de Whitehead no se vio en una ficha.
 
 ### 73. La India: de una compañía a un imperio
 
@@ -1065,21 +1070,21 @@ De la segunda lectura:
 
 ### 74. China: opio, Taiping y un imperio que tambalea
 
-- Qiu Jin nació en 1875 según la mayoría de las fuentes, pero otras dan 1877, 1878 o 1879. También se discute si viajó al Japón en 1903 o en 1904; seguimos a la Universidad China de Hong Kong, que da 1904.
+- Qiu Jin nació en 1875 según la mayoría de las fuentes, pero otras dan 1877, 1878 o 1879. El año de su viaje al Japón también aparece cambiado; seguimos a la historiadora Hu Ying, que la encuentra anotada como estudiante en Tokio en julio de 1904.
 - El camino de la carta a la reina se cuenta con fechas que no encajan: un historiador dice que llegó a Londres en enero de 1840, demasiado pronto para un barco que estaba en Cantón a fines de 1839. Por eso no damos la fecha.
-- No pudimos abrir los libros de Fairbank y Teng, de Cohen ni de Lovell. Contamos sus ideas por la editorial y por reseñas, con palabras nuestras.
-- Los 30.000 o 40.000 manchúes muertos en Nankín en 1853 vienen de obras generales. No encontramos el registro original, y pueden ser cifras redondas.
-- Para los cristianos chinos muertos por los bóxers circula la cifra de 32.000. No hallamos de qué recuento sale, así que no la damos en la lección.
-- El libro de Man-houng Lin sobre la plata (*China Upside Down*, 2006) lo contamos por la presentación de Harvard y por reseñas: no pudimos abrirlo.
-- El verso «Viento de otoño, lluvia de otoño» se atribuye a Qiu Jin desde su muerte. No pudimos comprobar si lo compuso ella ni en qué momento.
+- No pudimos abrir los libros de Fairbank y Teng, de Cohen ni de Lovell. A Cohen y a Lovell los contamos por un artículo y una entrevista de ellos mismos, y por reseñas; a Fairbank y Teng, por lo que otros dicen de su libro.
+- Para los bóxers circulan las cifras de 200 misioneros y 32.000 cristianos chinos muertos. No hallamos de qué recuento salen, así que no las damos en la lección.
+- Los diez mil muertos de Xi'an son el cálculo de un solo testigo, el misionero J. C. Keyte, que recoge el historiador Edward Rhoads.
+- A Cuba fueron embarcados unos 141.000 chinos según los recuentos más altos, y llegaron vivos unos 125.000. Otros autores usan la segunda cifra para los que salieron.
+- No sabemos si Qiu Jin escribió de verdad «Viento de otoño, lluvia de otoño» antes de morir. El poema anterior de Tao Zongliang, con casi las mismas palabras, lo vimos copiado en un sitio de lingüistas, no en una edición.
+- Del examen que habría ganado Fu Shanxiang no encontramos un estudio que se pudiera leer entero. Las fuentes de la época no se consideran seguras.
 
 De la segunda lectura:
 
 - Los libros de Fairbank y Teng, Cohen, Lovell y Man-houng Lin no se abrieron.
-- Los 20 a 30 millones de muertos Taiping son el cálculo más citado; nadie tiene un recuento. Los 70 millones y los rebeldes de Guangxi a los que no se les aceptaba la rendición se vieron en Wikipedia.
-- Los 200 misioneros muertos por los bóxers y la matanza de Xi'an de 1911: solo en Wikipedia.
-- El último verso de Qiu Jin sigue como atribuido: no apareció una fuente que lo pruebe.
-- No se volvieron a controlar los memoriales de 1836 y 1838, el relato de los náufragos del *Sunda*, el estudio de Miron y Feige, el cargo de Fu Shanxiang ni los libros de Rodríguez Pastor y Lu Xun.
+- Solo Wikipedia u obras generales: los matrimonios Taiping separados hasta 1855, los batallones de mujeres y el poco alcance del reparto de tierras.
+- Las cifras de víctimas de los bóxers, el examen de Fu Shanxiang y el último verso de Qiu Jin: quedaron contados con cautela y en `dudas`.
+- No se volvieron a controlar el memorial de Huang Juezi (1838), el relato de los náufragos del *Sunda* ni el cuento de Lu Xun.
 
 ### 75. Meiji: modernizarse para no ser colonia
 
@@ -1334,16 +1339,17 @@ De la segunda lectura:
 ### 92. El fin de los imperios y el genocidio armenio
 
 - La historia de las dos mujeres y el libro de Mush la leímos en relatos armenios recientes, que no coinciden en la fecha (1915 o 1917) ni en cómo se salvó la segunda mitad.
-- No pudimos abrir los libros de Kévorkian y Suny ni el artículo completo de Akçam: los contamos por un texto largo del propio Kévorkian, por el resumen de Akçam y por una charla de Suny.
+- No pudimos abrir los libros de Kévorkian y Suny ni el artículo completo de Akçam: los contamos por un texto largo del propio Kévorkian, por el resumen de Akçam, y por una charla y un artículo corto de Suny.
 - Las palabras de Mehmed Celal las leímos traducidas al inglés, no en el diario turco de 1918.
-- Las cifras de la rebelión de Irak, de los griegos otomanos y los 800.000 muertos que reconoció el gobierno otomano en 1919 descansan en Wikipedia, que cita estudios que no pudimos abrir.
+- No se sabe cuántos iraquíes murieron en la rebelión de 1920: la cifra de Haldane es la del jefe del ejército que la aplastó, y suma muertos y heridos.
+- Muchos relatos dicen que los del Musa Dagh resistieron 53 días. Seguimos las fechas del historiador Vahram Shemmassian, que dan unas seis semanas: subieron entre el 31 de julio y el 2 de agosto, y los rescataron desde el 12 de septiembre.
 
 De la segunda lectura:
 
-- Quién anunció los 800.000 muertos en 1919, y en qué términos.
-- Las cifras de Irak y de los griegos otomanos siguen apoyadas en Wikipedia.
 - Los libros de Kévorkian y Suny y el artículo completo de Akçam no se pudieron abrir.
 - La fecha del hallazgo del libro de Mush: 1915 o 1917.
+- Cuántos iraquíes murieron en 1920: no apareció un estudio académico que se pudiera abrir.
+- Las cifras de mujeres y chicos absorbidos (100.000 a 200.000) siguen apoyadas en Wikipedia.
 
 ### 93. La Revolución rusa
 
@@ -1393,20 +1399,21 @@ De la segunda lectura:
 
 ### 96. Fascismo, nazismo y la guerra de España
 
-- No pudimos abrir los libros de Gentile y de Paxton: los contamos por resúmenes y por las definiciones que citan otros.
+- No pudimos abrir los libros de Gentile y de Paxton. A Gentile lo contamos por lo que dicen de él otros historiadores. De Paxton leímos el artículo que después convirtió en libro; su definición larga la tomamos de quienes la citan.
 - Lo que pasó a puertas cerradas en el bloque del Centro se sabe por recuerdos escritos años después por los propios diputados, que tenían motivos para justificarse. Hablan de catorce o quince votos en contra y no coinciden en todos los nombres.
 - Algunas publicaciones dan 441 votos a favor de la ley habilitante en vez de 444.
 - Cuántos republicanos españoles llegaron en el *Massilia* no está claro: la prensa contó 147 y una fuente policial, 119.
-- Los argumentos de Campoamor y de Kent van contados, sin comillas, porque no pudimos abrir el Diario de Sesiones de 1931.
+- No vimos la instrucción de Mola de abril de 1936: contamos lo que pedía por lo que repiten los historiadores.
 - Las cifras del gas en Etiopía y de la matanza de Adís Abeba cambian mucho según el autor, y las tomamos de resúmenes.
 - El cálculo de los seis votos que habrían faltado es nuestro: supone los mismos 538 votantes y a los 91 diputados católicos en contra.
 
 De la segunda lectura:
 
-- La frase de Matteotti sobre su discurso fúnebre y lo que pedía Mola sobre la violencia: van contadas, sin comillas, y no vimos el documento.
-- Gentile y Paxton, sin abrir sus libros (ya está en `dudas`).
-- No se volvieron a controlar los títulos en castellano de las demás obras recomendadas.
-- Los argumentos de Campoamor y de Kent, sin el Diario de Sesiones (ya está en `dudas`).
+- La instrucción de Mola sobre la violencia: no vimos el documento (está en `dudas`).
+- Los libros de Gentile y de Paxton (2004), sin abrir (está en `dudas`).
+- El total de Espinosa y Ledesma (130.199 y 49.272) y los 150.000 de Preston, solo por citas de otros. Los 153 muertos de Guernica que documentó Gernikazarra y las cifras de 1.400 y 30.000 para Adís Abeba, solo por Wikipedia.
+- El trabajo de Campoamor como modista, y que la familia de Mika huía de los pogromos: no aparecieron en las fuentes abiertas.
+- Los títulos en castellano de las demás obras recomendadas, salvo los de Paxton, Etchebéhère y Campoamor.
 
 ### 97. China y Japón: la guerra que empezó antes
 
@@ -1429,18 +1436,20 @@ De la segunda lectura:
 
 ### 98. La Segunda Guerra Mundial
 
-- El total de muertos de la guerra cambia según el recuento: el que pudimos abrir da entre 60 y 75 millones. Circulan cálculos de hasta 85, que no llegamos a comprobar.
-- Las cifras de Bengala, Stalingrado, Vietnam e Indonesia las leímos en Wikipedia, que cita a los historiadores; falta mirarlas en sus libros.
-- No abrimos los libros de Alperovitz, Frank ni Hasegawa: los contamos por artículos, cartas y debates de ellos mismos y por reseñas.
+- El total de muertos de la guerra cambia según el recuento: el Museo Nacional de la Segunda Guerra, en los Estados Unidos, suma unos 60 millones y avisa que para China sola hay cálculos muchísimo más altos. Otros llegan a 75 o más.
+- Los muertos y desaparecidos soviéticos de Stalingrado, el regimiento de artilleras y las cifras de japoneses traídos de América Latina los leímos solo en Wikipedia.
+- No abrimos los libros de Alperovitz, Frank ni Hasegawa: los contamos por artículos, conferencias, cartas y debates de ellos mismos y por reseñas.
 - Se suele decir que la libreta de Tania Sávicheva se usó como prueba en Núremberg, y es dudoso.
-- De los brasileños muertos circulan dos números: 467 en combate en Italia, según la agencia de noticias del Estado, y 948, que parece sumar las tres fuerzas armadas. No pudimos ver el recuento oficial.
+- De los brasileños muertos circulan varios números. El de 470, del ejército, sale de un estudio de sus fichas de bajas; el de 948 parece sumar las tres fuerzas armadas, y no pudimos comprobarlo.
 
 De la segunda lectura:
 
-- Bengala (2,1 millones, Ó Gráda), Indonesia y Vietnam: leídos en Wikipedia, no en los libros. Stalingrado no se volvió a controlar.
-- El total de la guerra, 60 a 75 millones, sigue apoyado en Wikipedia.
-- El recuento oficial de brasileños muertos.
-- El libro de Frank no se abrió ni se volvió a controlar su voz.
+- Los casi 480.000 muertos y desaparecidos soviéticos de Stalingrado y el regimiento de artilleras: solo Wikipedia.
+- Los 179.000 reclutados en África occidental: el sitio del Ministerio de Defensa francés no abrió. El «blanqueo» tampoco se controló con otra fuente.
+- Los 2.264 japoneses traídos de América Latina, de trece países: Densho da unos 1.800 del Perú y 250 de Panamá, sin el total.
+- El consejo de Kalinin a las veteranas no se volvió a controlar.
+- El tope de 75 millones de muertos de la guerra y los 948 brasileños.
+- Los libros de Alperovitz, Frank y Hasegawa no se abrieron; la voz de Alperovitz sigue apoyada en su carta de 1995 y en reseñas.
 
 ### 99. El Holocausto
 
@@ -1504,32 +1513,37 @@ De la segunda lectura:
 
 ### 104. Israel y Palestina
 
+- Cuántos judíos dejaron los países árabes y musulmanes depende de qué países se cuenten y hasta qué año. Por eso damos un rango.
 - Yigal Allon, que había mandado la operación en Lydda y Ramle, dijo en 1979 que el relato de Rabin era falso y negó haber dado una orden de expulsión.
 - Cuántos árabes quedaron en Jaffa varía según el autor: de unos 3.000 a unos 4.000.
-- No pudimos abrir los libros de Morris, Walid Khalidi y Pappé. A Morris lo contamos por un artículo suyo; a los otros dos, por resúmenes, reseñas y las citas que recogen otros autores.
+- No pudimos abrir enteros los libros de Morris y Pappé. A Morris lo contamos por un artículo suyo, y a Pappé por un fragmento de su libro en castellano y por lo que recogen otros autores. De Walid Khalidi leímos el artículo sobre el Plan Dalet, donde él mismo resume el de 1959.
 - El número de muertos palestinos de la guerra de 1948 no lo encontramos en una fuente segura, y por eso no lo damos.
 - En Lydda los muertos de julio de 1948 van de unos 250 a más de 400, según el historiador. No hay acuerdo sobre cuántos murieron en la marcha.
 - Las cifras de Gaza son las del Ministerio de Salud local al 28 de diciembre de 2026. Varios estudios creen que el total real es mayor.
 
 De la segunda lectura:
 
-- El artículo de Karsh en *Commentary* no se pudo abrir (sitio bloqueado): su tesis se controló solo con citas de otros.
-- Los dos artículos de Walid Khalidi y el libro de Pappé, no vistos directamente.
-- El éxodo judío de los países árabes (44.000 de Yemen, 900.000 y 650.000 en total) se controló solo en Wikipedia.
+- El libro de Pappé y los de Morris no se leyeron enteros. El artículo de Khalidi de 1959 se conoce por lo que él mismo resume en 1988.
+- El artículo del Plan Dalet se leyó en una copia escaneada (monbalagan.com): el PDF oficial, que es el enlazado, rechazó la descarga automática.
+- Solo en Wikipedia: los 38 millones de naranjas de 1870, la población de 1890, los censos de 1922 y 1931 con beduinos, la respuesta de Gelber, los muertos del convoy de Hadassah, la cantidad de expulsados de Lydda y Ramle, y el detalle de Irak y Marruecos.
+- El 7 % de tierra judía en 1947: la fuente de la ONU llega solo a 1939.
+- Hirbet Hiza en los colegios desde 1964: visto en el resumen del artículo de Anita Shapira, que no se pudo abrir.
 
 ### 105. África se independiza
 
 - De la obra de Césaire sobre Lumumba no encontramos una edición en castellano.
-- Los libros de Rodney, Mamdani, Cooper y Bayart los contamos por reseñas, artículos y presentaciones: no pudimos abrir los textos completos. La crítica de Copans a Mamdani la conocemos por extractos.
-- Las cifras de muertos de Argelia, de Biafra, de Kenia y de los harkis salen de obras generales que repiten estimaciones ajenas. Tomalas como órdenes de magnitud.
+- Los libros de Rodney y de Mamdani los contamos por extractos y presentaciones, y la crítica de Copans a Mamdani, por extractos. De Cooper leímos unas páginas de la introducción; de Bayart, un artículo posterior donde repite su idea.
+- Las cifras de muertos de Argelia, de Biafra, de Kenia y de los harkis son estimaciones y se siguen discutiendo. Tomalas como órdenes de magnitud.
+- Las cifras de igbo asesinados en 1966 y el pago de veinte libras después de la guerra de Biafra no los pudimos controlar en una fuente académica.
 - Del discurso de Lumumba hay versiones distintas. Usamos una transcripción en francés que parece completa, pero no la comparamos con la grabación entera.
 
 De la segunda lectura:
 
-- «Una realidad tangible»: la página con la resolución de El Cairo no se dejó abrir esta vez; queda por la lectura de quien escribió la semana. El compromiso de respetar las fronteras sí apareció en la búsqueda.
-- La reserva de Somalia: solo por el título de una resolución africana de 1986 que la menciona.
-- La reseña de Copans completa, y el artículo de Blacker, que conocemos por Wikipedia.
-- Si la obra de Césaire sobre Lumumba tiene edición en castellano.
+- La reserva de Somalia en El Cairo: solo por el título de una resolución africana de 1986.
+- Las cifras de igbo asesinados en 1966, el pago de veinte libras, la respuesta de Nwanyeruwa y las 20.000 socias de Abeokuta: solo Wikipedia.
+- La fecha final de la guerra de Angola y el apoyo de Zaire al FNLA: sin control nuevo.
+- La reseña de Copans, el artículo completo de Blacker y los libros de Rodney y Mamdani: no se dejaron abrir.
+- Si la obra de Césaire sobre Lumumba tiene edición en castellano (dos búsquedas, sin resultado).
 
 ### 106. Vietnam y Camboya
 
@@ -1591,17 +1605,19 @@ De la segunda lectura:
 
 ### 111. La Revolución mexicana
 
-- No pudimos abrir los libros de Ruiz, Knight, Tannenbaum ni Jean Meyer: los contamos por artículos académicos que los discuten.
+- No pudimos abrir los libros de Ruiz, Tannenbaum ni Knight. A Ruiz y a Tannenbaum los contamos por artículos que los discuten; a Knight, también por un ensayo suyo posterior.
 - El Plan de Ayala lleva la fecha del 28 de noviembre de 1911 y dice «Ayala», pero se terminó de escribir el 25 en Jumiltepec y se proclamó el 28 en Ayoxustla. Hay varias versiones sobre quiénes ayudaron a redactarlo.
-- Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron.
-- No hay un total firme de muertos de la guerra cristera. Los 250.000 son la cifra oficial, y los conocemos por notas de prensa que citan a Jean Meyer. Una revista le atribuye a él unas 90.000 víctimas, un número parecido al de los combatientes muertos.
+- Las fuentes no coinciden sobre el resultado de Hermila Galindo en 1917: unas dicen que perdió y otras que sacó más votos y no se lo reconocieron. No encontramos el recuento, y Gabriela Cano, que cuenta lo segundo, pone «al parecer».
+- No hay un total firme de muertos de la guerra cristera. Jean Meyer reconoce que en su libro no dio una cifra fundada, y los 250.000 son una estimación oficial de 1986. El número de combatientes lo conocemos por notas de prensa que lo citan. Una revista le atribuye a él unas 90.000 víctimas.
 
 De la segunda lectura:
 
-- Los libros de Ruiz, Knight, Tannenbaum y Meyer no se abrieron: se cuentan por artículos ajenos (está en `dudas`).
-- El total de muertos cristeros sale de notas de prensa que citan a Meyer, no de su libro (está en `dudas`).
-- Si Hermila Galindo ganó la votación de 1917: las fuentes se contradicen (está en `dudas`).
-- No se volvieron a controlar los murales de Rivera, el nombre del PRI, la represión de 1968, los datos de vida de Azuela ni las coordenadas del mapa.
+- Los libros de Ruiz, Knight y Tannenbaum no se abrieron (está en `dudas`).
+- Los 80.000 a 100.000 combatientes cristeros salen de notas de prensa que citan a Meyer (está en `dudas`).
+- El recuento de votos de Hermila Galindo no apareció (está en `dudas`).
+- Los «al menos cien» maestros atacados: la revista que lo dice cita a Raby y Meyer, pero el artículo de Raby no se pudo abrir.
+- El prólogo de Dolores Jiménez y Muro se apoya en la CNDH; los documentos del INEHRM no abrieron.
+- No se volvieron a controlar las coordenadas del mapa.
 
 ### 112. Yrigoyen, las huelgas y el golpe de 1930
 
@@ -1624,15 +1640,15 @@ De la segunda lectura:
 
 - Cuánto escribió Vargas y cuánto Maciel Filho en la carta testamento no está resuelto. Hay además una nota manuscrita distinta, que no pudimos ver.
 - La cantidad de fusilados en Trujillo (Perú) en 1932 cambia mucho según quién la cuente, y no encontramos un recuento confiable.
-- El asesinato de los militares presos en Trujillo y el resultado exacto de la elección boliviana de 1951 salen de Wikipedia: falta confirmarlos en una obra académica.
-- A Weffort y a Laclau los leímos a través de artículos que los discuten, no en sus libros.
+- El asesinato de los militares presos en Trujillo sale de Wikipedia. Los telegramas de la embajada de los Estados Unidos confirman la amenaza de matarlos y hablan de atrocidades de los dos bandos, pero no cuentan ese hecho.
+- A Weffort lo leímos en trabajos que citan pasajes largos de su libro, y a Laclau, en una entrevista sobre el suyo. No tuvimos los libros enteros.
 - Los horarios de la última noche de Vargas varían: el CPDOC pone el comienzo de la reunión a las tres, y otros relatos, a las dos.
 
 De la segunda lectura:
 
-- Militares presos asesinados en Trujillo en 1932 y cantidad de fusilados: sin recuento académico.
-- Resultado exacto de la elección boliviana de 1951: solo Wikipedia.
-- Weffort y Laclau no se leyeron en sus libros. Tampoco se volvieron a controlar Germani ni Novaes Marques.
+- Asesinato de los militares presos en Trujillo en 1932: solo Wikipedia. Cantidad de fusilados: sin recuento académico.
+- Si hubo fraude en el Perú en 1931: Kapsoli lo da por cierto; otros trabajos, vistos solo en el buscador, dicen que fue una elección limpia. El texto cuenta la denuncia, no la da por probada.
+- Weffort y Laclau no se leyeron en sus libros.
 - No se vio la nota manuscrita de Vargas.
 
 ### 114. El peronismo
@@ -1650,18 +1666,19 @@ De la segunda lectura:
 
 ### 115. Guatemala, Cuba y la Guerra Fría en casa
 
-- No pudimos abrir los libros de Schlesinger y Kinzer ni el de Gleijeses, y del de Cullather vimos solo una parte: contamos sus tesis por reseñas y por artículos que los citan.
-- No encontramos un conteo académico de los fusilados en Cuba en 1959: los «casi doscientos» son de cables de prensa de mediados de enero, y los 972, de un medio opositor.
-- La cifra de 35.000 internados en las UMAP viene de dos exagentes y un exinternado, no de registros oficiales.
+- No pudimos abrir los libros de Schlesinger y Kinzer ni el de Gleijeses: contamos sus tesis por artículos que los estudian y, en el caso de Gleijeses, por la primera página y las notas de un artículo suyo.
+- No encontramos un conteo académico de los fusilados en Cuba en 1959: los «casi doscientos» son de cables de prensa de mediados de enero; los 557, de la revista *Time*, y los 972, de un medio opositor.
+- Las cifras de internados en las UMAP vienen de testigos y de un periodista. El gobierno cubano nunca publicó la suya.
 - El número de 707.000 alfabetizados es el que dio el gobierno cubano; no vimos una medición independiente.
 - Las cifras del reclamo de la United Fruit (594.000 dólares ofrecidos, 11,5 millones pedidos) las da la revista *Time* y varían en otros relatos.
 
 De la segunda lectura:
 
-- Los fusilados de 1959: las cifras que aparecen (954, 972) son de organizaciones y medios del exilio. Está en `dudas`.
-- Las cifras de *Time* sobre el reclamo de la United Fruit. Está en `dudas`.
-- Las tesis de Schlesinger y Kinzer y de Gleijeses se controlaron por reseñas, no en los libros.
-- No se controlaron las coordenadas de los mapas ni las fichas de las películas y novelas de «Para seguir».
+- Los fusilados de Cuba en 1959: no apareció un conteo académico propio. Está en `dudas`.
+- Las cifras de *Time* sobre el reclamo de la United Fruit, y los 707.000 alfabetizados, que son del gobierno cubano. Están en `dudas`.
+- Los libros de Schlesinger y Kinzer y de Gleijeses no se pudieron abrir. Está en `dudas`.
+- Los títulos en castellano *Fruta amarga* y *La esperanza rota* se vieron en resultados de búsqueda de catálogos y artículos, sin abrir la ficha.
+- No se controlaron las coordenadas de los mapas, ni las fichas de *Tiempos recios*, *Memorias del subdesarrollo*, *La Llorona* y el libro de Menchú.
 
 ### 116. 1955-1976: un país que no encuentra la salida
 
@@ -1698,18 +1715,18 @@ De la segunda lectura:
 
 - La fecha en que se llevaron a Arquímedes Ascarza aparece como 2 de julio y como 12 de julio de 1983, según la fuente; por eso ponemos solo el mes.
 - El total de muertos del Perú se discute: el economista Silvio Rendón calculó en 2019 unos 48.000, con más peso del Estado, y los autores de la cuenta original le contestaron que su método deja afuera muertes ya documentadas. De Rendón vimos el resumen de otros, no su artículo.
-- Algunos médicos forenses cuestionaron la autopsia de Allende de 1973. La pericia de 2011 concluyó suicidio; la conocemos por la prensa, sin haber visto el informe técnico.
-- El libro de Arturo Valenzuela sobre la caída de la democracia chilena lo conocemos por una reseña; no pudimos abrir el libro.
-- No encontramos el día exacto de 1988 en que el Partido Comunista chileno pasó a llamar a votar No.
-- La fecha del 8 de marzo de 1978 para el estreno de la cueca sola la da la prensa; no pudimos abrir un estudio académico que la confirme, y por eso escribimos solo el año.
+- La pericia de 2011 y el fallo de 2014 sobre la muerte de Allende los conocemos por la prensa, que cita partes del fallo; no vimos los documentos completos. La Corte no fue unánime, y algunos querellantes siguieron con dudas.
+- El libro de Arturo Valenzuela de 1978 no lo pudimos abrir. Su tesis la tomamos de una reseña que lo cita y de un trabajo posterior, escrito con su hermano Samuel, que repite el argumento.
+- El informe Rettig de 1991 aparece con 2.279 o con 2.298 víctimas, según la fuente; por eso ponemos «unas 2.300».
 
 De la segunda lectura:
 
-- La tesis de Valenzuela en su propio libro: la página de la reseña abre sin el texto completo.
-- El día en que el Partido Comunista chileno pasó a llamar a votar No.
-- La caída de alrededor del 13% en 1975: no apareció en lo que se leyó.
-- No se volvieron a controlar la ley de caducidad uruguaya, la cita de Almeyda, la pericia de 2011 ni las demás obras de «seguir».
-- Para no pasar del tope de fuentes salieron cuatro: la página de la UCL sobre Lessa (no abrió), las conclusiones de la CEH en inglés (se puso la versión en castellano), Memoria Chilena sobre la Concertación y la ficha de *Conflict Textiles*. Por eso los talleres de arpilleras y los partidos de la Concertación de 1988 quedan con menos respaldo.
+- El libro de Valenzuela de 1978, en sus propias páginas.
+- El artículo de Silvio Rendón de 2019: la revista no abrió.
+- El día en que se llevaron a Arquímedes Ascarza: las fuentes dan distintos días de julio de 1983.
+- El peritaje de 2011 y el fallo de 2014 sobre Allende, completos.
+- En Colombia, que el peor tramo fue 1995-2004: solo por EFE.
+- Las demás obras de «seguir» no se controlaron en sus ediciones.
 
 ### 119. Democracia, deuda y 2001: la Argentina y la región hasta hoy
 
@@ -2130,6 +2147,11 @@ De la segunda lectura:
 - Los padres húngaros de Kober salen solo de Wikipedia.
 - Las cifras y la lectura «cautivas» son de la edición de 1956; no se cotejaron con estudios recientes.
 - La postal: la página de Cambridge la fecha en 1955 y su transcripción en 1956. Nash pone la entrega del libro en julio de 1955. El texto no da fecha.
+
+### mapas
+
+- 83 puntos no figuran con ese nombre en ninguna de las bases (batallas, sitios arqueológicos, estancias). Se miraron a ojo y son verosímiles, pero no se cotejaron con una fuente.
+- Las zonas y las rutas son dibujos aproximados y no se controlaron.
 
 ### paisajes-y-laminas
 
