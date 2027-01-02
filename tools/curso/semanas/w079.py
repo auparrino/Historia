@@ -23,12 +23,12 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Un pasaje",
-                        "r": "Viajar en **tercera clase** era dormir en cuchetas, abajo, con poco aire y mucha gente. Con el vapor, cruzar el Atlántico pasó de llevar más de un mes a una o dos semanas, y volver se hizo posible. Entre 1846 y 1940 más de cincuenta millones de personas salieron de Europa hacia América.\nEuropa no fue la única que se movió. Los indios iban a Birmania, a Ceilán y a las plantaciones de Mauricio o del Caribe. Los chinos del sur iban a las minas y los puertos del sudeste asiático. Los del norte caminaban o tomaban el tren a Manchuria: unos 25 millones de viajes entre 1891 y 1942, y casi 17 millones de regresos.\nEl historiador Adam McKeown comparó esos movimientos y concluyó que los de Asia fueron de un tamaño parecido al del Atlántico. Durante mucho tiempo, los libros occidentales contaron uno solo.",
+                        "r": "Viajar en **tercera clase** era dormir en cuchetas, abajo, con poco aire y mucha gente. Con el vapor, cruzar el Atlántico pasó de llevar más de un mes a una o dos semanas, y volver se hizo posible. Entre 1846 y 1940 más de cincuenta millones de personas salieron de Europa hacia América.\nEuropa no fue la única que se movió. Los indios iban a Birmania, a Ceilán y a las plantaciones de Mauricio o del Caribe. Los chinos del sur iban a las minas y los puertos del sudeste asiático. Los del norte caminaban o tomaban el tren a Manchuria: unos 25 millones entre 1891 y 1942, y dos de cada tres volvieron.\nEl historiador Adam McKeown comparó esos movimientos y concluyó que los de Asia se parecían al del Atlántico, también en el tamaño. Durante mucho tiempo, los libros occidentales contaron uno solo.",
                         "tip": "Fijate en los regresos. Migrar muchas veces era un plan de ida y vuelta: juntar plata unos años y comprar tierra en el pueblo.",
                     },
                     {
                         "h": "Cinco años de contrato",
-                        "r": "No todos viajaban con la misma libertad. Cuando se abolió la esclavitud, los dueños de las plantaciones británicas buscaron brazos en la India. El trato se llamaba ***indenture***: un contrato que ataba al trabajador a un patrón, en general por cinco años, a cambio del viaje y un salario.\nEntre 1834 y 1917 viajaron así unos 1,6 millones de indios. Un contrato para Fiyi de 1912 fijaba nueve horas por día y cinco los sábados. En la práctica, muchos patrones pedían más.\nA Cuba y al Perú llegaron trabajadores chinos con contratos parecidos y un trato brutal. En los barcos a Cuba murió alrededor del 15 por ciento entre 1847 y 1859. Ese tráfico se prohibió en Macao, su puerto principal, en 1874.",
+                        "r": "No todos viajaban con la misma libertad. Cuando se abolió la esclavitud, los dueños de las plantaciones británicas buscaron brazos en la India. El trato se llamaba ***indenture***: un contrato que ataba al trabajador a un patrón, en general por cinco años, a cambio del viaje y un salario.\nEntre 1834 y 1917 viajaron así más de un millón de indios; el total cambia según qué destinos se cuenten. Un contrato para Fiyi de 1912 fijaba nueve horas por día y cinco los sábados. En la práctica, muchos patrones pedían más.\nA Cuba y al Perú llegaron trabajadores chinos con contratos parecidos y un trato brutal. A Cuba fueron unos 141.000, con contratos de ocho años. Se calcula que casi la mitad murió antes de cumplirlos. El tráfico terminó en 1874, cuando Macao cerró su puerto.",
                         "more": ["El nombre con que se conocía a esos trabajadores, *culí*, está explicado en la semana 74. La inmigración a la Argentina tiene su propia semana, la 89."],
                     },
                     {
@@ -83,7 +83,7 @@ WEEK = {
                     },
                     {
                         "h": "Ocho horas: una idea y muchos muertos",
-                        "r": "El inglés Robert Owen pedía, ya en 1817, ocho horas de trabajo, ocho de recreo y ocho de descanso. En **1856** los albañiles de Melbourne dejaron las herramientas, marcharon al Parlamento y ganaron. Había una fiebre del oro y faltaba gente con oficio: podían exigir.\nEn Chicago costó otra cosa. El 1.º de mayo de 1886 empezó una huelga por las ocho horas. El 3, la policía mató a dos huelguistas. El 4, en un acto en la plaza Haymarket, alguien tiró una bomba y los agentes dispararon. Murieron siete policías y al menos cuatro trabajadores.\nCondenaron a ocho **anarquistas**, gente que quería una sociedad sin Estado ni patrones. Nadie probó que alguno hubiera tirado la bomba. A cuatro los ahorcaron y uno se mató en la celda. Por ellos el 1.º de mayo es el día de los trabajadores.",
+                        "r": "El inglés Robert Owen pedía, ya en 1817, ocho horas de trabajo, ocho de recreo y ocho de descanso. En **1856** los albañiles de Melbourne dejaron las herramientas, marcharon por la ciudad y ganaron. Había una fiebre del oro y faltaba gente con oficio: podían exigir.\nEn Chicago costó otra cosa. El 1.º de mayo de 1886 empezó una huelga por las ocho horas. El 3, la policía mató a dos huelguistas. El 4, en un acto en la plaza Haymarket, alguien tiró una bomba y los agentes dispararon. Murieron siete policías y varios civiles: cuántos, nunca se supo.\nCondenaron a ocho **anarquistas**, gente que quería una sociedad sin Estado ni patrones. Nadie probó que alguno hubiera tirado la bomba. A cuatro los ahorcaron y uno se mató en la celda. Por ellos el 1.º de mayo es el día de los trabajadores.",
                         "warn": "Hubo anarquistas que mataron: a un presidente de Francia en 1894, al rey de Italia en 1900. Muchos otros rechazaban esos atentados y armaban sindicatos, escuelas y bibliotecas.",
                     },
                     {
@@ -97,7 +97,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: un día en el calendario",
-                        "r": "En febrero de 1909 las socialistas de los Estados Unidos hicieron un Día de la Mujer. En agosto de 1910, en Copenhague, la alemana **Clara Zetkin**, Käte Duncker y otras propusieron que se hiciera todos los años, en todos los países. Pedían el voto para todas, con o sin propiedades. No pusieron fecha.\nEl primero fue el 19 de marzo de 1911, con más de un millón de personas en Alemania, Austria-Hungría, Dinamarca y Suiza. El 8 de marzo de 1917, en Petrogrado, obreras textiles salieron a pedir pan y el fin de la guerra. Así empezó la revolución que tiró al zar, la de la semana 93.\nEn 1921 las comunistas eligieron esa fecha. Las Naciones Unidas empezaron a celebrarla en 1975.",
+                        "r": "En febrero de 1909 las socialistas de los Estados Unidos hicieron un Día de la Mujer. En agosto de 1910, en Copenhague, las alemanas Luise Zietz, **Clara Zetkin** y otras propusieron que se hiciera todos los años, en todos los países. Pedían el voto para todas, con o sin propiedades. No pusieron fecha.\nEl primero fue en marzo de 1911 (el 18 en Viena, el 19 en otras ciudades), con más de un millón de personas en Alemania, Austria-Hungría, Dinamarca y Suiza. El 8 de marzo de 1917, en Petrogrado, obreras textiles salieron a pedir pan y el fin de la guerra. Así empezó la revolución que tiró al zar, la de la semana 93.\nHacia 1921 o 1922, según la fuente, las comunistas adoptaron esa fecha. Las Naciones Unidas empezaron a celebrarla en 1975.",
                         "warn": "Circula que el 8 de marzo recuerda una marcha de costureras de Nueva York reprimida en 1857. Quienes investigaron el origen de la fecha la tratan como un mito.",
                     },
                     {
@@ -106,7 +106,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió para mal: medir a la gente",
-                        "r": "En 1883 el inglés Francis Galton inventó la palabra ***eugenesia***: la idea de mejorar a la población haciendo que unos tuvieran más hijos y otros menos. Se presentaba como ciencia. En realidad tomaba la pobreza, una enfermedad o el origen como si fueran defectos de la sangre.\nEn 1907 el estado de Indiana aprobó la primera ley para esterilizar personas a la fuerza. Hasta 1963, los Estados Unidos operaron contra su voluntad a más de 64.000. En 1912 hubo un congreso internacional en Londres.\nLa apoyaban conservadores, reformistas y socialistas, y también algunas feministas. Las mismas ideas sirvieron después para cerrar la entrada a los europeos del sur y del este. La Alemania nazi las llevó hasta el asesinato, como vas a ver en la semana 99.",
+                        "r": "En 1883 el inglés Francis Galton inventó la palabra ***eugenesia***: la idea de mejorar a la población haciendo que unos tuvieran más hijos y otros menos. Se presentaba como ciencia. En realidad tomaba la pobreza, una enfermedad o el origen como si fueran defectos de la sangre.\nEn 1907 el estado de Indiana aprobó la primera ley para esterilizar personas a la fuerza. A lo largo del siglo XX, en los Estados Unidos operaron contra su voluntad a más de 60.000. En 1912 hubo un congreso internacional en Londres.\nLa apoyaban conservadores, reformistas y socialistas, y también algunas feministas. Las mismas ideas sirvieron después para cerrar la entrada a los europeos del sur y del este. La Alemania nazi las llevó hasta el asesinato, como vas a ver en la semana 99.",
                     },
                     {
                         "h": "Siguió igual: quién lavaba los platos",
@@ -151,9 +151,9 @@ WEEK = {
         voces=[
             voz(
                 "Martin Pugh", "*The March of the Women* (2000)",
-                "El mérito principal es de las no militantes. Hacia 1900 ya habían ganado buena parte de la discusión en el Parlamento, y desde 1912 su movimiento revivió, aliado a la izquierda. Las suffragettes, en cambio, se pusieron en contra a políticos que se podían convencer.",
+                "El mérito principal es de las no militantes. Hacia 1900 ya habían ganado buena parte de la discusión en el Parlamento, y desde 1912 su movimiento revivió, aliado a la izquierda. La campaña militante, en cambio, fracasó: fue cosa de señoras acomodadas y no movilizó a las obreras.",
                 "Su libro sigue medio siglo de votaciones, a los partidos y a la opinión pública, en vez de mirar solo los años ruidosos. Los números lo ayudan: en 1911 un proyecto pasó por 255 a 88, y en marzo de 1912, semanas después de las vidrieras rotas, otro perdió por 14. La propia Fawcett escribió que la violencia les dio a varios diputados una excusa para romper su promesa.",
-                "Fawcett menciona otras causas de esa derrota: trece diputados laboristas faltaron por una huelga del carbón, y los irlandeses cuidaban su propio proyecto. Además, décadas de buenos modales habían juntado apoyos en el Parlamento sin conseguir la ley. Purvis, al reseñar el libro, le reprocha que alivia la culpa de los políticos.",
+                "Fawcett menciona otras causas de esa derrota: trece diputados laboristas faltaron por una huelga del carbón, y los irlandeses cuidaban su propio proyecto. Además, décadas de buenos modales habían juntado apoyos en el Parlamento sin conseguir la ley. Purvis, al reseñar el libro, le reprocha que elige los datos que le convienen y que alivia la culpa de los políticos.",
                 postura="Pesaron más las que negociaban",
             ),
             voz(
@@ -166,13 +166,13 @@ WEEK = {
             voz(
                 "Dawn Langan Teele", "*Forging the Franchise* (2018)",
                 "Hay que mirar a los políticos. Los que gobiernan agrandan el voto cuando la competencia es dura y creen que les conviene. Un movimiento grande, con mujeres de distintas clases y aliado a un partido, puede crear esa conveniencia.",
-                "Compara a Gran Bretaña con los Estados Unidos y Francia, y eso permite ver qué se repite. En el caso inglés hay un ejemplo claro: en 1912 las de Fawcett empezaron a juntar plata y oradoras para los candidatos laboristas. El partido liberal perdió bancas en elecciones parciales y tuvo una razón nueva para escucharlas.",
+                "Compara a Gran Bretaña con los Estados Unidos y Francia, y eso permite ver qué se repite. En los archivos ingleses siguió un pacto: desde 1912 las de Fawcett les dieron plata y organización a los candidatos laboristas. Uno de los que lo armaron, Arthur Henderson, entró después al gobierno de guerra y amenazó con renunciar si la ley de 1918 dejaba afuera a las mujeres.",
                 "El cálculo de un político depende de lo que se discute en la calle, y eso alguien lo tuvo que poner ahí. Tampoco es fácil separar las alianzas de la guerra, que cambió el gobierno, los trabajos y las leyes electorales al mismo tiempo.",
                 postura="Decidió la cuenta de los partidos",
             ),
         ],
         acuerdo="Las suffragettes hicieron imposible ignorar el tema, y el Estado las trató con dureza, alimentación forzada incluida. Las no militantes eran muchas más. En agosto de 1914, cuando la WSPU frenó su campaña por la guerra, no había ley. La de 1918 dejó afuera a las más jóvenes y a muchas pobres. Finlandia, Noruega y Nueva Zelanda llegaron antes sin una campaña de incendios.",
-        abierto="Qué habría pasado sin la guerra, y si el miedo a que volviera la violencia pesó en 1918. También, cómo llamar a las bombas y los incendios de 1912 a 1914. Bearman y Riddell hablan de terrorismo; Purvis rechaza la palabra, porque cree que sirve para condenar a mujeres que no tenían otra forma de ser oídas.",
+        abierto="Qué habría pasado sin la guerra, y si el miedo a que volviera la violencia pesó en 1918. También, cómo llamar a las bombas y los incendios de 1912 a 1914. Bearman habla de terrorismo; Purvis rechaza la palabra, porque cree que sirve para condenar a mujeres que no tenían otra forma de ser oídas.",
     ),
     "decision": decision(
         cuando="17 de octubre de 1912", lugar="Londres, el Albert Hall",
@@ -190,7 +190,7 @@ WEEK = {
                    "Usar la fuerza niega aquello por lo que se pelea. Un partido que pierde bancas entiende mejor que uno que pierde vidrios, y en los pueblos la gente escucha cuando sabe que nadie viene a romper nada.",
                    "Las mismas sociedades piden con paciencia desde hace casi cincuenta años. El partido laborista es chico y no puede sacar la ley solo."),
         ],
-        que_paso="Pankhurst terminó su discurso con un desafío al gobierno: «Incito a esta asamblea a la rebelión». Siguieron buzones con ácido, líneas de telégrafo cortadas, casas vacías quemadas y una bomba en la casa que se construía el ministro Lloyd George. A ella la condenaron en abril de 1913 a tres años; entró y salió de la cárcel, en huelga de hambre, con una ley nueva que soltaba a las presas para que comieran y después las volvía a detener.\nLas no militantes marcharon seis semanas desde todo el país. El 26 de julio de 1913 reunieron a unas 50.000 personas en Hyde Park. Ninguna de las dos campañas tenía la ley en agosto de 1914. Los Pethick-Lawrence siguieron en la causa, y ella fue en 1915 al congreso de mujeres por la paz de La Haya.",
+        que_paso="Pankhurst terminó su discurso con un desafío al gobierno: «Incito a esta asamblea a la rebelión». Siguieron buzones con ácido, líneas de telégrafo cortadas, casas vacías quemadas y una bomba en la casa que se construía el ministro Lloyd George. A ella la condenaron en abril de 1913 a tres años; entró y salió de la cárcel, en huelga de hambre, con una ley nueva que soltaba a las presas para que comieran y después las volvía a detener.\nLas no militantes marcharon seis semanas desde todo el país. El 26 de julio de 1913 llenaron Hyde Park con una multitud enorme. Ninguna de las dos campañas tenía la ley en agosto de 1914. Los Pethick-Lawrence siguieron en la causa, y ella fue en 1915 al congreso de mujeres por la paz de La Haya.",
     ),
     "vocab": [
         ["Sufragista", "Quien pide el derecho al voto, sobre todo el de las mujeres. Viene de *sufragio*, que quiere decir voto.",
@@ -266,10 +266,8 @@ WEEK = {
         ["Wikiquote, «Susan B. Anthony»: la entrevista con Nellie Bly, *New York World*, 2 de febrero de 1896", "https://en.wikiquote.org/wiki/Susan_B._Anthony"],
         ["Emmeline Pankhurst, *My Own Story* (1914): las vidrieras de marzo de 1912, la ruptura con los Pethick-Lawrence y el discurso del 17 de octubre", "https://www.gutenberg.org/ebooks/34856"],
         ["Millicent Garrett Fawcett, *The Women's Victory and After* (1920): la votación de 1912, el fondo electoral con los laboristas, la marcha de 1913", "https://www.gutenberg.org/ebooks/48833"],
-        ["Millicent Garrett Fawcett, *Women's Suffrage* (1912): su rechazo a la violencia", "https://www.gutenberg.org/ebooks/48614"],
         ["June Purvis, «We owe them the vote», *The Guardian*, 10 de julio de 2008", "https://www.theguardian.com/commentisfree/2008/jul/10/women"],
         ["June Purvis, reseña de *The March of the Women*, de Martin Pugh, en *Times Higher Education*", "https://www.timeshighereducation.com/books/frailty-doesnt-feature-in-war/157838.article"],
-        ["Dawn Langan Teele, *Forging the Franchise*, presentación de Princeton University Press", "https://press.princeton.edu/books/hardcover/9780691180267/forging-the-franchise"],
         ["Kheel Center, Universidad Cornell: el incendio de la Triangle", "https://trianglefire.ilr.cornell.edu/story/fire.html"],
         ["Kheel Center: la investigación, el juicio y los 75 dólares", "https://trianglefire.ilr.cornell.edu/story/investigationTrial.html"],
         ["*The Call*, 23 de noviembre de 1909: la asamblea de Cooper Union y las palabras de Lemlich", "https://trianglefire.ilr.cornell.edu/primary/testimonials/ootss_SamuelGompers.html"],
@@ -278,28 +276,29 @@ WEEK = {
         ["Ley de Exclusión China, 6 de mayo de 1882, Proyecto Avalon (Yale)", "https://avalon.law.yale.edu/19th_century/chinese_exclusion_act.asp"],
         ["Archivos Nacionales de los Estados Unidos: Lewis Hine y el trabajo infantil", "https://www.archives.gov/education/lessons/hine-photos"],
         ["Naciones Unidas: historia del Día Internacional de la Mujer", "https://www.un.org/en/observances/womens-day/background"],
-        ["Wikipedia, «International Women's Day»: 1909, Copenhague, 1917, 1921 y el mito de 1857", "https://en.wikipedia.org/wiki/International_Women%27s_Day"],
-        ["Wikipedia, «Suffragette bombing and arson campaign»: los heridos y la discusión de Bearman, Riddell y Purvis", "https://en.wikipedia.org/wiki/Suffragette_bombing_and_arson_campaign"],
-        ["Wikipedia, «Conciliation Bills»: las votaciones de 1911 y 1912", "https://en.wikipedia.org/wiki/Conciliation_Bills"],
-        ["Wikipedia, «Great Pilgrimage»: la marcha de 1913", "https://en.wikipedia.org/wiki/Great_Pilgrimage"],
-        ["CNRS, «Women's Day: The True Story of March 8th»: la investigación de Françoise Picq sobre el mito de 1857", "https://news.cnrs.fr/articles/womens-day-the-true-story-of-march-8th"],
         ["Parlamento británico, 10 de febrero de 1913: los carteros heridos en Dundee", "https://api.parliament.uk/historic-hansard/written_answers/1913/feb/10/suffragist-outrages"],
         ["Wikipedia, «Women's suffrage in New Zealand»: los petitorios y las maoríes", "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"],
-        ["Wikipedia, «Chuang Guandong»: las cifras de Gottschang y Lary sobre Manchuria", "https://en.wikipedia.org/wiki/Chuang_Guandong"],
-        ["Wikipedia, «Indian indenture system»: cifras y contratos", "https://en.wikipedia.org/wiki/Indian_indenture_system"],
-        ["Wikipedia, «Coolie»: el tráfico a Cuba y al Perú", "https://en.wikipedia.org/wiki/Coolie"],
-        ["Wikipedia, «Immigration Restriction Act 1901»: el dictado", "https://en.wikipedia.org/wiki/Immigration_Restriction_Act_1901"],
-        ["Wikipedia, «Eight-hour day movement»: Owen, Melbourne, el Uruguay y 1919", "https://en.wikipedia.org/wiki/Eight-hour_day_movement"],
-        ["Wikipedia, «Haymarket affair»", "https://en.wikipedia.org/wiki/Haymarket_affair"],
-        ["Wikipedia, «Eugenics in the United States»", "https://en.wikipedia.org/wiki/Eugenics_in_the_United_States"],
         ["Gobierno de la Ciudad de Buenos Aires, efemérides electorales: Julieta Lanteri en el padrón y su voto", "https://buenosaires.gob.ar/gcaba_historico/noticias/efemerides-electorales"],
+        ["Temma Kaplan, «On the Socialist Origins of International Women's Day», *Feminist Studies* 11 (1985): 1909, Copenhague, Viena, 1922 y el mito de 1857", "https://libcom.org/article/socialist-origins-international-womens-day-temma-kaplan"],
+        ["Adam McKeown, «Regionalizing World Migration», *International Review of Social History* 52 (2007): las migraciones de Asia y del Atlántico, y los regresos", "https://cambridge.org/core/services/aop-cambridge-core/content/view/5F33DBDAEB075C03354A208E648A3DD8/S0020859006002859a.pdf/regionalizing-world-migration.pdf"],
+        ["Ulbe Bosma, «Migration and World History, 1840-1940», en el mismo número: los 55 a 58 millones de europeos", "https://www.cambridge.org/core/product/S0020859006002835/core-reader"],
+        ["Reseña de *Swallows and Settlers*, de Gottschang y Lary, en EH.net: las cifras de Manchuria", "https://eh.net/?p=2369"],
+        ["*Voices from Calcutta* (Cambridge University Press), introducción: los contratados de la India por destino, con datos de David Northrup", "https://assets.cambridge.org/97810095/73009/excerpt/9781009573009_excerpt.pdf"],
+        ["Brij V. Lal, «A Journey Begins» (ANU Press): las condiciones del contrato para Fiyi", "https://press-files.anu.edu.au/downloads/press/p212781/pdf/4.-A-Journey-Begins.pdf"],
+        ["«Chinese “Coolies”: Hidden Drivers of Nineteenth-Century Cuba's Economic Transformation», revista *Itinerario*: cuántos fueron, cuántos murieron y el cierre de Macao", "https://www.cambridge.org/core/product/B9B72BC3032429366343F54A97CE30D7/core-reader"],
+        ["Biblioteca del Congreso de los Estados Unidos: el dictado australiano, con las cifras de los Archivos Nacionales de Australia", "https://blogs.loc.gov/law/2015/12/on-this-day-establishment-of-the-white-australia-policy/"],
+        ["Biblioteca Estatal de Victoria: las ocho horas en Melbourne", "https://ergo.slv.vic.gov.au/explore-history/fight-rights/workers-rights/winning-8-hour-day"],
+        ["Universidad Northwestern, «1886: Haymarket Affair»", "https://homicide.northwestern.edu/crimes/haymarket/"],
+        ["Mark A. Largent, *Breeding Contempt*, presentación del libro: más de 64.000 esterilizaciones", "https://muse.jhu.edu/book/6046"],
+        ["Parlamento británico, 5 de mayo de 1911: la votación de 255 a 88", "https://api.parliament.uk/historic-hansard/commons/1911/may/05/womens-enfranchisement-bill"],
+        ["Dawn Langan Teele, artículo de 2015 sobre el pacto de las sufragistas con los laboristas (repositorio de la London School of Economics)", "https://researchonline.lse.ac.uk/id/eprint/80940/"],
+        ["*Times Higher Education*: la discusión entre C. J. Bearman y June Purvis sobre la violencia", "https://timeshighereducation.com/node/65888"],
     ],
     "dudas": [
-        "No pudimos abrir el artículo de Adam McKeown sobre las migraciones mundiales (2004): contamos su tesis y su cifra de europeos por resúmenes, y no damos sus cifras para Asia.",
-        "Los libros de Pugh, Purvis y Teele los contamos por la presentación de las editoriales, por otros resúmenes y por un artículo de Purvis. El de Bearman (2005), por lo que otros citan.",
+        "La tesis de Adam McKeown la contamos por un artículo suyo de 2007. El más completo, de 2004, no lo pudimos abrir, y por eso no damos sus cifras para Asia.",
+        "No abrimos los libros del debate. A Pugh lo contamos por la reseña de Purvis, que es su adversaria; a Purvis y a Teele, por artículos de ellas mismas; a Bearman, por un artículo posterior suyo y una nota sobre la polémica.",
         "Algunos recuentos les atribuyen a las suffragettes varias muertes en incendios de 1913. No pudimos comprobar quién provocó esos fuegos, así que mencionamos solo a los carteros heridos.",
-        "Varias cifras salen de Wikipedia y faltaría verlas en la obra original: los viajes a Manchuria, los 1,6 millones de contratados de la India, las muertes en los barcos a Cuba y las esterilizaciones forzadas.",
-        "Que el 8 de marzo no recuerda una huelga de 1857 lo mostraron Liliane Kandel y Françoise Picq en 1982. Lo contamos por una nota del centro científico francés (CNRS), no por su artículo.",
+        "El total de indios contratados va de 1,3 millones, si se cuentan las colonias azucareras, a 1,6 millones en otros recuentos que no pudimos comprobar.",
         "El día de noviembre de 1911 en que votó Julieta Lanteri cambia según la fuente: el gobierno de la ciudad dice el 26 y otras, el 23.",
     ],
 }

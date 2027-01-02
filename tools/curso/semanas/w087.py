@@ -27,7 +27,7 @@ WEEK = {
                     },
                     {
                         "h": "Dos batallas en el mismo rincón",
-                        "r": "Las dos mitades chocaron dos veces cerca del límite entre Buenos Aires y Santa Fe. En **Cepeda**, en octubre de 1859, ganó Urquiza. Buenos Aires aceptó volver, a cambio de revisar la Constitución, y la reforma se hizo en 1860.\nEl arreglo duró poco. En **Pavón**, el 17 de septiembre de 1861, Urquiza tenía a su caballería ganando un costado del campo y se retiró. Se habló de una enfermedad, de desconfianza hacia su propio presidente y de un pacto secreto. Ninguna explicación terminó de convencer.\nEl ejército porteño de Bartolomé Mitre quedó dueño de la situación. Mitre asumió como presidente de todo el país en octubre de 1862. La Constitución era la misma, con retoques. Ahora mandaba la provincia que la había rechazado.",
+                        "r": "Las dos mitades chocaron dos veces cerca del límite entre Buenos Aires y Santa Fe. En **Cepeda**, en octubre de 1859, ganó Urquiza. Buenos Aires aceptó volver, a cambio de revisar la Constitución, y la reforma se hizo en 1860.\nEl arreglo duró poco. En **Pavón**, el 17 de septiembre de 1861, Urquiza tenía a su caballería ganando un costado del campo y se retiró. Él dijo que estaba enfermo. Otros hablaron de una pelea con su propio presidente, Santiago Derqui, o de un arreglo secreto con el enemigo. Los documentos no alcanzan para saberlo.\nEl ejército porteño de Bartolomé Mitre quedó dueño de la situación. Mitre asumió como presidente de todo el país en octubre de 1862. La Constitución era la misma, con retoques. Ahora mandaba la provincia que la había rechazado.",
                     },
                     {
                         "h": "La guerra en los Llanos",
@@ -39,7 +39,7 @@ WEEK = {
                     },
                     {
                         "h": "Un tren y una franja de tierra",
-                        "r": "El 29 de agosto de 1857 una locomotora llamada *La Porteña* hizo su viaje inaugural por la ciudad de Buenos Aires. Había descarrilado en la prueba. Los organizadores se lo callaron y cambiaron los rieles. De vuelta del viaje inaugural, volvió a salirse de la vía.\nEsa línea la habían empezado comerciantes porteños y en 1863 la tomó la provincia, que la administró con ganancia. Con el Central Argentino, de Rosario a Córdoba, el trato fue otro. El Estado le aseguró a la empresa, formada con capital británico, una ganancia mínima del 7 % y le entregó tierras a los costados de la vía. Los rieles llegaron a Córdoba en 1870.\nPara entonces había algo más de setecientos kilómetros de vías en el país.",
+                        "r": "El 29 de agosto de 1857 una locomotora llamada *La Porteña* hizo su viaje inaugural por la ciudad de Buenos Aires. Ya había descarrilado en un viaje de prueba, con los directores a bordo. Según contó años después el escritor Pastor Obligado, se pusieron de acuerdo para no decir nada.\nEsa línea la habían empezado comerciantes porteños y en 1863 la tomó la provincia, que la administró con ganancia. Con el Central Argentino, de Rosario a Córdoba, el trato fue otro. El Estado le aseguró a la empresa, formada con capital británico, una ganancia del 7 % anual durante cuarenta años y le entregó una legua de tierra (unos cinco kilómetros) a cada lado de la vía, con la condición de poblarla. Los rieles llegaron a Córdoba en 1870.\nPara entonces había algo más de setecientos kilómetros de vías en el país.",
                         "tip": "Una ganancia asegurada quiere decir que, si el tren daba menos, la diferencia la ponía el Estado. Alberdi lo había pedido en 1852: proteger a esas empresas sin reparar en medios.",
                     },
                     {
@@ -58,12 +58,12 @@ WEEK = {
                     },
                     {
                         "h": "La fiebre y la ciudad vacía",
-                        "r": "A fines de enero de 1871 aparecieron los primeros casos de fiebre amarilla en San Telmo. Casi la mitad de los habitantes de Buenos Aires había nacido en Europa o en un país vecino, y muchos vivían amontonados en **conventillos**, casas grandes alquiladas por pieza. No había cloacas.\nNadie sabía que la enfermedad la transmite un mosquito. Culparon a la suciedad y a los inquilinos: los desalojaron y quemaron sus cosas. Los que podían se fueron. Un tren llevaba los cuerpos de noche a un cementerio nuevo, el de la Chacarita.\nEn cinco meses murieron unas **14.000 personas**, cerca del 8 % de la ciudad. Hay dos recuentos de la época, 13.614 y 13.763, y están muy cerca uno del otro.",
+                        "r": "A fines de enero de 1871 aparecieron los primeros casos de fiebre amarilla en San Telmo. Casi la mitad de los habitantes de Buenos Aires había nacido en Europa o en un país vecino, y muchos vivían amontonados en **conventillos**, casas grandes alquiladas por pieza. No había cloacas.\nNadie sabía que la enfermedad la transmite un mosquito. Culparon a la suciedad y a los inquilinos: los desalojaron y quemaron sus cosas. Los que podían se fueron. Un tren llevaba los cuerpos de noche a un cementerio nuevo, el de la Chacarita.\nEn cinco meses murieron unas **14.000 personas**, alrededor del 7 % de la ciudad. La cifra oficial fue de 13.614. Tres de cada cuatro eran inmigrantes.",
                         "more": ["Por qué las epidemias empujaron a las ciudades a hacer cloacas y agua corriente está en la semana 78."],
                     },
                     {
                         "h": "1880: la capital se gana a tiros",
-                        "r": "El último choque fue por la ciudad. En 1880 el presidente saliente, Nicolás Avellaneda, apoyaba a Julio Argentino Roca. El gobernador de Buenos Aires, Carlos Tejedor, también quería la presidencia y armó a sus milicias. Avellaneda sacó el gobierno de la ciudad y se instaló en Belgrano, que entonces era un pueblo aparte.\nEn junio se peleó en los bordes de Buenos Aires: en los Corrales y en los puentes del Riachuelo. Los muertos se calculan entre mil y tres mil, sin un recuento seguro. Perdió la provincia.\nEn septiembre el Congreso **federalizó** la ciudad: la separó de su provincia y la puso bajo el gobierno nacional. Roca asumió en octubre. La Constitución ya la nombraba capital en 1853. La reforma de 1860 lo había dejado para una ley, y la ley tardó veinte años.",
+                        "r": "El último choque fue por la ciudad. En 1880 el presidente saliente, Nicolás Avellaneda, apoyaba a Julio Argentino Roca. El gobernador de Buenos Aires, Carlos Tejedor, también quería la presidencia y armó a sus milicias. Avellaneda sacó el gobierno de la ciudad y se instaló en Belgrano, que entonces era un pueblo aparte.\nEn junio se peleó en los bordes de Buenos Aires: en los Corrales y en los puentes del Riachuelo. Los muertos se cuentan en miles: un trabajo reciente habla de cerca de tres mil, pero no hay un recuento seguro. Perdió la provincia.\nEn septiembre el Congreso **federalizó** la ciudad: la separó de su provincia y la puso bajo el gobierno nacional. Roca asumió en octubre. La Constitución ya la nombraba capital en 1853. La reforma de 1860 lo había dejado para una ley, y la ley tardó veinte años.",
                     },
                 ],
             },
@@ -79,7 +79,7 @@ WEEK = {
                     },
                     {
                         "h": "Sarmiento: la escuela para el que ya está",
-                        "r": "Sarmiento compartía el desprecio por la vida del gaucho, y sacaba otra conclusión: había que educar a todos, y sin demora. En San Juan, en plena guerra, sus enemigos le reprochaban haber convertido una iglesia en escuela.\nComo presidente impulsó las **escuelas normales**, las que forman maestros. La de Paraná abrió en 1871, en el edificio donde había funcionado el gobierno de la Confederación. Para enseñar en ellas hizo traer docentes de los Estados Unidos. Llegaron unos sesenta y cinco, casi todas mujeres, en tres décadas. Muchas pasaban primero por Paraná para aprender castellano.\nMary Olstine Graham, de Misuri, llegó en 1879. Trabajó en San Juan y después fundó la normal de La Plata, que dirigió hasta su muerte.",
+                        "r": "Sarmiento compartía el desprecio por la vida del gaucho, y sacaba otra conclusión: había que educar a todos, y sin demora. En San Juan, en plena guerra, sus enemigos le reprochaban haber convertido una iglesia en escuela.\nComo presidente impulsó las **escuelas normales**, las que forman maestros. La de Paraná abrió en 1871, en el edificio donde había funcionado el gobierno de la Confederación. Para enseñar en ellas hizo traer docentes de los Estados Unidos. Llegaron unos sesenta y cinco, casi todas mujeres, en tres décadas. Muchas pasaban primero por Paraná para aprender castellano.\nNo todas lo lograron. Mary Olstine Graham llegó en 1879 y trabajó en San Juan. En 1888 pasó a la normal de La Plata, que dirigió hasta su muerte, en 1902.",
                         "tip": "Las escuelas no empezaron de cero con él. Hacia 1870, casi la mitad de los alumnos de Buenos Aires iba a escuelas que no eran del Estado, y la Argentina ya leía más que Chile o Brasil.",
                     },
                     {
@@ -100,7 +100,7 @@ WEEK = {
                     },
                     {
                         "h": "Cambió a medias: las mujeres y la escuela",
-                        "r": "En abril de 1859 Juana Manso, escritora y periodista, se hizo cargo en Buenos Aires de una escuela donde chicas y chicos estudiaban juntos. Ganaba menos que un varón en el mismo puesto. Hubo vecinos que apedrearon el edificio. En 1865 el jefe de las escuelas, un sacerdote, ordenó sacar a los varones de más de ocho años. Ella misma contó que los chicos lloraban al irse. En septiembre renunció.\nSiguió con una revista para maestros y con conferencias públicas, algo que hasta entonces hacían solo los varones. En una le tiraron piedras al local. Se había hecho protestante. Murió en 1875 y la enterraron en el cementerio británico, porque no aceptó los sacramentos católicos que le pedían para entrar en el de la ciudad.\nLa docencia terminó siendo la gran puerta de las mujeres al trabajo con título. Con los años llegaron a ser más del 80 % de los maestros. Los cargos de arriba siguieron siendo de varones.",
+                        "r": "En abril de 1859 Juana Manso, escritora y periodista, se hizo cargo en Buenos Aires de una escuela donde chicas y chicos estudiaban juntos. Ganaba menos que un varón en el mismo puesto. En 1865 el jefe de las escuelas, un sacerdote, ordenó sacar a los varones de más de ocho años. Ella misma contó que los chicos lloraban al irse. En septiembre renunció.\nSiguió con una revista para maestros y con conferencias públicas, algo que hasta entonces hacían solo los varones. En una le tiraron piedras al local. Se había hecho protestante. Murió en 1875 y la enterraron en el cementerio británico, porque no aceptó los sacramentos católicos que le pedían para entrar en el de la ciudad.\nLa docencia terminó siendo la gran puerta de las mujeres al trabajo con título. Con los años llegaron a ser más del 80 % de los maestros. Los cargos de arriba siguieron siendo de varones.",
                     },
                     {
                         "h": "Siguió igual: el gaucho y el juez",
@@ -123,7 +123,7 @@ WEEK = {
         derechos="dp",
         traduccion="original",
         vista=[["el texto original de 1853, sin las reformas posteriores, transcripto en Wikisource desde la edición de Ravignani", "https://es.wikisource.org/wiki/Constituci%C3%B3n_de_la_Naci%C3%B3n_Argentina_(1853)"]],
-        contexto="Las tropas de la Confederación sitiaban Buenos Aires mientras el congreso discutía. El diputado Facundo Zuviría, de Salta, propuso esperar: primero la paz y el estudio del país, después la ley. Perdió la votación. En unos diez días se aprobó todo, artículo por artículo. Sobre la mesa estaban la Constitución de los Estados Unidos, en una mala traducción, el proyecto de Alberdi y la Constitución argentina fallida de 1826.",
+        contexto="Las tropas de la Confederación sitiaban Buenos Aires mientras el congreso discutía. El presidente del congreso, el salteño Facundo Zuviría, pidió esperar: no le parecía el momento. Seis diputados le contestaron uno tras otro, y perdió. En unos diez días se aprobó todo, artículo por artículo. Sobre la mesa estaban la Constitución de los Estados Unidos, que fue el modelo principal, el proyecto de Alberdi y la Constitución argentina fallida de 1826.",
         quien="Sobre todo abogados, y algunos curas, enviados por las provincias. Algunos representaban a una que no era la suya. Todos eran varones y todos sabían leer, en un país donde eso era raro.",
         para_quien="Para las provincias, que tenían que jurarla. También para alguien que todavía no estaba: el europeo que dudaba en subirse al barco. El Preámbulo lo nombra, y varios artículos le prometen cosas concretas.",
         tramos=[
@@ -268,23 +268,23 @@ WEEK = {
         ["*Juana Paula Manso* (EUDEM): las conferencias, las piedras y el entierro", "https://eudem.mdp.edu.ar/admin/img/ebook/Juana%20Paula%20Manso.pdf"],
         ["José Hernández, *El gaucho Martín Fierro* (1872), Project Gutenberg", "https://www.gutenberg.org/ebooks/14765"],
         ["José Hernández, *La vuelta de Martín Fierro* (1879), Project Gutenberg", "https://www.gutenberg.org/ebooks/15066"],
-        ["Cronología de José Hernández, Biblioteca Virtual Miguel de Cervantes", "https://cervantesvirtual.com/portales/jose_hernandez/autor_cronologia/"],
-        ["Cancillería argentina, ficha de Mary Olstine Graham", "https://eeeuu.cancilleria.gob.ar/userfiles/mary_olstine_graham.pdf"],
-        ["*Diario de Cuyo*, «Idea de prócer»: los sesenta y cinco docentes estadounidenses", "https://www.diariodecuyo.com.ar/noticias/idea-de-procer-775013.html"],
+        ["Juan José Castro, *Estudio sobre los ferrocarriles sud-americanos* (Montevideo, 1893): el contrato del Central Argentino, la garantía del 7 % y la legua a cada lado", "https://doi.org/10.3931/e-rara-76814"],
+        ["Pastor S. Obligado, «El primer ferrocarril», en *Tradiciones argentinas* (1900): el descarrilamiento de la prueba", "https://es.wikisource.org/wiki/El_primer_ferrocarril"],
+        ["Miguel Ángel De Marco, *La unión nacional* (Historia Viva): Pavón y las explicaciones de la retirada", "https://ar.ternium.com/media/xppcitdc/historiaviva-la_union_nacional-miguel_angel_de_marco.pdf"],
+        ["Manuel José García-Mansilla, «Aportes inéditos sobre la historia del Congreso General Constituyente de 1853», *Revista Jurídica Austral* 4 (2023): las cartas de Zuviría, los redactores y el modelo estadounidense", "https://ojs.austral.edu.ar/index.php/juridicaaustral/article/view/1145/1304"],
+        ["Lucas Glasman, «“Fuego a los conventillos”» (Universidad Nacional de Río Cuarto, 2024): la cifra oficial de la fiebre amarilla, los desalojos y las quemas", "https://www2.hum.unrc.edu.ar/ojs/index.php/erasmus/article/view/1976/2042"],
+        ["Laura Graciela Rodríguez, «Las maestras norteamericanas que trajo Sarmiento y las que vinieron después», *Revista Brasileira de História da Educação* 22 (2022)", "https://www.redalyc.org/articulo.oa?id=576170157038"],
+        ["Gastón Scalfaro, «De la muerte en el desierto a la conquista de Buenos Aires: la batalla de Olivera», Jornadas Interescuelas (2017): los combates de junio de 1880 y los muertos", "https://www.aacademica.org/000-019/745"],
         ["«Chacho Peñaloza», Wikipedia en castellano: la cronología de 1862 y 1863", "https://es.wikipedia.org/wiki/Chacho_Pe%C3%B1aloza"],
-        ["«Constitución argentina de 1853», Wikipedia en castellano: el congreso, Zuviría y los redactores", "https://es.wikipedia.org/wiki/Constituci%C3%B3n_argentina_de_1853"],
-        ["«Batalla de Pavón», Wikipedia en castellano: las explicaciones de la retirada", "https://es.wikipedia.org/wiki/Batalla_de_Pav%C3%B3n"],
-        ["«Revolución de 1880», Wikipedia en castellano: el sitio, Belgrano y los muertos", "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1880"],
-        ["«Fiebre amarilla en Buenos Aires», Wikipedia en castellano: los dos recuentos y los desalojos", "https://es.wikipedia.org/wiki/Fiebre_amarilla_en_Buenos_Aires"],
-        ["«Juana Manso», Wikipedia en castellano, con datos de Lidia Lewkowicz: la escuela, la renuncia y el entierro", "https://es.wikipedia.org/wiki/Juana_Manso"],
-        ["«Historia del ferrocarril en la Argentina», Wikipedia en castellano, con datos de Cuccorese y Scalabrini Ortiz", "https://es.wikipedia.org/wiki/Historia_del_ferrocarril_en_la_Argentina"],
+        ["«Fiebre amarilla en Buenos Aires», Wikipedia en castellano: las cloacas y el tren a la Chacarita", "https://es.wikipedia.org/wiki/Fiebre_amarilla_en_Buenos_Aires"],
+        ["«Historia del ferrocarril en la Argentina», Wikipedia en castellano: la línea del Oeste y la llegada a Córdoba", "https://es.wikipedia.org/wiki/Historia_del_ferrocarril_en_la_Argentina"],
         ["«Escuela Normal Superior José María Torres», Wikipedia en castellano: la normal de Paraná y las becas", "https://es.wikipedia.org/wiki/Escuela_Normal_Superior_Jos%C3%A9_Mar%C3%ADa_Torres"],
     ],
     "dudas": [
         "No hay un solo relato de la muerte del Chacho. La versión más repetida dice que Irrazábal lo mató ya rendido; Hernández escribió que lo apuñalaron dormido. Lo de su mujer barriendo la plaza encadenada lo encontramos contado, sin un documento de la época.",
         "A Sarmiento se le atribuye una carta que aconseja no ahorrar sangre de gauchos. Circula con fechas distintas y no vimos el original, así que no la citamos.",
         "No pudimos abrir el libro de Ariel de la Fuente ni los de Fermín Chávez: los contamos por la presentación de la editorial, por reseñas y por artículos de otros.",
-        "El ancho de las tierras que recibió el Central Argentino cambia según el autor: media legua o una legua a cada lado de la vía. No lo confirmamos con el contrato.",
-        "El primer viaje de *La Porteña*, la ganancia del 7 % del Central Argentino, las piedras contra la escuela de Juana Manso y los muertos de 1880 los tomamos de Wikipedia y de los libros que cita. Para 1880 las cifras van de mil a tres mil y no encontramos un recuento de la época.",
+        "No encontramos un recuento de los muertos de 1880 hecho en la época. Los trabajos que pudimos leer hablan de miles, y uno de cerca de tres mil.",
+        "El descarrilamiento de la prueba de *La Porteña* lo cuenta Pastor Obligado en un libro de 1900, con ánimo de anécdota. No vimos un documento de 1857.",
     ],
 }
