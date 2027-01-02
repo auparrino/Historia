@@ -23,8 +23,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una independencia que nadie reconoció",
-                        "r": "Francia gobernaba Vietnam, Camboya y Laos desde el siglo XIX: la **Indochina francesa**. En 1940 entró Japón y dejó a los franceses administrando. Entre 1944 y 1945 hubo una hambruna terrible en el norte. Japoneses y franceses se llevaban el arroz, las inundaciones arruinaron la cosecha y los bombardeos estadounidenses cortaban los caminos.\nCuando Japón se rindió, el **Viet Minh** ocupó el vacío. Era un frente por la independencia dirigido por comunistas, con Ho Chi Minh a la cabeza. El 2 de septiembre de 1945, Ho declaró la independencia en Hanói.\nHo había pedido ayuda a Estados Unidos varias veces. No la tuvo. Francia quiso recuperar su colonia, las conversaciones fracasaron y en 1946 empezó la guerra.",
-                        "warn": "Ho Chi Minh habló de más de dos millones de muertos de hambre. Las estimaciones van de 400.000 a 2 millones. La hambruna está fuera de duda; su tamaño se discute.",
+                        "r": "Francia gobernaba Vietnam, Camboya y Laos desde el siglo XIX: la **Indochina francesa**. En 1940 entró Japón y dejó a los franceses administrando. Entre 1944 y 1945 hubo una hambruna terrible en el norte. Japoneses y franceses se llevaban el arroz, las inundaciones arruinaron la cosecha y los bombardeos estadounidenses cortaban las vías por donde subía el arroz del sur.\nCuando Japón se rindió, el **Viet Minh** ocupó el vacío. Era un frente por la independencia dirigido por comunistas, con Ho Chi Minh a la cabeza. El 2 de septiembre de 1945, Ho declaró la independencia en Hanói.\nHo había pedido ayuda a Estados Unidos varias veces. No la tuvo. Francia quiso recuperar su colonia, las conversaciones fracasaron y en 1946 empezó la guerra.",
+                        "warn": "Ho Chi Minh habló de más de dos millones de muertos de hambre. Los cálculos franceses hablan de 600.000 a 700.000; los oficiales vietnamitas, de 1 a 2 millones. La hambruna está fuera de duda; su tamaño se discute.",
                     },
                     {
                         "h": "Dien Bien Phu: el arroz llegó en bicicleta",
@@ -41,7 +41,7 @@ WEEK = {
                     },
                     {
                         "h": "My Lai, 16 de marzo de 1968",
-                        "r": "Esa mañana una compañía del ejército de Estados Unidos entró en My Lai, una aldea de Son My, en la costa central. Esperaba encontrar guerrilleros. Encontró mujeres, chicos y viejos que preparaban el desayuno. Los soldados los mataron durante horas. El informe del ejército registra también violaciones. Una investigación militar contó 347 muertos; Vietnam, que suma otro caserío, cuenta **504**.\nHugh Thompson, piloto de un helicóptero de reconocimiento, vio los cuerpos desde el aire. Bajó, se plantó entre los soldados y unos civiles escondidos en un refugio, y avisó a sus artilleros que tiraran si los atacaban. Con sus compañeros Lawrence Colburn y Glenn Andreotta sacó de ahí a unas once personas y rescató a un nene de una zanja.\nDenunció la matanza ese mismo día. Sus jefes la taparon. Se supo en 1969, por el periodista Seymour Hersh.",
+                        "r": "Esa mañana una compañía del ejército de Estados Unidos entró en My Lai, una aldea de Son My, en la costa central. Esperaba encontrar guerrilleros. Encontró mujeres, chicos y viejos que preparaban el desayuno. Los soldados los mataron durante horas. El informe del ejército registra también violaciones. Una investigación militar contó 347 muertos; Vietnam, que suma otro caserío, cuenta **504**.\nHugh Thompson, piloto de un helicóptero de reconocimiento, vio los cuerpos desde el aire. Bajó, se plantó entre los soldados y unos civiles escondidos en un refugio, y avisó a sus artilleros que tiraran si los atacaban. Con sus compañeros Lawrence Colburn y Glenn Andreotta hizo salir de ahí a unas diez personas, que otros helicópteros se llevaron, y rescató a un nene de una zanja llena de cuerpos.\nDenunció la matanza ese mismo día. Sus jefes la taparon. Se supo en 1969, por el periodista Seymour Hersh.",
                         "warn": "Hubo un solo condenado, el teniente William Calley: prisión perpetua, por al menos veintidós asesinatos. Nixon lo sacó de la cárcel y lo mandó a arresto domiciliario, donde pasó menos de cuatro años.",
                     },
                     {
@@ -50,7 +50,7 @@ WEEK = {
                     },
                     {
                         "h": "Camboya, año cero",
-                        "r": "Trece días antes, el 17 de abril de 1975, los **jemeres rojos** habían entrado en Phnom Penh. Eran comunistas camboyanos («jemer» es el nombre del pueblo mayoritario) y los dirigía Saloth Sar, que se hacía llamar **Pol Pot**. Vaciaron las ciudades y mandaron a la gente a cultivar arroz en comunas vigiladas.\nQuisieron abolir la moneda, el comercio y la propiedad privada. Persiguieron la religión: de unos 70.000 monjes budistas quizás quedaron menos de 2.000. La gente murió de hambre, de agotamiento, de enfermedad y por ejecuciones.\nUna escuela secundaria de la capital se convirtió en la cárcel **S-21**, o Tuol Sleng. A los presos los fotografiaban, los torturaban hasta que confesaban y los mataban. Pasaron por ahí más de 14.000 personas; la lista más larga, del tribunal, tiene unas 18.000. Sobrevivieron muy pocas.\nEl régimen cayó en enero de **1979**, cuando Vietnam, que ya era su enemigo, invadió.",
+                        "r": "Trece días antes, el 17 de abril de 1975, los **jemeres rojos** habían entrado en Phnom Penh. Eran comunistas camboyanos («jemer» es el nombre del pueblo mayoritario) y los dirigía Saloth Sar, que se hacía llamar **Pol Pot**. Vaciaron las ciudades y mandaron a la gente a cultivar arroz en comunas vigiladas.\nQuisieron abolir la moneda, el comercio y la propiedad privada. Persiguieron la religión: de unos 70.000 monjes budistas quizás quedaron menos de 2.000. La gente murió de hambre, de agotamiento, de enfermedad y por ejecuciones.\nUna escuela secundaria de la capital se convirtió en la cárcel **S-21**, o Tuol Sleng. A los presos los fotografiaban, los torturaban hasta que confesaban y los mataban. El tribunal que juzgó a su jefe contó al menos 12.273 presos; una lista posterior, hecha con más documentos, llegó a 15.101. Sobrevivieron muy pocos.\nEl régimen cayó en enero de **1979**, cuando Vietnam, que ya era su enemigo, invadió.",
                     },
                 ],
             },
@@ -64,7 +64,7 @@ WEEK = {
                     },
                     {
                         "h": "También era una guerra entre vietnamitas",
-                        "r": "El Sur no era un decorado. Tenía ejército propio, católicos y budistas que no querían vivir bajo un gobierno comunista, y familias con un hijo en cada bando. Más de 200.000 soldados del Sur murieron.\nEl Norte tampoco pensaba todo igual. La historiadora Lien-Hang Nguyen muestra que unos dirigentes querían primero reconstruir su mitad y otros, primero, unificar el país. Ganaron los segundos, con **Le Duan**, que desplazó a sus rivales y armó un Estado policial. Ho Chi Minh, el rostro que todos conocemos, ya no era el que más decidía.\nPor eso hay quien la llama guerra de liberación y quien la llama invasión del Norte. Cada nombre se apoya en una parte de lo que pasó.",
+                        "r": "El Sur no era un decorado. Tenía ejército propio, católicos y budistas que no querían vivir bajo un gobierno comunista, y familias con un hijo en cada bando. Murieron unos 220.000 soldados del Sur; según quién cuente, entre 185.000 y 254.000.\nEl Norte tampoco pensaba todo igual. La historiadora Lien-Hang Nguyen muestra que unos dirigentes querían primero reconstruir su mitad y otros, primero, unificar el país. Ganaron los segundos, con **Le Duan**, que desplazó a sus rivales y armó un Estado policial. Ho Chi Minh, el rostro que todos conocemos, ya no era el que más decidía.\nPor eso hay quien la llama guerra de liberación y quien la llama invasión del Norte. Cada nombre se apoya en una parte de lo que pasó.",
                     },
                     {
                         "h": "Las que mantenían abierto el camino",
@@ -92,21 +92,21 @@ WEEK = {
                             "rows": [
                                 ["Hirschman, Preston y Loi (1995), con encuestas", "Entre 791.000 y 1.141.000, de 1965 a 1975"],
                                 ["Gobierno de Vietnam (1995)", "2 millones de civiles y 1,1 millones de combatientes de su lado, de 1955 a 1975"],
-                                ["Obermeyer y otros (2008), con encuestas", "3,8 millones, de 1955 a 2002"],
+                                ["Obermeyer y otros (2008), con encuestas", "3,8 millones de muertes violentas, de 1955 a 2002, con un margen de 2,2 a 5,9 millones"],
                             ],
                         },
                     },
                     {
                         "h": "Un país unido, y mucha gente que se fue",
-                        "r": "En julio de 1976 nació la República Socialista de Vietnam, y Saigón pasó a llamarse Ciudad Ho Chi Minh. Los vencedores mandaron a oficiales y funcionarios del Sur a **campos de reeducación**: trabajo forzado, hambre y clases de política. Los cálculos más prudentes hablan de 200.000 a 300.000 detenidos. Algunos pasaron ahí más de diez años.\nCientos de miles de personas escaparon por mar. Unos 800.000 de estos **«balseros»** llegaron a otros países entre 1975 y 1995. Nadie sabe cuántos murieron en el camino; las estimaciones van de decenas de miles a cientos de miles.\nHoy hay barrios vietnamitas grandes en muchas ciudades del mundo. Varios de los libros del final los escribieron hijos de esa salida.",
+                        "r": "En julio de 1976 nació la República Socialista de Vietnam, y Saigón pasó a llamarse Ciudad Ho Chi Minh. Los vencedores mandaron a oficiales y funcionarios del Sur a **campos de reeducación**: trabajo forzado, hambre y clases de política. Un funcionario vietnamita habló en 1987 de cerca de un millón de personas; la mayoría, dijo, estuvo días o semanas. Otros cálculos hablan de 200.000 a 300.000 detenidos. Algunos pasaron ahí más de diez años.\nCientos de miles de personas escaparon por mar. Unos 800.000 de estos **«balseros»** llegaron a otros países entre 1975 y 1995. Nadie sabe cuántos murieron en el camino; las estimaciones van de decenas de miles a cientos de miles.\nHoy hay barrios vietnamitas grandes en muchas ciudades del mundo. Varios de los libros del final los escribieron hijos de esa salida.",
                     },
                     {
                         "h": "La justicia tardó treinta años",
-                        "r": "Cuando Vietnam echó a los jemeres rojos, la política de bloques pudo más que el horror. Para Estados Unidos y China, Vietnam era el enemigo. Así, los jemeres rojos conservaron el asiento de Camboya en la ONU y después lo compartieron con otros grupos en el exilio.\nUn tribunal con jueces camboyanos y de la ONU empezó a juzgar recién en este siglo. En 2010 condenó a Duch, el jefe de S-21. En noviembre de 2018 condenó a dos dirigentes, Nuon Chea y Khieu Samphan, por genocidio contra los vietnamitas de Camboya; a Nuon Chea, también por el de los cham. Nuon Chea murió en 2019, antes de que se resolviera su apelación. El tribunal cerró en 2022 con tres condenados en total. Pol Pot nunca llegó a ese tribunal.\nEn Indonesia no hubo juicio a los responsables de la matanza.",
+                        "r": "Cuando Vietnam echó a los jemeres rojos, la política de bloques pudo más que el horror. Para Estados Unidos y China, Vietnam era el enemigo. Así, los jemeres rojos conservaron el asiento de Camboya en la ONU y después lo compartieron con otros grupos en el exilio.\nUn tribunal con jueces camboyanos y de la ONU empezó a juzgar recién en este siglo. En 2010 condenó a Duch, el jefe de S-21. En noviembre de 2018 condenó a dos dirigentes, Nuon Chea y Khieu Samphan, por genocidio contra los vietnamitas de Camboya; a Nuon Chea, también por el de los cham. Nuon Chea murió en 2019, antes de que se resolviera su apelación. La condena de Khieu Samphan quedó firme en 2022. Ese año terminó el último juicio, con tres condenados en total. Pol Pot nunca llegó a ese tribunal.\nEn Indonesia no hubo juicio a los responsables de la matanza.",
                     },
                     {
                         "h": "Cada país recuerda a su manera",
-                        "r": "En Washington hay un muro negro con más de 58.000 nombres, obra de Maya Lin, de 1982. Los vietnamitas no figuran. En Vietnam el relato oficial habla de una victoria nacional, y los muertos del ejército del Sur casi no tienen lugar en él. El escritor Bao Ninh, que peleó por el Norte, publicó una novela sin héroes y fue mal recibida por las autoridades.\nEn Phnom Penh, S-21 es un museo con las fotos de los presos. Muchas caras siguen sin nombre.\nTambién recuerda el suelo. En los tres países quedaron bombas sin explotar, y en Vietnam la dioxina sigue en algunas zonas. El gobierno vietnamita atribuye al agente naranja millones de enfermos; Estados Unidos discute esa cifra.",
+                        "r": "En Washington hay un muro negro con más de 58.000 nombres, obra de Maya Lin, de 1982. Los vietnamitas no figuran. En Vietnam el relato oficial habla de una victoria nacional, y los muertos del ejército del Sur casi no tienen lugar en él. El escritor Bao Ninh, que peleó por el Norte, publicó en 1990 una novela sin héroes. La premiaron, y después el Partido Comunista la prohibió durante años.\nEn Phnom Penh, S-21 es un museo con las fotos de los presos. Muchas caras siguen sin nombre.\nTambién recuerda el suelo. En los tres países quedaron bombas sin explotar, y en Vietnam la dioxina sigue en algunas zonas. El gobierno vietnamita atribuye al agente naranja millones de enfermos; Estados Unidos discute esa cifra.",
                     },
                 ],
             },
@@ -131,7 +131,7 @@ WEEK = {
             ),
             tramo(
                 "Sigue la lista de cargos contra Francia, ordenada como la que los colonos le habían hecho al rey Jorge. Sobre la política: «Han construido más cárceles que escuelas». Sobre la economía: se quedaron con los arrozales, las minas y los bosques, e inventaron impuestos. Cuenta que en 1940 entregaron el país a Japón y que por la hambruna murieron «más de dos millones» de compatriotas.",
-                [["entregaron el país", "las autoridades francesas dejaron entrar al ejército japonés en 1940"], ["más de dos millones", "es la cifra de Ho; los cálculos van de 400.000 a 2 millones"]],
+                [["entregaron el país", "las autoridades francesas dejaron entrar al ejército japonés en 1940"], ["más de dos millones", "es la cifra de Ho; los cálculos franceses hablan de 600.000 a 700.000, y los oficiales vietnamitas, de 1 a 2 millones"]],
             ),
             tramo(
                 "Saca entonces una conclusión de abogado: el país había dejado de ser colonia francesa al pasar a manos de Japón. «La verdad es que arrancamos nuestra independencia a los japoneses y no a los franceses». Por eso anula los tratados con Francia.\nTermina con un aviso: Vietnam tiene derecho a ser libre, «y de hecho ya lo es», y su pueblo va a dar la vida y los bienes para defenderlo.",
@@ -238,7 +238,7 @@ WEEK = {
     ],
     "seguir": [
         obra("memorias", "Loung Ung", "Se lo llevaron. Recuerdos de una niña de Camboya", 2000, "Tenía cinco años cuando vaciaron Phnom Penh. Cuenta el hambre y la pérdida de su familia desde los ojos de una nena."),
-        obra("novela", "Bao Ninh", "El dolor de la guerra", 1991, "Un veterano del Norte junta los restos de sus compañeros y los de su propia vida. La guerra vista desde el lado que ganó, sin ningún triunfo."),
+        obra("novela", "Bao Ninh", "El dolor de la guerra", 1990, "Un veterano del Norte junta los restos de sus compañeros y los de su propia vida. La guerra vista desde el lado que ganó, sin ningún triunfo."),
         obra("novela", "Viet Thanh Nguyen", "El simpatizante", 2015, "Un espía comunista se va de Saigón con los vencidos y termina en Estados Unidos. Ganó el Pulitzer. Es ácida y divertida, y se burla de las películas de Hollywood sobre Vietnam."),
         obra("historia", "Lien-Hang Nguyen", "Hanoi's War", 2012, "Para ver la guerra desde la mesa donde decidía el Norte. Está en inglés."),
         obra("historia", "David Chandler", "Voices from S-21", 1999, "Un historiador lee el archivo de la cárcel y se pregunta cómo alguien llega a trabajar ahí. Es muy duro. Está en inglés."),
@@ -253,11 +253,7 @@ WEEK = {
         ["Robert McNamara, memorándum a Johnson (julio de 1965), *FRUS*, doc. 67", "https://history.state.gov/historicaldocuments/frus1964-68v03/d67"],
         ["Notas de la reunión del 21 de julio de 1965, *FRUS*, doc. 71", "https://history.state.gov/historicaldocuments/frus1964-68v03/d71"],
         ["Conferencia de prensa de Johnson, 28 de julio de 1965, The American Presidency Project", "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1038"],
-        ["Oficina del Historiador del Departamento de Estado: Dien Bien Phu", "https://history.state.gov/milestones/1953-1960/dien-bien-phu"],
-        ["Oficina del Historiador: el golfo de Tonkín y la escalada", "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin"],
-        ["Oficina del Historiador: el final de la guerra", "https://history.state.gov/milestones/1969-1976/ending-vietnam"],
         ["Archivo Nacional de Estados Unidos: los muertos de la guerra", "https://www.archives.gov/research/military/vietnam-war/casualty-statistics"],
-        ["Archivo Nacional de Estados Unidos: los Papeles del Pentágono", "https://www.archives.gov/research/pentagon-papers"],
         ["Informe Peers sobre My Lai (1970), Universidad de Houston", "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm"],
         ["New Georgia Encyclopedia, «William Calley Jr. and the My Lai Massacre»", "https://www.georgiaencyclopedia.org/articles/history-archaeology/william-calley-jr-and-the-my-lai-massacre/"],
         ["Jeanne y Steven Stellman, sobre los herbicidas, *American Journal of Public Health* (2018)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5944896"],
@@ -265,7 +261,6 @@ WEEK = {
         ["Dtinews (Vietnam), fotos y cifras de Dien Bien Phu, 7 de mayo de 2026", "https://dtinews.dantri.com.vn/print/20260507081344601.htm"],
         ["Universidad de California en Santa Bárbara, presentación de *Choosing War*, de Logevall (1999)", "https://news.ucsb.edu/1999/011258/us-leaders-chose-war-over-negotiation-vietnam"],
         ["Mesa de reseñas de *Triumph Forsaken*, con respuesta de Moyar, H-Diplo (2007)", "https://issforum.org/roundtables/PDF/TriumphForsaken-Moyar.pdf"],
-        ["Robert Denning, reseña de *Hanoi's War*, *Origins*, Universidad Estatal de Ohio (2013)", "https://origins.osu.edu/review/hanoi-central"],
         ["UCLA, sobre el estudio de Patrick Heuveline de los muertos de Camboya (2015)", "https://newsroom.ucla.edu/releases/ucla-demographer-produces-best-estimate-yet-of-cambodias-death-toll-under-pol-pot"],
         ["Ben Kiernan y Taylor Owen, «Making More Enemies than We Kill?», *The Asia-Pacific Journal* (2015): la corrección de la cifra de bombas", "https://apjjf.org/ben-kiernan/4313"],
         ["*Foreign Policy*, «Cambodia Confronts the G Word» (2010): lo que dice David Chandler sobre los cham", "https://foreignpolicy.com/2010/01/08/cambodia-confronts-the-g-word/"],
@@ -274,15 +269,20 @@ WEEK = {
         ["Nota sobre las listas de la embajada en Yakarta, *FRUS*, 1964-1968, XXVI, doc. 185", "https://history.state.gov/historicaldocuments/frus1964-68v26/d185"],
         ["Encyclopedia.com, «Nguyen Thi Dinh (1920-1992)»", "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nguyen-thi-dinh-1920-1992"],
         ["Yale, resumen de «The Cambodian Genocide, 1975-1979», de Ben Kiernan (2004)", "https://seasia.yale.edu/node/1185"],
-        ["Wikipedia, «Khmer Rouge Tribunal»: las condenas y el cierre", "https://en.wikipedia.org/wiki/Khmer_Rouge_Tribunal"],
-        ["Wikipedia, «Vietnam War casualties»: las estimaciones y sus autores", "https://en.wikipedia.org/wiki/Vietnam_War_casualties"],
-        ["Wikipedia, «Hugh Thompson Jr.»: lo que hizo la tripulación en My Lai", "https://en.wikipedia.org/wiki/Hugh_Thompson_Jr."],
+        ["Ziad Obermeyer y otros, «Fifty years of violent war deaths from Vietnam to Bosnia», *BMJ* (2008)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440905/"],
+        ["Hugh Thompson y Lawrence Colburn cuentan My Lai, Academia Naval de Estados Unidos", "https://www.usna.edu/Ethics/_files/documents/ThompsonPg1-28_Final.pdf"],
+        ["Tribunal de Camboya (ECCC), informe 2018-2022: las condenas y las apelaciones", "https://www.eccc.gov.kh/sites/default/files/publications/ECCC%27s%20Court%20Report%202018-2022%20-%20ENG.pdf"],
+        ["*The Cambodia Daily* (2016), en el archivo del DC-Cam: las listas de presos de S-21", "https://d.dccam.org/Archives/Chronology/pdf/Memo_From_Judge_Revises_S-21_Prisoner_Total_to_Over_15,000-The_Cambodia_Daily.pdf"],
+        ["Geoffrey Gunn, «The Great Vietnamese Famine of 1944-45 Revisited», *The Asia-Pacific Journal* (2011)", "https://apjjf.org/wp-content/uploads/2023/11/article-2768.pdf"],
+        ["Entrevista a Lien-Hang Nguyen sobre *Hanoi's War*, History News Network", "https://www.historynewsnetwork.org/article/the-vietnam-war-as-youve-never-seen-it-from-hanoi-"],
+        ["*The New York Review of Books* (2018), sobre los libros de Robinson y Melvin: la matanza de Indonesia", "https://www.nybooks.com/articles/2018/06/28/truth-about-indonesia-killing-fields/"],
+        ["Wikipedia, «Vietnam War casualties»: las cifras de Hirschman y del gobierno vietnamita", "https://en.wikipedia.org/wiki/Vietnam_War_casualties"],
     ],
     "dudas": [
-        "La novela de Bao Ninh aparece fechada en 1990 o en 1991, según la fuente. Pusimos 1991, el año que da la edición inglesa.",
         "Las citas de la Declaración de 1945 están traducidas de la versión inglesa publicada en Hanói: no pudimos cotejarlas con el texto vietnamita.",
-        "Los libros de Logevall, Moyar, Nguyen, Chandler y Robinson los contamos por reseñas, presentaciones y respuestas de los autores, no por el libro entero.",
+        "Los libros de Logevall, Moyar, Nguyen, Chandler y Robinson los contamos por entrevistas y respuestas de los autores, presentaciones y reseñas, no por el libro entero.",
         "Las 21.000 bicicletas y los 261.500 trabajadores de Dien Bien Phu son cifras oficiales vietnamitas, sin una cuenta independiente que hayamos visto.",
+        "Las cifras de Hirschman y del gobierno vietnamita, las de detenidos en los campos de reeducación y las de balseros llegados y muertos las vimos citadas por otros, no en el documento original.",
         "Quién sacó la foto de Kim Phuc se discute desde 2025: la firmaba Nick Ut, y World Press Photo suspendió esa atribución, sin dársela a otro.",
     ],
 }

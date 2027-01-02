@@ -23,8 +23,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Una palabra en el documento",
-                        "r": "En el reino de Ruanda, *tutsi* empezó nombrando a alguien rico en ganado, y *hutu*, a quien dependía de otro más poderoso. Hablaban la misma lengua, el kiñaruanda, y vivían mezclados. Hacia 1900 las palabras ya separaban a una élite del resto, pero todavía había quien cambiaba de categoría.\nBélgica gobernó el país desde la Primera Guerra Mundial. Sus funcionarios creían que eran razas distintas y que los tutsis eran superiores, así que les reservaron los cargos y los estudios. En los años treinta registraron a toda la población. Alrededor del 15 % se declaró tutsi, el 84 %, hutu, y el 1 %, twa. El dato iba en un documento que había que llevar encima.\nDesde 1959 la relación se dio vuelta: una revolución hutu, con ayuda belga, sacó a los tutsis del poder. Miles se exiliaron. El documento quedó, y ahora servía para discriminarlos.",
-                        "warn": "Vas a leer que los belgas inventaron a hutus y tutsis, o que eran tutsis todos los que tenían diez vacas. Las palabras y la desigualdad eran anteriores. Según la historiadora Alison Des Forges, en el registro cada persona declaraba su grupo. Lo que hizo la colonia fue volverlo fijo, hereditario y racial.",
+                        "r": "En el reino de Ruanda, *tutsi* empezó nombrando a alguien rico en ganado, y *hutu*, a quien dependía de otro más poderoso. Hablaban la misma lengua, el kiñaruanda, y vivían mezclados. Hacia 1900 las palabras ya separaban a una élite del resto, pero todavía había quien cambiaba de categoría.\nBélgica gobernó el país desde la Primera Guerra Mundial. Sus funcionarios creían que eran razas distintas y que los tutsis eran superiores, así que les reservaron los cargos y los estudios. En los años treinta registraron a toda la población. Alrededor del 15 % se declaró tutsi, el 84 %, hutu, y el 1 %, twa. El dato iba en una libreta de identidad que había que llevar encima.\nDesde 1959 la relación se dio vuelta: una revolución hutu, con ayuda belga, sacó a los tutsis del poder. Miles se exiliaron. El dato siguió en los documentos, y ahora servía para discriminarlos.",
+                        "warn": "Vas a leer que los belgas inventaron a hutus y tutsis, o que anotaron como tutsis a todos los que tenían diez vacas. Las palabras y la desigualdad eran anteriores, y los archivos belgas no confirman lo de las vacas, según la historiadora Petra Vervust. Alison Des Forges cuenta que cada persona declaraba su grupo. Lo que hizo la colonia fue tratarlo como una raza y volverlo mucho más difícil de cambiar.",
                     },
                     {
                         "h": "Guerra, radio y machetes",
@@ -64,7 +64,7 @@ WEEK = {
                     },
                     {
                         "h": "Lo que el mundo sabía",
-                        "r": "Bélgica, Francia, Estados Unidos y la ONU tenían información desde los primeros días. Soldados franceses, belgas e italianos llegaron rápido, evacuaron a los extranjeros y se fueron. Para ayudar en eso salieron los belgas de la escuela de Kigali: Dallaire había mandado reagrupar las tropas y los jefes belgas autorizaron la partida. Sabían que quedaban dos mil personas y milicias afuera.\nPesaba el recuerdo de Somalia, donde en 1993 habían muerto cascos azules: nadie quería repetirlo. Francia, además, había sido aliada del gobierno de Habyarimana y siguió respaldando en la ONU a las autoridades que lo reemplazaron. En los despachos se hablaba de caos, de guerra civil o de tribus. Durante semanas los dirigentes esquivaron la palabra **genocidio**, que los habría obligado a dar explicaciones.\nEl Consejo de Seguridad tenía entonces entre sus miembros a la Argentina. Votó con todos la reducción de las tropas, el 21 de abril. Diez días después, con Chequia, Nueva Zelanda y España, empujó para que la ONU hiciera algo.",
+                        "r": "Bélgica, Francia, Estados Unidos y la ONU tenían información desde los primeros días. Soldados franceses, belgas e italianos llegaron rápido, evacuaron a los extranjeros y se fueron. Para ayudar en eso salieron los belgas de la escuela de Kigali: Dallaire había mandado reagrupar las tropas y los jefes belgas autorizaron la partida. Sabían que quedaban dos mil personas y milicias afuera.\nPesaba el recuerdo de Somalia, donde en 1993 habían muerto cascos azules: nadie quería repetirlo. Francia, además, había sido aliada del gobierno de Habyarimana y siguió respaldando en la ONU a las autoridades que lo reemplazaron. En 2021, una comisión de historiadores encargada por el gobierno francés le atribuyó a Francia una responsabilidad muy grave, aunque no encontró complicidad en el genocidio. En los despachos se hablaba de caos, de guerra civil o de tribus. Durante semanas los dirigentes esquivaron la palabra **genocidio**, que los habría obligado a dar explicaciones.\nEl Consejo de Seguridad tenía entonces entre sus miembros a la Argentina. Votó con todos la reducción de las tropas, el 21 de abril. Diez días después, con Chequia, Nueva Zelanda y España, empujó para que la ONU hiciera algo.",
                         "ex": [["«Mándenme tropas.»", "El general Dallaire, cuando un periodista le preguntó qué podía hacer la ONU. Está en el documental *Ghosts of Rwanda*; la traducción es nuestra"]],
                     },
                 ],
@@ -131,7 +131,7 @@ WEEK = {
         voces=[
             voz(
                 "Robert D. Kaplan", "*Balkan Ghosts* (1993)",
-                "Es un libro de viajes que presenta los Balcanes como un mundo atrapado en su pasado, donde las viejas matanzas siguen vivas. Muchos lectores entendieron que la guerra salía de odios heredados, imposibles de apagar desde afuera. Se dijo que influyó en el presidente Clinton.",
+                "Es un libro de viajes que presenta los Balcanes como un mundo atrapado en su pasado, donde las viejas matanzas siguen vivas. Muchos lectores entendieron que la guerra salía de odios heredados, imposibles de apagar desde afuera. Se dijo que influyó en el presidente Clinton. Kaplan responde que la expresión «odios antiguos» no está en su libro.",
                 "Parte de algo real: la gente recordaba. En los Balcanes y en Ruanda había muertos en la memoria de las familias, y los dirigentes los nombraban todo el tiempo. Una explicación que no dijera nada de esos recuerdos quedaría coja. Kaplan escribió después que le dolía que el libro se hubiera usado como excusa para no intervenir: él estaba a favor de hacerlo.",
                 "Si el odio era eterno, no explica por qué hubo décadas de convivencia ni por qué estalló justo en esos años. Vesna Goldsworthy, que estudió cómo se escribe sobre los Balcanes, señala que la idea les sirvió a los de afuera para sacarse la culpa de encima.",
                 postura="El pasado pesa demasiado",
@@ -147,7 +147,7 @@ WEEK = {
                 "Scott Straus", "*The Order of Genocide* (2006)",
                 "El plan de arriba no alcanza. En los pueblos, la mayoría participó por el miedo que trajo la guerra, por la presión de otros hutus y por la orden de las autoridades. La pertenencia étnica era un fondo; el odio previo no fue el motor principal.",
                 "Fue a preguntarles a los que mataron. Entrevistó a más de doscientos presos confesos y estudió cinco comunidades. Encontró hombres comunes, parecidos al promedio del país, y una violencia que crecía por contagio: el que ya había participado empujaba al que dudaba.",
-                "Los presos tenían razones para mostrarse como mandados y callar el odio o la ambición. Lars Waldorf, en una reseña de 2007, le marcó además que obedecer una orden, seguir al grupo y actuar bajo amenaza son cosas distintas, y que convenía separarlas mejor.",
+                "Los presos tenían razones para mostrarse como mandados y callar el odio o la ambición. Además, obedecer una orden, seguir al grupo y actuar bajo amenaza son cosas distintas, y en un testimonio dado años después cuesta separarlas.",
                 postura="La guerra y la presión de los vecinos",
             ),
             voz(
@@ -159,7 +159,7 @@ WEEK = {
             ),
         ],
         acuerdo="En Ruanda hubo un genocidio contra los tutsis, dirigido desde el Estado. En Srebrenica hubo otro, contra los musulmanes de Bosnia. Quienes los niegan contradicen sentencias, fosas exhumadas y documentos. Está probado también que los gobiernos extranjeros supieron pronto y no actuaron.",
-        abierto="Quién derribó el avión de Habyarimana: en 2012 unos peritos de la justicia francesa concluyeron que el misil salió de muy cerca del aeropuerto, una zona más accesible para las tropas del propio presidente. Eso no alcanza para saber quién fue. Cuánto tiempo antes se planeó el genocidio. Cuántas vidas habría salvado una fuerza extranjera. Y cómo contar los crímenes de los vencedores sin usarlos para tapar los otros.",
+        abierto="Quién derribó el avión de Habyarimana: en 2012 unos peritos de la justicia francesa señalaron como lugar más probable del disparo el cuartel de Kanombe, ocupado por tropas del propio gobierno. Eso no alcanza para saber quién fue, y en 2022 la causa se cerró en Francia sin llevar a nadie a juicio. Cuánto tiempo antes se planeó el genocidio. Cuántas vidas habría salvado una fuerza extranjera. Y cómo contar los crímenes de los vencedores sin usarlos para tapar los otros.",
     ),
     "decision": decision(
         cuando="21 de abril de 1994", lugar="la sede de la ONU, en Nueva York",
@@ -244,8 +244,8 @@ WEEK = {
     ],
     "lamina": "Un televisor de los noventa, con su carpetita tejida. En la pantalla, un camión de la ONU se va y una mujer y un chico lo miran irse. Es una escena dibujada: resume abril de 1994, cuando los soldados extranjeros dejaron a miles de ruandeses que les habían pedido que se quedaran.",
     "fuentes": [
-        ["Cable de Roméo Dallaire, 11 de enero de 1994, transcripción de *Frontline* (PBS)", "https://www.pbs.org/wgbh/pages/frontline/shows/evil/warning/cable.html"],
-        ["National Security Archive, *The Rwanda «Genocide Fax»: What We Know Now* (2014): el informante y la respuesta de Nueva York", "https://nsarchive.gwu.edu/NSAEBB/NSAEBB452"],
+        ["Petra Vervust, estudio sobre etnia, clase y raza en la Ruanda colonial y las libretas de identidad, *Journal of Belgian History* (2012)", "https://journalbelgianhistory.be/nl/system/files/article_pdf/Vervust_Petra_2012_4.pdf"],
+        ["Naciones Unidas, informe del «proyecto mapeo» sobre el Congo, 1993-2003 (2010), traducción inglesa: los ataques contra refugiados hutus", "https://digitallibrary.un.org/record/709895/files/DRC_MAPPING_REPORT_FINAL_EN.pdf"],
         ["Alison Des Forges, *Leave None to Tell the Story* (Human Rights Watch, 1999): introducción, historia, propaganda y respuesta internacional", "https://www.hrw.org/legacy/reports/1999/rwanda/"],
         ["Naciones Unidas, antecedentes del genocidio de Ruanda: cronología, violaciones, refugiados", "https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml"],
         ["Marijke Verpoorten, «How Many Died in Rwanda?», *Journal of Genocide Research* (2020), versión de la Universidad de Lovaina", "https://lirias.kuleuven.be/retrieve/566353"],
@@ -255,7 +255,7 @@ WEEK = {
         ["Noticias ONU, la familia de Mbaye Diagne recibe la medalla (2016)", "https://news.un.org/en/story/2016/05/529702-feature-family-un-peacekeeper-who-saved-hundreds-lives-rwanda-shares-memories"],
         ["Universidad de Wisconsin, nota sobre las entrevistas de Scott Straus en las cárceles de Ruanda", "https://news.wisc.edu/?p=9625"],
         ["David Yanagizawa-Drott, «Propaganda and Conflict: Evidence from the Rwandan Genocide» (2014), resumen de Harvard", "https://www.hks.harvard.edu/publications/propaganda-and-conflict-evidence-rwandan-genocide"],
-        ["V. P. Gagnon Jr., *The Myth of Ethnic War* (Cornell, 2004), presentación y fragmento en Project MUSE", "https://muse.jhu.edu/book/53007"],
+        ["V. P. Gagnon Jr., *The Myth of Ethnic War* (Cornell, 2004), presentación en Project MUSE; y su artículo «Ethnic Conflict as an Intra-Group Phenomenon», *Revija za sociologiju* (1995), leído entero", "https://muse.jhu.edu/book/53007"],
         ["Vesna Goldsworthy, «Invention and In(ter)vention: The Rhetoric of Balkanization», *Eurozine*: Kaplan y los «odios antiguos»", "https://eurozine.com/invention-and-intervention-the-rhetoric-of-balkanization"],
         ["Tribunal para la ex Yugoslavia, *The Conflicts*: resumen de las guerras", "https://www.icty.org/en/about/what-former-yugoslavia/conflicts"],
         ["Tribunal para la ex Yugoslavia, resumen de la sentencia Krstić, 2 de agosto de 2001: los hechos de Srebrenica", "https://www.icty.org/x/cases/krstic/tjug/en/010802_Krstic_summary_en.pdf"],
@@ -270,14 +270,14 @@ WEEK = {
         ["Junta de Inmigración y Refugio de Canadá, informe sobre el cierre de las gacaca (junio de 2012)", "https://www.ecoi.net/en/document/2011272.html"],
         ["Human Rights Watch, preguntas y respuestas sobre el informe de la ONU acerca del Congo (2010)", "https://www.hrw.org/news/2010/10/01/dr-congo-q-united-nations-human-rights-mapping-report"],
         ["Tribunal para Ruanda, sentencia Nahimana y otros (2003): los comienzos de la RTLM", "https://static.un.org/en/preventgenocide/rwanda/pdf/NAHIMANA%20ET%20AL%20-%20JUDGEMENT%20AND%20SENTENCE.pdf"],
-        ["Human Rights Watch, informe sobre la operación Tormenta, en Croacia (1996)", "https://www.refworld.org/reference/countryrep/hrw/1996/en/39823"],
+        ["Human Rights Watch, informe sobre la operación Tormenta, en Croacia (1996)", "https://www.hrw.org/reports/1996/Croatia.htm"],
         ["Robert D. Kaplan, reflexiones sobre sus libros: el uso político de *Balkan Ghosts*", "https://robertdkaplan.com/robert_d_kaplan_reflections/"],
-        ["Lars Waldorf, reseña de *The Order of Genocide*, *Genocide Studies and Prevention* (2007)", "https://digitalcommons.usf.edu/gsp/vol2/iss3/8"],
-        ["BBC, el peritaje francés sobre el avión de Habyarimana (2012)", "https://www.bbc.com/news/world-africa-16472013"],
+        ["Scott Straus, *The Order of Genocide* (Cornell, 2006), presentación en Project MUSE", "https://muse.jhu.edu/book/68323"],
+        ["*Le Monde*, 15 de febrero de 2022, el cierre de la causa francesa por el avión de Habyarimana: el peritaje, la casación y el informe de la comisión de historiadores", "https://francegenocidetutsi.org/LaJusticeFrancaiseClotLenqueteSurLattentatLM15022022.pdf"],
     ],
     "dudas": [
-        "Un estudio académico en francés sostiene que bajo el dominio belga hubo libretas de identidad y que los carnés propiamente dichos llegaron después de la independencia. Lo vimos solo citado.",
-        "Los libros de Kaplan, Straus y Gagnon los contamos por reseñas, presentaciones y notas: no pudimos abrirlos enteros.",
-        "La fecha exacta en que empezó a transmitir la RTLM varía: una encuesta de la época citada por el tribunal para Ruanda dice julio de 1993, y Alison Des Forges, agosto.",
+        "No hay acuerdo sobre el año en que Bélgica empezó a repartir las libretas de identidad en Ruanda: los estudios dan fechas entre 1926 y 1935.",
+        "No pudimos leer enteros los libros de Kaplan, Straus y Gagnon. A Kaplan lo contamos por lo que él mismo escribió después y por una crítica; a Straus, por la presentación del libro y una nota de su universidad; a Gagnon, por la presentación y un artículo suyo de 1995.",
+        "La fecha exacta en que empezó a transmitir la RTLM varía: un texto de la revista *Kangura* citado por el tribunal para Ruanda da el 28 de julio de 1993, y el libro de Alison Des Forges, agosto.",
     ],
 }

@@ -40,8 +40,8 @@ WEEK = {
                     },
                     {
                         "h": "1978: cada cuarenta días",
-                        "r": "En enero de 1978 un diario publicó un ataque contra Jomeini. Hubo protestas y muertos. En el islam chií, la rama mayoritaria en Irán, se recuerda a un muerto a los cuarenta días. Cada recordatorio se volvió otra marcha.\nEn agosto se incendió el cine Rex de Abadán, con las puertas cerradas, y murieron más de cuatrocientas personas. Muchos culparon al régimen; el caso nunca quedó del todo aclarado. El 8 de septiembre, en la plaza Yalé de Teherán, el ejército disparó contra la multitud.\nDespués pararon los obreros del petróleo y, con ellos, el país. En diciembre salieron millones. El sha se fue el 16 de enero de 1979; Jomeini volvió el 1 de febrero. Diez días después, el viejo gobierno ya no existía.",
-                        "warn": "Del «Viernes Negro» de la plaza Yalé se repitió que hubo miles de muertos. La oposición lo creyó y lo difundió. Los recuentos posteriores, incluidos los hechos con datos de la propia República Islámica, dan menos de cien.",
+                        "r": "En enero de 1978 un diario publicó un ataque contra Jomeini. Hubo protestas y muertos. En el islam chií, la rama mayoritaria en Irán, se recuerda a un muerto a los cuarenta días. Cada recordatorio se volvió otra marcha.\nEn agosto se incendió el cine Rex de Abadán, con las puertas cerradas, y murieron más de cuatrocientas personas. Muchos culparon a la SAVAK. Las investigaciones posteriores señalan a militantes religiosos. El 8 de septiembre, en la plaza Yalé de Teherán, el ejército disparó contra la multitud.\nDespués pararon los obreros del petróleo y, con ellos, el país. En diciembre salieron millones. El sha se fue el 16 de enero de 1979; Jomeini volvió el 1 de febrero. Diez días después, el viejo gobierno ya no existía.",
+                        "warn": "Del «Viernes Negro» de la plaza Yalé se repitió que hubo miles de muertos. La oposición lo creyó y lo difundió. El gobierno del sha dio 58 en la plaza y 86 o 87 en toda la ciudad. Después de la revolución, un investigador que trabajó con los archivos de la propia República Islámica contó 64 en la plaza. Algunos historiadores siguieron pensando que fueron más.",
                     },
                     {
                         "h": "Las que marcharon en la nieve",
@@ -56,7 +56,7 @@ WEEK = {
                     },
                     {
                         "h": "Dos guerras al lado",
-                        "r": "El 22 de septiembre de 1980, el Irak de Saddam Husein invadió Irán. Quería el río de la frontera, el Shatt al-Arab, y creyó débil al vecino. Irán resistió, recuperó Jorramchar en 1982 y siguió peleando dentro de Irak. Mandó al frente a voluntarios mal entrenados, algunos muy chicos. Irak usó gas. En marzo de 1988 lo tiró sobre **Halabya**, una ciudad kurda de su propio país: mató a varios miles de personas, casi todas civiles.\nAl este, la Unión Soviética entró en **Afganistán** en diciembre de 1979 para sostener a un gobierno comunista. La enfrentaron los *muyahidines*, guerrilleros musulmanes que recibieron armas de Estados Unidos a través de Pakistán. Amnistía Internacional habla de un millón de afganos muertos. Los soviéticos se fueron en 1989, los vencedores pelearon entre sí y en 1996 los **talibanes** tomaron Kabul.",
+                        "r": "El 22 de septiembre de 1980, el Irak de Saddam Husein invadió Irán. Quería el río de la frontera, el Shatt al-Arab, y creyó débil al vecino. Irán resistió, recuperó Jorramchar en 1982 y siguió peleando dentro de Irak. Mandó al frente a voluntarios mal entrenados, algunos muy chicos. Irak usó gas. En marzo de 1988 lo tiró sobre **Halabya**, una ciudad kurda de su propio país: mató a varios miles de personas, casi todas civiles.\nAl este, la Unión Soviética entró en **Afganistán** en diciembre de 1979 para sostener a un gobierno comunista. La enfrentaron los *muyahidines*, guerrilleros musulmanes que recibieron armas de Estados Unidos a través de Pakistán. Los afganos muertos rondan el millón: Amnistía Internacional habla de esa cifra, y un demógrafo suizo calculó 1.240.000. Los soviéticos se fueron en 1989, los vencedores pelearon entre sí y en 1996 los **talibanes** tomaron Kabul.",
                         "more": ["Para la guerra entre Irán e Irak, una gran base de datos académica habla de más de 1.200.000 muertos y otra de unos 600.000. Los registros iraníes cuentan entre 170.000 y 190.000 muertos propios. El sociólogo Charles Kurzman miró los censos de los dos países y cree que hasta las cifras oficiales pueden ser altas."],
                     },
                 ],
@@ -66,7 +66,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El bazar y la mezquita",
-                        "r": "El ***bazar*** iraní es mucho más que un mercado: reúne a artesanos, comerciantes y prestamistas, y suele estar pegado a la mezquita. Los clérigos chiíes, los *ulemas*, dependían menos del gobierno que los de otros países musulmanes. Las dos redes se conocían y se ayudaban.\nYa habían ganado juntas. En 1891 levantaron un boicot contra una concesión de tabaco dada a una empresa británica, y el sha de entonces tuvo que anularla. En 1905 y 1906 arrancaron una constitución.\nEn los años setenta el sha prohibió los partidos de verdad y molestó a los comerciantes. Cuando llegó la hora de juntar gente, los sindicatos y los partidos estaban rotos. La mezquita seguía abierta.",
+                        "r": "El ***bazar*** iraní es mucho más que un mercado: reúne a artesanos, comerciantes y prestamistas, y suele estar pegado a la mezquita. Los clérigos chiíes, los *ulemas*, dependían menos del gobierno que los de otros países musulmanes. Las dos redes se conocían y se ayudaban.\nYa habían ganado juntas. En 1891 levantaron un boicot contra una concesión de tabaco dada a una empresa británica, y el sha de entonces tuvo que anularla. En 1905 y 1906 arrancaron una constitución.\nEn los años setenta el sha prohibió los partidos de verdad y molestó a los comerciantes. Cuando llegó la hora de juntar gente, los sindicatos y los partidos estaban rotos. Las mezquitas seguían abiertas, aunque muchos clérigos importantes no querían líos con el gobierno. Los seguidores de Jomeini las fueron ganando durante 1978.",
                     },
                     {
                         "h": "Estar de acuerdo en contra",
@@ -153,19 +153,19 @@ WEEK = {
             voz(
                 "Ervand Abrahamian", "*Iran Between Two Revolutions* (1982)",
                 "El problema fue un desarrollo desparejo. El sha modernizó la economía y dejó la política congelada. Creó una clase media y una clase obrera enormes y no les dio partidos, sindicatos ni voz. El edificio creció y los cimientos no.",
-                "Sigue a las clases sociales durante setenta años. Muestra que en los últimos quince años del sha los empleados se duplicaron y los obreros urbanos se quintuplicaron, sin un solo canal legal para reclamar. Cuando el régimen se enemistó además con los comerciantes del bazar, las dos clases medias se unieron. Los clérigos organizaron a los obreros, que no tenían dirección propia.",
+                "Sigue a las clases sociales durante setenta años. Muestra que en los últimos quince años del sha los empleados se duplicaron y los obreros urbanos se quintuplicaron, sin un solo canal legal para reclamar. Cuando el régimen se enemistó además con los comerciantes del bazar, las dos clases medias se unieron. Los clérigos organizaron a los obreros, que no tenían dirección propia. Años después, en una entrevista, respondió a los que lo explican todo por la religión: el islam estaba en Irán desde hacía siglos y nunca había habido una revolución así.",
                 "Explica bien quién estaba enojado y menos por qué se animó. Además, los primeros en salir fueron estudiantes y comerciantes de buen pasar; los migrantes más pobres y los campesinos tardaron.",
                 postura="Economía moderna, política cerrada",
             ),
             voz(
                 "Charles Kurzman", "*The Unthinkable Revolution in Iran* (2004)",
                 "La revolución era impensable hasta que pasó, también para los que la hicieron. Cada uno miraba a los demás antes de decidir si salía. Cuando muchos creyeron que se podía, se pudo. Las causas que se enumeran después dan una seguridad que en ese momento nadie tenía.",
-                "Revisa cinco tipos de explicación, desde la política hasta la militar, y a cada uno le encuentra un caso que no encaja. Lee entrevistas, panfletos y documentos desclasificados y ve confusión por todos lados. Calcula que en las marchas del 10 y 11 de diciembre de 1978 salió más del diez por ciento del país, una proporción rarísima. A su enfoque lo llama «antiexplicación».",
+                "Revisa cinco tipos de explicación, desde la política hasta la militar, y a cada uno le encuentra un caso que no encaja. Lee entrevistas, panfletos y documentos desclasificados y ve confusión por todos lados. Calcula que en las marchas del 10 y 11 de diciembre de 1978 salió más del diez por ciento del país, una proporción rarísima. Tampoco le alcanza la red de mezquitas: dice que los revolucionarios terminaron de ganarla cuando la protesta ya estaba en marcha. A su enfoque lo llama «antiexplicación».",
                 "Decir que la gente sale cuando cree que otros van a salir ya es una explicación. Y deja pendiente la pregunta anterior: por qué había tantos dispuestos a hacerlo, y por qué escucharon a Jomeini.",
                 postura="Nadie lo podía prever",
             ),
         ],
-        acuerdo="Fue una de las movilizaciones más masivas que se conocen y la hizo una coalición. El golpe de 1953, la represión y el manejo del petróleo le quitaron apoyo al sha. Los clérigos tenían la red mejor organizada. Una parte grande de los que marcharon no peleaba por el régimen que vino.",
+        acuerdo="Fue una de las movilizaciones más masivas que se conocen y la hizo una coalición. El golpe de 1953, la represión y el manejo del petróleo le quitaron apoyo al sha. Con los partidos laicos deshechos, los clérigos terminaron con la red mejor organizada. Una parte grande de los que marcharon no peleaba por el régimen que vino.",
         abierto="Cuánto pesó la religión como idea y cuánto como red de contactos. Si con un rey más decidido o más abierto la historia era otra. Y cuándo se perdió la posibilidad de una salida democrática: en 1953, en 1979 o en los meses que siguieron.",
     ),
     "decision": decision(
@@ -245,15 +245,17 @@ WEEK = {
     "fuentes": [
         ["CIA, «Campaign to Install Pro-Western Government in Iran» (borrador, hacia 1953-54), y el estudio de Malcolm Byrne, National Security Archive, Briefing Book 435 (2013)", "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/"],
         ["Mark J. Gasiorowski, «Coup d'état of 1332 Š./1953», *Encyclopædia Iranica* (1993)", "https://www.iranicaonline.org/articles/coup-detat-1953"],
-        ["EBSCO Research Starters, «Iran Nationalizes Its Oil Industry»: la ley de marzo de 1951", "https://www.ebsco.com/research-starters/history/iran-nationalizes-its-oil-industry"],
+        ["Glenn E. Curtis y Eric Hooglund (eds.), *Iran: A Country Study*, Biblioteca del Congreso de Estados Unidos (2008): el petróleo, el golpe, el cine Rex, el referéndum, Bazargan y Bani Sadr", "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0.pdf"],
         ["Nikki R. Keddie, «Iranian Revolutions in Comparative Perspective», *American Historical Review* (1983)", "https://psi203.cankaya.edu.tr/uploads/files/Keddie,%20Iranian%20Revolutions%20in%20Comp%20Perspective%20(1983).pdf"],
         ["Leonard Helfgott, reseña de *Roots of Revolution*, de Nikki Keddie, MERIP (1983)", "https://merip.org/1983/03/keddie-roots-of-revolution/"],
         ["Eric Hooglund, reseña de *Iran Between Two Revolutions*, de Ervand Abrahamian, MERIP (1983)", "https://merip.org/1983/03/abrahamian-iran-between-two-revolutions"],
+        ["Ervand Abrahamian, entrevista sobre los treinta años de la revolución, *The Platypus Review* (2009)", "https://platypus1917.org/?p=1991"],
+        ["Charles Kurzman, «Can Understanding Undermine Explanation? The Confused Experience of Revolution», *Philosophy of the Social Sciences* (2004)", "https://kurzman.unc.edu/wp-content/uploads/sites/1410/2011/06/Kurzman_Can_Understanding_Undermine_Explanation.pdf"],
         ["Danny Yee, reseña de *The Unthinkable Revolution in Iran*, de Charles Kurzman (2010)", "https://dannyreviews.com/h/Unthinkable_Revolution_Iran.html"],
         ["Harvard University Press, presentación del libro de Kurzman: el informe de la CIA de octubre de 1978", "https://www.hup.harvard.edu/books/9780674018433"],
         ["Apéndice de Janet Afary y Kevin Anderson, *Foucault and the Iranian Revolution* (2005): las crónicas de Foucault y la carta de Atoussa H.", "https://blogs.law.columbia.edu/uprising1313/files/2017/11/Foucault-Iran-ENG.pdf"],
         ["Bundeszentrale für politische Bildung, «Schwarzer Freitag in Iran 1978» (2018): el cine Rex, la plaza Yalé, las huelgas y el sistema político", "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/275372/schwarzer-freitag-in-iran-1978-auftakt-zur-islamischen-revolution/"],
-        ["Arvin y Ardavan Khoshnood, «Black Friday revisited», *Cogent Social Sciences* (2025), resumen", "https://lup.lub.lu.se/record/c724ed59-e2db-47c5-8a19-9f246b67db43"],
+        ["Arvin y Ardavan Khoshnood, «Black Friday revisited», *Cogent Social Sciences* (2025)", "https://lup.lub.lu.se/record/c724ed59-e2db-47c5-8a19-9f246b67db43"],
         ["Niloufar Nematollahi, sobre el 8 de marzo de 1979, *e-flux Notes* (2026)", "https://www.e-flux.com/notes/6783463/those-who-tell-you-what-to-wear-today-will-tell-you-what-to-think-tomorrow-revisiting-international-women-s-day-1979-in-iran"],
         ["Haleh Esfandiari, «What Went Wrong? For Women, Everything», Wilson Center (2023)", "https://www.wilsoncenter.org/article/what-went-wrong-women-everything"],
         ["*The Economist*, 7 de abril de 1979, sobre el referéndum, en Encyclopedia.com", "https://www.encyclopedia.com/politics/legal-and-political-magazines/iranian-people-vote-islamic-republic"],
@@ -266,13 +268,14 @@ WEEK = {
         ["Charles Kurzman, «Death Tolls of the Iran-Iraq War» (2013)", "https://kurzman.unc.edu/death-tolls-of-the-iran-iraq-war"],
         ["Human Rights Watch, *Genocide in Iraq* (1993), capítulo 3: Halabya", "https://www.hrw.org/reports/1993/iraqanfal/ANFAL3.htm"],
         ["PBS NewsHour, sobre la invasión soviética de Afganistán (2006)", "https://www.pbs.org/newshour/politics/asia-july-dec06-soviet_10-10"],
+        ["Human Rights Watch, informe de 1991 sobre Afganistán: los muertos, según el demógrafo Marek Sliwinski", "https://www.hrw.org/reports/1991/afghanistan/2AFGHAN.htm"],
         ["Human Rights Watch, informe de 1998 sobre Mazar-i Sharif, capítulo 8: las reglas de los talibanes para las mujeres", "https://www.hrw.org/legacy/reports/reports98/afghan/Afrepor0-08.htm"],
         ["Noticias ONU, sobre el informe final de la misión de investigación en Irán (marzo de 2025)", "https://news.un.org/en/story/2025/03/1161126"],
         ["PBS NewsHour, sobre el informe de la misión de la ONU de marzo de 2024: la causa de la muerte de Amini y la negativa de Irán", "https://www.pbs.org/newshour/world/iran-is-responsible-for-the-physical-violence-that-killed-mahsa-amini-in-2022-un-probe-finds"],
         ["Associated Press, en *Anchorage Daily News*, 16 de septiembre de 2026: el velo y la guerra", "https://www.adn.com/nation-world/2026/09/16/iran-hesitates-to-clamp-down-on-defiance-of-headscarf-rules-as-war-and-economic-pressures-mount/"],
     ],
     "dudas": [
-        "Los libros de Keddie, Abrahamian y Kurzman los contamos por reseñas, por la ficha de la editorial y por un artículo de Keddie de 1983. No pudimos abrirlos enteros.",
+        "Los libros de Keddie, Abrahamian y Kurzman no pudimos abrirlos enteros. Los contamos por reseñas, y por un artículo de Keddie (1983), otro de Kurzman (2004) y una entrevista a Abrahamian.",
         "Las fuentes no coinciden sobre qué pidió cada partido en el referéndum de marzo de 1979. El Frente Nacional figura en una lista por el sí y en otra entre los que boicotearon.",
         "Las citas de Foucault, de Atoussa H. y de las manifestantes están traducidas desde versiones en inglés. No vimos los originales en francés, italiano y persa.",
         "La situación de Irán cambia rápido. Lo que contamos de la guerra de 2026 y del velo sale de notas de prensa y llega hasta septiembre de ese año.",

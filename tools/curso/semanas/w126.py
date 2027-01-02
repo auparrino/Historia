@@ -45,7 +45,7 @@ WEEK = {
                     },
                     {
                         "h": "El carro de Mohamed Bouazizi",
-                        "r": "En Sidi Bouzid, en el centro de Túnez, un muchacho de 26 años vendía fruta y verdura en un carro. La mañana del 17 de diciembre de 2010, la policía municipal le sacó la mercadería y la balanza. Fue a quejarse a la gobernación, no lo atendieron y, en la puerta, se prendió fuego. Murió el 4 de enero.\nLas protestas pasaron de una ciudad a otra, con los sindicatos adentro. El 14 de enero de 2011 el presidente Zine el Abidine Ben Ali, en el poder desde 1987, se fue a Arabia Saudita. Una agencia de noticias informó después 338 muertos.",
+                        "r": "En Sidi Bouzid, en el centro de Túnez, un muchacho de 26 años vendía fruta y verdura en un carro. La mañana del 17 de diciembre de 2010, la policía municipal le sacó la mercadería y la balanza. Fue a quejarse a la gobernación, no lo atendieron y, en la puerta, se prendió fuego. Murió el 4 de enero.\nLas protestas pasaron de una ciudad a otra, con los sindicatos adentro. El 14 de enero de 2011 el presidente Zine el Abidine Ben Ali, en el poder desde 1987, se fue a Arabia Saudita. La comisión que lo investigó contó 338 muertos, entre ellos presos y agentes de seguridad. De esos, 132 cayeron hasta el día en que huyó Ben Ali.",
                         "warn": "Se contó por todo el mundo que Bouazizi era un graduado sin trabajo y que una inspectora, Fadia Hamdi, le pegó una cachetada. No había terminado el secundario. A Hamdi la absolvieron en abril de 2011, tras meses presa, y un sindicalista admitió que habían inventado las dos cosas para sacar gente a la calle. La familia sostuvo que la cachetada existió.",
                     },
                     {
@@ -54,7 +54,7 @@ WEEK = {
                     },
                     {
                         "h": "Siria: una pared en Daraa",
-                        "r": "En **Daraa**, al sur de Siria, unos chicos escribieron en una pared que el pueblo quería la caída del régimen. Los detuvieron y los torturaron. En marzo de 2011 sus vecinos salieron a reclamar, y las fuerzas de Bashar al-Assad les dispararon.\nAssad había heredado el poder de su padre. Su respuesta fue la represión. Parte de los soldados desertó, aparecieron grupos armados y entraron en la guerra potencias extranjeras de los dos lados.\nLa oficina de derechos humanos de la ONU calculó **306.887 civiles muertos** entre marzo de 2011 y marzo de 2021. Ese número no incluye a los combatientes. Algo menos de la mitad son casos documentados uno por uno; el resto se estimó con métodos estadísticos.",
+                        "r": "En **Daraa**, al sur de Siria, unos chicos pintaron en las paredes consignas que pedían la caída del gobierno. A quince los detuvieron y los torturaron. En marzo de 2011 sus vecinos salieron a reclamar, y las fuerzas de Bashar al-Assad les dispararon.\nAssad había heredado el poder de su padre. Su respuesta fue la represión. Parte de los soldados desertó, aparecieron grupos armados y entraron en la guerra potencias extranjeras de los dos lados.\nLa oficina de derechos humanos de la ONU calculó **306.887 civiles muertos** entre marzo de 2011 y marzo de 2021. Ese número no incluye a los combatientes. Algo menos de la mitad son casos documentados uno por uno; el resto se estimó con métodos estadísticos.",
                     },
                     {
                         "h": "El Estado Islámico y los yazidíes",
@@ -97,7 +97,7 @@ WEEK = {
                     },
                     {
                         "h": "Siria: cayó Assad, falta la paz",
-                        "r": "El 8 de diciembre de 2024 una ofensiva de grupos armados, dirigida por los islamistas de Hayat Tahrir al-Sham, terminó con más de cincuenta años de gobierno del partido Baaz. Su jefe, Ahmed al-Sharaa, quedó como presidente de transición.\nEn marzo y en julio de 2025, fuerzas del gobierno y grupos aliados masacraron a civiles alauitas y drusos, dos minorías religiosas. En enero de 2026, después de combates con el gobierno, las fuerzas kurdas acordaron integrarse al Estado. Meses después su jefe, Mazloum Abdi, dio esa unión por terminada, según la prensa libanesa. No pudimos comprobar cuánto se cumplió.\nLa agencia de la ONU para los refugiados contaba en diciembre de 2026 casi cuatro millones de sirios de vuelta en sus casas en dos años, desde otros países y desde otras partes de Siria.",
+                        "r": "El 8 de diciembre de 2024 una ofensiva de grupos armados, dirigida por los islamistas de Hayat Tahrir al-Sham, terminó con más de cincuenta años de gobierno del partido Baaz. Su jefe, Ahmed al-Sharaa, quedó como presidente de transición.\nEn marzo y en julio de 2025, fuerzas del gobierno y grupos aliados masacraron a civiles alauitas y drusos, dos minorías religiosas. En enero de 2026, después de combates con el gobierno, las fuerzas kurdas acordaron integrarse al Estado. El 25 de agosto su jefe, Mazloum Abdi, anunció en Damasco que se disolvían como fuerza independiente. Según analistas consultados por *Al Jazeera*, quedaba por resolver quién mandaba a esas tropas y dónde iban a estar.\nLa agencia de la ONU para los refugiados contaba en diciembre de 2026 casi cuatro millones de sirios de vuelta en sus casas en dos años, desde otros países y desde otras partes de Siria.",
                     },
                     {
                         "h": "El mar: los que se fueron",
@@ -181,7 +181,7 @@ WEEK = {
                    "Unas tres semanas más y una lista de pruebas concretas. Si Irak cumple, no hay guerra; si no cumple, el Consejo decide unido. Hasta los británicos parecen interesados.",
                    "Con las tropas ya desplegadas, Washington no quiere esperar. Y si Irak no cumple, habrás ayudado a fijar la fecha de la guerra."),
         ],
-        que_paso="Lagos le dijo a Bush que no lo acompañaba. El 14 de marzo los seis se reunieron en Nueva York para tratar la propuesta chilena. Según el diplomático Heraldo Muñoz, asesor de Lagos en esos días, el embajador estadounidense avisó que la tomarían como un acto hostil, y la reunión se deshizo. Lagos la hizo pública igual, y los Estados Unidos la rechazaron.\nLa resolución nunca se votó. El 19 de marzo, horas antes del ataque, el embajador chileno, Juan Gabriel Valdés, dijo que solo se podía leer «con pesadumbre lo que podría haber sido cuando lo que podría haber sido era la paz». El mexicano, Adolfo Aguilar Zinser, lamentó que no hubiera acuerdo.\nEl tratado con Chile se firmó el 6 de junio de 2003. Aguilar Zinser dejó su cargo a fines de ese año, después de criticar en público la manera en que los Estados Unidos trataban a México.",
+        que_paso="Lagos le dijo a Bush que no lo acompañaba. El 14 de marzo los seis se reunieron en Nueva York para tratar la propuesta chilena. Según el diplomático Heraldo Muñoz, asesor de Lagos en esos días, el embajador estadounidense avisó que la tomarían como un acto hostil, y la reunión se deshizo. Lagos hizo pública la propuesta igual: cinco condiciones y un plazo de tres semanas como mucho. Los Estados Unidos la rechazaron. Por su lado, el embajador británico informó a Londres que la presión estadounidense había ayudado a que Chile la abandonara.\nLa resolución nunca se votó. El 19 de marzo, horas antes del ataque, el embajador chileno, Juan Gabriel Valdés, dijo que solo se podía leer «con pesadumbre lo que podría haber sido cuando lo que podría haber sido era la paz». El mexicano, Adolfo Aguilar Zinser, lamentó que no hubiera acuerdo.\nEl tratado con Chile se firmó el 6 de junio de 2003. Aguilar Zinser dejó su cargo a fines de ese año, después de criticar en público la manera en que los Estados Unidos trataban a México.",
     ),
     "vocab": [
         ["Armas de destrucción masiva", "Las nucleares, las químicas y las biológicas: las que pueden matar a muchísima gente de una sola vez, sin distinguir soldados de civiles.",
@@ -252,6 +252,7 @@ WEEK = {
         ["Noticias ONU, septiembre de 2004: Kofi Annan y la legalidad de la guerra", "https://news.un.org/en/story/2004/09/115352"],
         ["Consejo de Seguridad, acta de la sesión 4721, 19 de marzo de 2003: México y Chile", "https://digitallibrary.un.org/record/490369/files/S_PV.4721-ES.pdf"],
         ["openDemocracy, entrevista con Heraldo Muñoz sobre Chile y la guerra de Irak (2006)", "https://www.opendemocracy.net/en/chile-3292jsp/"],
+        ["Comisión británica sobre la guerra de Irak (informe Chilcot, 2016), tomo III: las gestiones con Chile en marzo de 2003", "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/535413/The_Report_of_the_Iraq_Inquiry_-_Volume_III.pdf"],
         ["Universidad de California en Berkeley, homenaje a Adolfo Aguilar Zinser (2005)", "https://clas.berkeley.edu/sites/default/files/publications/clasfall2005-adolfoaguilarzinser.pdf"],
         ["Amy Hagopian y otros, «Mortality in Iraq…», *PLOS Medicine* (2013)", "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001533"],
         ["CBS, sobre Abu Ghraib y el informe Taguba (2004)", "https://www.cbsnews.com/news/abuse-at-abu-ghraib/"],
@@ -261,24 +262,23 @@ WEEK = {
         ["Michael Massing, «The Storm over the Israel Lobby», *The New York Review of Books* (2006)", "https://www.nybooks.com/articles/2006/06/08/the-storm-over-the-israel-lobby/"],
         ["*The Irish Times*, 2011: el mito de Bouazizi visto desde Sidi Bouzid", "https://www.irishtimes.com/news/death-of-arab-spring-martyr-which-led-to-uprisings-may-not-be-all-it-seems-1.16097"],
         ["Universidad de Illinois, sobre el libro de Asef Bayat (2017)", "https://news.illinois.edu/making-sense-of-the-arab-spring/"],
-        ["Universidad de Harvard, sobre el trabajo de Brownlee, Masoud y Reynolds", "https://ash.harvard.edu/resources/the-arab-spring/"],
+        ["Jason Brownlee, Tarek Masoud y Andrew Reynolds explican su comparación de los países árabes (2013)", "https://goodauthority.org/news/why-the-modest-harvest-of-the-arab-spring/"],
         ["Noticias ONU, junio de 2022: 306.887 civiles muertos en Siria", "https://news.un.org/en/story/2022/06/1121532"],
         ["Noticias ONU, noviembre de 2021: las muertes de la guerra de Yemen", "https://news.un.org/es/story/2021/11/1500352"],
         ["Comisión de la ONU sobre Siria, comunicado sobre el genocidio yazidí (2016)", "https://www.ecoi.net/en/document/1345919.html"],
         ["Valeria Cetorelli y otros, sobre los yazidíes muertos y secuestrados, *PLOS Medicine* (2017)", "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002297"],
         ["Wilson Center, cronología del Estado Islámico", "https://www.wilsoncenter.org/article/timeline-the-rise-spread-and-fall-the-islamic-state"],
         ["Human Rights Watch, informe mundial 2026: Siria (y los capítulos de Túnez, Egipto, Libia, Afganistán e Irak)", "https://www.hrw.org/world-report/2026/country-chapters/syria"],
-        ["Human Rights Watch, sobre la matanza de Rabaa (2014)", "https://www.hrw.org/report/2014/08/12/all-according-plan/raba-massacre-and-mass-killings-protesters-egypt"],
+        ["Human Rights Watch, sobre la matanza de Rabaa y los 846 muertos de 2011 (2014)", "https://www.hrw.org/report/2014/08/12/all-according-plan/raba-massacre-and-mass-killings-protesters-egypt"],
         ["Al Jazeera, enero de 2011: la vida de Mohamed Bouazizi", "https://www.aljazeera.com/features/2011/1/20/the-tragic-life-of-a-street-vendor"],
-        ["*L'Orient Today*, 2026: la integración de las fuerzas kurdas al Estado sirio", "https://today.lorientlejour.com/article/1545195/syrian-kurdish-leader-says-integration-with-damascus-complete.html"],
         ["Organización Mundial de la Salud, enero de 2008: las 151.000 muertes violentas en Irak", "https://www.who.int/news/item/09-01-2008-new-study-estimates-151-000-violent-iraqi-deaths-since-2003-invasion"],
         ["Organización Internacional para las Migraciones, enero de 2016: llegadas y muertes en el Mediterráneo en 2015", "https://www.iom.int/news/iom-counts-3771-migrant-fatalities-mediterranean-2015"],
-        ["Al Jazeera, enero de 2026: el acuerdo entre el gobierno sirio y las fuerzas kurdas", "https://www.aljazeera.com/news/2026/1/18/syria-announces-ceasefire-agreement-with-kurd-led-sdf-after-heavy-fighting"],
+        ["*Al Jazeera*, agosto de 2026: se disuelven las fuerzas kurdas de Siria, y qué falta resolver", "https://aljazeera.com/news/2026/8/26/kurdish-led-sdf-has-dissolved-but-has-syria-really-unified-its-military"],
     ],
     "dudas": [
-        "Las cifras de la OIM sobre el Mediterráneo en 2015, la de retornos a Siria de la ONU (diciembre de 2026) y las 151.000 muertes de la encuesta IFHS coinciden con los comunicados de esos organismos, que vimos en resúmenes de búsqueda y no enteros.",
-        "Los libros de Leffler, Draper, Bayat, Brownlee, y Mearsheimer y Walt los contamos por reseñas, entrevistas y presentaciones, no por el libro mismo.",
-        "Varias fechas de Túnez, Egipto, Libia y los primeros días de Siria salen de Wikipedia y falta confirmarlas con una obra académica. Lo mismo los 338 muertos de Túnez y los 846 de Egipto.",
-        "La presión sobre los seis países indecisos está contada sobre todo por Heraldo Muñoz, que trabajaba para el gobierno chileno. No vimos la versión estadounidense.",
+        "De los casi cuatro millones de sirios que volvieron, contados por la ONU en diciembre de 2026, vimos el comunicado en resúmenes de búsqueda y no entero.",
+        "Los libros de Leffler, Draper, Brownlee, y Mearsheimer y Walt no los vimos. Contamos sus ideas por entrevistas, artículos de los propios autores y reseñas. De Bayat leímos parte del primer capítulo.",
+        "Los 132 muertos de Túnez hasta el 14 de enero y los 338 en total vienen de la misma comisión, pero los conocemos por Human Rights Watch y por la prensa tunecina. Otros recuentos dan cifras distintas.",
+        "El aviso del embajador estadounidense a los países indecisos lo cuenta Heraldo Muñoz, que trabajaba para el gobierno chileno. El informe británico confirma que hubo presión, no esas palabras. No vimos la versión estadounidense.",
     ],
 }
