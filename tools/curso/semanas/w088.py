@@ -41,7 +41,7 @@ WEEK = {
                     },
                     {
                         "h": "1878 y 1879: la campaña",
-                        "r": "En julio de 1878 el gobierno firmó un tratado de paz con los ranqueles. Meses después, el ejército entraba en sus toldos. Entre la primavera y el verano cayeron presos los caciques Catriel, Pincén y Epumer. Las columnas salían de noche, rodeaban un campamento dormido y atacaban al amanecer. En las listas de prisioneros casi siempre hay más mujeres y chicos que guerreros.\nPor eso, cuando Roca salió a fines de abril de 1879 con unos 6.000 hombres en cinco divisiones, ya quedaba poca resistencia en la pampa. Llevaba fusiles Remington, que se cargaban rápido, telégrafo, curas, científicos y un fotógrafo. Llegó al río Negro para festejar el 25 de Mayo.\nLa memoria del Ministerio de Guerra de ese año contó 1.313 hombres de lanza muertos, 1.271 prisioneros y otros 1.049 sometidos. Sumó además 10.513 prisioneros anotados como «chusma»: mujeres, chicos y viejos.",
+                        "r": "En julio de 1878 el gobierno firmó un tratado de paz con los ranqueles. Meses después, el ejército entraba en sus toldos. Entre la primavera y el verano cayeron presos los caciques Catriel, Pincén y Epumer. Las columnas salían de noche, rodeaban un campamento dormido y atacaban al amanecer. En las listas de prisioneros casi siempre hay más mujeres y chicos que guerreros.\nPor eso, cuando Roca salió a fines de abril de 1879 con unos 6.000 hombres en cinco divisiones, ya quedaba poca resistencia en la pampa. Llevaba fusiles Remington, que se cargaban rápido, telégrafo, curas, científicos y un fotógrafo. Llegó al río Negro para festejar el 25 de Mayo.\nEntre agosto de 1878 y mayo de 1879, según las cuentas del Ministerio de Guerra, hubo 1.313 hombres de lanza muertos, 1.271 prisioneros y otros 1.049 sometidos. A eso se suman 10.513 prisioneros anotados como «chusma»: mujeres, chicos y viejos.",
                         "ex": [
                             ["«95 indios de lanza, 158 mugeres, 13 cautivas rescatadas con 20 hijos, 3 cautivos varones, 79 muchachos de 5 á 10 años y 72 de 1 á 5, que hacen un total de 440 personas».", "Telegrama del coronel Levalle sobre prisioneros de la gente de Namuncurá, Carhué, 7 de enero de 1879, publicado en *El Porteño*. Las cautivas eran mujeres criollas tomadas en malones"],
                         ],
@@ -52,7 +52,7 @@ WEEK = {
                         "table": {
                             "head": ["Quién cuenta", "Cuántas personas"],
                             "rows": [
-                                ["Informe de la comisión científica, 1881", "Más de 14.000 muertos y prisioneros sumados, en la campaña de 1879"],
+                                ["Informe de la comisión científica, 1881", "Más de 14.000 muertos y prisioneros sumados, en la campaña que terminó en 1879"],
                                 ["Enrique Mases, historiador", "Al menos 5.000 trasladadas entre 1878 y 1885. Avisa que faltan datos"],
                                 ["Diana Lenton, antropóloga, con informes del Estado", "10.000 prisioneros para 1879 y 20.000 para 1883"],
                             ],
@@ -60,7 +60,7 @@ WEEK = {
                     },
                     {
                         "h": "Seis años más, hasta Sayhueque",
-                        "r": "Al oeste, en el país de las Manzanas (el sur del actual Neuquén), mandaba **Valentín Sayhueque**. Tenía paz firmada desde hacía más de veinte años. Entre 1881 y 1884, sucesivas expediciones subieron hasta la cordillera y bajaron hasta el Chubut persiguiendo a su gente, y a la de **Inacayal** y **Foyel**.\nManuel Namuncurá, el hijo de Calfucurá, se entregó en marzo de 1884. Sayhueque se presentó en Junín de los Andes el 1 de enero de 1885. Según un diario, venía con 700 hombres de lanza y 2.500 mujeres, chicos y viejos.\nA muchos los retuvieron en campos sobre el río Negro y en Valcheta. En el verano de 1887, el gobierno mandó a 80 familias de Sayhueque a caminar dos meses hasta Mendoza.",
+                        "r": "Al oeste, en el país de las Manzanas (el sur del actual Neuquén), mandaba **Valentín Sayhueque**. Tenía paz firmada desde hacía más de veinte años. Entre 1881 y 1884, sucesivas expediciones subieron hasta la cordillera y bajaron hasta el Chubut persiguiendo a su gente, y a la de **Inacayal** y **Foyel**.\nManuel Namuncurá, el hijo de Calfucurá, se entregó en marzo de 1884. Sayhueque se presentó en Junín de los Andes el 1 de enero de 1885. Según un diario, venía con 700 hombres de lanza y 2.500 mujeres, chicos y viejos. Un estudio hecho con los archivos militares calcula menos: entre 2.000 y 2.500 personas en total.\nA muchos los retuvieron en campos sobre el río Negro y en Valcheta. En el verano de 1887, el gobierno mandó a 80 familias de Sayhueque a caminar dos meses hasta Mendoza.",
                         "ex": [
                             ["Un colono galés recordaba que en Valcheta la gente se agarraba del alambre y pedía, mezclando idiomas: «poco bara chiñor». *Bara* es «pan» en galés.", "Citado por Walter Delrio, *Memorias de expropiación* (2005), cap. 3"],
                         ],
@@ -98,7 +98,7 @@ WEEK = {
                     },
                     {
                         "h": "El método siguió: el Chaco y Tierra del Fuego",
-                        "r": "En 1884 el ejército entró en el **Chaco**, y a fines de 1885 la Sociedad de Beneficencia volvía a anunciar en los diarios la distribución de indígenas traídas de allá. El 19 de julio de 1924, en la reducción de **Napalpí**, policías y civiles armados mataron a familias qom y moqoit que hacían huelga. Las cuentas van de 200 a 700 muertos. En 2022 una jueza federal dio por probado que fueron entre 400 y 500, y lo declaró crimen de lesa humanidad, cometido en el marco de un genocidio de los pueblos indígenas (lo vas a ver en la semana 112).\nEn **Tierra del Fuego**, los estancieros que llevaron ovejas pagaron a cazadores para matar o capturar a los **selk'nam**. Hacia 1880 eran unos 4.000 y hacia 1905 quedaban cerca de 500. A muchos los llevaron a misiones, donde la mayoría murió de enfermedades.\nDurante un siglo se dijo que se habían extinguido. Sus descendientes están, y se organizaron: la Argentina le dio personería a su comunidad en 1996 y Chile los reconoció por ley en 2023.",
+                        "r": "En 1884 el ejército entró en el **Chaco**, y a fines de 1885 la Sociedad de Beneficencia volvía a anunciar en los diarios la distribución de indígenas traídas de allá. El 19 de julio de 1924, en la reducción de **Napalpí**, policías y civiles armados mataron a familias qom y moqoit que hacían huelga. Las cuentas van de 200 a 700 muertos. En 2022 una jueza federal dio por probado que fueron entre 400 y 500, y lo declaró crimen de lesa humanidad, cometido en el marco de un genocidio de los pueblos indígenas (lo vas a ver en la semana 112).\nEn **Tierra del Fuego**, los estancieros que llevaron ovejas pagaron a cazadores para matar o capturar a los **selk'nam**. Hacia 1880 eran entre 2.000 y 4.000, según quién los calculó. En 1918 se contaban 279. A muchos los llevaron a misiones, donde la mayoría murió de enfermedades.\nDurante un siglo se dijo que se habían extinguido. Sus descendientes están, y se organizaron: la Argentina inscribió a su comunidad en 1995 y Chile los reconoció por ley en 2023.",
                     },
                     {
                         "h": "Siguió igual: estaban ahí",
@@ -164,9 +164,9 @@ WEEK = {
             ),
             voz(
                 "Mónica Quijada", "«La ciudadanización del “indio bárbaro”» (1999)",
-                "El destino de los vencidos fue sobre todo la incorporación forzada. Las autoridades querían que dejaran de ser pueblos aparte y se volvieran ciudadanos y trabajadores. Muchos sobrevivieron y recibieron, a veces, tierras.",
+                "El destino de los vencidos fue sobre todo la incorporación forzada. Las autoridades querían que dejaran de ser pueblos aparte y se volvieran ciudadanos y trabajadores. La gran mayoría sobrevivió, y algunos grupos recibieron tierras.",
                 "Sigue las leyes, los debates y las concesiones de tierra posteriores a la campaña, entre 1870 y 1920. Encuentra funcionarios discutiendo escuelas y colonias, algo que no encaja con un plan de eliminar a todos. Y corrige una idea que hacía daño: la de que en la Argentina ya no quedaban indígenas.",
-                "«Absorber» suponía que el grupo desapareciera. Separar a las madres de los hijos puede destruir a un pueblo sin matar a todas las personas, y la definición de 1948 lo contempla. La tierra, además, llegó tarde, a pocos y muchas veces se perdió.",
+                "«Absorber» suponía que el grupo desapareciera. La propia Quijada cuenta que a veces se separó a padres e hijos. Eso puede destruir a un pueblo sin matar a todas las personas, y la definición de 1948 lo contempla. La tierra, además, llegó tarde, a pocos y muchas veces se perdió.",
                 postura="Asimilación forzada",
             ),
         ],
@@ -176,7 +176,7 @@ WEEK = {
     "decision": decision(
         cuando="fines de 1884",
         lugar="En la meseta, entre el Chubut y la cordillera",
-        situacion="Sos Valentín Sayhueque. Hace cinco años mandabas en el país de las Manzanas y tus caballos elegían el pasto. Ahora levantás los toldos cada pocos días. Van con vos unas tres mil personas, la mayoría mujeres, chicos y viejos, y queda poco para comer.\nNamuncurá se entregó en marzo. Inacayal y Foyel se presentaron en Junín de los Andes y no los dejaron volver. Una carta tuya salió en los diarios: pedías que te dejaran en el campo donde vivías, «con toda mi gente y familias, sin tocarme ninguna». No hubo una respuesta clara. Los otros jefes están en ronda y esperan que hables.",
+        situacion="Sos Valentín Sayhueque. Hace cinco años mandabas en el país de las Manzanas y tus caballos elegían el pasto. Ahora levantás los toldos cada pocos días. Van con vos más de dos mil personas, la mayoría mujeres, chicos y viejos, y queda poco para comer.\nNamuncurá se entregó en marzo. Inacayal y Foyel se presentaron en Junín de los Andes y no los dejaron volver. Una carta tuya salió en los diarios: pedías que te dejaran en el campo donde vivías, «con toda mi gente y familias, sin tocarme ninguna». No hubo una respuesta clara. Los otros jefes están en ronda y esperan que hables.",
         sabian="Que a los que se entregaban los podían separar y mandar lejos. Que el ejército tenía fuertes en los ríos y en los pasos. Que los tratados viejos ya no frenaban a nadie. Que en la cordillera faltaba pasto en invierno.",
         no_sabian="Si la promesa de tierra era cierta. Si a la gente la iban a repartir. Si en Chile quedaba un lugar donde esconderse. Si aguantando un año más cambiaba el gobierno y aflojaba la persecución.",
         opciones=[
@@ -268,12 +268,11 @@ WEEK = {
         ["Florencia Roulet y María Teresa Garrido, «El genocidio en la historia: ¿un anacronismo?», *Corpus* 1, 2 (2011): Roca en el Congreso, Hernández, Quesada", CORPUS + "1159"],
         ["Julio Vezub, «1879-1979: Genocidio indígena, historiografía y dictadura», *Corpus* 1, 2 (2011): también Quijada, Burucúa y Cresto", CORPUS + "1165"],
         ["«Reflexiones de los autores y la editora sobre el debate», *Corpus* 1, 2 (2011): la respuesta de Vezub a Roulet y Garrido", CORPUS + "1173"],
-        ["Pilar Pérez, «Historia y silencio: la Conquista del Desierto como genocidio no-narrado», *Corpus* 1, 2 (2011)", CORPUS + "1157"],
         ["Walter Delrio, Diana Lenton, Marcelo Musante y Mariano Nagy, «Discussing Indigenous Genocide in Argentina», *Genocide Studies and Prevention* 5, 2 (2010): el resumen", "https://digitalcommons.usf.edu/gsp/vol5/iss2/3/"],
+        ["Archivo Histórico Municipal de Bolívar, *La batalla de San Carlos, 150 años después. Miradas* (2022): el ataque de 1872", "https://www.bolivar.gob.ar/archivos/20240408103041-.pdf"],
         ["Darío Aranda, entrevista a Diana Lenton, *Página/12*, 10 de octubre de 2011", "https://www.pagina12.com.ar/diario/dialogos/21-178560-2011-10-10.html"],
         ["Walter Delrio, *Memorias de expropiación* (UNQ, 2005), capítulo 3: Valcheta, Chichinales, las 80 familias, las leyes de tierras, la cuenta de Mases", "https://ediciones.unq.edu.ar/pub/media/magefan_blog/sites/26/2017/09/Capítulo-3-Memorias-de-expropiación.pdf"],
         ["Julio Vezub, «El proyecto de Valentín Saygüeque», *Anuario IEHS* 21 (2006): el membrete, el secretario y la idea de gobernación", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2236/2108/6435"],
-        ["Sofía Stefanelli, «Recorriendo las tolderías de Valentín Sayhueque», *Trabajos y Comunicaciones* 43 (2016)", "https://trabajosycomunicaciones.fahce.unlp.edu.ar/article/download/TyC2016n43a09/7193/13269"],
         ["Silvia García, reseña de Omar Lobos, *Juan Calfucurá. Correspondencia 1854-1873*, *Relaciones* 41 (2016)", "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1852-14792016000100012"],
         ["Ministerio de Educación, programa Nuestra Escuela, clase sobre Pampa, Patagonia y Chaco: la ley 947, los bonos y las hectáreas", "https://www.ceapi.info/wp-content/uploads/2015/12/Expansi%C3%B3n-estatal-y-Pueblos-originarios.-Pampa-y-Patagonia-y-el-Gran-Chaco-Clase-2.pdf"],
         ["Ley 947 (octubre de 1878), texto en Wikisource: cuatro mil títulos de cuatrocientos pesos", "https://es.wikisource.org/wiki/Ley_N%C2%B0_947_sobre_la_l%C3%ADnea_de_fronteras,_en_la_margen_izquierda_de_los_r%C3%ADos_Negro_y_Neuqu%C3%A9n"],
@@ -282,20 +281,24 @@ WEEK = {
         ["Silvia Ametrano, «Los procesos de restitución en el Museo de La Plata», *Revista Argentina de Antropología Biológica* 17 (2015): las dos fechas de la muerte de Inacayal", "https://revistas.unlp.edu.ar/raab/article/view/1511"],
         ["Radio Universidad de La Plata, la restitución complementaria de Inacayal y Margarita Foyel (diciembre de 2014)", "https://www.radiouniversidad.unlp.edu.ar/la-unlp-completa-la-restitucion-de-los-restos-del-cacique-inacayal/"],
         ["Memoria Chilena, «Ocupación militar y colonización de la Araucanía (1851-1883)»", "https://www.memoriachilena.gob.cl/602/w3-article-3630.html"],
-        ["Argentina.gob.ar, el juicio por la verdad de Napalpí (2022)", "https://www.argentina.gob.ar/noticias/juicio-por-la-verdad-de-la-masacre-de-napalpi"],
         ["Juzgado Federal N.º 1 de Resistencia, sentencia del juicio por la verdad de la masacre de Napalpí (19 de mayo de 2022)", "https://www.unrc.edu.ar/unrc/oddhh/docs/Sentencia-Napalpi.pdf"],
-        ["Miguel Bartolomé, «Los pobladores del “desierto”», *ALHIM* 10 (2004): los selk'nam y los cazadores", "https://journals.openedition.org/alhim/103"],
-        ["Wikipedia en español, «Conquista del Desierto»: el texto del informe de 1881, las columnas de 1879 y las cifras de Roca", WP_CAMPANA],
-        ["Wikipedia en español, «Calfucurá», «Manuel Namuncurá», «Zanja de Alsina», «Pueblo selknam» y «Masacre de Napalpí», para orientarse", "https://es.wikipedia.org/wiki/Zanja_de_Alsina"],
+        ["Miguel Bartolomé, «Los pobladores del “desierto”», *ALHIM* 10 (2004): los selk'nam, los cazadores y los 279 de 1918", "https://journals.openedition.org/alhim/103"],
+        ["Wikipedia en español, «Conquista del Desierto»: el detalle de la memoria de Guerra de 1879 y las cinco divisiones", WP_CAMPANA],
+        ["*Informe oficial de la Comisión Científica agregada al Estado Mayor General de la expedición al Río Negro* (1881), introducción de Alfredo Ebelot: las quince mil leguas y los más de 14.000", "https://archive.org/details/informeoficialde00arge"],
+        ["Mónica Quijada, «La ciudadanización del “indio bárbaro”», *Revista de Indias* 59, 217 (1999)", "https://revistadeindias.revistas.csic.es/index.php/revistadeindias/article/view/832"],
+        ["María del Carmen Nicolás Alba, «Las primeras formas del indigenismo en Argentina», *Anales de Literatura Hispanoamericana* 44 (2015), nota 2: el balance de Enrique Mases para 1878 y 1879", "https://revistas.ucm.es/index.php/ALHI/article/download/50703/47092/90800"],
+        ["Luciana Pérez Clavero, «De amigos a reducidos», *TEFROS* 19, 1 (2021): la presentación de Sayhueque y el campamento de Chichinales", "https://dialnet.unirioja.es/descarga/articulo/8919172.pdf"],
+        ["María Cecilia Panizza, sobre la zanja de Alsina como patrimonio: los 374 kilómetros (repositorio de la Universidad Nacional de La Plata)", "https://sedici.unlp.edu.ar/handle/10915/198292"],
+        ["Romina Casali, Martín Fugassa y Ricardo Guichón, «Aproximación epidemiológica al proceso de contacto interétnico en el norte de Tierra del Fuego», *Magallania* 34, 1 (2006): las estimaciones de población selk'nam", "https://www.redalyc.org/articulo.oa?id=50634106"],
         ["Diana Lenton, «¿Por qué hablar de genocidio indígena?» (2019): el discurso de Aristóbulo del Valle, el fusilamiento de los ranqueles y *La Nación*", "https://perio.unlp.edu.ar/catedras/ecal/wp-content/uploads/sites/65/2024/04/LENTON-D.-2019-%C2%BFPor-que-hablar-de-genocidio-indigena.pdf"],
         ["CONICET, tierras dadas a Sayhueque en el Chubut", "https://www.conicet.gov.ar/?p=8710"],
     ],
     "dudas": [
-        "No pudimos abrir el original del informe científico de 1881. Las palabras «limpiarlas de indios» y los «más de 14.000» los leímos en la transcripción larga que trae Wikipedia.",
-        "Las cifras de la memoria de Guerra de 1879 las leímos citadas en Wikipedia; no vimos el documento. Otras obras dan 10.539 mujeres y chicos en vez de 10.513. Sumadas a los muertos, coinciden con los «más de 14.000» del informe de 1881.",
+        "El detalle de la memoria de Guerra de 1879 (1.313, 1.271, 1.049 y 10.513) lo leímos citado en Wikipedia; no vimos el documento. El historiador Enrique Mases da cifras redondas muy parecidas, y el total coincide con los «más de 14.000» del informe de 1881.",
         "Circula una crónica de diario sobre madres a las que les quitan los hijos («La desesperación, el llanto no cesa»). Unos la atribuyen a *El Nacional* y otros a *La Nación* del 21 de enero de 1879. No encontramos la página y por eso no la usamos.",
         "El juramento de los caciques de pelear hasta el final, en el Chubut, viene de un libro de Curruhuinca y Roux de 1984; no vimos un documento de la época.",
-        "El fusilamiento de unos sesenta indígenas en 1878 y la denuncia de *La Nación* los conocemos por Diana Lenton; no leímos el diario. También el discurso de Aristóbulo del Valle lo leímos citado por ella.",
-        "Del artículo de Quijada leímos lo que cita y discute Vezub, y del de Delrio, Lenton y otros, el resumen y trabajos posteriores de los mismos autores.",
+        "El fusilamiento de unos sesenta ranqueles en 1878 lo cuentan Diana Lenton y Mónica Quijada a partir de los diarios. Las palabras de *La Nación* y las del senador Del Valle las leímos citadas por Lenton, no en el original.",
+        "Los trescientos muertos de 1872 se repiten en muchos libros, pero no encontramos de qué documento de la época salen.",
+        "Del artículo de Delrio, Lenton y otros (2010) leímos el resumen y trabajos posteriores de los mismos autores.",
     ],
 }

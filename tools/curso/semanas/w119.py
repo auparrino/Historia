@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Precios que cambian antes de llegar a la caja",
-                        "r": "En febrero de 1989 el Banco Central se quedó sin dólares para vender. El dólar se disparó y los precios salieron corriendo atrás. En todo 1989 subieron, en promedio, unas treinta veces. Cobrar el sueldo y guardarlo una semana era perder una parte.\nA eso se lo llama **hiperinflación**: la moneda pierde valor tan rápido que la gente se la quiere sacar de encima. Hubo saqueos a comercios y catorce muertos, según las cuentas más citadas. Alfonsín dejó el gobierno el 8 de julio, cinco meses antes de lo previsto, a Menem, que ya había ganado las elecciones.\nFue un final amargo. También fue un traspaso entre dos presidentes votados y de partidos distintos.",
+                        "r": "En febrero de 1989 el Banco Central se quedó sin dólares para vender. El dólar se disparó y los precios salieron corriendo atrás. En todo 1989 subieron, en promedio, unas treinta veces. Cobrar el sueldo y guardarlo una semana era perder una parte.\nA eso se lo llama **hiperinflación**: la moneda pierde valor tan rápido que la gente se la quiere sacar de encima. Hubo saqueos a comercios y unos diecinueve muertos, según dos historiadoras que los estudiaron; otras cuentas dan catorce. Alfonsín dejó el gobierno el 8 de julio, cinco meses antes de lo previsto, a Menem, que ya había ganado las elecciones.\nFue un final amargo. También fue un traspaso entre dos presidentes votados y de partidos distintos.",
                         "table": {
                             "head": ["Año", "Inflación anual"],
                             "rows": [
@@ -56,7 +56,7 @@ WEEK = {
                     },
                     {
                         "h": "Desde 2003: lo que se hizo y lo que se discute",
-                        "r": "Siguieron cinco jefes del Ejecutivo en unos quince días, el fin del uno a uno y el **default**: el Estado dejó de pagar. En octubre de 2002, el 57,5 % de la gente de las ciudades era pobre.\nNéstor Kirchner (2003-2007) y Cristina Fernández de Kirchner (2007-2015) gobernaron con una economía que se recuperaba. Renegociaron la deuda en 2005. En 2008 el gobierno quiso que el impuesto a la exportación de granos como la soja subiera con el precio; los productores pararon 129 días y el vicepresidente, Julio Cobos, desempató en contra en el Senado. En 2009 llegó la **Asignación Universal por Hijo** y en 2010 el matrimonio igualitario.\nQuienes los apoyan recuerdan el empleo, los derechos y los juicios. Quienes los critican, la inflación, el control del dólar y el choque con quien no estaba de acuerdo.",
+                        "r": "Siguieron cinco jefes del Ejecutivo en unos quince días, el fin del uno a uno y el **default**: el Estado dejó de pagar. En octubre de 2002, el 57,5 % de la gente de las ciudades era pobre.\nNéstor Kirchner (2003-2007) y Cristina Fernández de Kirchner (2007-2015) gobernaron con una economía que se recuperaba. Renegociaron la deuda en 2005. En 2008 el gobierno quiso que el impuesto a la exportación de granos como la soja subiera con el precio; los productores pararon y cortaron rutas durante unos cuatro meses, hasta que el vicepresidente, Julio Cobos, desempató en contra en el Senado. En 2009 llegó la **Asignación Universal por Hijo** y en 2010 el matrimonio igualitario.\nQuienes los apoyan recuerdan el empleo, los derechos y los juicios. Quienes los critican, la inflación, el control del dólar y el choque con quien no estaba de acuerdo.",
                     },
                     {
                         "h": "De Macri a Milei",
@@ -81,7 +81,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Por qué no volvieron los militares?",
-                        "r": "Entre 1930 y 1976 hubo seis golpes de Estado, varios en medio de una crisis. La de 1989 y la de 2001 fueron peores que muchas de aquellas, y se resolvieron con renuncias, votos del Congreso y elecciones.\nPesaron varias cosas. El juicio de 1985 había puesto los crímenes a la vista de todos. El Ejército se dividió con los carapintadas, que se levantaron cuatro veces; la última, el 3 de diciembre de 1990, fue sofocada. Y en 1987 los partidos, que solían coquetear con los cuarteles, se pararon juntos del lado del gobierno.\nLa lección que aprendió la gente fue que un presidente se podía ir sin que se fuera la democracia.",
+                        "r": "Entre 1930 y 1976 hubo seis golpes de Estado, si se cuenta el que sacó a Frondizi en 1962, varios en medio de una crisis. La de 1989 y la de 2001 fueron peores que muchas de aquellas, y se resolvieron con renuncias, votos del Congreso y elecciones.\nPesaron varias cosas. El juicio de 1985 había puesto los crímenes a la vista de todos. El Ejército se dividió con los carapintadas, que se levantaron cuatro veces; la última, el 3 de diciembre de 1990, fue sofocada. Y en 1987 los partidos, que solían coquetear con los cuarteles, se pararon juntos del lado del gobierno.\nLa lección que aprendió la gente fue que un presidente se podía ir sin que se fuera la democracia.",
                     },
                 ],
             },
@@ -90,11 +90,11 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Chiapas y Bolivia: los que no estaban en la foto",
-                        "r": "El 1 de enero de 1994 entró en vigor el tratado de libre comercio entre México, Estados Unidos y Canadá. Ese mismo día, indígenas tseltales, tsotsiles, choles y tojolabales armados intentaron tomar siete cabeceras de Chiapas, en el sur mexicano. Era el **Ejército Zapatista**. El gobierno firmó con ellos unos acuerdos en San Andrés, y los zapatistas todavía reclaman que se cumplan.\nEn Bolivia, el dirigente cocalero Evo Morales ganó en 2005 con casi el 54 % y fue el primer presidente indígena. Cobró más impuestos al gas y amplió el gasto social. En 2019 buscó un cuarto mandato, aunque un referéndum le había dicho que no. Hubo denuncias de fraude, protestas y un motín policial; las Fuerzas Armadas le sugirieron que se fuera y renunció. Unos lo llaman golpe; otros, reacción a un fraude. Días después, ya con un gobierno interino, hubo matanzas de manifestantes en Sacaba y Senkata. Su partido volvió a ganar en 2020, y en noviembre de 2025 asumió Rodrigo Paz, de centroderecha.",
+                        "r": "El 1 de enero de 1994 entró en vigor el tratado de libre comercio entre México, Estados Unidos y Canadá. Ese mismo día, indígenas tseltales, tsotsiles, choles y tojolabales armados tomaron siete cabeceras municipales de Chiapas, en el sur mexicano. Era el **Ejército Zapatista**. El gobierno firmó con ellos unos acuerdos en San Andrés, y los zapatistas todavía reclaman que se cumplan.\nEn Bolivia, el dirigente cocalero Evo Morales ganó en 2005 con casi el 54 % y fue el primer presidente indígena. Cobró más impuestos al gas y amplió el gasto social. En 2019 buscó un cuarto mandato, aunque un referéndum le había dicho que no. Hubo denuncias de fraude, protestas y un motín policial; las Fuerzas Armadas le sugirieron que se fuera y renunció. Unos lo llaman golpe; otros, reacción a un fraude. Días después, ya con un gobierno interino, hubo matanzas de manifestantes en Sacaba y Senkata. Su partido volvió a ganar en 2020, y en noviembre de 2025 asumió Rodrigo Paz, de centroderecha.",
                     },
                     {
                         "h": "Venezuela: el voto, el petróleo y el éxodo",
-                        "r": "Hugo Chávez, un militar que llegó por las urnas, gobernó Venezuela desde 1999 hasta su muerte, en marzo de 2013. En abril de 2002 lo sacaron del poder por unos días y volvió. Usó la renta del petróleo en programas sociales y concentró poder.\nCon su sucesor, Nicolás Maduro, la economía se hundió: según el FMI, se achicó un 45 % entre 2013 y 2018, y ese año hubo hiperinflación. La oposición y varios gobiernos cuestionaron su última reelección. Se fueron del país unos 7,7 millones de personas según la plataforma de las agencias de la ONU, y 9,1 millones según otro estudio.\nA fines de 2026 Maduro está preso en Estados Unidos, que lo detuvo en una operación propia, y en Caracas gobierna Delcy Rodríguez, también chavista.",
+                        "r": "Hugo Chávez, un militar que llegó por las urnas, gobernó Venezuela desde 1999 hasta su muerte, en marzo de 2013. En abril de 2002 lo sacaron del poder por unos días y volvió. Usó la renta del petróleo en programas sociales y concentró poder.\nCon su sucesor, Nicolás Maduro, la economía se hundió: según la CEPAL, un organismo de la ONU, se achicó un 47,8 % entre 2013 y 2018, y ese año hubo hiperinflación. La oposición y varios gobiernos cuestionaron su última reelección. Se fueron del país casi ocho millones de personas según la plataforma de las agencias de la ONU, y más de nueve según otro estudio.\nA fines de 2026 Maduro está preso en Estados Unidos, que lo detuvo en una operación propia, y en Caracas gobierna como presidenta encargada Delcy Rodríguez, también chavista. Prometió elecciones, sin fecha todavía.",
                         "warn": "Es un proceso abierto. Lo que leés acá vale hasta diciembre de 2026.",
                     },
                     {
@@ -103,7 +103,7 @@ WEEK = {
                     },
                     {
                         "h": "Chile y Brasil, ida y vuelta",
-                        "r": "En octubre de 2019, una suba de 30 pesos en el subte de Santiago encendió en Chile unas protestas enormes. Se reclamaba por jubilaciones, salud y educación. Los partidos acordaron votar si se cambiaba la Constitución. Se escribieron dos proyectos y la gente rechazó los dos: uno en 2022 y otro en 2023. En diciembre de 2025 los chilenos eligieron a José Antonio Kast, de derecha, que asumió el 11 de marzo de 2026.\nEn Brasil, Lula da Silva, un obrero metalúrgico, gobernó entre 2003 y 2010. Su programa *Bolsa Família* llegó a 52 millones de personas. Estuvo preso 580 días por corrupción; en 2021 la Corte anuló las condenas. Volvió en 2023, después de Jair Bolsonaro, y el 25 de octubre de 2026 le ganó por poco al hijo de este, Flávio.",
+                        "r": "En octubre de 2019, una suba de 30 pesos en el subte de Santiago encendió en Chile unas protestas enormes. Se reclamaba por jubilaciones, salud y educación. Los partidos acordaron votar si se cambiaba la Constitución. Se escribieron dos proyectos y la gente rechazó los dos: uno en 2022 y otro en 2023. En diciembre de 2025 los chilenos eligieron a José Antonio Kast, de derecha, que asumió el 11 de marzo de 2026.\nEn Brasil, Lula da Silva, un obrero metalúrgico, gobernó entre 2003 y 2010. Su programa *Bolsa Família* llegó a unos 50 millones de personas. Estuvo preso 580 días por corrupción; en 2021 la Corte anuló las condenas. Volvió en 2023, después de Jair Bolsonaro, y el 25 de octubre de 2026 le ganó por poco al hijo de este, Flávio.",
                     },
                     {
                         "h": "Lo que siguió igual",
@@ -140,7 +140,7 @@ WEEK = {
             ),
         ],
         no_dice="Habla de los comandantes y deja afuera a los empresarios, jueces y obispos que los acompañaron. La violencia sexual no fue uno de los cargos. El robo de chicos sí figuró en la acusación, con unos pocos casos, y el tribunal no condenó a nadie por eso. Las dos cosas se juzgaron en causas posteriores. Ofrece una confianza que los años siguientes pusieron a prueba: dice que la condena va a devolver la autoestima al país, sin saber que a los cinco años los condenados iban a estar libres.",
-        compara="Con los dos prólogos del *Nunca Más*, el informe de la CONADEP. El de 1984 empezaba hablando de una Argentina sacudida por el terror de dos lados, y se lo criticó porque parecía igualar a las guerrillas con el Estado. En 2006, el gobierno de Kirchner le agregó otro, que rechazaba esa simetría. Algunos de los que habían hecho el informe protestaron: decían que había que dejarlo como estaba. El sociólogo Emilio Crenzel estudió los dos: cada uno cuenta tanto su propio presente como la dictadura.",
+        compara="Con los dos prólogos del *Nunca Más*, el informe de la CONADEP. El de 1984 empezaba hablando de una Argentina sacudida por el terror de dos lados, y se lo criticó porque parecía igualar a las guerrillas con el Estado. En 2006, el gobierno de Kirchner le agregó otro, que rechazaba esa simetría. Algunos de los que habían hecho el informe protestaron: decían que había que dejarlo como estaba. El sociólogo Emilio Crenzel estudió los dos: leen distinto el pasado, pero se parecen en algo. Ninguno explica de dónde venía la violencia ni dice que entre los desaparecidos también había guerrilleros.",
     ),
     "debate": debate(
         pregunta="¿Por qué a la Argentina le cuesta tanto crecer?",
@@ -262,8 +262,8 @@ WEEK = {
         ["Cámara Federal, sentencia de la causa 13, 9 de diciembre de 1985: cargos, condenas y absoluciones", "https://idehpucp.pucp.edu.pe/images/boletin_ddhh/CASOS/cccf%20-%20causa%2013-9-12-85.pdf"],
         ["Argentina.gob.ar, «El juicio a las juntas. Los ex comandantes en el banquillo» (2022)", "https://www.argentina.gob.ar/sites/default/files/2022/09/juicio_a_las_juntas_final_oct.pdf/"],
         ["*Perfil*, 27 de febrero de 2015: un fiscal recuerda a Strassera y el 11 de septiembre de 1985", "https://www.perfil.com/noticias/amp/columnistas/se-murio-un-procer-que-no-tiene-caballo-ni-sable-20150227-0058-arwed1q9Tryi.phtml"],
-        ["*Río Negro*, 2006: el rechazo al nuevo prólogo del *Nunca Más*", "https://www.rionegro.com.ar/rechazaron-el-prologo-kirchnerista-del-nunca-mas-GBHRN0605201420607/?amp=1"],
-        ["*24 Horas* (Chile), resultados del plebiscito de 2023", "https://www.24horas.cl/proceso-constituyente/resultados-plebiscito-2023-gano-la-opcion-en-contra"],
+        ["Emilio Crenzel, «Dos prólogos para un mismo informe», *Prohistoria* 11 (2007)", "https://dialnet.unirioja.es/descarga/articulo/2563913.pdf"],
+        ["Jennifer Adair, sobre la hiperinflación, los saqueos y la policía bonaerense, *Iberoamericana* 88 (2025)", "https://journals.iai.spk-berlin.de/index.php/iberoamericana/article/download/3168/2767?inline=1"],
         ["Natalia Casola y Bruno Napoli, «¿Un rayo que atraviesa un cielo despejado?», XII Jornadas Interescuelas de Historia (2009): Las Perdices, Semana Santa y la obediencia debida", "https://cdsa.aacademica.org/000-008/1231.pdf"],
         ["Susana Viau, «20 años de la casa en orden», *Página/12*, 8 de abril de 2007", "https://www.pagina12.com.ar/diario/elpais/1-82986-2007-04-08.html"],
         ["CELS, *Informe 2002*, capítulo sobre protestas y represión en diciembre de 2001", "https://www.cels.org.ar/web/wp-content/uploads/2002/06/IA2002.-Hechos-2001-2-Protestas-y-represion-en-diciembre-1.pdf"],
@@ -274,29 +274,29 @@ WEEK = {
         ["Eduardo Basualdo (ed.), *Endeudar y fugar* (2017), capítulo 1", "https://ia600505.us.archive.org/35/items/228941/Endeudar%20y%20fugar.pdf"],
         ["INDEC, pobreza e indigencia, primer semestre de 2026", "https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_09_2670733F4C4D.pdf"],
         ["*Noticias NQN*, 15 de diciembre de 2026: la inflación de noviembre", "https://www.noticiasnqn.com.ar/amp/noticias/2026/12/15/364807-la-inflacion-de-noviembre-a-nivel-nacional-fue-del-1_5por_ciento-y-acumulo-28_3por_ciento-en-2026"],
-        ["FMI, comunicado sobre la evaluación del acuerdo de 2018 (22 de diciembre de 2021), por el resumen del buscador", "https://www.imf.org/en/News/Articles/2021/12/22/pr21401-argentina"],
+        ["FMI, comunicado sobre la evaluación del acuerdo de 2018 (22 de diciembre de 2021)", "https://www.imf.org/en/News/Articles/2021/12/22/pr21401-argentina"],
         ["Al Jazeera, 26 de octubre de 2026: la elección en Brasil", "https://aljazeera.com/news/2026/10/26/lula-holds-off-far-right-with-victory-in-brazil-presidential-election"],
         ["CNN Chile, 15 de diciembre de 2025: los gobiernos de la región", "https://www.cnnchile.com/mundo/el-mapa-ideologico-de-america-latina-tras-el-triunfo-de-jose-antonio-kast-en-las-elecciones_20251215/"],
         ["Wikipedia, «Juicio a las Juntas»: fechas, testigos, penas e indultos", "https://es.wikipedia.org/wiki/Juicio_a_las_Juntas"],
-        ["Wikipedia, «Crisis de diciembre de 2001 en Argentina»", "https://es.wikipedia.org/wiki/Crisis_de_diciembre_de_2001_en_Argentina"],
-        ["Wikipedia, «Levantamientos carapintadas»: el discurso de Alfonsín", "https://es.wikipedia.org/wiki/Levantamientos_carapintadas"],
+        ["Raúl Alfonsín, discurso en la Plaza de Mayo del 19 de abril de 1987, texto completo", "https://www.alfonsin.org/wp-content/uploads/2018/12/Discurso_en_Plaza_de_Mayo_con_motivo_del_alzamiento_militar.pdf"],
         ["Wikipedia, «Hiperinflación argentina de 1989 y 1990»", "https://es.wikipedia.org/wiki/Hiperinflaci%C3%B3n_argentina_de_1989_y_1990"],
         ["Wikipedia, «Ley de Convertibilidad del Austral»", "https://es.wikipedia.org/wiki/Ley_de_Convertibilidad_del_Austral"],
         ["Wikipedia, «Presidencia de Javier Milei»", "https://es.wikipedia.org/wiki/Presidencia_de_Javier_Milei"],
-        ["Wikipedia, «Paro agropecuario en Argentina de 2008»", "https://es.wikipedia.org/wiki/Paro_agropecuario_en_Argentina_de_2008"],
-        ["Wikipedia, «Aborto en Argentina»", "https://es.wikipedia.org/wiki/Aborto_en_Argentina"],
-        ["Wikipedia, «Ejército Zapatista de Liberación Nacional»", "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_Zapatista_de_Liberaci%C3%B3n_Nacional"],
-        ["Wikipedia, «Crisis política en Bolivia de 2019»", "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2019"],
-        ["Wikipedia, «Crisis migratoria venezolana»", "https://es.wikipedia.org/wiki/Crisis_migratoria_venezolana"],
-        ["Wikipedia, «Luiz Inácio Lula da Silva»", "https://es.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"],
+        ["Sabrina Morán, «A 10 años del no positivo», revista *Bordes*, Universidad Nacional de José C. Paz (2018)", "https://publicaciones.unpaz.edu.ar/OJS/index.php/bordes/article/download/146/128"],
+        ["Argentina.gob.ar, informe comparativo de las votaciones sobre el aborto en el Senado, 2018 y 2020", "https://www.argentina.gob.ar/sites/default/files/informe_comparativo_-_ive_2018_-_2020_-_senado.pdf"],
+        ["Revista *Chiapas* 1, UNAM: cronología del conflicto, 1994", "https://chiapas.iiec.unam.mx/No1-PDF/ch1cecena-zaragoza.pdf"],
+        ["GIEI Bolivia, informe final sobre los hechos de violencia de 2019 (2021)", "https://GIEIBolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf"],
+        ["CEPAL, la economía de Venezuela en 2018: la caída acumulada desde 2013", "https://repositorio.cepal.org/server/api/core/bitstreams/e0b0150e-8f00-4ca8-b276-298f49f207a7/content"],
+        ["*El Debate*, 28 de diciembre de 2026: la situación política de Venezuela", "https://www.eldebate.com/internacional/iberoamerica/20261228/7-claves-entender-situacion-politica-venezuela_495511.html"],
+        ["Ministerio de Desarrollo Social de Brasil, balance de 2003 a 2010: el alcance de *Bolsa Família*", "https://siac.fpabramo.org.br/uploads/acaoinstitucional/MDS_2010_0354.pdf"],
     ],
     "dudas": [
         "No hay acuerdo sobre qué se prometió en Campo de Mayo: Alfonsín dijo que no hubo concesiones, y otros relatos hablan de garantías a los rebeldes. Contamos lo que pasó después.",
         "El número de muertos de diciembre de 2001 cambia según la lista: unos treinta, 37 o 39.",
         "Los datos de pobreza de 2002 y de 2024 a 2026 salen de encuestas que cambiaron de método: sirven para ver el tamaño del problema, no para compararlos punto por punto.",
-        "No pudimos abrir los estudios de Crenzel sobre los dos prólogos del *Nunca Más*: los contamos por sus resúmenes.",
+        "Los muertos en los saqueos de 1989 también varían: 19 en los trabajos de historia que consultamos, 14 en otras cuentas.",
         "Cuántas personas declararon en el juicio de 1985 cambia según la fuente: 833 u 839.",
-        "La situación de Maduro y del gobierno de Venezuela la controlamos con notas de 2026, pero ninguna de la que estemos seguros que sea de diciembre.",
+        "Cuántos venezolanos se fueron depende de quién cuenta. No pudimos abrir los informes originales: las cifras son aproximadas.",
         "Varias fechas de los países vecinos y de los gobiernos argentinos recientes las vimos solo en Wikipedia o en diarios.",
     ],
 }

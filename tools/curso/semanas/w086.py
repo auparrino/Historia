@@ -6,7 +6,7 @@ WEEK = {
     "week": 86,
     "title": "La guerra del Paraguay",
     "tema": "Cuatro países en guerra, las provincias que no querían ir, el cólera, las mujeres, los chicos de Acosta Ñu y la cuenta de los muertos",
-    "focus": "Una noche de julio de 1865, en un campamento de Entre Ríos, alguien imita el aullido de un zorro. Es la señal. Por la mañana faltan unos tres mil soldados: no quieren ir a pelear contra el Paraguay. La guerra va a durar casi cinco años más y va a dejar a ese país con casi cuatro mujeres adultas por cada varón.",
+    "focus": "Una noche de julio de 1865, en un campamento de Entre Ríos, alguien imita, según se cuenta, el aullido de un zorro. Es la señal. Por la mañana faltan entre dos mil y tres mil soldados: no quieren ir a pelear contra el Paraguay. La guerra va a durar casi cinco años más y va a dejar a ese país con casi cuatro mujeres adultas por cada varón.",
     "keys": [
         "Entre **1864 y 1870**, el Paraguay de Francisco Solano López peleó contra el Imperio del Brasil, la Argentina y el gobierno uruguayo de Venancio Flores.",
         "Todo empezó en el **Uruguay**, donde una guerra civil metió adentro a los vecinos. Cada uno creyó que del resultado dependía su propia seguridad.",
@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "El manco que pintó la guerra",
-                        "r": "En Curupaytí estaba Cándido López, un retratista de veintiséis años que se había anotado en San Nicolás y llenaba libretas con dibujos. No era pariente del presidente paraguayo. Un casco de granada le destrozó la muñeca derecha. Primero le cortaron la mitad del antebrazo; después, por la gangrena, el brazo arriba del codo.\nAprendió a pintar con la izquierda. Con aquellos apuntes hizo más de cincuenta cuadros, muy anchos y bajos, con cientos de hombrecitos: unos cocinan, otros lavan la ropa, otros cruzan un río o cargan contra una trinchera.\nFijate qué pone en el centro. En la pintura oficial de la época manda el general a caballo. En la de López hay que buscarlo, porque el general es del mismo tamaño que los demás.",
+                        "r": "En Curupaytí estaba Cándido López, un retratista de veintiséis años que se había anotado en San Nicolás y llenaba libretas con dibujos. No era pariente del presidente paraguayo. Un casco de granada le destrozó la muñeca derecha. Primero le cortaron la mitad del antebrazo; después, por la gangrena, el brazo arriba del codo.\nAprendió a pintar con la izquierda. Con aquellos apuntes planeó noventa cuadros y terminó unos cincuenta, muy anchos y bajos, con cientos de hombrecitos: unos cocinan, otros lavan la ropa, otros cruzan un río o cargan contra una trinchera.\nFijate qué pone en el centro. En la pintura oficial de la época manda el general a caballo. En la de López hay que buscarlo, porque el general es del mismo tamaño que los demás.",
                     },
                     {
                         "h": "El enemigo que no llevaba uniforme",
@@ -49,7 +49,7 @@ WEEK = {
                     {
                         "h": "Los últimos: viejos, chicos, heridos",
                         "r": "Humaitá cayó en julio de 1868. En enero de 1869 las tropas brasileñas ocuparon y saquearon Asunción. López se fue a las sierras con lo que quedaba. Veía conspiraciones en todos lados: mandó torturar y ejecutar a cientos de personas, entre ellas ministros, extranjeros y su hermano Benigno.\nEl emperador Pedro II exigía terminar con él y nombró jefe a su yerno, el conde d'Eu. El 12 de agosto cayó Piribebuy. Los relatos paraguayos cuentan que degollaron prisioneros y quemaron el hospital con los heridos adentro; que ardió está claro, pero si hubo una orden se discute.\nEl 16, en **Acosta Ñu**, unos 20.000 aliados alcanzaron a la retaguardia: entre 3.000 y 6.000 hombres, en buena parte chicos y viejos. Murieron unos 2.000, o más. Del lado aliado, según la fuente, entre unos treinta y unos 180. López cayó en Cerro Corá el 1.º de marzo de 1870.",
-                        "warn": "En muchas páginas vas a leer que les pintaron bigotes con hollín. El relato circula desde hace mucho, pero no encontramos un testigo que lo cuente. Que había chicos peleando sí está probado: Thompson los vio ya en 1866.",
+                        "warn": "En muchas páginas vas a leer que les pintaron bigotes con hollín. El relato, que a veces habla de barbas postizas, circula desde hace mucho. Los historiadores paraguayos Hérib Caballero y Amancio Ruiz Díaz lo rechazan, y Caballero dice que no sabe de dónde salió. Que había chicos peleando sí está probado: Thompson los vio ya en 1866.",
                     },
                 ],
             },
@@ -66,11 +66,11 @@ WEEK = {
                     },
                     {
                         "h": "Por qué no se frenó en 1866",
-                        "r": "Después de Tuyutí el Paraguay ya no podía ganar. ¿Por qué siguieron casi cuatro años? El tratado prohibía la paz por separado y exigía la caída de López. Él no aceptó irse.\nEl politólogo paraguayo Diego Abente agrega otra razón: los aliados desconfiaban entre sí. Mitre necesitaba una victoria completa para cerrar la unión argentina. El Brasil no quería que la Argentina se quedara con el Paraguay, así que siguió hasta el final para decidir qué gobierno pondría después.\nMientras tanto, la guerra daba ganancias. Urquiza vendió miles de caballos al ejército brasileño y Montevideo prosperó como puerto de abastecimiento. Hubo préstamos británicos para el Brasil y para la Argentina.",
+                        "r": "Después de Tuyutí el Paraguay ya no podía ganar. ¿Por qué siguieron casi cuatro años? El tratado prohibía la paz por separado y exigía la caída de López. Él no aceptó irse.\nEl politólogo paraguayo Diego Abente agrega otra razón: los aliados desconfiaban entre sí. Mitre necesitaba una victoria completa para cerrar la unión argentina. El Brasil no quería que la Argentina se quedara con el Paraguay, así que siguió hasta el final para decidir qué gobierno pondría después.\nMientras tanto, la guerra daba ganancias. Urquiza vendió miles de caballos al ejército brasileño y Montevideo prosperó como puerto de abastecimiento. Hubo préstamos extranjeros, sobre todo británicos. Según el historiador Carlos Marichal, cubrieron cerca del 15 % de los gastos del Brasil y del 20 % de los argentinos: ayudaron, pero la mayor parte salió de otro lado.",
                     },
                     {
                         "h": "¿Con quién se llenaba un ejército?",
-                        "r": "En el Brasil los primeros fueron voluntarios. Cuando se acabaron, el gobierno compró la libertad de hombres esclavizados para mandarlos al frente. Ricardo Salles calcula que no pasaron del 10 % del ejército, aunque una gran parte de los soldados libres también eran negros y mulatos, y pobres. Del lado paraguayo hubo otro tanto: Thompson cuenta que López repartió 6.000 esclavizados entre sus batallones en 1866.\nEn la Argentina iba la **Guardia Nacional**, los vecinos obligados a servir. En las provincias eran casi siempre peones y gauchos sin nadie que los salvara. Julio Campos, un porteño puesto de gobernador en La Rioja, escribía que la palabra «contingente» alcanzaba para vaciar un pueblo.",
+                        "r": "En el Brasil los primeros fueron voluntarios. Cuando se acabaron, el gobierno compró la libertad de hombres esclavizados para mandarlos al frente. Ricardo Salles calcula que no pasaron del 10 % del ejército; Vitor Izecksohn baja la cuenta al 4 %, pero dice que fueron un cuarto de los enviados al frente en los últimos dos años. Además, una gran parte de los soldados libres también eran negros y mulatos, y pobres. Del lado paraguayo hubo otro tanto: Thompson cuenta que López repartió 6.000 esclavizados entre sus batallones en 1866.\nEn la Argentina iba la **Guardia Nacional**, los vecinos obligados a servir. En las provincias eran casi siempre peones y gauchos sin nadie que los salvara. Julio Campos, un porteño puesto de gobernador en La Rioja, escribía que la palabra «contingente» alcanzaba para vaciar un pueblo.",
                         "ex": [
                             ["Dos amigos reciben la citación. Uno es hijo de un abogado y consigue que lo exceptúen. El otro es peón y lo van a buscar al rancho. La ley es la misma para los dos.", "Un ejemplo inventado, para entender el mecanismo"],
                         ],
@@ -86,7 +86,7 @@ WEEK = {
                     },
                     {
                         "h": "Cuántos murieron: una cuenta difícil",
-                        "r": "Faltan censos, y los que hay son malos. El de 1857, que da más de un millón de habitantes, casi seguro fue inventado para asustar a los vecinos. Todo depende de cuánta gente calcules antes y cuánta después.\nLa tabla muestra a tres grupos serios que miran casi los mismos papeles. El recuento de 1870 es el punto más discutido: para unos prueba la catástrofe; para Reber estaba incompleto, porque después la población habría tenido que duplicarse en dieciséis años. Kleinpenning parte de un censo de 1873 que da más gente, y prueba con los dos cálculos de población anteriores a la guerra: por eso su margen es tan ancho. Ninguno niega una mortandad enorme.\nDel lado aliado se suele hablar de unos 50.000 brasileños y unos 18.000 argentinos, también con dudas.",
+                        "r": "Faltan censos, y los que hay son malos. El de 1857, que da más de un millón de habitantes, casi seguro fue inventado para asustar a los vecinos. Todo depende de cuánta gente calcules antes y cuánta después.\nLa tabla muestra a tres grupos serios que miran casi los mismos papeles. El recuento de 1870 es el punto más discutido: para unos prueba la catástrofe; para Reber estaba incompleto, porque después la población habría tenido que duplicarse en dieciséis años. Kleinpenning parte de un censo de 1873 que da más gente, y prueba con los dos cálculos de población anteriores a la guerra: por eso su margen es tan ancho. Ninguno niega una mortandad enorme.\nDel lado aliado se suele hablar de entre 50.000 y 60.000 brasileños y de unos 18.000 argentinos, también con dudas.",
                         "table": {
                             "head": ["Quién", "Había antes", "Se perdió"],
                             "rows": [
@@ -112,13 +112,13 @@ WEEK = {
     "fuente": fuente(
         tipo="proclama",
         titulo="«¡Compatriotas: a las armas!»: la proclama de Felipe Varela",
-        fecha="6 de diciembre de 1866; su autor la volvió a publicar en Potosí el 1.º de enero de 1868",
+        fecha="6 de diciembre de 1866 (10 en otras ediciones); su autor la volvió a publicar en Potosí el 1.º de enero de 1868",
         autor="Felipe Varela, coronel federal de Catamarca",
         donde="Está dentro del *Manifiesto a los pueblos americanos*, el folleto que Varela publicó en su exilio de Bolivia.",
         derechos="dp",
         traduccion="original",
         vista=[["la transcripción de Wikisource del *Manifiesto* de 1868, que no aclara de qué edición la tomó. Modernizamos algún acento", "https://es.wikisource.org/wiki/Proclama_de_Felipe_Varela"]],
-        contexto="Varela era estanciero y militar. Había peleado junto al Chacho Peñaloza, el caudillo riojano asesinado en 1863, y vivía refugiado en Chile. Ahí se acercó a la Unión Americana, un movimiento que pedía solidaridad entre las repúblicas del continente. Cuando llegaron las noticias de Curupaytí y se sublevó Mendoza, cruzó la cordillera con pocos hombres y una bandera federal. Lanzó esta proclama en Jáchal, San Juan. En unas semanas juntó a varios miles.",
+        contexto="Varela era estanciero y militar. Había peleado junto al Chacho Peñaloza, el caudillo riojano asesinado en 1863, y vivía refugiado en Chile. Ahí se acercó a la Unión Americana, un movimiento que pedía solidaridad entre las repúblicas del continente. Cuando llegaron las noticias de Curupaytí y se sublevó Mendoza, cruzó la cordillera con pocos hombres y una bandera federal. Lanzó esta proclama al empezar la campaña. Ocupó Jáchal, en San Juan, se quedó tres meses y llegó a juntar varios miles de hombres.",
         quien="El jefe de un alzamiento que necesita gente. Había perdido su lugar con la victoria de Buenos Aires y habla como provinciano agraviado. Sabe de guerra y de política, y elige palabras grandes porque las va a leer en voz alta alguien en una plaza.",
         para_quien="Para los federales de todo el país. Hay un destinatario especial: los entrerrianos y su jefe, Urquiza, el hombre más poderoso del interior. Sin él, la rebelión tenía poco futuro. En 1868 la imprime de nuevo para lectores de otros países americanos.",
         tramos=[
@@ -135,7 +135,7 @@ WEEK = {
                 [["Constitución jurada", "la de 1853, que según Varela Mitre había mutilado"], ["nacionalistas", "los que defienden a la Nación frente a Buenos Aires; todavía no tiene el sentido de hoy"], ["lid", "pelea"]],
             ),
         ],
-        no_dice="No dice que López había invadido Corrientes ni que gobernaba sin oposición. En otra parte pide que Urquiza los encabece, como si fuera seguro que iba a venir; Urquiza no se movió. Da cifras redondas, como «cincuenta mil víctimas», sin explicar de dónde salen. Tampoco cuenta que una parte de su tropa venía de Chile, dato que sus enemigos usaron para llamarlo invasor. Y mete a todos los porteños en la misma bolsa, cuando en Buenos Aires también había gente contra la guerra.",
+        no_dice="No dice que López había invadido Corrientes ni que gobernaba sin oposición. En otra parte pide que Urquiza los encabece, como si fuera seguro que iba a venir; Urquiza no se movió. Da cifras redondas, como «cincuenta mil víctimas», sin explicar de dónde salen. Tampoco cuenta que una parte de su tropa venía de Chile, dato que sus enemigos usaron para llamarlo invasor. Tampoco dice que muchos de los que lo siguieron, según la historiadora María Victoria Baratta, querían sobre todo escapar de la leva, más que ayudar al Paraguay. Y mete a todos los porteños en la misma bolsa, cuando en Buenos Aires también había gente contra la guerra.",
         compara="Con el tratado de la alianza, que asegura que la guerra es solo contra el gobierno de López y a la vez reparte territorio. Con Thompson, que estuvo del lado paraguayo y retrata a López como un tirano: Varela lo pinta como un vecino generoso. Y con los cuadros de Cándido López, que fue como voluntario y pintó a los soldados sin insultar a ninguno de los dos bandos.",
     ),
     "debate": debate(
@@ -145,14 +145,14 @@ WEEK = {
             voz(
                 "León Pomer", "*La guerra del Paraguay. ¡Gran negocio!* (1968)",
                 "La guerra sirvió para construir el Estado argentino a la medida de Buenos Aires y de sus comerciantes. Mitre apoyó a Flores en el Uruguay y buscó arrastrar al Brasil, para dejar a los federales sin amigos del otro lado de la frontera. Los bancos británicos pusieron la plata.",
-                "Muestra que la guerra externa fue también una guerra civil argentina, con rebeliones y levas a la fuerza. Sigue la pista de los proveedores y de los empréstitos, sin los cuales un gobierno tan pobre difícilmente habría aguantado cinco años. Agrega que el ministro inglés en Buenos Aires, Edward Thornton, iba a reuniones del gabinete de Mitre y despreciaba al Paraguay.",
-                "Prestar plata no es provocar una guerra. El propio Pomer lo aclaró casi treinta años después: escribió que la guerra no fue promovida por el gobierno inglés y que no tenía pruebas de que sus estadistas la desearan como política. También López quiso pedir un préstamo en el extranjero.",
+                "Muestra que la guerra externa fue también una guerra civil argentina, con rebeliones y levas a la fuerza. Sigue la pista de los proveedores y de los empréstitos, que ayudaron a un gobierno con poca plata. Agrega que el ministro inglés en Buenos Aires, Edward Thornton, iba a reuniones del gabinete de Mitre y despreciaba al Paraguay.",
+                "Prestar plata no es provocar una guerra, y los préstamos pagaron una parte menor de los gastos. El propio Pomer lo aclaró casi treinta años después: escribió que la guerra no fue promovida por el gobierno inglés y que no tenía pruebas de que sus estadistas la desearan como política. También López quiso pedir un préstamo en el extranjero.",
                 postura="Un negocio de Buenos Aires y los bancos",
             ),
             voz(
                 "Francisco Doratioto", "*Maldita guerra* (2002; en castellano, 2004)",
                 "La guerra nació de la propia región, mientras se formaban sus Estados. Un Paraguay más activo ponía en riesgo la unidad que buscaba Mitre y el predominio del Brasil en el Plata. López, mal jefe militar y dictador, eligió un choque que su país no podía ganar.",
-                "Trabaja con archivos de varios países. Señala que en 1864 el Brasil tenía rotas las relaciones con Londres, así que mal podía ser su instrumento, y cita una carta en que Thornton se ofrece a mediar. Muestra que el tren y el arsenal paraguayos se hicieron con técnicos ingleses: Gran Bretaña ya ganaba plata con ese país.",
+                "Trabaja con archivos de varios países. Señala que en 1864 el Brasil tenía rotas las relaciones con Londres, así que mal podía ser su instrumento, y cita una carta en que Thornton se ofrece a mediar. Muestra que el tren y el arsenal paraguayos se hicieron con técnicos ingleses: Gran Bretaña ya ganaba plata con ese país. Y calcula que los préstamos de afuera cubrieron alrededor del 12 % de lo que gastó el Brasil.",
                 "Al poner el foco en los errores de López, puede quedar en segundo plano lo que hicieron los aliados: el tratado secreto, la negativa a negociar en 1866 y la persecución final contra un ejército de chicos. Además, en un artículo anterior al libro se apoyó en la cifra más baja de muertos, que otros investigadores rechazan.",
                 postura="La región y un mal cálculo de López",
             ),
@@ -177,13 +177,13 @@ WEEK = {
                    "Corrientes está ocupada y los correntinos son vecinos. Entre Ríos necesita paz para trabajar. Si cada uno se va cuando no le gusta la orden, no hay país ni provincia.",
                    "Urquiza gana vendiendo caballos mientras vos ponés el cuerpo. Y nadie te preguntó si esta guerra era tuya."),
             opcion("Irte de noche, sin pelear con nadie, y volver a tu casa.", "los soldados de Nogoyá y de Victoria que dieron la señal",
-                   "No tenés nada contra el Paraguay. Irse en silencio y todos juntos es más seguro que rebelarse: no pueden fusilar a tres mil.",
+                   "No tenés nada contra el Paraguay. Irse en silencio y todos juntos es más seguro que rebelarse: no pueden fusilar a miles.",
                    "Pueden fusilar a algunos para dar el ejemplo. Y la guerra sigue: van a volver a buscarte, a vos o a otro más pobre."),
             opcion("Ofrecerte a pelear, pero contra Mitre y el Imperio.", "el general Ricardo López Jordán, según una carta a Urquiza que se cita siempre, aunque otros relatos dicen que esa noche trató de frenar la fuga",
                    "El amigo es el Paraguay y el enemigo está en Buenos Aires y en Río de Janeiro. Con la caballería entrerriana, las provincias pueden cambiar el resultado.",
                    "Es empezar otra guerra civil con un ejército extranjero metido en Corrientes. Sin Urquiza al frente, lo más probable es perder."),
         ],
-        que_paso="Esa noche se fueron unos 3.000, muchos al grito de «¡Viva Urquiza y muera Mitre!». Urquiza volvió, ordenó fusilamientos, habló ante la tropa y no logró frenarlos. El 7 de julio licenció al resto. Juntó después a unos 6.000, que se desbandaron en el arroyo Toledo el 8 de noviembre. Esa vez los persiguieron, con ayuda de tropas brasileñas y uruguayas.\nEn las provincias del oeste, la rebelión de 1866 y 1867 obligó a traer soldados desde el Paraguay. Varela perdió en Pozo de Vargas, La Rioja, el 10 de abril de 1867, con una tropa muerta de sed, y siguió peleando casi dos años más.\nEl 11 de abril de 1870 un grupo de jordanistas mató a Urquiza en su palacio. Las tropas que volvían del Paraguay aplastaron el levantamiento de López Jordán.",
+        que_paso="Esa noche se fueron entre 2.000 y 3.000, según quién lo cuente, muchos al grito de «¡Viva Urquiza y muera Mitre!». Urquiza volvió, ordenó fusilamientos, habló ante la tropa y no logró frenarlos. El 7 de julio licenció al resto. Juntó después a unos 6.000, que se desbandaron en el arroyo Toledo el 8 de noviembre. Esa vez los persiguieron, con ayuda de tropas brasileñas y uruguayas. Todavía se discute por qué se iban. Mónica Alabart le da mucho peso a su identidad federal. Baratta cree que pesaron más la falta de pago, la pérdida de tierras y el enojo con los jefes.\nEn las provincias del oeste, la rebelión de 1866 y 1867 obligó a traer soldados desde el Paraguay. Varela perdió en Pozo de Vargas, La Rioja, el 10 de abril de 1867, con unos 4.000 hombres, y siguió peleando, de a ratos, hasta 1869.\nEl 11 de abril de 1870 un grupo de jordanistas mató a Urquiza en su palacio. Las tropas que volvían del Paraguay aplastaron el levantamiento de López Jordán.",
     ),
     "vocab": [
         ["Triple Alianza", "El pacto de la Argentina, el Brasil y el Uruguay de Flores contra el gobierno de López, firmado el 1.º de mayo de 1865.",
@@ -225,7 +225,7 @@ WEEK = {
                          "tierra de qom, pilagá y wichí; quedó para la Argentina", centro=[-59.9, -24.8])],
              rutas=[ruta("La retirada de López", [[-58.51, -27.07], [-57.5, -26.2], [-57.04, -25.47], [-56.96, -25.38], [-55.7, -24.47], [-56.0, -22.65]], "de Humaitá a Cerro Corá, 1868-1870")]),
         mapa("La otra guerra, adentro de la Argentina", [-72, -36.5, -55, -21],
-             [punto("Jáchal", -68.75, -30.24, "donde Varela lanzó su proclama", "fuerte"),
+             [punto("Jáchal", -68.75, -30.24, "la villa que ocupó Varela y donde juntó su ejército", "fuerte"),
               punto("Mendoza", -68.84, -32.89, "acá empezó la rebelión de los «colorados», en noviembre de 1866"),
               punto("Pozo de Vargas", -66.85, -29.44, "en las afueras de La Rioja: la derrota de Varela, en abril de 1867"),
               punto("Salta", -65.41, -24.79, "la ocupó por poco tiempo en 1867, de paso a Bolivia"),
@@ -280,16 +280,23 @@ WEEK = {
         ["Wikipedia, «Desbande de Basualdo»", "https://es.wikipedia.org/wiki/Desbande_de_Basualdo"],
         ["Wikipedia, «Guerra de la Triple Alianza»: fechas, campañas y límites", "https://es.wikipedia.org/wiki/Guerra_de_la_Triple_Alianza"],
         ["Wikipedia en inglés, «Paraguayan War casualties»: las estimaciones y sus críticas", "https://en.wikipedia.org/wiki/Paraguayan_War_casualties"],
-        ["Wikipedia, «Batalla de Pozo de Vargas»", "https://es.wikipedia.org/wiki/Batalla_de_Pozo_de_Vargas"],
+        ["María Victoria Baratta, «Ciento cincuenta años después», *Anuario IEHS* 34, 2 (2019): los desbandes, las levas del oeste y el peso de los préstamos", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/452/387/734"],
+        ["Julio Oscar Blanche, «La Paz y la guerra del Paraguay», *Análisis Digital*, 2006: habla de 2.000 desertores en Basualdo", "https://www.analisisdigital.com.ar/edicion-impresa/2006/06/15/la-paz-y-la-guerra-del-paraguay"],
+        ["Mariana A. Pérez, «Poder político provincial y prensa federal en Entre Ríos», *Folia Histórica del Nordeste* 24 (2015): Basualdo y Toledo", "https://revistas.unne.edu.ar/index.php/fhn/article/view/298/264"],
+        ["Entrevista a Francisco Doratioto, «No fuimos víctimas del imperialismo»: las causas, Inglaterra y los préstamos", "https://www.corredordelasideas.org/docs/entrevistas/entrevista_francisco_doratioto.pdf"],
+        ["*Pesquisa FAPESP* 309 (2021) sobre las enfermedades en la guerra, con los muertos brasileños", "https://revistapesquisa.fapesp.br/es/el-terror-de-las-enfermedades-en-la-guerra-del-paraguay/"],
+        ["*Pesquisa FAPESP* 343 (2024): las investigaciones nuevas y el cálculo de Izecksohn sobre los esclavizados", "https://revistapesquisa.fapesp.br/novas-perspectivas-buscam-ampliar-o-entendimento-sobre-a-guerra-do-paraguai/"],
+        ["El laudo del presidente Hayes sobre el Chaco, 1878, en *Foreign Relations of the United States*", "https://history.state.gov/historicaldocuments/frus1878/d412"],
+        ["Hérib Caballero y Amancio Ruiz Díaz sobre los chicos de Acosta Ñu, *La Nación* (Asunción), 14 de agosto de 2022", "https://www.lanacion.com.py/gran-diario-domingo/2022/08/14/kurusu-dolores-un-vestigio-del-sacrificio-de-los-ninos-martires-de-acosta-nu/"],
         ["Parlamento del Mercosur, sobre las audiencias públicas de 2022", "https://www.parlamentomercosur.org/innovaportal/v/20754/1/parlasur/comision-presentara-informe-final-de-la-audiencia-publica-sobre-la-guerra-de-la-triple-alianza.html"],
     ],
     "dudas": [
         "La proclama de Varela aparece fechada el 6 de diciembre de 1866 en unas ediciones y el 10 en otras. La leímos en una transcripción que no dice de qué impreso sale.",
-        "Las cartas de Basualdo, el grito de los soldados y el aullido de los zorros los leímos en transcripciones modernas, no en los archivos.",
-        "No pudimos abrir una fuente de la época sobre la quema del hospital de Piribebuy: unos la atribuyen a una orden y otros a los cañonazos. Tampoco encontramos el origen del relato de los bigotes pintados en Acosta Ñu.",
-        "Los libros de Pomer y de Doratioto no los pudimos leer enteros: contamos sus ideas por dos artículos firmados por ellos.",
+        "Las cartas de Basualdo, el grito de los soldados y el aullido de los zorros los leímos en transcripciones modernas, no en los archivos. Tampoco hay acuerdo sobre cuántos se fueron: unos dicen 2.000 y otros 3.000.",
+        "No pudimos abrir una fuente de la época sobre la quema del hospital de Piribebuy: unos la atribuyen a una orden y otros a los cañonazos.",
+        "Los libros de Pomer y de Doratioto no los pudimos leer enteros: contamos sus ideas por un artículo firmado de cada uno y una entrevista a Doratioto.",
         "Que Urquiza le vendió miles de caballos al Brasil se repite en muchos libros, pero no encontramos el documento de la venta ni una cifra segura.",
         "La carta de López Jordán a Urquiza la leímos citada por autores posteriores, sin ver el original ni su fecha.",
-        "Las cifras de muertos argentinos y brasileños salen de una obra de síntesis; Vera Blinn Reber cree que las aliadas también se exageraron.",
+        "Las cifras de muertos argentinos y brasileños salen de obras de síntesis y de divulgación, y no llegamos a los documentos; Vera Blinn Reber cree que las aliadas también se exageraron.",
     ],
 }

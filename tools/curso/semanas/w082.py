@@ -40,7 +40,7 @@ WEEK = {
                     },
                     {
                         "h": "Ciento treinta años sin rendirse",
-                        "r": "En los valles Calchaquíes, entre montañas de lo que hoy es Tucumán, Salta y Catamarca, vivían muchos pueblos que los españoles llamaron calchaquíes: tolombones, pacciocas, yocaviles, quilmes y otros. Se aliaban para pelear y también se peleaban entre ellos. Durante más de ciento treinta años, ninguna conquista les duró.\nHacia 1560 los encabezó Juan Calchaquí. En la década de 1630 hubo otro gran alzamiento. En 1657 un andaluz aventurero, Pedro Bohórquez, los convenció de que era descendiente de los incas y dirigió una nueva rebelión.\nEl gobernador Alonso de Mercado y Villacorta entró al valle en 1659 y no pudo tomar la fortaleza de los **quilmes**. Volvió, y en 1665, sitiados y con hambre, los quilmes se rindieron. Antes de irse hicieron un último sacrificio a los cerros y a sus antepasados.",
+                        "r": "En los valles Calchaquíes, entre montañas de lo que hoy es Tucumán, Salta y Catamarca, vivían muchos pueblos que los españoles llamaron calchaquíes: tolombones, pacciocas, yocaviles, quilmes y otros. Se aliaban para pelear y también se peleaban entre ellos. Durante más de ciento treinta años, ninguna conquista les duró.\nHacia 1562 los encabezó Juan Calchaquí, cacique de Tolombón. En la década de 1630 hubo otro gran alzamiento. En 1657 un andaluz aventurero, Pedro Bohórquez, los convenció de que era descendiente de los incas y dirigió una nueva rebelión.\nEl gobernador Alonso de Mercado y Villacorta entró al valle en 1659 y no pudo tomar la fortaleza de los **quilmes**. Volvió, y en 1665, sitiados y con hambre, los quilmes se rindieron. Antes de irse hicieron un último sacrificio a los cerros y a sus antepasados.",
                     },
                     {
                         "h": "A pie hasta el Río de la Plata",
@@ -56,7 +56,7 @@ WEEK = {
                     },
                     {
                         "h": "1776: el borde pasa a ser capital",
-                        "r": "Portugal tenía desde 1680 una ciudad justo enfrente, **Colonia del Sacramento**, y por ahí entraba contrabando portugués e inglés. España la tomó y la devolvió varias veces.\nEn agosto de 1776, Carlos III mandó una gran expedición y creó un **virreinato** nuevo, con capital en Buenos Aires. Incluía Potosí. Al año siguiente, el virrey Pedro de Cevallos tomó Colonia y ordenó que la plata sin acuñar saliera solo por Buenos Aires. En 1778 el rey permitió comerciar con muchos puertos de España. Lo que había sido delito durante casi dos siglos pasó a ser política oficial.\nCon el comercio abierto crecieron los cueros, la ciudad y la trata. Desde 1777 entraron al Río de la Plata cerca de **70.000 africanos** esclavizados hasta 1812, según el historiador Alex Borucki: una parte directo de África y otra desde Brasil.",
+                        "r": "Portugal tenía desde 1680 una ciudad justo enfrente, **Colonia del Sacramento**, y por ahí entraba contrabando portugués e inglés. España la tomó y la devolvió varias veces.\nEn agosto de 1776, Carlos III mandó una gran expedición y creó un **virreinato** nuevo, con capital en Buenos Aires. Incluía Potosí. Al año siguiente, el virrey Pedro de Cevallos tomó Colonia y ordenó que la plata sin acuñar saliera solo por Buenos Aires. En 1778 el rey permitió comerciar con trece puertos españoles, entre ellos Palma de Mallorca y Tenerife. Lo que había sido delito durante casi dos siglos pasó a ser política oficial.\nCon el comercio abierto crecieron los cueros, la ciudad y la trata. Desde 1777 entraron al Río de la Plata cerca de **70.000 africanos** esclavizados hasta 1812, según el historiador Alex Borucki: una parte directo de África y otra desde Brasil.",
                     },
                     {
                         "h": "Una casa porteña, hacia 1770",
@@ -101,7 +101,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: un pueblo al que declaran extinguido",
-                        "r": "Los quilmes de Buenos Aires tuvieron cabildo propio y pleitearon en los tribunales. En 1704 una mujer, Isabel Pallamay, reclamó el cargo de cacique contra el hijo de Agustín Filca, y en 1708 el gobernador le dio la razón. En 1810, cuando unos vecinos quisieron comprar sus tierras, escribieron que los miraban «sin facultades y sin letras para defender nuestro derecho».\nEn agosto de 1812 el gobierno de la Revolución declaró el pueblo «libre a toda clase de personas», pasó la tierra al Estado y suprimió los derechos de «los pocos indios que existen». Los dejaba en sus terrenos «por ahora», hasta que se hiciera el plano del pueblo. El fiscal hablaba de igualdad entre indios y españoles. A los quilmes, esa igualdad les costó la tierra.\nEn los valles, en cambio, muchas familias habían ido volviendo. Hoy la Comunidad India Quilmes vive en Tucumán y reclama la ciudad de piedra de sus antepasados, que se visita como «ruinas».",
+                        "r": "Los quilmes de Buenos Aires tuvieron cabildo propio y pleitearon en los tribunales. En 1704 una mujer, Isabel Pallamay, reclamó el cargo de cacique contra el hijo de Agustín Filca, y en 1708 el gobernador le dio la razón. En 1810, cuando unos vecinos quisieron comprar sus tierras, escribieron que los miraban «sin facultades y sin letras para defender nuestro derecho».\nEn agosto de 1812 el gobierno de la Revolución declaró el pueblo «libre a toda clase de personas», pasó la tierra al Estado y suprimió los derechos de «los pocos indios que existen». Los dejaba en sus terrenos «por ahora», hasta que se hiciera el plano del pueblo. El fiscal hablaba de igualdad entre indios y españoles. A los quilmes, esa igualdad les costó la tierra.\nEn los valles, en cambio, muchas familias habían ido volviendo. Hoy la Comunidad India Quilmes vive en Tucumán. Durante años reclamó la ciudad de piedra de sus antepasados, que se visitaba como «ruinas». En enero de 2008 la ocupó para administrarla ella misma y la llama Ciudad Sagrada.",
                         "ex": [
                             ["«…se derogan, y suprimen todos los derechos y privilegios que gozaban los pocos indios que existen en dicha población…»", "Decreto del Triunvirato, 14 de agosto de 1812, citado por Daniel Santilli, *Anuario IEHS* 22 (2007)"],
                         ],
@@ -113,7 +113,7 @@ WEEK = {
     "fuente": fuente(
         tipo="crónica",
         titulo="Buenos Aires según un inspector de correos",
-        fecha="escrita entre 1771 y 1775; impresa en Lima hacia 1775",
+        fecha="escrita entre 1771 y 1775; impresa en Lima en 1775 o 1776",
         autor="Alonso Carrió de la Vandera, que firmó como «Concolorcorvo»",
         donde="*El lazarillo de ciegos caminantes*, capítulo II.",
         derechos="dp",
@@ -147,7 +147,7 @@ WEEK = {
                 "George Reid Andrews", "*Los afroargentinos de Buenos Aires* (1980; en castellano, 1989)",
                 "Ninguna de las causas de siempre alcanza, ni sola ni sumada. Una parte de la «desaparición» la hicieron los papeles: la gente seguía ahí, anotada con otro nombre.",
                 "Revisó censos, listas del ejército y registros, y las guerras y la peste no explican semejante caída. En cambio vio aparecer una palabra, «trigueño», color de trigo, que servía para cualquiera de piel intermedia. Por esa puerta muchos salían de la categoría de negros. Al Estado, que quería un país blanco y europeo, le venía bien que salieran.",
-                "Los documentos no permiten seguir a cada persona. Es difícil saber cuántos cambiaron de casillero, cuántos murieron y cuántos tuvieron hijos con inmigrantes, así que el peso de cada causa queda sin cerrar.",
+                "En 2025 el historiador Michael Goebel volvió a las planillas de los censos y lo discutió. «Trigueño» casi no aparece en ellas, y cuando pudo seguir a esas personas, antes figuraban como blancas. En los libros de las parroquias, además, los entierros de afrodescendientes superan a los bautismos. Para él la población bajó de verdad, por la muerte de chicos y las guerras.",
                 postura="Los borraron los censos",
             ),
             voz(
@@ -173,7 +173,7 @@ WEEK = {
             ),
         ],
         acuerdo="Hubo muchísimas muertes: en las guerras del siglo XIX, en las epidemias y, sobre todo entre los chicos, por la pobreza. La trata se cortó y desde 1850 llegaron millones de europeos, de modo que la proporción bajó. Y nadie sostiene ya que hayan desaparecido. En el censo de 2022, 302.936 personas se reconocieron afrodescendientes o con antepasados africanos.",
-        abierto="Cuánto pesó cada causa, y si cambió de una ciudad a otra. Cuánta gente con antepasados africanos no lo sabe o no lo dice. Y cuánto del mito fue un plan de gobernantes y cuánto una costumbre de las familias. Hoy lo investigan también organizaciones de afroargentinos, con sus propios archivos y fotos.",
+        abierto="Si en el siglo XIX la cantidad de afroporteños bajó de verdad, como sostiene Goebel, o bajó sobre todo en los papeles, como sostenía Andrews. Cuánto pesó cada causa, y si cambió de una ciudad a otra. Cuánta gente con antepasados africanos no lo sabe o no lo dice. Y cuánto del mito fue un plan de gobernantes y cuánto una costumbre de las familias. Hoy lo investigan también organizaciones de afroargentinos, con sus propios archivos y fotos.",
     ),
     "decision": decision(
         cuando="junio de 1666", lugar="río Tercero, al sur de Córdoba",
@@ -212,8 +212,8 @@ WEEK = {
          "El de 1680 en la reducción de Quilmes, para saber cuántos pagaban tributo: 455 personas en total.", "Un censo moderno, que trata de contar a todos con las mismas preguntas."],
         ["Virreinato", "División muy grande del imperio español, gobernada por un virrey que representa al rey en persona.",
          "El del Río de la Plata, creado en 1776: abarcaba lo que hoy son la Argentina, Uruguay, Paraguay y Bolivia, más o menos.", "Una gobernación, más chica y con menos poder, como era Buenos Aires hasta entonces."],
-        ["Trigueño", "«De color de trigo»: palabra ambigua que en el siglo XIX se usó en los documentos para gente de piel intermedia.",
-         "Un soldado hijo de africanos podía quedar anotado como trigueño y dejar de contar como negro.", "«Mulato» o «pardo», que en la colonia señalaban un origen africano y traían prohibiciones legales."],
+        ["Trigueño", "«De color de trigo»: palabra ambigua que en el siglo XIX se usó, sobre todo en listas del ejército y de hospitales, para gente de piel intermedia.",
+         "Según Andrews, un soldado hijo de africanos podía quedar anotado así y dejar de contar como negro. Otros historiadores lo discuten.", "«Mulato» o «pardo», que en la colonia señalaban un origen africano y traían prohibiciones legales."],
     ],
     "mapa": mapa("Entre la plata, el río y el pasto", [-72, -39, -47, -18],
                  [punto("Buenos Aires", -58.38, -34.61, "el puerto que tenía prohibido comerciar; capital desde 1776", "fuerte"),
@@ -259,7 +259,7 @@ WEEK = {
         ["Zacarías Moutoukias, «Burocracia, contrabando y autotransformación de las élites. Buenos Aires en el siglo XVII», *Anuario IEHS* 3 (1988)", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2630"],
         ["Miguel Ángel Palermo y Roxana Boixadós, «Transformaciones en una comunidad desnaturalizada: los quilmes, del valle Calchaquí a Buenos Aires», *Anuario IEHS* 6 (1991)", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2585"],
         ["Daniel V. Santilli, «De la dependencia colonial a la liberación revolucionaria. La supresión de la reducción de los Quilmes en 1812 a través de sus protagonistas, beneficiados y perjudicados», *Anuario IEHS* 22 (2007): la presentación de 1810 y el decreto", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2209/2076/6399"],
-        ["Lorena Rodríguez, «Efectos imprevistos de las desnaturalizaciones del valle Calchaquí», *Chungara* 49 (2017): los que volvieron", "https://www.chungara.cl/Vols/2017/49-4/07-RODRIGUEZ.pdf"],
+        ["Lorena Rodríguez, «Efectos imprevistos de las desnaturalizaciones del valle Calchaquí», *Chungara* 49 (2017): las tres rebeliones y los que volvieron", "https://www.chungara.cl/Vols/2017/49-4/07-RODRIGUEZ.pdf"],
         ["Robert H. Jackson, «Una mirada a los patrones demográficos de las misiones jesuitas de Paraguay», *Fronteras de la Historia* 9 (2004)", "https://www.redalyc.org/pdf/833/83300904.pdf"],
         ["Gonzalo de Doblas, *Memoria histórica, geográfica, política y económica sobre la provincia de Misiones de indios guaranís* (1785)", "https://www.gutenberg.org/ebooks/23617"],
         ["R. B. Cunninghame Graham, *A Vanished Arcadia* (1901), nota 47: la carta de San Luis, de 1768, en inglés", "https://www.gutenberg.org/ebooks/1479"],
@@ -273,17 +273,21 @@ WEEK = {
         ["Erika Edwards, «Pardo is the New Black: The Urban Origins of Argentina's Myth of Black Disappearance», *Global Urban History* (2016)", "https://globalurbanhistory.com/2016/12/19/pardo-is-the-new-black-the-urban-origins-of-argentinas-myth-of-black-disappearance/"],
         ["Presentación y reseñas de *Hiding in Plain Sight*, de Erika Denise Edwards (University of Alabama Press, 2020)", "https://muse.jhu.edu/book/72649"],
         ["Reseña de *Andares negros, caminos blancos*, de Lea Geler, *Naveg@mérica* 5 (2010)", "https://revistas.um.es/navegamerica/article/view/111501"],
-        ["«Afro-Argentines», Wikipedia en inglés: los censos de 1887, 2010 y 2022", "https://en.wikipedia.org/wiki/Afro-Argentines"],
-        ["«Guerras calchaquíes», Wikipedia: Juan Calchaquí y Bohórquez", "https://es.wikipedia.org/wiki/Guerras_calchaqu%C3%ADes"],
-        ["«Virreinato del Río de la Plata», Wikipedia: las fechas de 1776, 1777 y 1778", "https://es.wikipedia.org/wiki/Virreinato_del_R%C3%ADo_de_la_Plata"],
-        ["«Colonia del Sacramento», Wikipedia: fundación, tomas y devoluciones", "https://es.wikipedia.org/wiki/Colonia_del_Sacramento"],
-        ["«Alonso Carrió de la Vandera», Wikipedia: la autoría y el viaje", "https://es.wikipedia.org/wiki/Alonso_Carri%C3%B3_de_la_Vandera"],
-        ["«Ruinas de Quilmes», Wikipedia: la comunidad actual y el reclamo por el sitio", "https://es.wikipedia.org/wiki/Ruinas_de_Quilmes"],
+        ["Michael Goebel, «Gauging the Black Undercount: Race and Censuses in Nineteenth-Century Buenos Aires», *Social Science History* 50 (2026; en línea desde 2025): el censo de 1887 y la crítica a Andrews", "https://www.cambridge.org/core/product/F1A0B77FE7A1EDDE0D4B26A7E43930DC/core-reader"],
+        ["INDEC, *Censo 2022. Población afrodescendiente o con antepasados negros o africanos* (2024)", "https://www.indec.gob.ar/ftp/cuadros/poblacion/censo2022_poblacion_afrodescendiente.pdf"],
+        ["Lea Geler, «La quimera de la igualdad», *Boletín Americanista*: los periódicos afroporteños, contados por la autora", "https://revistes.ub.edu/index.php/BoletinAmericanista/article/download/46668/42728/138529"],
+        ["Erika Denise Edwards presenta su libro, *Black Agenda Report*, en inglés", "https://blackagendareport.com/node/26429"],
+        ["Paula Rivalplata Varillas, «La libre internación y extracción de mercaderías y metales vía Buenos Aires (1770-1810)», *Temas Americanistas* 23 (2009): Cevallos y la plata", "https://revistascientificas.us.es/index.php/Temas_Americanistas/article/download/14723/12853/52449"],
+        ["*Reglamento y aranceles reales para el comercio libre de España a Indias* (1778), digitalizado: los puertos", "https://archive.org/details/reglamentoyaranc00spai"],
+        ["Arnaldo Miranda, «Los virreyes del Río de la Plata y el notariado de la época», *Revista del Notariado*: la creación del virreinato", "https://www.colegio-escribanos.org.ar/biblioteca/cgi-bin/ESCRI/ARTICULOS/49746.pdf"],
+        ["Paulo César Possamai, «A última guerra pela Colônia do Sacramento (1777)», *Cuadernos de H ideas*: fundación, tomas y devoluciones, en portugués", "https://perio.unlp.edu.ar/ojs/index.php/cps/article/download/6569/5534/26094"],
+        ["Virginia Forace, «Las instancias narrativas en *El lazarillo de ciegos caminantes*», *Catedral Tomada* 9 (2021): la autoría y la impresión", "https://dialnet.unirioja.es/descarga/articulo/8019989.pdf"],
+        ["María Florencia Becerra y otras, sobre la reconstrucción de la Ciudad Sagrada de Quilmes (1977-1981), *Alteridades* 23 (2013): la comunidad actual", "https://www.scielo.org.mx/pdf/alte/v23n46/v23n46a6.pdf"],
     ],
     "dudas": [
         "No se sabe cuántos quilmes llegaron a Buenos Aires: los historiadores calculan entre 750 y 1.000, ya sumados los acalianes.",
         "La carta de San Luis de 1768 está en guaraní. La contamos desde una versión inglesa de 1901, que la recorta; no pudimos ver el original ni una traducción directa.",
-        "Andrews, Edwards, Geler y Frigerio están contados por reseñas y artículos, algunos de los propios autores. No pudimos abrir los libros enteros.",
-        "Las cifras de los censos de 1887 y 2022 las vimos citadas en otros textos, entre ellos Wikipedia, y no en la publicación oficial.",
+        "Los libros de Andrews, Edwards y Geler y el artículo de Frigerio no los pudimos abrir enteros. Los contamos por textos breves de Edwards y de Geler, y por artículos y reseñas de otros historiadores.",
+        "La planilla original del censo de 1887 no se conserva. Solo quedan los totales publicados, así que no se puede saber cómo anotó cada censista.",
     ],
 }

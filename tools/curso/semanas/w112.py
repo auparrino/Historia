@@ -24,7 +24,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "El cuarto oscuro, para la mitad",
-                        "r": "En febrero de 1912 el Congreso votó la ley 8.871, que todos llaman **ley Sáenz Peña** por el presidente que la impulsó. El voto pasó a ser secreto y obligatorio para los varones argentinos desde los 18 años. Para armar la lista de votantes se usaba el registro del servicio militar.\nAhí estaba la trampa para las mujeres: no hacían el servicio, así que no figuraban. Los extranjeros, que eran muchísimos, tampoco votaban. Y en los **territorios nacionales**, las regiones que gobernaba Buenos Aires porque todavía no eran provincias, no se elegía presidente ni diputados. El Chaco y Santa Cruz eran territorios. Acordate de eso.\nEn 1916 Yrigoyen sacó cerca de la mitad de los votos y ganó, justo, en el colegio electoral.",
+                        "r": "En febrero de 1912 el Congreso votó la ley 8.871, que todos llaman **ley Sáenz Peña** por el presidente que la impulsó. El voto pasó a ser secreto y obligatorio para los varones argentinos desde los 18 años. Para armar la lista de votantes se usaba el registro del servicio militar.\nAhí estaba la trampa para las mujeres: no hacían el servicio, así que no figuraban. Los extranjeros, que eran muchísimos, tampoco votaban. Y en los **territorios nacionales**, las regiones que gobernaba Buenos Aires porque todavía no eran provincias, no se elegía presidente ni diputados. El Chaco y Santa Cruz eran territorios. Acordate de eso.\nEn 1916 Yrigoyen sacó algo menos de la mitad de los votos, cerca del 46 %, y ganó, justo, en el colegio electoral.",
                         "tip": "Julieta Lanteri, médica nacida en Italia, se adelantó a la ley. Consiguió que un juez la dejara anotarse y votó en una parroquia de La Boca en noviembre de 1911. Después se presentó como candidata a diputada, aunque no le permitían asumir.",
                     },
                     {
@@ -77,7 +77,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Olía a petróleo?",
-                        "r": "Desde 1907 se sabía que había petróleo en Comodoro Rivadavia. El 3 de junio de 1922, al final de su primer gobierno, Yrigoyen creó por decreto **YPF**, Yacimientos Petrolíferos Fiscales: una empresa del Estado para buscarlo, sacarlo y venderlo. La dirigió ocho años el militar Enrique Mosconi, y en 1925 empezó la refinería de La Plata.\nEn su segunda presidencia Yrigoyen quiso que todo el petróleo fuera del Estado nacional. El Senado lo frenó. Muchos dijeron entonces, y dicen ahora, que al golpe lo hicieron las petroleras extranjeras.\nEl tema pesó: ya en 1930 un senador denunció que los firmantes de un manifiesto opositor tenían lazos con esas compañías. Los trabajos que leímos para esta semana lo ponen como un motivo entre varios, no como el único.",
+                        "r": "Desde 1907 se sabía que había petróleo en Comodoro Rivadavia. El 3 de junio de 1922, al final de su primer gobierno, Yrigoyen creó por decreto **YPF**, Yacimientos Petrolíferos Fiscales: una empresa del Estado para buscarlo, sacarlo y venderlo. La dirigió ocho años el militar Enrique Mosconi, y en 1925 empezó la refinería de La Plata.\nYrigoyen quería que todo el petróleo fuera del Estado nacional. El Senado, donde los radicales eran minoría, lo frenó. A los pocos días del golpe ya corría la versión de que lo había pagado una petrolera extranjera, y muchos la repiten hoy.\nEl tema pesó: varios ministros de Uriburu habían trabajado para esas compañías. Pero la ley del petróleo no estaba por salir, y el nuevo gobierno no desarmó YPF. Por eso se lo suele contar como un motivo entre varios, no como el único.",
                     },
                 ],
             },
@@ -86,8 +86,8 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: el voto siguió, pero no valía",
-                        "r": "Cuatro días después del golpe, la Corte Suprema reconoció a Uriburu como gobierno de hecho. Ese papel sirvió de modelo para los golpes que vinieron.\nUriburu cerró el Congreso, metió presos a opositores y a anarquistas, y su policía torturó. En abril de 1931 probó con elecciones en la provincia de Buenos Aires. Ganaron los radicales. El gobierno las anuló y les prohibió a sus dirigentes presentarse.\nAsí ganó en noviembre el general Agustín P. Justo. Con él volvió el **fraude**: se votaba, pero el resultado estaba arreglado a fuerza de trampas y prepotencia. Quienes lo defendían lo llamaban «fraude patriótico». Por eso a los años que van hasta 1943 se los conoce como la **década infame**.",
-                        "more": ["A Yrigoyen lo tuvieron preso en la isla Martín García, en el Río de la Plata. Murió en julio de 1933. Una multitud llevó el cajón a pulso hasta el cementerio."],
+                        "r": "Cuatro días después del golpe, la Corte Suprema reconoció a Uriburu como gobierno de hecho. En 1943, ante otro golpe, repitió los mismos argumentos.\nUriburu cerró el Congreso, metió presos a opositores y a anarquistas, y su policía torturó. En abril de 1931 probó con elecciones en la provincia de Buenos Aires. Ganaron los radicales. El gobierno las anuló y les prohibió a sus dirigentes presentarse.\nAsí ganó en noviembre el general Agustín P. Justo. Con él volvió el **fraude**: se votaba, pero el resultado estaba arreglado a fuerza de trampas y prepotencia. Quienes lo defendían lo llamaban «fraude patriótico». Por eso a los años que van hasta 1943 se los conoce como la **década infame**.",
+                        "more": ["A Yrigoyen lo tuvieron preso en la isla Martín García, en el Río de la Plata, hasta febrero de 1932. Murió en julio de 1933. Una multitud llevó el cajón a pulso hasta el cementerio de la Recoleta."],
                     },
                     {
                         "h": "Cambió: carne para Londres, humo en el suburbio",
@@ -100,7 +100,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: las mujeres, afuera del padrón",
-                        "r": "En 1918 la médica socialista **Alicia Moreau** presidió la Unión Feminista Nacional. En 1920 las feministas de Buenos Aires organizaron dos simulacros de elección. Votaron más de cuatro mil mujeres, aunque sus votos no contaban. Julieta Lanteri murió en 1932, atropellada por un auto que manejaba un miembro de un grupo de extrema derecha. Nunca se aclaró si fue un accidente. En esa fecha las argentinas seguían sin votar, salvo en San Juan.\nAlfonsina Storni llegó a Buenos Aires en 1911 y al año siguiente tuvo un hijo, sola. Fue cajera, maestra, periodista y poeta. En *La Nación* firmaba algunas notas con un seudónimo de varón, Tao Lao. Murió en Mar del Plata en octubre de 1938; estaba enferma y se quitó la vida.\nEl voto llegó en 1947. Lo vemos en la semana 114.",
+                        "r": "En 1918 la médica socialista **Alicia Moreau** fundó la Unión Feminista Nacional. En 1920 las feministas de Buenos Aires organizaron dos simulacros de elección. Votaron más de cuatro mil mujeres, aunque sus votos no contaban. Julieta Lanteri murió en 1932, atropellada por un auto que manejaba un miembro de un grupo de extrema derecha. Nunca se aclaró si fue un accidente. En esa fecha las argentinas seguían sin votar, salvo en San Juan.\nAlfonsina Storni llegó a Buenos Aires en 1911 y al año siguiente tuvo un hijo, sola. Fue cajera, maestra, periodista y poeta. En *La Nación* firmaba algunas notas con un seudónimo de varón, Tao Lao. Murió en Mar del Plata en octubre de 1938; estaba enferma y se quitó la vida.\nEl voto llegó en 1947. Lo vemos en la semana 114.",
                     },
                     {
                         "h": "Siguió abierto: los muertos que tardaron en contarse",
@@ -153,7 +153,7 @@ WEEK = {
             voz(
                 "Alain Rouquié", "*Poder militar y sociedad política en la Argentina* (en castellano, 1981)",
                 "Las quejas de los militares eran políticas. Coincidían con las de la oposición conservadora: que Yrigoyen era blando con los obreros y quería quedarse para siempre. El golpe abrió una época en la que las Fuerzas Armadas se portaron como un partido más.",
-                "Compara a Yrigoyen con los presidentes anteriores y concluye que no favoreció a sus amigos en el Ejército más que ellos. Entonces el escándalo por los ascensos tapaba otra cosa. Lo muestra con las logias, los grupos secretos de oficiales que desde la Semana Trágica llegaban a ver un soviet en un regimiento.",
+                "Compara a Yrigoyen con los presidentes anteriores y concluye que no favoreció a sus partidarios en el Ejército más que ellos. Entonces el escándalo por los ascensos tapaba otra cosa. Lo muestra con las logias, los grupos secretos de oficiales que desde la Semana Trágica llegaban a ver un soviet en un regimiento.",
                 "Que dos grupos digan lo mismo no prueba que uno maneje al otro. Entre los golpistas había fascistas, liberales, conservadores y radicales enemistados con Yrigoyen. Apenas ganaron, se pelearon.",
                 postura="La derecha con uniforme",
             ),
@@ -259,10 +259,10 @@ WEEK = {
         ["Diego Abel Sánchez, «Una aproximación al golpe de Estado de 1930», *Anuario del Instituto de Historia Argentina* 20 (2020)", "https://www.anuarioiha.fahce.unlp.edu.ar/article/download/AIHAe114/12493"],
         ["Diego Abel Sánchez, «Particularidades del golpe de Estado de 1930», *Revista de Historia* 19 (Universidad Nacional del Comahue, 2018): las horas del 6 de septiembre", "https://revele.uncoma.edu.ar/index.php/historia/article/download/2144/pdf"],
         ["Roy Hora, «¿Cómo pensó Tulio Halperin Donghi la política de entreguerras?», *Estudios Sociales* 54 (2018)", "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/EstudiosSociales/article/download/7601/11018/22376"],
-        ["Eduardo Zimmermann, «Los deberes de la Revolución»: Matienzo y el golpe de 1930, *Estudios Sociales*", "https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/EstudiosSociales/article/download/2612/3726/6416"],
+        ["Universidad de Buenos Aires, nota sobre Alicia Moreau de Justo", "https://www.uba.ar/ubanoticias/noticias/877"],
         ["E. López Villagra y L. Gómez, análisis de los aportes de Potash, Rouquié y O'Donnell, *Revista de la Facultad de Derecho* (UNNE)", "https://revistas.unne.edu.ar/index.php/rfd/article/view/5345/5035"],
         ["Elena Piñeiro, reseña de *El Partido Radical*, de Ana Virginia Persello (UCA)", "https://repositorio.uca.edu.ar/bitstream/123456789/16354/1/ana-virginia-persello.pdf"],
-        ["Siglo XXI Editores, ficha de *El Partido Radical*", "https://sigloxxieditores.com.ar/libro/el-partido-radical"],
+        ["«Golpe con olor a petróleo», *La Nación*: los ministros de Uriburu, las petroleras y el Senado", "https://www.lanacion.com.ar/opinion/golpe-con-olor-a-petroleo-nid210982/"],
         ["Carlos Malamud, «Lisandro de la Torre y el debate de las carnes», *Anuario IEHS* VII (1992)", "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/download/2579/2430/6836"],
         ["Miguel Ángel Zubimendi, «Discusiones y reflexiones para la búsqueda de los lugares de matanza durante la represión de la huelga de peones rurales de 1921 en el noreste de Santa Cruz» (SEDICI, UNLP): la estimación de Bayer y los pocos restos hallados", "https://sedici.unlp.edu.ar/handle/10915/197310"],
         ["Valeria Laura Snitcofsky, «“Villa Desocupación” en la década de 1930: impresiones literarias y expresiones políticas», XIV Jornadas Interescuelas: quiénes vivían ahí y el desalojo de abril de 1935", "https://cdsa.aacademica.org/000-010/754.pdf"],
@@ -271,21 +271,20 @@ WEEK = {
         ["Eva Camelli, sobre el origen de las villas porteñas, *Cuaderno Urbano* 22 (2017)", "https://dialnet.unirioja.es/descarga/articulo/7767346.pdf"],
         ["Argentina.gob.ar, efeméride de Julieta Lanteri", "https://www.argentina.gob.ar/node/454535"],
         ["*Río Negro*, los cien años de YPF (2022)", "https://www.rionegro.com.ar/energia/los-100-anos-de-ypf-la-empresa-formadora-de-la-historia-petrolera-en-argentina-2322598/?amp=1"],
-        ["Wikipedia, «Ley Sáenz Peña»", "https://es.wikipedia.org/wiki/Ley_S%C3%A1enz_Pe%C3%B1a"],
+        ["Ley 8.871, de elecciones nacionales (1912), texto en InfoLEG, Ministerio de Justicia", "https://servicios.infoleg.gob.ar/infolegInternet/anexos/310000-314999/310143/norma.htm"],
+        ["María Fabiola Di Mare L., «La revista *Caras y Caretas* en la campaña electoral y el triunfo radical de 1916», *Actas de Periodismo y Comunicación* 6 (UNLP, 2020): los votos de 1916", "https://sedici.unlp.edu.ar/bitstream/handle/10915/113491/Documento_completo.pdf?sequence=1"],
         ["Wikipedia, «Semana Trágica (Argentina)»: el día por día", "https://es.wikipedia.org/wiki/Semana_Tr%C3%A1gica_(Argentina)"],
-        ["Wikipedia, «Golpe de Estado en Argentina de 1930»: la Corte, las elecciones de 1931, la represión", "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Argentina_de_1930"],
-        ["Wikipedia, «Hipólito Yrigoyen»: la prisión y la muerte", "https://es.wikipedia.org/wiki/Hip%C3%B3lito_Yrigoyen"],
-        ["Wikipedia, «Pacto Roca-Runciman»", "https://es.wikipedia.org/wiki/Pacto_Roca-Runciman"],
-        ["Wikipedia, «Alfonsina Storni»", "https://es.wikipedia.org/wiki/Alfonsina_Storni"],
-        ["Wikipedia, «Radio en Argentina»", "https://es.wikipedia.org/wiki/Radio_en_Argentina"],
+        ["Jorge Alberto Diegues, «La raíz jurisprudencial de la doctrina de facto» (UCA): las acordadas de la Corte de 1930 y 1943", "https://repositorio.uca.edu.ar/bitstream/123456789/22525/1/raiz-jurisprudencial-doctrina.pdf"],
+        ["María Dolores Béjar, «La construcción del fraude y los partidos políticos en la Argentina de los años treinta», *Sociohistórica* 15-16 (UNLP, 2004): las elecciones de 1931 y el «fraude patriótico»", "https://sociohistorica.fahce.unlp.edu.ar/article/download/SHn15-16a03/1844/2700"],
+        ["Sandra Gayol, sobre los funerales de Uriburu y de Yrigoyen, *Anuario del Instituto de Historia Argentina* 16 (UNLP, 2016): la tortura, la prisión y el entierro", "https://anuarioiha.fahce.unlp.edu.ar/article/download/IHAe019/7921/15860"],
+        ["Tania Diz, «La ironía como disruptor de los roles sexo-genéricos en “Bocetos femeninos” de Alfonsina Storni» (2003): Tao Lao en *La Nación*", "https://www.aacademica.org/tania.diz/12.pdf"],
+        ["Argentina.gob.ar, efeméride de la primera transmisión de radio, 27 de agosto de 1920", "https://www.argentina.gob.ar/node/274705"],
     ],
     "dudas": [
         "No hay una cuenta segura de los fusilados en Santa Cruz: la de Bayer va de 1.000 a 1.500, los partes militares dan muchos menos, y aparecieron muy pocos restos. También circula la cifra de 400, pero no encontramos de dónde sale.",
-        "El porcentaje de Yrigoyen en 1928 cambia según la fuente: 57 % en una, 61 % en otra.",
-        "Julieta Lanteri habría sacado 1.730 votos en 1919. Lo vimos citado, pero no pudimos abrir el documento de la Cámara de Diputados que lo dice.",
+        "El porcentaje de Yrigoyen en 1928 cambia según la fuente: 57,4 % en una, 61 % en otra.",
         "Lo que contamos de la asamblea de La Anita viene del libro de Bayer, que habló con testigos cincuenta años después. Lo leímos en su traducción al inglés.",
-        "A Potash, Rouquié y Persello los contamos por reseñas y citas de otros, no por sus libros. Lo que decimos de Rouquié sobre los ascensos no lo pudimos volver a encontrar.",
+        "A Potash, Rouquié y Persello los contamos por reseñas y por citas textuales que otros hacen de sus libros, no por los libros enteros.",
         "El punto de La Anita en el mapa es aproximado.",
-        "Una fuente pone la prisión de Yrigoyen en Martín García en 1933 y a la vez muestra una foto de su regreso de la isla en 1932: pudo haber más de una.",
     ],
 }
