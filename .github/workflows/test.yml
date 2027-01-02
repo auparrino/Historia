@@ -62,7 +62,7 @@ jobs:
 
   smoke:
     name: prueba de humo en Chromium
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.56 no instala Chromium en versiones más nuevas
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
