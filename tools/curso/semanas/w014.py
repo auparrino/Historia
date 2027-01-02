@@ -11,7 +11,7 @@ WEEK = {
         "El mundo griego eran unas **mil ciudades** independientes, las *poleis*, repartidas desde la costa de España hasta el mar Negro.",
         "En Atenas la asamblea decidía todo, y la mayoría de los cargos se **sorteaba**. Podían votar los varones adultos hijos de padre y madre atenienses.",
         "Quedaban afuera las **mujeres**, los extranjeros residentes (**metecos**) y las personas **esclavizadas**: entre todos, la gran mayoría de la población.",
-        "Esparta vivía del trabajo de los **ilotas**, un pueblo sometido entero, y se organizó para tenerlos a raya.",
+        "Esparta vivía del trabajo de los **ilotas**, gente sometida en su propia tierra, y se organizó para tenerlos a raya.",
         "Atenas y Esparta frenaron juntas a los persas y después pelearon entre ellas **27 años** (431-404 a. C.). Atenas perdió la guerra y su imperio.",
         "A **Sócrates** lo condenó en 399 a. C. un jurado de ciudadanos, cuatro años después de una dictadura en la que habían mandado hombres de su círculo.",
     ],
@@ -23,7 +23,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Ranas alrededor de un charco",
-                        "r": "Una ***polis*** era una ciudad con su campo, sus dioses y sus leyes, que no le rendía cuentas a nadie. Hubo más de mil. Casi todas eran chicas: unos pocos miles de habitantes, olivos, cebada, un puerto.\nDesde el siglo VIII a. C. muchas mandaron gente a fundar otras lejos: Siracusa en Sicilia, Masalia (hoy Marsella), Bizancio, Olbia en el mar Negro. No siempre se iba con ganas. Heródoto cuenta que la isla de Tera, castigada por la mala suerte, eligió por sorteo a un hermano de cada dos. Cuando los barcos quisieron volver, los vecinos les tiraron con lo que tenían a mano y no los dejaron bajar.\nDonde llegaban ya vivía alguien. A veces comerciaron con los de ahí; otras, les sacaron la tierra.",
+                        "r": "Una ***polis*** era una ciudad con su campo, sus dioses y sus leyes, que no le rendía cuentas a nadie. Los historiadores tienen fichadas 1.035. Casi todas eran chicas: unos pocos miles de habitantes, olivos, cebada, un puerto.\nDesde el siglo VIII a. C. muchas mandaron gente a fundar otras lejos: Siracusa en Sicilia, Masalia (hoy Marsella), Bizancio, Olbia en el mar Negro. No siempre se iba con ganas. Heródoto cuenta que la isla de Tera, castigada por la mala suerte, eligió por sorteo a un hermano de cada dos. Cuando los barcos quisieron volver, los vecinos les tiraron con lo que tenían a mano y no los dejaron bajar.\nDonde llegaban ya vivía alguien. A veces comerciaron con los de ahí; otras, les sacaron la tierra.",
                         "warn": "Se las llama «colonias», pero no dependían de un imperio. La ciudad nueva era otra *polis*, con gobierno propio, unida a la madre por los cultos y la costumbre.",
                     },
                     {
@@ -39,7 +39,7 @@ WEEK = {
                             "rows": [
                                 ["Varones ciudadanos adultos", "entre 40.000 y 60.000", "Sí"],
                                 ["Mujeres de familia ciudadana", "más o menos otras tantas", "No"],
-                                ["Metecos, hombres y mujeres", "muy discutido: miles o decenas de miles", "No"],
+                                ["Metecos, hombres y mujeres", "muy discutido: de unos 30.000 a cerca de 100.000", "No"],
                                 ["Personas esclavizadas", "de 20.000 a 115.000; muchos prefieren entre 60.000 y 100.000", "No"],
                             ],
                         },
@@ -59,11 +59,11 @@ WEEK = {
                     },
                     {
                         "h": "Esparta y los que trabajaban para ella",
-                        "r": "Los espartanos conquistaron a sus vecinos de Mesenia, griegos como ellos, y los dejaron en su propia tierra, obligados a entregar una parte de la cosecha. Eran los **ilotas**. Eran muchos más que sus amos, y eso ordenó la vida de Esparta: los varones entrenaban y comían juntos porque esperaban una rebelión en cualquier momento.\nTucídides cuenta una trampa. Les ofrecieron la libertad a los ilotas que más se hubieran destacado en la guerra. Eligieron a unos dos mil, que fueron coronados y dieron la vuelta a los templos. Después los espartanos los hicieron desaparecer, y nadie supo cómo.\nLas espartanas, en cambio, escandalizaban al resto de los griegos: hacían gimnasia y heredaban tierra. Aristóteles calculó, enojado, que tenían casi dos quintos del país.",
+                        "r": "En Laconia, la región de Esparta, y en la vecina Mesenia vivían los **ilotas**: griegos como los espartanos, atados a la tierra y obligados a entregar una parte de la cosecha. La versión clásica dice que eran pueblos conquistados y sometidos de un golpe; hoy se discute, sobre todo para Laconia. Eran muchos más que sus amos, y eso ordenó la vida de Esparta: los varones entrenaban y comían juntos, siempre atentos a una rebelión.\nTucídides cuenta una trampa. Les ofrecieron la libertad a los ilotas que más se hubieran destacado en la guerra. Eligieron a unos dos mil, que fueron coronados y dieron la vuelta a los templos. Después los espartanos los hicieron desaparecer, y nadie supo cómo.\nLas espartanas, en cambio, escandalizaban al resto de los griegos: hacían gimnasia y heredaban tierra. Aristóteles calculó, enojado, que tenían casi dos quintos del país.",
                     },
                     {
                         "h": "De Maratón a la cicuta",
-                        "r": "En 490 y en 480-479 a. C. el Imperio persa (semana 13) invadió Grecia y perdió, en Maratón, en Salamina y en Platea. Atenas quedó al frente de una liga de ciudades que pagaba tributo para seguir la guerra. De a poco la liga se volvió un imperio, y el que quería irse recibía la visita de la flota.\nEn 431 empezó la **guerra del Peloponeso** contra Esparta. Al año siguiente, con los campesinos amontonados dentro de las murallas, llegó una **peste** que mató quizás a un cuarto de la población, y también a Pericles. Morían más los que cuidaban a otros.\nAtenas se rindió en 404. Con apoyo espartano gobernaron los **Treinta**, que mataron a unos 1.500 ciudadanos en ocho meses. La democracia volvió en 403, y en 399 un jurado condenó a Sócrates a beber cicuta, un veneno.",
+                        "r": "En 490 y en 480-479 a. C. el Imperio persa (semana 13) invadió Grecia y perdió, en Maratón, en Salamina y en Platea. Atenas quedó al frente de una liga de ciudades que pagaba tributo para seguir la guerra. De a poco la liga se volvió un imperio, y el que quería irse recibía la visita de la flota.\nEn 431 empezó la **guerra del Peloponeso** contra Esparta. Al año siguiente, con los campesinos amontonados dentro de las murallas, llegó una **peste**. Volvió en oleadas durante unos cuatro años y mató quizás a un cuarto de la población, y también a Pericles. Morían más los que cuidaban a otros.\nAtenas se rindió en 404. Con apoyo espartano gobernaron los **Treinta**, que mataron a unos 1.500 ciudadanos en ocho meses. La democracia volvió en 403, y en 399 un jurado condenó a Sócrates a beber cicuta, un veneno.",
                     },
                 ],
             },
@@ -72,7 +72,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Pelear daba derecho a hablar",
-                        "r": "En la ciudad griega el ejército eran los vecinos. El campesino que podía pagarse un escudo y una lanza peleaba de **hoplita**, soldado de a pie en una fila cerrada, y reclamaba su parte en las decisiones.\nEn Atenas eso bajó un escalón más. Cada trirreme, el barco de guerra, necesitaba unos 170 remeros, y para remar no hacía falta tener nada. Cuando la flota se volvió la fuerza de la ciudad, los pobres se volvieron indispensables. Un enemigo de la democracia lo escribió con rabia en la época, y lo vas a leer en la fuente de esta semana.",
+                        "r": "En la ciudad griega el ejército eran los vecinos. El campesino que podía pagarse un escudo y una lanza peleaba de **hoplita**, soldado de a pie en una fila cerrada, y reclamaba su parte en las decisiones.\nEn Atenas eso bajó un escalón más. Cada trirreme, el barco de guerra, necesitaba unos 170 remeros, y para remar no hacía falta tener nada. También remaban esclavizados: quizás un tercio de la tripulación, calcula el historiador Ben Akrigg. Cuando la flota se volvió la fuerza de la ciudad, los pobres se volvieron indispensables. Un enemigo de la democracia lo escribió con rabia en la época, y lo vas a leer en la fuente de esta semana.",
                     },
                     {
                         "h": "Un libre es alguien que no trabaja para otro",
@@ -137,14 +137,14 @@ WEEK = {
         voces=[
             voz(
                 "Moses Finley", "«Was Greek Civilization Based on Slave Labour?» (1959) y *Esclavitud antigua e ideología moderna* (1980)",
-                "Atenas fue una verdadera sociedad esclavista, de las pocas que hubo. En la historia griega, dice, la libertad y la esclavitud avanzaron de la mano: cuanto más libre fue el ciudadano, más se usó a gente comprada afuera.",
+                "La Grecia clásica fue una verdadera sociedad esclavista, de las cinco que cuenta en toda la historia. En la historia griega, dice, la libertad y la esclavitud avanzaron de la mano: cuanto más libre fue el ciudadano, más se usó a gente comprada afuera.",
                 "Mira el orden de los hechos. Solón libera a los atenienses endeudados y, después de eso, crece la compra de extranjeros. Las ciudades con más derechos para el ciudadano pobre, como Atenas o Quíos, son las que más esclavos tienen. Calcula que eran alrededor del 30 % de la población, y señala que las grandes fortunas salían de su trabajo.",
                 "Que dos cosas crezcan juntas no prueba que una sostenga a la otra. El historiador Ernst Badian le contestó que el reemplazo de los campesinos liberados por esclavos comprados es una idea interesante, pero imposible de probar: también pudo haber arrendatarios y jornaleros libres.",
                 postura="Libertad y esclavitud, de la mano",
             ),
             voz(
                 "Ellen Meiksins Wood", "*Peasant-Citizen and Slave* (1988)",
-                "Lo raro de Atenas fue el trabajador libre con derechos políticos. En otros reinos el campesino mantenía a un señor; acá votaba. La democracia descansó en ese campesino ciudadano, que se ganaba el pan con sus manos.",
+                "Lo raro de Atenas fue el trabajador libre con derechos políticos. En otros reinos el campesino mantenía a un señor o al Estado; acá votaba, y eso lo protegía. La democracia descansó en ese campesino ciudadano, que se ganaba el pan con sus manos.",
                 "Revisa los textos que se usan para poblar de esclavos el campo ateniense y encuentra pocos y dudosos. La mayoría de las parcelas eran chicas: se trabajaban en familia, con vecinos o con jornaleros. Y rastrea de dónde viene la imagen del ateniense ocioso: de escritores de los siglos XVIII y XIX que le tenían miedo al voto de los pobres.",
                 "Ben Akrigg, que rehízo las cuentas de la población, le responde que los esclavos aparecen por todas partes en los textos, también en el campo, y que no alcanza con decir que las palabras son ambiguas. Los jornales prueban que había trabajo libre, no que el otro pesara poco.",
                 postura="La sostuvo el que trabajaba y votaba",
@@ -190,7 +190,7 @@ WEEK = {
         ["Hoplita", "Soldado de a pie con escudo redondo, lanza y casco, que peleaba en filas apretadas y se pagaba su equipo.",
          "En Maratón, los hoplitas atenienses y los de Platea cargaron contra los persas.", "El remero de la flota, que no necesitaba comprar nada y por eso podía ser pobre."],
         ["Trirreme", "Barco de guerra largo y liviano, con tres hileras de remos por lado, hecho para embestir con la proa.",
-         "La que corrió a salvar Mitilene llevaba unos 170 remeros que se turnaban para dormir.", "La galera de las películas con esclavos encadenados: en Atenas remaban sobre todo hombres pagos."],
+         "La que corrió a salvar Mitilene llevaba unos 170 remeros que se turnaban para dormir.", "La galera de las películas con esclavos encadenados: en Atenas remaban hombres libres y pagos, y también esclavizados, pero sin cadenas."],
         ["Ostracismo", "Votación para echar de la ciudad por diez años a un político, sin juicio y sin quitarle los bienes.",
          "Cada uno rascaba un nombre en un pedazo de vasija rota, un *óstracon*. Se encontraron miles.", "La pena de exilio que dicta un tribunal por un delito. Acá no hacía falta ninguna acusación."],
         ["Oligarquía", "Gobierno de unos pocos, en general los ricos. En griego, *olígoi* quiere decir «pocos».",
@@ -265,11 +265,20 @@ WEEK = {
         ["Tucídides, III, 50, con la nota sobre la conjetura de Steup (Perseids)", "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng1/3.50.1-3.50.3"],
         ["Paul Demont, «L'esclave expert et le citoyen», *La Vie des idées*, 2015: reseña de Ismard", "https://laviedesidees.fr/L-esclave-expert-et-le-citoyen"],
         ["Reseña de la edición de Marr y Rhodes del «Viejo Oligarca», *BMCR* 2009.04.05: autor y fecha", "https://bmcr.brynmawr.edu/2009/2009.04.05/"],
+        ["Mogens H. Hansen, «An Update on the Shotgun Method», *Greek, Roman, and Byzantine Studies*: las 1.035 *poleis* del inventario de Copenhague", "https://grbs.library.duke.edu/index.php/grbs/article/download/951/1031/3851"],
+        ["Moses Finley, *Ancient Slavery and Modern Ideology* (1980), prefacio y primeras páginas, Universidad de Yale", "https://glc.yale.edu/sites/default/files/pdf/ancient_slavery_and_modern_ideology.pdf"],
+        ["Ellen Meiksins Wood, «Labour and Democracy, Ancient and Modern», en *Democracy Against Capitalism* (Cambridge, 1995), resumen", "https://www.cambridge.org/core/books/democracy-against-capitalism/labour-and-democracy-ancient-and-modern/E13F6AB9F1795DBE8398AC7ACD46F716"],
+        ["Paulin Ismard, «Public Slavery, Politics and Expertise in Classical Athens», *CHS Research Bulletin*, 2013", "https://research-bulletin.chs.harvard.edu/2013/08/30/public-slavery-politics-and-expertise-in-classical-athens/"],
+        ["Attic Inscriptions Online, RO 25: la ley de 375/4 a. C. sobre el esclavo que probaba las monedas", "https://www.atticinscriptions.com/inscription/RO/25"],
+        ["Robert J. Littman, «The Plague of Athens: Epidemiology and Paleopathology», *Mount Sinai Journal of Medicine*, 2009 (resumen)", "https://pubmed.ncbi.nlm.nih.gov/19787658/"],
+        ["«The Cause of the Plague of Athens», artículo médico en PubMed Central: las enfermedades propuestas", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7118959/"],
+        ["Reseña de *Helots and Their Masters in Laconia and Messenia* (Luraghi y Alcock), *BMCR* 2005.06.26: el origen de los ilotas", "https://bmcr.brynmawr.edu/2005/2005.06.26"],
     ],
     "dudas": [
         "Las cifras de población de Atenas son cálculos modernos muy discutidos. Dimos los rangos que recoge Ben Akrigg.",
         "Los «poco más de mil» ejecutados de Mitilene salen de los manuscritos de Tucídides. El filólogo Julius Steup sospechó un error de copia y propuso leer «treinta»; no pudimos consultar los comentarios modernos donde se discute.",
-        "A Finley y a Wood los seguimos por reseñas y por la discusión que hace Akrigg; no tuvimos los libros a la vista.",
-        "La muerte de un cuarto de Atenas en la peste es una estimación. Tampoco se sabe qué enfermedad fue: se propuso la fiebre tifoidea y se discute.",
+        "De Finley leímos solo el prefacio y las primeras páginas de su libro; de Wood, el resumen de un capítulo suyo posterior sobre el mismo tema. El resto de sus argumentos lo seguimos por reseñas y por la discusión que hace Akrigg.",
+        "La muerte de un cuarto de Atenas en la peste es una estimación moderna. Tampoco se sabe qué enfermedad fue: las candidatas más repetidas son la viruela y el tifus. En 2001 se encontró una fosa de esos años con rastros de fiebre tifoidea, pero varios especialistas no creen que alcance para explicarla.",
+        "De dónde salieron los ilotas se discute. Para Hans van Wees fueron pueblos conquistados; para Nino Luraghi, las fuentes antiguas no alcanzan para sostener esa historia.",
     ],
 }

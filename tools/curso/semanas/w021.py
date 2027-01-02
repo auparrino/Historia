@@ -38,12 +38,12 @@ WEEK = {
                     },
                     {
                         "h": "Una cabeza debajo del escalón",
-                        "r": "¿Cómo terminó esa guerra? La kandake mandó embajadores a ver a Augusto, que estaba en la isla de Samos. Estrabón dice que consiguieron todo lo que pedían, y que Augusto hasta les perdonó el tributo. Para un imperio que acababa de ganar, es un arreglo raro.\nEn diciembre de 1910, el arqueólogo John Garstang excavaba un templo en Meroe. Debajo de la entrada apareció una cabeza de bronce, más grande que una real, con los ojos todavía incrustados. Era Augusto. Casi seguro la habían arrancado en aquel ataque.\nEstaba enterrada en un lugar por donde se pasaba caminando. Quien entraba al templo pisaba al emperador. Hoy está en el Museo Británico.",
+                        "r": "¿Cómo terminó esa guerra? La kandake mandó embajadores a ver a Augusto, que estaba en la isla de Samos. Estrabón dice que consiguieron todo lo que pedían, y que Augusto hasta les perdonó el tributo. Para un imperio que acababa de ganar, es un arreglo raro.\nEn 1910, el arqueólogo John Garstang excavaba un templo en Meroe. Debajo de la entrada apareció una cabeza de bronce, más grande que una real, con los ojos todavía incrustados. Era Augusto. Casi seguro la habían arrancado en aquel ataque.\nEstaba enterrada en un lugar por donde se pasaba caminando. Quien entraba al templo pisaba al emperador. Hoy está en el Museo Británico.",
                         "tip": "El mismo episodio, contado por los dos lados: Estrabón escribió una victoria romana; en Meroe enterraron a Augusto bajo los pies.",
                     },
                     {
                         "h": "Aksum: oro, marfil y piedras gigantes",
-                        "r": "En el siglo I, un comerciante que escribía en griego describió los puertos del mar Rojo. De **Adulis** salían marfil, cuernos de rinoceronte y carey. Entraban telas de Egipto, hierro y algodón de la India, y un poco de vino. A ocho días de camino, montaña arriba, estaba la ciudad de **Aksum**. El rey Zoscales, anota, era tacaño y sabía leer griego.\nHacia el año 270, Aksum empezó a acuñar moneda de oro, plata y cobre, algo que muy pocos Estados hacían. Un texto de los seguidores del profeta persa Mani puso al reino entre los cuatro más grandes del mundo, con Persia, Roma y uno lejano que se suele entender como China.\nPara sus muertos importantes tallaban **estelas**, piedras altísimas de una sola pieza, con puertas y ventanas falsas. La más grande medía 33 metros. Está caída, y quizás se vino abajo apenas la levantaron.",
+                        "r": "En el siglo I, un comerciante que escribía en griego describió los puertos del mar Rojo. De **Adulis** salían marfil, cuernos de rinoceronte y carey. Entraban telas de Egipto, hierro y algodón de la India, y un poco de vino. A ocho días de camino, montaña arriba, estaba la ciudad de **Aksum**. El rey Zoscales, anota, era tacaño y sabía leer griego.\nA fines del siglo III, Aksum empezó a acuñar moneda de oro, plata y cobre, algo que muy pocos Estados hacían. Un texto de los seguidores del profeta persa Mani puso al reino entre los cuatro más grandes del mundo, con Persia, Roma y uno llamado Silis, que se suele entender como China.\nPara sus muertos importantes tallaban **estelas**, piedras altísimas de una sola pieza, con puertas y ventanas falsas. La más grande pasaba los 30 metros y pesaba más de 500 toneladas. Está caída y rota: lo más probable es que se viniera abajo mientras la levantaban.",
                         "warn": "Otra estela, de 24 metros, se la llevó a Roma el ejército de Mussolini en 1937. Italia la devolvió en 2005 y se volvió a levantar en Aksum en 2008.",
                     },
                     {
@@ -86,7 +86,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: reinos que se apagan y se transforman",
-                        "r": "A mediados del siglo IV dejaron de enterrarse reyes en Meroe, y la ciudad decayó rápido. Durante mucho tiempo se dijo que la destruyó Ezana de Aksum. El historiador George Hatke revisó las inscripciones y no lo encontró: Ezana cuenta que peleó con gente de Kush, más al norte, pero nunca nombra a Meroe ni a su rey. Un rey de Aksum anterior, quizás Usanas, sí había llegado hasta ahí y exigido tributo. Kush ya estaba en problemas.\nEn su lugar crecieron reinos nubios que se hicieron cristianos. Cuando un ejército árabe llegó a Dongola, en 652, sus arqueros lo frenaron, y las dos partes firmaron un acuerdo que duró siglos.\nAksum siguió fuerte hasta el siglo VI. Después perdió el control del mar Rojo y dejó de acuñar moneda. La corte se fue hacia el sur, pero la Iglesia y la escritura quedaron.",
+                        "r": "A mediados del siglo IV dejaron de enterrarse reyes en Meroe, y la ciudad decayó rápido. Durante mucho tiempo se dijo que la destruyó Ezana de Aksum. El historiador George Hatke revisó las inscripciones y no lo encontró: Ezana cuenta que peleó con gente de Kush, más al norte, pero nunca nombra a Meroe ni a su rey. Un rey de Aksum anterior, quizás Usanas, sí había llegado hasta ahí y exigido tributo. Kush ya estaba en problemas.\nEn su lugar crecieron reinos nubios que se hicieron cristianos. Un ejército árabe sitió Dongola hacia 652 y no se quedó con el reino. El relato más antiguo dice que ganaron los nubios, famosos por sus arqueros; otro, muy posterior, que su rey pidió la paz. Hubo una tregua que duró siglos. Varias versiones dicen que obligaba a los nubios a entregar unas 360 personas esclavizadas por año; una pedía mucho menos.\nAksum siguió fuerte hasta el siglo VI. Después perdió el control del mar Rojo y dejó de acuñar moneda. La corte se fue hacia el sur, pero la Iglesia y la escritura quedaron.",
                     },
                     {
                         "h": "Cambió: el hierro y las lenguas llegan al sur",
@@ -94,7 +94,7 @@ WEEK = {
                     },
                     {
                         "h": "Siguió igual: muchas formas de organizarse",
-                        "r": "En esos dos mil años hubo reinos con ejército y monedas, y hubo regiones enteras que vivieron sin rey. Las dos cosas siguieron conviviendo. Una sociedad sin palacio tenía jefes de familia, consejos, corporaciones de oficio y gente respetada por lo que sabía.\nEn Jenné, los albañiles, los herreros y las alfareras todavía forman grupos con sus propias reglas. Nadie puede asegurar que vengan derecho de Jenné-jeno, pero la pista existe.\nTambién siguió el ge'ez, la lengua de Ezana. Nadie la habla en la casa desde hace siglos, y todavía se canta en las iglesias de Etiopía y Eritrea.",
+                        "r": "En esos dos mil años hubo reinos con ejército y monedas, y hubo regiones enteras que vivieron sin rey. Las dos cosas siguieron conviviendo. Una sociedad sin palacio tenía jefes de familia, consejos, corporaciones de oficio y gente respetada por lo que sabía.\nEn Jenné, los albañiles todavía tienen su propia asociación, con maestros y aprendices. Nadie puede asegurar que venga derecho de Jenné-jeno.\nTambién siguió el ge'ez, la lengua de Ezana. Nadie la habla en la casa desde hace siglos, y todavía se canta en las iglesias de Etiopía y Eritrea.",
                     },
                     {
                         "h": "Cambió: quién cuenta esta historia",
@@ -206,7 +206,7 @@ WEEK = {
             punto("Aksum", 38.72, 14.13, "Capital del reino de Ezana. Ahí están las estelas y las inscripciones.", "ciudad"),
             punto("Adulis", 39.66, 15.26, "El puerto de Aksum sobre el mar Rojo, a unos ocho días de camino.", "puerto"),
             punto("Garama", 13.07, 26.55, "El centro de los garamantes, en los oasis de la actual Libia.", "ciudad"),
-            punto("Dongola", 30.74, 18.22, "Capital de un reino nubio cristiano. Sus arqueros frenaron a un ejército árabe en 652.", "ciudad"),
+            punto("Dongola", 30.74, 18.22, "Capital de un reino nubio cristiano. Un ejército árabe la sitió hacia 652, y terminó en una tregua.", "ciudad"),
         ],
         zonas=[
             zona("Cuna de las lenguas bantúes", [[8.5, 4.8], [12.5, 4.8], [12.5, 7.8], [8.5, 7.8]], "El límite entre Nigeria y Camerún, donde están las ramas más viejas de la familia."),
@@ -226,11 +226,11 @@ WEEK = {
         hito(-221, "221 a. C.", "El rey de Qin se proclama primer emperador.", mientras="en China"),
         hito(-25, "hacia 25 a. C.", "La kandake de Kush ataca la frontera romana de Egipto; pocos años después consigue la paz con Augusto.", clave=True),
         hito(200, "hacia 200", "Se levantan las grandes pirámides de Teotihuacan.", mientras="en México"),
-        hito(270, "hacia 270", "Aksum empieza a acuñar moneda propia, de oro, plata y cobre."),
+        hito(280, "fines del siglo III", "Aksum empieza a acuñar moneda propia, de oro, plata y cobre."),
         hito(345, "hacia 340-360", "Ezana de Aksum se presenta como rey cristiano. Por esos años se apaga Meroe.", clave=True),
         hito(400, "400-600", "Se vacía gran parte de la selva del Congo."),
         hito(622, "622", "Mahoma y los suyos se van de La Meca a Medina: empieza el calendario musulmán.", mientras="en Arabia"),
-        hito(652, "652", "Los nubios de Dongola frenan a un ejército árabe y firman un acuerdo."),
+        hito(652, "hacia 652", "Un ejército árabe sitia Dongola. Termina en una tregua que dura siglos."),
         hito(800, "hacia 800", "Jenné-jeno llega a su mayor tamaño, rodeada por una muralla de adobe."),
     ],
     "seguir": [
@@ -250,8 +250,8 @@ WEEK = {
         ["Cosmas Indicopleustes, *Christian Topography*, trad. de J. W. McCrindle (1897), libro II", "https://www.tertullian.org/fathers/cosmas_02_book2.htm"],
         ["Estrabón, *Geografía*, XVII, 1, 54, trad. de H. L. Jones", "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3*.html"],
         ["La carta de Constancio a Ezana y Sazana, en la *Apología a Constancio* de Atanasio", "https://st-takla.org/books/en/ecf/204/2040296.html"],
-        ["La cabeza de Augusto de Meroe", "https://en.wikipedia.org/wiki/Mero%C3%AB_Head"],
-        ["Jane Humphris y otros: el hierro de Meroe", "https://discovery.ucl.ac.uk/id/eprint/10042893/"],
+        ["Art Fund: la cabeza de Augusto de Meroe, hoy en el Museo Británico", "https://www.artfund.org/our-purpose/art-funded-by-you/head-of-augustus-emperor-of-rome"],
+        ["Jane Humphris y Thomas Scheibner: las fechas del hierro de Meroe, *African Archaeological Review* 34 (2017)", "https://link.springer.com/article/10.1007/s10437-017-9267-x"],
         ["Roger Atwood, «The Nok of Nigeria», *Archaeology* (2011)", "https://archaeology.org/issues/online/features/the-nok-of-nigeria/"],
         ["Julie Dunne y otros: miel en las vasijas nok, *Nature Communications* (2021)", "https://www.nature.com/articles/s41467-021-22425-4"],
         ["Stanley Alpern, «Did They or Didn't They Invent It? Iron in Sub-Saharan Africa», *History in Africa* 32 (2005), comienzo", "https://muse.jhu.edu/article/187874"],
@@ -267,16 +267,22 @@ WEEK = {
         ["Moneda de bronce de Uazebas con la cruz dorada, Museo Británico", "https://www.britishmuseum.org/collection/object/C_1868-1219-1"],
         ["UNESCO: la vuelta de la estela de Aksum", "https://whc.unesco.org/en/news/456"],
         ["RFI: el saqueo de los museos de Sudán (2026)", "https://www.yahoo.com/news/articles/race-save-sudans-plundered-heritage-080834440.html"],
-        ["Wikipedia, «Kandake», «Djenné-Djenno», «Baqt» y «Aksumite currency», como orientación", "https://en.wikipedia.org/wiki/Kandake"],
+        ["David W. Phillipson, «Aksum: An African Civilisation in its World Contexts», *Proceedings of the British Academy* 111 (2001)", "https://www.thebritishacademy.ac.uk/documents/2486/111p023.pdf"],
+        ["Moneda de oro del rey Endybis, Museo Ashmolean de Oxford", "https://hcr.ashmus.ox.ac.uk/coin/hcr54101"],
+        ["Los cuatro reinos, en los *Kephalaia* de los seguidores de Mani (Universidad de California en Irvine)", "https://sites.uci.edu/sasanika/files/2020/01/Kephalaia.pdf"],
+        ["Geoffrey Khan, *Arabic Documents from Medieval Nubia* (2024), sobre el acuerdo de Dongola", "https://books.openbookpublishers.com/10.11647/obp.0391.pdf"],
+        ["Brigitte Pakendorf y otros, sobre la expansión bantú: lenguas, genes y *clics* (2011)", "https://www.africamuseum.be/publication_docs/Pakendorf_Bostoen_Filippo%202011%20Bantu%20Expansion.pdf"],
+        ["Wikipedia, «Kandake», como orientación", "https://en.wikipedia.org/wiki/Kandake"],
     ],
     "dudas": [
         "Que Usanas fuera el hermano mayor de Ezana es la lectura de Aaron Butts; George Hatke lo considera su padre.",
         "Las fechas de Ezana son aproximadas. Lo único firme es que reinaba, junto con Sazana, cuando el emperador Constancio les escribió, hacia 356.",
         "No hay acuerdo sobre dónde se inventó el hierro africano ni desde cuándo. Hay fechas muy antiguas, pero la curva del carbono 14 es casi plana entre 800 y 400 a. C. y no deja afinar.",
         "Que los garamantes vendieran personas lo suponen varios investigadores. Sonja Magnavita advierte que, para antes de la llegada de los árabes, no hay una prueba directa.",
-        "Lo que Vansina sostenía lo tomamos del resumen y de las notas de su artículo; no pudimos leer el texto completo.",
+        "Lo que Vansina sostenía lo tomamos del comienzo y de las notas de su artículo; no pudimos leer el texto completo.",
         "La frase de Trevor-Roper la vimos citada por otro autor, y las versiones cambian alguna palabra. No vimos la publicación original de 1963.",
         "Que la cabeza de Augusto fuera un trofeo de la guerra de la kandake es lo más probable, pero ningún texto lo dice.",
-        "El acuerdo de 652 entre nubios y árabes se conoce por autores musulmanes posteriores, con versiones distintas de lo que se pactó.",
+        "La batalla y el acuerdo de 652 se conocen por autores musulmanes posteriores, que no coinciden en quién ganó. El texto más completo lo copió al-Maqrizi, en el siglo XV, de un libro perdido, y Geoffrey Khan cree que no es fiel al acuerdo original.",
+        "La primera moneda de Aksum es del rey Endybis. David Phillipson la pone hacia 270; el Museo Ashmolean, entre 295 y 310.",
     ],
 }

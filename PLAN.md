@@ -20,7 +20,8 @@ medio) y la lee otro; las instrucciones son las de `CONTENIDO.md`.
 | 9 | Prender GitHub Pages | hecho |
 | 9b | Tercera lectura, con fuentes académicas, de 29 semanas: 53, 57, 58, 61, 69, 73, 75-77, 79, 81-89, 91, 94, 97, 102, 103, 112, 114, 116, 117 y 119 | hecho |
 | 9c | Tercera lectura de otras 22 (43, 46-48, 54, 55, 62, 65, 67, 68, 71, 72, 74, 92, 96, 98, 104, 105, 111, 113, 115 y 118) y control de los mapas | hecho |
-| 9d | Tercera lectura de las 75 restantes | pendiente |
+| 9d | Tercera lectura de las restantes. Faltan 20: 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 131, 132, 133, 134, 135, 136, 137, 138, 139. Algunas pueden tener correcciones a medias de una tanda frenada | **en curso** |
+| 9e | Después: comparar los hilos y las historias con lo corregido en las semanas de 9d | pendiente |
 | 10 | Leer a mano lo de `REVISAR.md`, empezando por la Argentina y los conflictos abiertos | pendiente |
 
 ## Decisiones

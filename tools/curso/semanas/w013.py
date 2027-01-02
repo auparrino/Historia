@@ -92,7 +92,7 @@ WEEK = {
                     {
                         "h": "Cambió: se pudo oír a los persas",
                         "r": "Durante más de dos mil años, Europa conoció a Persia por los griegos y por la Biblia. Después pasaron dos cosas.\nEn la década de 1830, un oficial inglés, Henry Rawlinson, empezó a copiar Behistún trepado a la pared de piedra. Como el texto está en tres lenguas, sirvió de llave para leer la escritura cuneiforme, hecha con marcas en forma de cuña.\nEn 1933 aparecieron las tablillas de Persépolis. Gracias a ellas conocemos a **Irdabama**, una mujer de la corte de Darío que los griegos no nombran. Tenía tierras, sello propio y hasta 480 trabajadores. Sin esos recibos no sabríamos que existió.",
-                        "warn": "Vas a leer que Persia gobernó al 44 % de la humanidad. Es una cuenta sin base firme: no se conserva ningún censo del imperio, y las estimaciones de población van de menos de veinte millones a unos cincuenta.",
+                        "warn": "Vas a leer que Persia gobernó al 44 % de la humanidad. Es una cuenta sin base firme: no se conserva ningún censo del imperio, y las estimaciones que dicen de dónde salen van de unos diecisiete a unos treinta y cinco millones. Los cincuenta que se repiten en muchos lados no tienen detrás una cuenta conocida.",
                     },
                     {
                         "h": "Siguió igual: pedirle permiso al que manda",
@@ -114,7 +114,7 @@ WEEK = {
                ["la traducción moderna de Livius, hecha sobre las ediciones de Cogan y de Schaudig, para comparar", "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"]],
         contexto="Es un barril de barro cocido de unos 23 centímetros, cubierto de escritura cuneiforme en acadio, la lengua culta de Babilonia. Está roto, y por eso hay huecos. Los reyes de la Mesopotamia enterraban cilindros como este en los cimientos de las murallas y los templos que arreglaban. Primero habla un narrador; después, el propio Ciro.",
         quien="Ciro lo firma, pero lo redactaron escribas babilonios, probablemente ligados al templo de Marduk. Siguieron modelos viejos, sobre todo textos del rey asirio Asurbanipal. También era el retrato del rey que ellos querían: uno que pagara las ofrendas y no los hiciera trabajar por obligación.",
-        para_quien="Para el dios, al que se le rendían cuentas, y para los reyes futuros que algún día desenterraran los cimientos. También lo conocieron los vivos: en 2010 se identificaron dos pedazos de tablilla con el mismo texto, así que circularon copias.",
+        para_quien="Para el dios, al que se le rendían cuentas, y para los reyes futuros que algún día desenterraran los cimientos. También lo conocieron los vivos: en 2010 se supo que dos pedazos del Museo Británico eran de una misma tablilla con este texto, así que hubo al menos una copia.",
         tramos=[
             tramo(
                 "En todas las tierras, por todas partes, [Marduk] buscó; las revisó y buscó un príncipe justo, según su corazón, a quien tomó de la mano. A Ciro, rey de Anshan, lo llamó por su nombre; lo designó para el señorío del mundo entero. […]\nA su ciudad, Babilonia, lo hizo ir; le hizo tomar el camino de Babilonia y fue a su lado como amigo y compañero. Sus numerosas tropas, cuyo número no se conoce, como las aguas de un río, marchaban armadas a su lado. Sin batalla ni combate le permitió entrar en Babilonia.",
@@ -137,8 +137,8 @@ WEEK = {
         contexto="En octubre de 1971, el sha de Irán celebró 2.500 años de monarquía con una fiesta enorme en Persépolis, y su hermana Ashraf le regaló a la ONU una copia del cilindro. Todavía se exhibe en Nueva York. En noviembre de 2025, la conferencia general de la UNESCO aprobó una resolución, presentada por Irán y Tayikistán, que en el título lo llama una carta temprana de derechos humanos. El texto es más cauto: habla de principios que después se asociaron con esos derechos. La mayoría de los especialistas en la Mesopotamia lo lee de otra manera.",
         voces=[
             voz(
-                "El sha Mohammad Reza Pahlavi y U Thant", "*La revolución blanca* (1967) y el discurso de U Thant en la ONU (14 de octubre de 1971)",
-                "Ciro fundó su imperio sobre el respeto a los pueblos vencidos, y el cilindro lo prueba. El sha lo presentó como antepasado de la Declaración Universal de 1948. U Thant, secretario general de la ONU, dijo que su clemencia no tenía precedentes en el antiguo Cercano Oriente.",
+                "El sha Mohammad Reza Pahlavi y U Thant", "Las celebraciones de los 2.500 años de monarquía y el discurso de U Thant en la ONU (14 de octubre de 1971)",
+                "Ciro fue un rey generoso con los pueblos vencidos, y el cilindro lo prueba. El sha lo presentó como el primer código de derechos humanos del mundo. U Thant, secretario general de la ONU, dijo que su clemencia no tenía precedentes en el antiguo Cercano Oriente.",
                 "El texto dice que la entrada fue pacífica, que se alivió a los babilonios de una carga y que dioses y habitantes volvieron a sus ciudades. La Biblia, escrita por otro pueblo, también recuerda a Ciro como un liberador. Y el imperio que siguió mantuvo lenguas y cultos muy diversos.",
                 "El sha gobernaba con una policía política temida y usó a Ciro para darle brillo a su trono. La ONU repitió esa lectura: su comunicado habla de una declaración sobre «derechos humanos en las ciudades ocupadas», y esa idea no está en el barro.",
                 postura="La primera carta de derechos",
@@ -251,11 +251,11 @@ WEEK = {
         ["Livius, «Cyrus Cylinder»: presentación, traducción moderna y la versión falsa", "https://www.livius.org/sources/content/cyrus-cylinder/"],
         ["Muhammad Dandamayev, «Cyrus iv. The Cyrus cylinder», *Encyclopaedia Iranica* (1993)", "https://www.iranicaonline.org/articles/cyrus-iv"],
         ["R. J. van der Spek, «Cyrus the Great, Exiles, and Foreign Gods», en *Extraction & Control* (Chicago, 2014), págs. 233-264: la carta de Asur, Opis, las deportaciones", "https://isac.uchicago.edu/research/publications/saoc/saoc-68-extraction-control-studies-honor-matthew-w-stolper"],
-        ["Ficha de Amélie Kuhrt, «The Cyrus Cylinder and Achaemenid Imperial Policy», *JSOT* 25 (1983), págs. 83-97", "https://keibi.uni-tuebingen.de/Record/KEI00064632"],
+        ["Simposio sobre el cilindro de Ciro, Smithsonian: resúmenes de Amélie Kuhrt (el texto como documento babilónico) y de John Curtis (cómo se volvió un símbolo)", "https://archive.asia.si.edu/events/cyrus-symposium/abstracts.asp"],
         ["Hirad Abtahi, «Reflections on the Ambiguous Universality of Human Rights», *Denver Journal of International Law and Policy* 36 (2007)", "https://digitalcommons.du.edu/djilp/vol36/iss1/4"],
         ["Archivo de la ONU: los comunicados del 14 de octubre de 1971 y el discurso de U Thant", "https://ask.un.org/faq/194027"],
-        ["*Tehran Times* (noviembre de 2025): la resolución de la UNESCO sobre el cilindro", "https://www.tehrantimes.com/news/520081/"],
-        ["Wikipedia, «Cyrus Cylinder»: las frases del sha, los fragmentos identificados en 2010 y citas de Kuhrt", "https://en.wikipedia.org/wiki/Cyrus_Cylinder"],
+        ["Resumen de la tesis de Bennett Sherry (Universidad de Montana): el sha, el cilindro y el discurso de los derechos humanos", "https://scholarworks.umt.edu/etd/605"],
+        ["Martin Bailey, *The Art Newspaper* (1 de febrero de 2010): los dos pedazos de tablilla con el texto del cilindro", "https://www.theartnewspaper.com/2010/02/01/discovery-of-fragment-belonging-to-british-museums-cyrus-cylinder-further-defers-loan-to-iran"],
         ["L. W. King y R. C. Thompson, *The Sculptures and Inscription of Darius the Great on the Rock of Behistûn* (1907)", "https://archive.org/details/sculpturesinscri00brituoft"],
         ["Pierre Briant, «Gaumāta», *Encyclopaedia Iranica*: por qué duda de Darío", "https://www.iranicaonline.org/articles/gaumata-"],
         ["Muhammad Dandamayev, «Bardiya», *Encyclopaedia Iranica*", "https://www.iranicaonline.org/articles/bardiya-son-of-cyrus"],
@@ -274,12 +274,12 @@ WEEK = {
         ["Presentación de Edith Hall, *Inventing the Barbarian* (Oxford, 1989)", "https://cornucopiaclassicsresources.wp.st-andrews.ac.uk/2021/07/02/inventing-the-barbarian-greek-self-definition-through-tragedy/"],
         ["A. E. Cowley, *Aramaic Papyri of the Fifth Century B.C.* (1923), núms. 30 a 32: la carta de Elefantina y su respuesta", "https://archive.org/details/aramaicpapyrioff00ahikuoft"],
         ["Johannes Hackl, «On the rocks: the unfinished story of the Babylonian version of the Bisotun inscription» (2025): Rawlinson y las copias", "https://www.cambridge.org/core/product/9060DE36551D7123391F7267B616099F/core-reader"],
-        ["Wikipedia, «United States Postal Service creed»: la frase del correo de Nueva York", "https://en.wikipedia.org/wiki/United_States_Postal_Service_creed"],
+        ["Servicio Postal de Estados Unidos, «Postal Service Mission and “Motto”»: la frase del correo de Nueva York", "https://about.usps.com/who/profile/history/pdf/mission-motto.pdf"],
         ["«The Population of the Achaemenid Empire», *Book and Sword* (2014): de dónde salen las cifras de población", "https://www.bookandsword.com/2014/11/08/the-population-of-the-achemenid-empire/"],
         ["*EJIL: Talk!*, «UNESCO's 2025 Cyrus Cylinder Resolution»: qué dicen el título y el texto de la resolución", "https://www.ejiltalk.org/unescos-2025-cyrus-cylinder-resolution-perpetuating-the-shortcomings-of-the-traditional-paradigm-of-international-legal-historiography/"],
     ],
     "dudas": [
-        "El artículo de Amélie Kuhrt de 1983 está detrás de un muro de pago: contamos sus razones por las citas y los resúmenes de otros autores.",
+        "El artículo de Amélie Kuhrt de 1983 está detrás de un muro de pago: contamos su tesis por un resumen que ella misma escribió para un simposio posterior, y los detalles por las citas de otros autores.",
         "El texto de la resolución de la UNESCO de 2025 no lo pudimos abrir. Lo conocemos por un análisis jurídico y por la prensa, que no coincide en cómo se votó.",
         "No se sabe si el rey que mató Darío era el verdadero Bardiya. Las dos posiciones tienen defensores serios.",
         "La crónica babilónica de la batalla de Opis tiene un pasaje difícil. La mayoría lee una matanza de la población; el asiriólogo W. G. Lambert leyó una derrota de los soldados.",

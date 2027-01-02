@@ -16,7 +16,7 @@ WEEK = {
         "Angkor se vació **de a poco**. Se discute cuánto pesaron la guerra, las sequías, el comercio marítimo y la partida de los poderosos.",
     ],
     "lesson": {
-        "intro": "En la costa de la India hay un día del año en que se mira el cielo. Viene el monzón de verano: meses de lluvia fuerte y un viento que empuja desde el mar. Medio año más tarde sopla al revés, seco y parejo, desde el continente. Los campesinos esperaban uno para plantar arroz. Los marinos esperaban los dos, uno para ir y el otro para volver.\nCon ese reloj vivieron durante siglos las costas que van de África oriental hasta el sur de la China. Esta semana vas a seguir a un mercader que se quedó casi veinte años del otro lado del mar, a un rey que mandó una flota a miles de kilómetros de su casa y a un visitante chino que anotó cómo se vivía en la ciudad más extendida de su tiempo.",
+        "intro": "En la costa de la India hay un día del año en que se mira el cielo. Viene el monzón de verano: meses de lluvia fuerte y un viento que empuja desde el mar. Medio año más tarde sopla al revés, seco y parejo, desde el continente. Los campesinos esperaban uno para plantar arroz. Los marinos esperaban los dos, uno para ir y el otro para volver.\nCon ese reloj vivieron durante siglos las costas que van de África oriental hasta el sur de la China. Esta semana vas a seguir a un mercader que hizo buena parte de su vida del otro lado del mar, a un rey que mandó una flota a miles de kilómetros de su casa y a un visitante chino que anotó cómo se vivía en la ciudad más extendida de su tiempo.",
         "parts": [
             {
                 "h": "Lo que traía el viento",
@@ -38,7 +38,7 @@ WEEK = {
                     },
                     {
                         "h": "Ben Yiju, de Túnez a Mangalore",
-                        "r": "**Abraham ben Yiju** era un judío nacido en lo que hoy es Túnez. Hacia 1132 ya vivía en Mangalore, en la costa sudoeste de la India, y se quedó unos diecisiete años. Exportaba pimienta y nuez de betel, que se masca, y tenía un taller donde artesanos indios y judíos del Yemen hacían vasijas de bronce. Lo sabemos porque muchas de sus cartas terminaron en un depósito de papeles viejos de una sinagoga de El Cairo.\nEl 17 de octubre de 1132 liberó a una esclava india, **Ashu**. Es muy probable que fuera la madre de sus hijos. Otro hombre esclavizado, **Bama**, viajaba por él, llevaba plata y compraba mercadería.\nSu socio de Adén le pedía que repartiera correo a judíos, a musulmanes y a los *banianos*, los comerciantes hindúes y jainistas de Mangalore.",
+                        "r": "**Abraham ben Yiju** era un judío nacido en lo que hoy es Túnez. En 1132 ya vivía en Mangalore, en la costa sudoeste de la India. Salvo unos años en el Yemen, se quedó hasta 1149. Exportaba pimienta y nuez de betel, que se masca, y tenía un taller donde artesanos indios y judíos del Yemen hacían vasijas de bronce. Lo sabemos porque muchas de sus cartas terminaron en un depósito de papeles viejos de una sinagoga de El Cairo.\nEl 17 de octubre de 1132 liberó a una esclava india, **Ashu**. Es muy probable que fuera la madre de sus hijos. Otro hombre esclavizado, **Bama**, viajaba por él, llevaba plata y compraba mercadería.\nSu socio de Adén le pedía que repartiera correo a judíos, a musulmanes y a los *banianos*, los comerciantes hindúes y jainistas de Mangalore.",
                         "tip": "De una de esas cartas se encontraron restos de cuatro o cinco copias. Se mandaban en barcos distintos por si alguno se hundía.",
                     },
                     {
@@ -47,7 +47,7 @@ WEEK = {
                     },
                     {
                         "h": "Srivijaya y la montaña de piedra",
-                        "r": "Para ir de la India a la China había que pasar por un embudo: el estrecho de Malaca, entre Sumatra y la península malaya. Ahí creció **Srivijaya**, con centro en Palembang. Cobraba, abastecía y ofrecía puerto mientras cambiaba el viento.\nEra también un lugar de estudio. En 671 el monje chino **Yijing** llegó desde Cantón en unos veinte días y se quedó seis meses aprendiendo gramática sánscrita. Calculó más de mil monjes budistas.\nEn la isla vecina de Java, entre fines del siglo VIII y comienzos del IX, se construyó **Borobudur**: una colina cubierta de terrazas de piedra, con 504 budas y 1.460 escenas talladas. En algunas hay barcos de dos mástiles con flotadores a los costados. En 2003 se armó uno parecido, que navegó hasta África.",
+                        "r": "Para ir de la India a la China había que pasar por un embudo: el estrecho de Malaca, entre Sumatra y la península malaya. Ahí creció **Srivijaya**, con centro en Palembang. Cobraba, abastecía y ofrecía puerto mientras cambiaba el viento.\nEra también un lugar de estudio. En 671 el monje chino **Yijing** llegó desde Cantón en unos veinte días y se quedó seis meses aprendiendo gramática sánscrita. Calculó más de mil monjes budistas.\nEn la isla vecina de Java, entre fines del siglo VIII y comienzos del IX, se construyó **Borobudur**: una colina cubierta de terrazas de piedra, con más de 500 budas y más de 2.600 paneles tallados. En algunos hay barcos de dos mástiles con flotadores a los costados. En 2003 se armó uno parecido, que navegó hasta África.",
                         "tip": "Las terrazas se recorren caminando, de abajo hacia arriba. Es un libro budista que se lee con los pies.",
                     },
                     {
@@ -61,17 +61,17 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Comerciar sin policía",
-                        "r": "Imaginate que le das tu pimienta a un capitán y que la plata vuelve, si vuelve, al año. No hay un juez que mande en los dos puertos. ¿Por qué no te roban?\nPorque todos se conocían. En las cartas de Ben Yiju, un pariente vigila a otro, un socio responde por un tercero y las malas noticias viajan rápido. El que estafaba se quedaba sin nadie que le llevara la carga. También ayudaba tener la misma religión o el mismo **gremio**. En el sur de la India había uno famoso, los Quinientos, nacido en Aihole, en la actual Karnataka. Sus mercaderes dejaron en 1088 una inscripción en tamil en Barus, en Sumatra.\nA los reyes de los puertos les convenía cuidar a los extranjeros: vivían de los impuestos. En la cuenta de un pedazo de plomo, el socio de Adén anotó hasta el tercio de moneda que se llevó la aduana.",
+                        "r": "Imaginate que le das tu pimienta a un capitán y que la plata vuelve, si vuelve, al año. No hay un juez que mande en los dos puertos. ¿Por qué no te roban?\nPorque todos se conocían. En las cartas de Ben Yiju, un pariente vigila a otro, un socio responde por un tercero y las malas noticias viajan rápido. El que estafaba se quedaba sin nadie que le llevara la carga. También ayudaba tener la misma religión o el mismo **gremio**. En el sur de la India había uno famoso, los Quinientos, que tomó forma en el siglo X. Era más una red que una empresa única. Sus mercaderes dejaron en 1088 una inscripción en tamil en Barus, en Sumatra.\nA los reyes de los puertos les convenía cuidar a los extranjeros: vivían de los impuestos. En la cuenta de un pedazo de plomo, el socio de Adén anotó hasta el tercio de moneda que se llevó la aduana.",
                         "warn": "No fue un paraíso pacífico. Había piratas, secuestros, naufragios y gente vendida. Lo que no hubo hasta el siglo XVI fue una potencia que pretendiera cobrarle permiso a todo el océano.",
                     },
                     {
                         "h": "¿La India conquistó el sudeste asiático?",
-                        "r": "En Camboya y en Java hay templos de Siva, reyes con nombre sánscrito y escenas del *Ramayana*. El francés **George Coedès** los llamó estados «hinduizados» en un libro de 1944, que en inglés pasó a decir «indianizados». En su relato, comerciantes y brahmanes llevan una cultura ya formada y las cortes locales la reciben.\n**O. W. Wolters** lo miró desde el otro lado. En su obra de 1982 decía que lo llegado de la India se rompía, se acomodaba y cambiaba de sentido. Lo llamó «localización». A un jefe que ya tenía seguidores por su fuerza personal, el culto a Siva le servía para que esa fuerza pareciera divina y quizás para heredarla.\nLa arqueología apoya bastante esta segunda mirada. Había aldeas grandes, arroz y comercio antes de los templos. Falta saber qué pensaban los que no escribían.",
+                        "r": "En Camboya y en Java hay templos de Siva, reyes con nombre sánscrito y escenas del *Ramayana*. El francés **George Coedès** los llamó estados «hinduizados» en un libro de 1944, que en inglés pasó a decir «indianizados». En su relato no hay conquista: llegan comerciantes y después brahmanes, con una cultura ya formada, y las élites locales la adoptan casi entera.\n**O. W. Wolters** lo miró desde el otro lado. En su obra de 1982 decía que lo llegado de la India se rompía, se acomodaba y cambiaba de sentido. Lo llamó «localización». A un jefe que ya tenía seguidores por su fuerza personal, el culto a Siva le servía para que esa fuerza pareciera divina y quizás para heredarla.\nLa arqueología apoya bastante esta segunda mirada. Había aldeas grandes, arroz y comercio antes de los templos. Falta saber qué pensaban los que no escribían.",
                         "more": ["Hay una prueba en contra de la idea de una colonia: salvo el ataque de Rajendra Chola, no se conocen grandes campañas indias en la región. Los reyes de Angkor mandaban en jemer y escribían poemas a los dioses en sánscrito."],
                     },
                     {
                         "h": "Cómo llegó el islam a los puertos",
-                        "r": "En **Shanga**, una isla de la actual Kenia, los arqueólogos hallaron restos de mezquitas de madera una debajo de otra. La más vieja sería del siglo VIII. Las construyó gente de la costa africana, los **swahilis**, que comerciaba con el Golfo.\nEn el sudeste asiático tardó más. Una lápida en Leran, en Java, recuerda a una mujer llamada Fátima, muerta en 1082. En el norte de Sumatra, Marco Polo vio hacia 1292 una ciudad musulmana, rodeada de montes donde no lo eran. La tumba de **Malik al-Salih**, tenido por el primer sultán de Samudra, lleva la fecha de 1297.\nNo hubo un ejército. Se discute cuánto hicieron los comerciantes y cuánto los maestros sufíes, que enseñaban una fe más íntima. Para un rey de puerto, convertirse daba crédito, aliados y jueces reconocidos desde Adén hasta la China.",
+                        "r": "En **Shanga**, una isla de la actual Kenia, los arqueólogos hallaron restos de mezquitas una debajo de otra. Las primeras, de postes y barro, serían de fines del siglo VIII, y cabía poca gente. No se sabe si rezaban ahí visitantes, vecinos convertidos o los dos. Con los siglos, el islam pasó a ser la fe de las ciudades de los **swahilis**, los pueblos de esa costa.\nEn el sudeste asiático tardó más. Una lápida en Leran, en Java, recuerda a una mujer llamada Fátima, muerta en 1082 o en 1102, según cómo se lea. En el norte de Sumatra, Marco Polo vio hacia 1292 una ciudad musulmana, rodeada de montes donde no lo eran. **Malik al-Salih**, tenido por el primer sultán de Samudra, murió en 1297, según su lápida.\nNo hubo un ejército. Se discute cuánto hicieron los comerciantes y cuánto los maestros sufíes, que enseñaban una fe más íntima. Para un rey de puerto, convertirse daba crédito, aliados y jueces reconocidos desde Adén hasta la China.",
                         "ex": [["«Los mercaderes sarracenos frecuentan tanto este reino que convirtieron a los nativos a la ley de Mahoma; digo solo a los de la ciudad».", "Marco Polo, libro III, sobre Ferlec (Perlak), en Sumatra; traducido de la versión inglesa de Yule"]],
                     },
                     {
@@ -137,7 +137,7 @@ WEEK = {
             voz(
                 "Lawrence Palmer Briggs", "*The Ancient Khmer Empire* (1951)",
                 "La guerra terminó con Angkor. La toma de la ciudad por los siameses, en 1431, fue el golpe decisivo. Una ciudad muy poblada se vació de repente, cuando la corte y mucha de su gente se fueron.",
-                "Había peleas con los siameses desde mucho antes. Zhou Daguan, que estuvo en 1296 y 1297, cuenta que los choques repetidos habían dejado el campo arrasado, y oyó decir que hacían pelear a todo el pueblo. Ayutthaya crecía justo mientras Angkor dejaba de construir templos y de grabar inscripciones. Las crónicas de los dos países recuerdan una conquista.",
+                "Había peleas con los siameses desde mucho antes. Zhou Daguan, que estuvo en 1296 y 1297, cuenta que los choques repetidos habían dejado el campo arrasado, y oyó decir que hacían pelear a todo el pueblo. Ayutthaya crecía justo mientras Angkor dejaba de construir templos y de grabar inscripciones. Las crónicas de los dos países recuerdan una conquista. Briggs desconfiaba de las tomas anteriores que cuentan, pero no de la de 1431.",
                 "Las fuentes sobre 1431 se contradicen. Las crónicas camboyanas se escribieron a fines del siglo XVIII y en el XIX, y ponen la conquista en distintos años del XIV. Hubo gente viviendo en la zona y obras grandes hasta el siglo XVI, y eso no cierra con un final de un día para el otro. Además, falta explicar por qué un reino que había aguantado otros ataques no aguantó ese.",
                 postura="La derrumbó la guerra",
             ),
@@ -175,7 +175,7 @@ WEEK = {
             opcion("Mandar la flota y golpear todos los puertos en una misma temporada.", "Rajendra, según sus inscripciones",
                    "Atacando seguido, un puerto no alcanza a avisarle al otro. El botín paga la campaña, los nobles quedan contentos y nadie vuelve a frenar un barco tamil.",
                    "Una tormenta puede hundir el ejército entero. Y se rompe con un socio que abastecía a los propios comerciantes."),
-            opcion("Saltear al intermediario: mandar embajadas y mercadería directo a la corte china.", "la diplomacia Chola, que lo hizo hacia 1015 y otra vez en 1033",
+            opcion("Saltear al intermediario: mandar embajadas y mercadería directo a la corte china.", "la diplomacia Chola, que lo hizo en 1015, en 1020 y otra vez en 1033",
                    "Si el emperador recibe a tus enviados, tus mercaderes ganan un lugar propio en los puertos. Cuesta perlas, y no soldados.",
                    "Los enviados igual pasan por el estrecho. Srivijaya puede demorarlos y hablar antes que ellos en la corte."),
             opcion("Renovar la amistad: regalos, templos y un acuerdo sobre los barcos.", "la política de su padre, Rajaraja, hacia 1006",
@@ -210,7 +210,7 @@ WEEK = {
     ],
     "mapa": mapa(
         "Los puertos del monzón", [32, -14, 125, 35],
-        [punto("Shanga", 41.07, -2.13, "las mezquitas de madera más viejas que se conocen en la costa swahili"),
+        [punto("Shanga", 41.07, -2.13, "restos de una de las mezquitas más viejas de la costa swahili"),
          punto("Adén", 45.03, 12.79, "el puerto del Yemen desde donde escribían los socios de Ben Yiju", "fuerte"),
          punto("Ormuz", 56.46, 27.06, "donde Marco Polo vio los barcos cosidos"),
          punto("Delhi", 77.2, 28.6, "la capital del sultanato desde el siglo XIII"),
@@ -252,8 +252,6 @@ WEEK = {
         obra("película", "Mani Ratnam", "Ponniyin Selvan: I", 2022, "Intrigas en la corte Chola, una generación antes de Rajendra, con batallas y canciones. Viene de una novela tamil muy querida. Es ficción."),
     ],
     "fuentes": [
-        ["Paul Pelliot, «Mémoires sur les coutumes du Cambodge», *BEFEO* 2 (1902): la traducción francesa de Zhou Daguan, con notas", "https://cdn.angkordatabase.asia/libs/docs/publications/memoires-sur-les-coutumes-du-cambodge-on-zhou-daguans-customs-of-cambodia/pelliot-zhou-daguan-memoires-coutumes-cambodge-befeo-1902.pdf"],
-        ["Zhou Daguan, *Zhenla fengtu ji*, texto chino", "https://zh.wikisource.org/wiki/真臘風土記"],
         ["Brendan Buckley y otros, «Climate as a contributing factor in the demise of Angkor, Cambodia», *PNAS* 107 (2010)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2872380/"],
         ["Dan Penny y otros, «Geoarchaeological evidence from Angkor, Cambodia…», *PNAS* 116 (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421400/"],
         ["Michael Vickery, «Cambodia and Its Neighbors in the 15th Century», ARI Working Paper 27 (2004): las crónicas, 1431 y el giro hacia el mar", "https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_027.pdf"],
@@ -262,7 +260,6 @@ WEEK = {
         ["*South Indian Inscriptions*, vol. 2, n.º 66: la lista de mujeres del templo de Thanjavur", "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_2/no_66_68_outside_of_north_enclosure.html"],
         ["Tansen Sen, «The Military Campaigns of Rajendra Chola…», en *Nagapattinam to Suvarnadwipa* (2009), resumen", "https://resolve.cambridge.org/core/books/nagapattinam-to-suvarnadwipa/military-campaigns-of-rajendra-chola-and-the-cholasrivijayachina-triangle/36E17A821F83D1081AF8A7C8FBB6B234"],
         ["Hermann Kulke, «The Naval Expeditions of the Cholas…», en el mismo libro: las opiniones de Sastri, Spencer y Sen", "https://resolve.cambridge.org/core/books/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977"],
-        ["S. R. Balasubrahmanyam, *Middle Chola Temples* (1975): el monasterio de Nagapattinam y la donación de Anaimangalam", "https://www.wisdomlib.org/hinduism/book/middle-chola-temples/d/doc210459.html"],
         ["Princeton Geniza Project: carta de Madmun a Ben Yiju, hacia 1135 (T-S NS J1), con los regalos y el correo para Mangalore", "https://geniza.princeton.edu/en/documents/5479/"],
         ["Princeton Geniza Project: carta de 1134 (ENA 3616.19 + CUL Or.1081 J3)", "https://geniza.princeton.edu/en/documents/5413/"],
         ["Princeton Geniza Project: carta sobre la lámpara encargada al taller (T-S 12.320)", "https://geniza.princeton.edu/documents/4726/"],
@@ -274,17 +271,24 @@ WEEK = {
         ["«Śrīwijaya: A Centre of Learning?», ANU Press: Yijing en Sumatra", "https://press-files.anu.edu.au/downloads/press/p69411/html/ch15s05.html"],
         ["Introducción a la geografía y la navegación del Índico, Cambridge University Press", "https://www.cambridge.org/core/product/51FBAA962D1AE6BB7EBE364165AC7536/core-reader"],
         ["Monica Smith, «“Indianization” from the Indian Point of View», *JESHO* 42 (1999)", "https://angkordatabase.asia/publications/indianization-from-the-indian-point-of-view-trade-and-cultural-contacts-with-southeast-asia"],
-        ["«“Indianization”, “Localization” or “Convergence”?», Cambridge: Coedès, Van Leur y Wolters", "https://resolve.cambridge.org/core/books/abs/civilizations-in-embrace/indianization-localization-or-convergence/06A17C6A4768B458DE459DCE487171C0"],
         ["«Ramisht of Siraf: A Merchant Millionaire of the Twelfth Century», *Journal of the Royal Asiatic Society*", "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/ramisht-of-siraf-a-merchant-millionaire-of-the-twelfth-century/6526A7FF0B6C9649C575001FA30E74F4"],
         ["Museo Metropolitano de Nueva York, línea de tiempo del sur de Asia, 1-500: los Gupta", "https://www.metmuseum.org/toah/ht/05/ssa"],
         ["Smarthistory, «The Bayon: A temple with many faces»: los relieves", "https://smarthistory.org/bayon-temple-angkor-thom"],
-        ["Wikipedia, «Borobudur», «Abraham Ben Yiju», «Chola invasion of Srivijaya» y «Delhi Sultanate», como orientación", "https://en.wikipedia.org/wiki/Abraham_Ben_Yiju"],
+        ["George Coedès, *The Indianized States of Southeast Asia* (trad. inglesa, 1968), libro completo en la Universidad Nacional Australiana: su tesis, Nagapattinam, Barus, los hospitales, Leran, Samudra", "https://openresearch-repository.anu.edu.au/bitstream/1885/115188/2/b11054992.pdf"],
+        ["Andrea Acri, «“Local” vs. “Cosmopolitan” in the Study of Premodern Southeast Asia», *Suvannabhumi* 9 (2017): cita y discute la «localización» de Wolters", "https://koreascience.kr/article/JAKO201714052854214.pdf"],
+        ["Noboru Karashima y Tansen Sen, textos chinos sobre el reino Chola, apéndice de *Nagapattinam to Suvarnadwipa* (ISEAS, 2009): las embajadas de 1015, 1020 y 1033", "https://bookshop.iseas.edu.sg/component/get/10528"],
+        ["Y. Subbarayalu, «Eṟivīrapaṭṭiṉam, Warriors and the State in Medieval South India» (Instituto Francés de Pondichéry, 2004): la red de los Quinientos", "https://books.openedition.org/ifp/7901"],
+        ["Princeton Geniza Project: el acta de liberación de Ashu, 17 de octubre de 1132 (IOM D 55.10)", "https://geniza.princeton.edu/en/documents/5501/"],
+        ["Stephanie Wynne-Jones y Jeffrey Fleisher, «The Eastern African Coast», en *The Oxford Handbook of Islamic Archaeology* (2021): la secuencia de mezquitas de Shanga", "https://eprints.whiterose.ac.uk/id/eprint/167641/1/OHIA_4.1.pdf"],
+        ["UNESCO, Patrimonio Mundial: Borobudur", "https://whc.unesco.org/en/list/592"],
+        ["INFLIBNET (universidades de la India), «The slave dynasty (1206-1290)»: Aibak y Razia", "https://ebooks.inflibnet.ac.in/icp01/chapter/the-slave-dynasty-1206-1290"],
     ],
     "dudas": [
         "La expedición de Rajendra Chola suele fecharse en 1025, pero hay especialistas que prefieren 1026, y Tansen Sen cree que hubo un ataque anterior, en 1017.",
-        "Que Ashu fuera la esposa de Ben Yiju y la madre de sus hijos es una deducción de S. D. Goitein a partir de las cartas; ningún papel lo dice.",
-        "El libro de Briggs y la tesis de Vickery los conocemos por las citas de Buckley y de Penny; no pudimos leerlos. De Vickery sí consultamos un trabajo de 2004, que sostiene la misma idea.",
-        "Las ideas de Coedès y de Wolters las tomamos de estudios que los resumen y los citan.",
-        "La fecha y hasta el carácter de la primera mezquita de Shanga, del siglo VIII, tienen quien las discuta.",
+        "Que Ashu fuera la esposa de Ben Yiju y la madre de sus hijos es una deducción de los especialistas a partir de las cartas. El acta de 1132 solo dice que la liberó.",
+        "El libro de Briggs lo conocemos por lo que dicen de él Penny y Coedès, y la tesis de Vickery por un párrafo que copia Buckley; no pudimos leerlos. De Vickery sí leímos un trabajo de 2004, que sostiene la misma idea.",
+        "El libro de Wolters no lo pudimos abrir: su idea la tomamos de estudios que lo citan.",
+        "La fecha de la primera mezquita de Shanga, hacia 780, es la que propuso su excavador, Mark Horton. Quiénes rezaban ahí sigue sin saberse.",
+        "La lápida de Malik al-Salih podría ser posterior a su muerte: lo propone la historiadora Elizabeth Lambourn, a quien solo conocemos por un resumen.",
     ],
 }

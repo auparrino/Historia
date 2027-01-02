@@ -24,11 +24,11 @@ WEEK = {
                     {
                         "h": "Doscientos cincuenta años de guerra",
                         "r": "Hacia 475 a. C. el viejo rey de la dinastía Zhou ya no mandaba sobre casi nadie. Un puñado de Estados grandes se comía a los chicos. Por eso la época se llama de los **Reinos Combatientes**. Los ejércitos dejaron de ser cosa de nobles en carro y pasaron a ser multitudes de campesinos con ballesta y espada.\nEn medio de eso, hombres instruidos iban de corte en corte ofreciendo consejos. Los seguidores de **Confucio** decían que un buen gobierno educa con el ejemplo y los ritos. Otros, a los que después llamaron **legistas**, contestaban que la gente obedece a las reglas claras, con premios y castigos iguales para todos. Otros más desconfiaban de tanto gobierno.",
-                        "warn": "«Legistas» es una etiqueta puesta más tarde por bibliotecarios de la época Han. Nadie en los Reinos Combatientes decía de sí mismo «soy legista».",
+                        "warn": "«Legistas» es una etiqueta de la época Han: la puso Sima Tan, el padre de Sima Qian, y después sirvió para ordenar las bibliotecas. Nadie en los Reinos Combatientes decía de sí mismo «soy legista».",
                     },
                     {
                         "h": "Qin: el reino que contaba a todos",
-                        "r": "Qin quedaba en el oeste, y los demás lo miraban de arriba. A mediados del siglo IV a. C. un ministro, **Shang Yang**, lo dio vuelta. Los títulos dejaron de heredarse así nomás: se ganaban en la guerra, en una escalera de veinte escalones. Los vecinos respondían unos por otros: si uno delinquía y el otro callaba, pagaban los dos.\nCada familia quedó anotada en una lista, con nombres, edades y condición. Saber cuántos varones había servía para cobrar granos, juntar soldados y llamar gente a cavar canales. Con esa planilla Qin se volvió más fuerte que sus vecinos.",
+                        "r": "Qin quedaba en el oeste, y los demás lo miraban de arriba. A mediados del siglo IV a. C. un ministro, **Shang Yang**, lo dio vuelta. Los títulos dejaron de heredarse así nomás: se ganaban en la guerra, en una escalera que llegó a tener veinte escalones. Los vecinos respondían unos por otros: si uno delinquía y el otro callaba, pagaban los dos.\nCada familia quedó anotada en una lista, con nombres, edades y condición. Saber cuántos varones había servía para cobrar granos, juntar soldados y llamar gente a cavar canales. Con esa planilla Qin se volvió más fuerte que sus vecinos.",
                         "tip": "El rey que unificó China heredó una máquina que llevaba más de un siglo funcionando. Él la usó a otra escala.",
                     },
                     {
@@ -40,12 +40,12 @@ WEEK = {
                     },
                     {
                         "h": "Setecientos mil hombres y un ejército de barro",
-                        "r": "El emperador construyó como si no hubiera límite: caminos, un canal hacia el sur, un palacio, una tumba y un muro que unía tramos viejos con otros nuevos en la frontera norte. Sima Qian dice que en el palacio y en la tumba trabajaron más de 700.000 condenados.\nEn 1974 unos campesinos que cavaban un pozo para agua encontraron la cabeza de un soldado de barro. Hoy se calcula que enterraron unos ocho mil, de tamaño natural. Cerca de ahí aparecieron también los que trabajaron. Sobre los huesos de uno había un pedazo de teja con su nombre: Yu, de la aldea Yongli, a más de ochocientos kilómetros en línea recta. Estaba pagando una multa con trabajo.",
+                        "r": "El emperador construyó como si no hubiera límite: caminos, un canal hacia el sur, un palacio, una tumba y un muro que unía tramos viejos con otros nuevos en la frontera norte. Sima Qian dice que en el palacio y en la tumba trabajaron más de 700.000 condenados.\nEn 1974 unos campesinos que cavaban un pozo para agua encontraron la cabeza de un soldado de barro. Hoy se calcula que enterraron entre siete y ocho mil figuras de tamaño natural, contando los caballos. Cerca de ahí aparecieron también los que trabajaron. Sobre los huesos de uno había un pedazo de teja con su nombre: Yu, de la aldea Yongli, a más de ochocientos kilómetros en línea recta. Estaba pagando una multa con trabajo.",
                         "warn": "La Gran Muralla de las fotos es otra: la hicieron los Ming, mil seiscientos años después. La de Qin era sobre todo de tierra apisonada y pasaba en general más al norte.",
                     },
                     {
                         "h": "Los libros y los sabios",
-                        "r": "En 213 a. C. el ministro Li Si propuso quemar los libros que servían para criticar: las crónicas de los reinos vencidos, los poemas y documentos antiguos, los escritos de las escuelas. Quedaban permitidos los de medicina, adivinación y cultivos, y los especialistas de la corte podían guardar los suyos. Al año siguiente, cuenta Sima Qian, hizo matar a 460 letrados y magos en la capital.\nQue hubo censura lo acepta casi todo el mundo. Lo otro está en discusión. Martin Kern señala que ningún texto anterior a Sima Qian menciona esas ejecuciones, y que los libros «quemados» se siguieron citando sin problema. El famoso «enterró vivos a los confucianos» es una fórmula de varios siglos después.",
+                        "r": "En 213 a. C. el ministro Li Si propuso quemar los libros que servían para criticar: las crónicas de los reinos vencidos, los poemas y documentos antiguos, los escritos de las escuelas. Quedaban permitidos los de medicina, adivinación y cultivos, y los especialistas de la corte podían guardar los suyos. Al año siguiente, cuenta Sima Qian, hizo matar a 460 letrados y magos en la capital.\nQue hubo censura lo acepta casi todo el mundo, aunque Martin Kern la ve más como un acaparamiento: el Estado calló a los maestros particulares y siguió manteniendo a los sabios de la corte, muchos de ellos seguidores de Confucio. Las muertes están más discutidas. Nicolas Zufferey sostiene que las víctimas fueron sobre todo magos que habían engañado al emperador, y señala que los autores de comienzos de los Han no mencionan ninguna ejecución de letrados. Para él, el famoso «enterró vivos a los confucianos» pudo ser una leyenda armada después para ensuciarlo.",
                     },
                     {
                         "h": "Novecientos hombres bajo la lluvia",
@@ -206,7 +206,7 @@ WEEK = {
         ["Xiongnu", "Confederación de pueblos pastores de la estepa, al norte de China, que formó un imperio desde 209 a. C.",
          "Modun entrenó a sus jinetes para tirar todos adonde él tirara una flecha que silbaba.", "Los hunos que llegaron a Europa cinco siglos después: se discute si tienen relación."],
         ["Heqin", "«Paz y parentesco»: el trato por el que los Han entregaban una princesa y regalos todos los años a cambio de que no los atacaran.",
-         "En 198 a. C. salió la primera novia, una pariente que hicieron pasar por hija del emperador.", "El tributo que otros pueblos pagaban a China: acá el que pagaba era el emperador chino."],
+         "En 198 a. C. salió la primera novia, una muchacha que hicieron pasar por hija del emperador.", "El tributo que otros pueblos pagaban a China: acá el que pagaba era el emperador chino."],
         ["Monopolio", "Cuando uno solo puede vender algo. Acá, el Estado Han con la sal y el hierro.",
          "El que hervía agua de mar para sacar sal por su cuenta perdía las ollas.", "Un impuesto, que se cobra sobre lo que venden otros."],
         ["Regente", "El que gobierna en nombre de un rey o emperador que todavía es chico o no puede hacerlo.",
@@ -274,15 +274,18 @@ WEEK = {
         ["Yuri Pines, «Legalism in Chinese Philosophy», *Stanford Encyclopedia of Philosophy*", "https://plato.stanford.edu/entries/chinese-legalism/"],
         ["Mao Zedong, discursos en la segunda sesión del VIII Congreso, mayo de 1958 (en inglés, tomados de una publicación de los guardias rojos)", "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_10.htm"],
         ["Yuri Pines, «Liu Zehua (1935-2018)», *Early China* (2019): la revista quemada", "https://doi.org/10.1017/eac.2019.3"],
-        ["Cabinet, Universidad de Oxford, «Origins of paper»: el papel de Fangmatan y Cai Lun (en inglés)", "https://www.cabinet.ox.ac.uk/node/7013"],
-        ["Wikipedia, «Burning of books and burying of scholars»: el resumen de lo que sostienen Kern, Nylan y Li Kaiyuan", "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars"],
+        ["Xinhua, noviembre de 2016: el estudio de Li Xiaocen sobre el papel de Fangmatan y las objeciones (en inglés)", "https://www.xinhuanet.com//english/2016-11/29/c_135867579.htm"],
+        ["*Libro de los Han posteriores*, capítulo 78: la vida de Cai Lun y su papel (en chino)", "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷78"],
+        ["Nicolas Zufferey, «Le Premier Empereur et les lettrés. L'exécution de 212 avant J.-C.», *Études chinoises* 16 (1997) (en francés)", "https://www.persee.fr/doc/etchi_0755-5857_1997_num_16_1_1255"],
+        ["Yuri Pines, reseña de *The Stele Inscriptions of Ch'in Shih-huang*, de Martin Kern, *Bulletin of the Jao Tsung-I Academy of Sinology* 1 (2014)", "https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/inaugural-issue-april-2014/18.pdf"],
+        ["«Building the Terracotta Army», *Antiquity* (2017): cómo se hicieron las unas siete mil figuras (en inglés)", "https://www.cambridge.org/core/journals/antiquity/article/building-the-terracotta-army-ceramic-craft-technology-and-organisation-of-production-at-qin-shihuangs-mausoleum-complex/5A47E970740549E6EA31D957EB014AD1"],
     ],
     "dudas": [
-        "Los argumentos de Martin Kern sobre la matanza de letrados los leímos resumidos; no vimos la página de su libro.",
+        "Lo que sostienen Kern (por una reseña de Yuri Pines) y Zufferey (por el resumen de su artículo) no lo leímos en el texto completo.",
         "Las leyes de Shuihudi no aclaran a quién se multaba por llegar tarde: a los trabajadores o al encargado de llevarlos. Los especialistas no están de acuerdo.",
-        "El número de soldados de barro (unos ocho mil) es un cálculo por el tamaño de las fosas: la mayoría sigue bajo tierra.",
+        "El número de figuras de barro es un cálculo, porque la mayoría sigue bajo tierra: un estudio de 2017 habla de unas siete mil y otros llegan a ocho mil.",
         "La carta de Heifu se fecha hacia 223 a. C. por el mes, el día y la batalla que nombra; no lleva el año escrito.",
-        "La población del imperio de Qin (entre 20 y 40 millones) es una estimación moderna: en la segunda lectura no pudimos volver a abrir el artículo que la trae.",
-        "Si el pedacito de Fangmatan es papel de verdad se discute; lo supimos por resúmenes, sin leer el estudio del material.",
+        "La población del imperio de Qin (entre 20 y 40 millones) es una estimación moderna: no hay números precisos.",
+        "Si el pedacito de Fangmatan es papel de verdad se discute; lo supimos por la prensa, sin leer el estudio del material.",
     ],
 }

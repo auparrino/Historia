@@ -63,7 +63,7 @@ WEEK = {
                     },
                     {
                         "h": "Lo que guardan los dientes",
-                        "r": "Hasta hace poco algunos dudaban de que fuera peste de verdad. La respuesta salió de los dientes. Adentro queda sangre seca, y en esa sangre, si la persona murió con la bacteria en el cuerpo, quedan pedazos de su ADN.\nEn 2013 dos laboratorios lo confirmaron en un cementerio de Aschheim, cerca de Múnich. En 2019 otro equipo sumó casos de Inglaterra, Francia, España y Alemania. Varios estaban en aldeas chicas que ningún cronista nombró.\nLas bacterias encontradas son de una misma familia, con raíces en Asia central. Eso no dice por qué camino llegó a Egipto. Puede haber sido por el mar Rojo, con los barcos de la India, o por el norte, a través de las estepas. Y puede haber entrado en Inglaterra por su cuenta.",
+                        "r": "Hasta hace poco algunos dudaban de que fuera peste de verdad. La respuesta salió de los dientes. Adentro queda sangre seca, y en esa sangre, si la persona murió con la bacteria en el cuerpo, quedan pedazos de su ADN.\nEn 2013 dos laboratorios lo confirmaron en un cementerio de Aschheim, cerca de Múnich. En 2019 otro equipo sumó casos de Inglaterra, Francia, España y Alemania. Varios estaban en aldeas chicas que ningún cronista nombró.\nLas bacterias encontradas son de una misma familia, con raíces en Asia central. Eso no dice por qué camino llegó a Egipto. Puede haber sido por el mar Rojo, con los barcos de la India, o por el norte, a través de las estepas. El historiador Kyle Harper, que aparece en el debate, cree más probable el camino por mar. Y puede haber entrado en Inglaterra por su cuenta.",
                         "warn": "Un hueso con *Yersinia* prueba que esa persona murió con peste. No dice cuántas más murieron. Con el ADN se sabe qué enfermedad fue, y la cantidad de muertos hay que buscarla por otro lado.",
                     },
                     {
@@ -81,7 +81,7 @@ WEEK = {
                     },
                     {
                         "h": "María, los íconos y un emperador santo",
-                        "r": "Cuando la medicina no alcanzó, la gente buscó protección en otra parte. Por esos años la capital pasó del 14 al 2 de febrero la fiesta de la presentación de Jesús en el templo, que con el tiempo quedó muy ligada a María. Según el historiador Mischa Meier, las fuentes presentan el cambio como un remedio contra la peste. Crecieron las procesiones y el culto de los íconos, las imágenes de santos pintadas sobre madera.\nTambién cambió el emperador. En 534 había festejado la victoria sobre los vándalos en el hipódromo, al estilo de los viejos triunfos. En 559 hizo otra entrada solemne, y esa vez el centro fue el rezo.\nLas mujeres pobres aparecen poco, pero aparecen. Una ley de 535 describe a los que recorrían las provincias engañando a chicas con la promesa de ropa para encerrarlas en burdeles de la capital, y anula esos contratos. Teodora abrió un convento para ellas. Un cronista dice que las liberó; Procopio, que las metió a la fuerza.",
+                        "r": "Cuando la medicina no alcanzó, la gente buscó protección en otra parte. Por esos años la capital pasó del 14 al 2 de febrero la fiesta de la presentación de Jesús en el templo, que con el tiempo quedó muy ligada a María. La crónica de Teófanes, escrita más de dos siglos y medio después, pone la fiesta nueva y la peste en el mismo año. El historiador Mischa Meier dice que se la pensó como un remedio contra la enfermedad. Crecieron las procesiones y el culto de los íconos, las imágenes de santos pintadas sobre madera.\nTambién cambió el emperador. En 534 había festejado la victoria sobre los vándalos en el hipódromo, al estilo de los viejos triunfos. En 559 hizo otra entrada solemne, y esa vez el centro fue el rezo.\nLas mujeres pobres aparecen poco, pero aparecen. Una ley de 535 describe a los que recorrían las provincias engañando a chicas con la promesa de ropa para encerrarlas en burdeles de la capital, y anula esos contratos. Teodora abrió un convento para ellas. Un cronista dice que las liberó; Procopio, que las metió a la fuerza.",
                     },
                     {
                         "h": "El otro imperio",
@@ -89,7 +89,7 @@ WEEK = {
                     },
                     {
                         "h": "Romanos hasta el final",
-                        "r": "¿Entonces la peste mató a la Antigüedad? Mirá qué seguía ahí cien años después. Había un emperador en Constantinopla, se cobraban impuestos, se juzgaba con leyes romanas y Santa Sofía estaba abierta. El imperio, mucho más chico, duró hasta 1453.\nOtras cosas sí se fueron. El latín dejó paso al griego. Sin Egipto ni Siria, la capital se achicó, y varias ciudades de Asia Menor quedaron reducidas a un fuerte. Ahí pesan la peste, el frío, la guerra con Persia y la conquista árabe, todo mezclado, y nadie logró todavía separar cuánto puso cada una.\nLos que vivían ahí nunca supieron que eran bizantinos. Se decían romanos. El nombre viene de Bizancio, la ciudad griega que estaba antes en ese lugar, y lo difundieron los estudiosos europeos desde el siglo XVI.",
+                        "r": "¿Entonces la peste mató a la Antigüedad? Mirá qué seguía ahí cien años después. Había un emperador en Constantinopla, se cobraban impuestos, se juzgaba con leyes romanas y Santa Sofía estaba abierta. El imperio, mucho más chico, duró hasta 1453.\nOtras cosas sí se fueron. El latín dejó paso al griego. Sin Egipto ni Siria, la capital se achicó, y varias ciudades de Asia Menor quedaron reducidas a un fuerte. Ahí pesan la peste, el frío, la guerra con Persia y la conquista árabe, todo mezclado, y nadie logró todavía separar cuánto puso cada una.\nLos que vivían ahí nunca supieron que eran bizantinos. Se decían romanos. En Europa occidental les dijeron «griegos» durante mil años. La palabra viene de Bizancio, la ciudad que estaba antes en ese lugar. Se suele contar que la inventó un erudito alemán en el siglo XVI, pero el historiador Anthony Kaldellis lo desmiente: como nombre del imperio se impuso recién en la segunda mitad del siglo XIX.",
                     },
                 ],
             },
@@ -103,7 +103,7 @@ WEEK = {
         donde="El original se perdió, como casi todos los de su tiempo. Nos llegó en copias medievales hechas a mano, varios siglos posteriores.",
         derechos="dp",
         traduccion="propia",
-        vista=[["Procopius, *History of the Wars*, libros I y II, trad. inglesa de H. B. Dewing (1914), de donde traducimos", "https://www.gutenberg.org/ebooks/16764"]],
+        vista=[["Procopius, *History of the Wars*, libros I y II, trad. inglesa de H. B. Dewing (1914), de donde traducimos; la Niká está en I, 24", "https://www.gutenberg.org/ebooks/16764"]],
         contexto="Procopio venía contando la guerra con Persia y de golpe la corta, porque la enfermedad se mete en el medio. Estaba en la ciudad. Escribe en griego culto para lectores que conocían de memoria a Tucídides, el historiador que mil años antes había descrito la epidemia de Atenas. Varios detalles están puestos para que ese lector los compare.",
         quien="Un abogado cercano al general Belisario, que vio las calles con sus ojos. No era médico, pero miró con cuidado: dónde salían los bultos, quién se salvaba. También era un hombre de buena posición, y le impresiona que los señores quedaran sin sirvientes.",
         para_quien="Para la gente leída del imperio, y sabiendo que la corte podía leerlo. Por eso el emperador queda bien: da plata y manda a enterrar. Lo que pensaba de él lo dejó en otro libro, escondido.",
@@ -130,7 +130,7 @@ WEEK = {
         voces=[
             voz(
                 "Kyle Harper", "*El fatal destino de Roma* (2017)",
-                "La peste mató a cerca de la mitad de los habitantes del imperio de Oriente. Junto con el frío que empezó en 536, frenó la reconquista de Justiniano, vació el ejército y el tesoro y preparó la derrota del siglo VII. La naturaleza también hace historia.",
+                "La peste mató a cerca de la mitad de los habitantes del imperio de Oriente. Junto con el frío que empezó en 536, frenó la reconquista de Justiniano, vació el ejército y el tesoro y preparó la derrota del siglo VII. Sin ese golpe, dice Harper, podría haber sobrevivido un imperio romano con Italia y África adentro.",
                 "La bacteria es la misma que mató a tanta gente en el siglo XIV, y encontró un imperio ideal para viajar: barcos, graneros, ciudades llenas. Los testigos de lugares y lenguas distintas cuentan lo mismo, con fosas, precios disparados y campos sin gente. Como volvió en oleadas durante dos siglos, la población no tuvo tiempo de recuperarse.",
                 "El «cerca de la mitad» sale en gran parte de copiar lo que pasó con la Peste Negra, ocho siglos después y en otra sociedad. John Haldon y otros especialistas le reprocharon que armaba un relato muy convincente con poca prueba, y que dejaba a la gente y sus decisiones en segundo plano.",
                 postura="Una catástrofe que cerró una época",
@@ -139,7 +139,7 @@ WEEK = {
                 "Lee Mordechai, Merle Eisenberg y otros", "«The Justinianic Plague: An inconsequential pandemic?», *PNAS* (2019)",
                 "Hubo peste y mató gente, en algunos lugares mucha. Pero las pruebas no muestran que haya hundido la población del Mediterráneo ni que haya terminado con la Antigüedad.",
                 "Buscaron la huella en cosas que se pueden contar: leyes, monedas, papiros, inscripciones, tumbas y polen guardado en el fondo de los lagos. Si hubiera muerto la mitad de los campesinos, los campos se habrían llenado de pinos, como pasó en varias regiones tras la Peste Negra. En el este del Mediterráneo el polen de cereal siguió como venía. Y entre decenas de miles de papiros de Egipto no encontraron ninguno que hable con seguridad de la peste.",
-                "Que una prueba no aparezca no quiere decir que no haya pasado nada. Muchas series tienen fechas borrosas, con márgenes de décadas. Sus críticos dicen además que contar cuántas páginas le dedica un autor a la peste no mide cuánto le importó.",
+                "Que una prueba no aparezca no quiere decir que no haya pasado nada. Muchas series tienen fechas borrosas, con márgenes de décadas. Sus críticos dicen además que contar cuántas páginas le dedica un autor a la peste no mide cuánto le importó. Mischa Meier les contestó que los libros que se salvaron son una parte mínima de los que se escribieron, y que nadie espera encontrar una epidemia en cualquier tipo de texto.",
                 postura="Una enfermedad real, un efecto limitado",
             ),
             voz(
@@ -176,7 +176,7 @@ WEEK = {
                    "Otros emperadores se salvaron cediendo. Las dos hinchadas se odian desde siempre, y con promesas y dinero se las puede volver a separar. Cada hora que pasa enfría los ánimos.",
                    "Ya se ofreció perdón y se echó a los ministros, y respondieron con otro emperador. Esperar puede ser darle tiempo a Hipacio para ganarse a la guardia."),
         ],
-        que_paso="Se quedaron. Belisario y Mundo entraron por dos puertas y sus soldados mataron a la gente encerrada en las gradas. Al otro día ejecutaron a Hipacio y a su hermano Pompeyo, y tiraron los cuerpos al mar. Justiniano reinó treinta y tres años más.\nProcopio cuenta que lo decidió un discurso de Teodora, que terminaba con un dicho antiguo: «la realeza es una buena mortaja». No sabemos si habló así. Los historiadores de entonces inventaban los discursos, y este tiene una pista. El dicho ya estaba en Isócrates, nueve siglos antes, y se lo decían al tirano Dionisio de Siracusa justo cuando estaba por escaparse en barco. Un lector culto podía reconocerlo y entender que a Justiniano le estaban diciendo tirano. Que ella se opusiera a huir es posible. Las palabras son, casi seguro, de Procopio.",
+        que_paso="Se quedaron. Belisario y Mundo entraron por dos puertas y sus soldados mataron a la gente encerrada en las gradas. Al otro día ejecutaron a Hipacio y a su hermano Pompeyo, y tiraron los cuerpos al mar. Justiniano reinó treinta y tres años más.\nProcopio cuenta que Justiniano pensaba huir y que lo decidió un discurso de Teodora, que terminaba con un dicho antiguo: «la realeza es una buena mortaja». No sabemos si habló así. Los historiadores de entonces inventaban los discursos, y este tiene una pista. El dicho ya estaba en Isócrates, nueve siglos antes, y se lo decían al tirano Dionisio de Siracusa justo cuando estaba por escaparse en barco. Un lector culto podía reconocerlo y entender que a Justiniano le estaban diciendo tirano. Que ella se opusiera a huir es posible. Las palabras son, casi seguro, de Procopio. Tampoco es seguro lo de la huida: el historiador Geoffrey Greatrex sugiere que quizás pensó en irse para no quedar pegado a la matanza que estaba por ordenar.",
     ),
     "vocab": [
         ["Bizantino", "Nombre moderno para el Imperio romano de Oriente y su gente, sobre todo desde el siglo VI o VII hasta 1453.",
@@ -241,7 +241,6 @@ WEEK = {
         obra("película", "Riccardo Freda", "Teodora, emperatriz de Bizancio", 1954, "Cine italiano de túnicas, carreras de carros y pasiones. Sirve poco para saber qué pasó y mucho para ver qué imaginó el siglo XX."),
     ],
     "fuentes": [
-        ["Procopio, *History of the Wars*, libros I y II, trad. de H. B. Dewing (1914): la Niká (I, 24) y la peste (II, 22-23)", "https://www.gutenberg.org/ebooks/16764"],
         ["Procopio, *History of the Wars*, libros III y IV: el sol sin brillo de 536 (IV, 14)", "https://www.gutenberg.org/ebooks/16765"],
         ["Procopio, *The Secret History of the Court of Justinian* (1896): Teodora, la peste y los impuestos", "https://www.gutenberg.org/ebooks/12916"],
         ["Juan de Éfeso sobre la peste en Constantinopla, en traducción inglesa", "https://www.pallasweb.com/deesis/the-plague-in-constantinople-543.html"],
@@ -251,7 +250,6 @@ WEEK = {
         ["Justiniano, Novela 8, contra la venta de cargos, con el juramento a los dos emperadores", "https://droitromain.univ-grenoble-alpes.fr/Anglica/N8_Scott.htm"],
         ["*Instituciones* de Justiniano (trad. de J. B. Moyle): la libertad natural y la esclavitud", "https://www.gutenberg.org/ebooks/5983"],
         ["Isócrates, *Arquidamo*, 44-45: Dionisio, el barco y la mortaja", "https://cts.perseids.org/read/greekLit/tlg0010/tlg016/perseus-eng2/44"],
-        ["Encyclopaedia Romana (Universidad de Chicago), «The Nika Riot»: la cronología de enero de 532", "https://penelope.uchicago.edu/encyclopaedia_Romana/circusmaximus/nika.html"],
         ["Lee Mordechai y otros, «The Justinianic Plague: An inconsequential pandemic?», *PNAS* 116 (2019)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926030/"],
         ["Universidad de Cambridge, presentación del artículo de Peter Sarris en *Past & Present*", "https://www.cam.ac.uk/research/news/justinianic-plague-was-nothing-like-flu-and-may-have-hit-england-before-constantinople"],
         ["«Cultural consequences of the Justinian plague», resumen del artículo de Mischa Meier (2016)", "https://www.medieval.eu/cultural-consequences-justinian-plague/"],
@@ -265,15 +263,22 @@ WEEK = {
         ["Matthew Toohey y otros, las erupciones de 536 y 540, *Climatic Change* (2016)", "https://link.springer.com/article/10.1007/s10584-016-1648-7"],
         ["Encyclopaedia Iranica, las reformas de Cosroes I", "https://www.iranicaonline.org/?p=1657"],
         ["Roger Pearse, «When did the free bread stop in Constantinople?», con el texto del *Chronicon Paschale*", "https://www.roger-pearse.com/weblog/2023/05/20/when-did-the-free-bread-stop-in-constantinople/"],
-        ["Wikipedia, «Hagia Sophia», «Nika riots», «Theodora», «Corpus Juris Civilis» y «Byzantine-Sasanian War of 602-628», como orientación", "https://en.wikipedia.org/wiki/Hagia_Sophia"],
+        ["Geoffrey Greatrex, «The Nika Riot», *History of Istanbul*: la cronología de enero de 532 y los muertos", "https://istanbultarihi.ist/407-the-nika-riot"],
+        ["American Society of Civil Engineers, «Hagia Sophia»: arquitectos, medidas, inauguración y derrumbe de 558", "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/hagia-sophia"],
+        ["Edward Watts, «Where to Live the Philosophical Life in the Sixth Century?», *Greek, Roman, and Byzantine Studies* 45 (2005): los filósofos de Atenas en Persia y el tratado", "https://grbs.library.duke.edu/index.php/grbs/article/download/321/401/1331"],
+        ["Conor Whately, reseña de *The Last Great War of Antiquity*, de James Howard-Johnston, *Ancient History Bulletin Online Reviews* 12 (2022): la guerra de 602 a 628", "https://ancienthistorybulletin.org/wp-content/uploads/2023/01/AHBOnlineReviews2022.08.WhatelyOnHowardJohnston.pdf"],
+        ["Anthony Kaldellis, *The Case for East Roman Studies*, cap. 1, «RIP Byzantium»: de dónde sale el nombre «bizantino»", "https://www.cambridge.org/core/books/abs/case-for-east-roman-studies/rip-byzantium/26D6A0E423BE1CF4B3B1574C3A25494E"],
+        ["Entrevista a Kyle Harper en el pódcast de Dwarkesh Patel, con transcripción: la peste, el clima y el camino por mar", "https://www.dwarkesh.com/p/kyle-harper"],
+        ["*Spektrum der Wissenschaft*, sobre la peste de Justiniano, con las posturas de Meier, Harper y Mordechai", "https://www.spektrum.de/news/justinianische-pest-die-katastrophenepoche/1768632"],
+        ["*Acta Sanctorum*, 2 de febrero (trad. inglesa): la fiesta y el pasaje de Teófanes", "https://actasanctorum.org/february/day-02/hypapante-and-purification.html"],
     ],
     "dudas": [
-        "El artículo de Sarris de 2022, el de Meier de 2016 y el libro de Harper no los pudimos leer completos, y de la reseña de Bresson vimos solo el comienzo: sus argumentos salen de presentaciones, resúmenes y reseñas.",
+        "El artículo de Sarris de 2022, el de Meier de 2016 y el libro de Harper no los pudimos leer completos, y de la reseña de Bresson vimos solo el comienzo: sus argumentos salen de presentaciones, resúmenes, reseñas y, en el caso de Harper, también de una entrevista.",
         "La fosa de Gerasa tiene fechas distintas según el estudio: el de 2025 dice entre 550 y 660, y otro de 2026 la pone hacia 640-659. Puede ser de una ola posterior a la de Justiniano.",
         "La población de Constantinopla hacia 540 se calcula entre 300.000 y más de 500.000 personas, según el autor.",
         "El volcán de 536 no está identificado con seguridad: se propusieron Islandia y América del Norte.",
-        "La fecha de la *Historia secreta* se discute; suele ponerse hacia 550, y algunos la corren unos años.",
+        "La fecha de la *Historia secreta* se discute; la mayoría la pone en 550 o 551, y otros en 558 o 559. Depende de si los 32 años de gobierno que menciona Procopio se cuentan desde la llegada al trono del tío de Justiniano o desde la suya. Lo repasa Brian Croke en un artículo de *Greek, Roman, and Byzantine Studies*.",
         "La idea de que el dicho de la mortaja acusa a Justiniano de tirano es una lectura moderna. El parecido con Isócrates lo comprobamos; la intención de Procopio, no se puede.",
-        "Que la fiesta se haya pasado al 2 de febrero por la peste lo tomamos de un resumen de Meier, sin ver la fuente antigua. Suele darse el año 542, pero no lo pudimos confirmar.",
+        "El pase de la fiesta al 2 de febrero suele fecharse en 542. Sale de la crónica de Teófanes, que es tardía y pone la peste de la capital en octubre, cuando Procopio la ubica en primavera. La leímos citada por otros, y que el cambio fuera un remedio contra la peste es la lectura de Meier.",
     ],
 }

@@ -49,7 +49,7 @@ WEEK = {
                     },
                     {
                         "h": "Un camellero y una prestamista",
-                        "r": "Egipto es casi el único lugar donde la arena seca guardó los papeles de la gente común. En uno, de hacia 255 a. C., un hombre que trabajaba con camellos le escribe a Zenón, administrador griego. No le pagaron el sueldo y quieren arreglarlo con vino malo. Lo tratan con desprecio, dice, porque es un «bárbaro» y no sabe *hellenízein*: hablar griego, o portarse como griego.\nUn siglo más tarde, en el sur, la cosa se ve mezclada. Apolonia se casa en 150 a. C. con Driton, un militar de caballería de familia cretense. Ella se llama también Senmontis: viene de una familia egipcia que pasó a contar como griega porque el padre era soldado. Presta plata y trigo, guarda papeles en egipcio y en griego, y sus cinco hijas llevan un nombre en cada lengua. En la casa trabajan también cuatro esclavas. De ellas no quedó ninguna carta.",
+                        "r": "Egipto es casi el único lugar donde la arena seca guardó los papeles de la gente común. En uno, de hacia 255 a. C., un hombre que trabajaba con camellos le escribe a Zenón, administrador griego. No le pagaron el sueldo y quieren arreglarlo con vino malo. Lo tratan con desprecio, dice, porque es un «bárbaro» y no sabe *hellenízein*: hablar griego, o portarse como griego.\nUn siglo más tarde, en el sur, la cosa se ve mezclada. Apolonia se casa en 150 a. C. con Driton, un militar de caballería de familia cretense. Ella se llama también Senmontis: viene de una familia egipcia que pasó a contar como griega porque el padre era soldado. Presta plata y trigo, guarda papeles en egipcio y en griego, y sus cinco hijas llevan un nombre en cada lengua. En la casa viven también cuatro esclavas: tres mujeres y la criatura de una de ellas. En su testamento, Driton las reparte entre los hijos.",
                     },
                 ],
             },
@@ -66,7 +66,7 @@ WEEK = {
                     },
                     {
                         "h": "¿Por qué Judea se levantó?",
-                        "r": "En 175 a. C. un judío que había adoptado el nombre griego de Jasón le pagó al rey Antíoco IV para ser sumo sacerdote de Jerusalén, y abrió un gimnasio, el lugar donde los jóvenes griegos se entrenaban y se educaban. A una parte de la ciudad le gustaba esa vida; a otra le parecía una traición.\nDespués de una pelea entre sacerdotes y de una revuelta, el rey prohibió en 167 las prácticas de la religión judía y puso otro culto en el Templo. Una familia de sacerdotes, los **macabeos**, empezó una guerra de guerrillas. En 164 recuperaron el Templo, y eso se celebra todavía en **Janucá**.\nLos historiadores discuten si pesó más la religión, los impuestos o una guerra civil entre judíos. Las tres cosas estaban.",
+                        "r": "En 175 a. C. un judío que había adoptado el nombre griego de Jasón le pagó al rey Antíoco IV para ser sumo sacerdote de Jerusalén, y abrió un gimnasio, el lugar donde los jóvenes griegos se entrenaban y se educaban. A una parte de la ciudad le gustaba esa vida; a otra le parecía una traición.\nDespués de una pelea entre sacerdotes y de una revuelta, el rey prohibió en 167 las prácticas de la religión judía y puso otro culto en el Templo. Una familia de sacerdotes, los **macabeos**, empezó una guerra de guerrillas. En 164 recuperaron el Templo, y eso se celebra todavía en **Janucá**.\nLos historiadores discuten si pesó más la religión, los impuestos o una guerra civil entre judíos. La historiadora Sylvie Honigman sostiene que los libros de los Macabeos cuentan como persecución religiosa lo que fue el castigo de una rebelión por motivos económicos. Otros le contestan que las pruebas de esa revuelta contra los impuestos son flojas.",
                     },
                 ],
             },
@@ -75,7 +75,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: una lengua para medio mundo",
-                        "r": "El griego simplificado que se hablaba en los puertos, la ***koiné*** o lengua «común», servía para vender trigo en Egipto y para pleitear en Irán. En Alejandría los judíos tradujeron sus Escrituras al griego. Más tarde, en esa misma lengua se iba a escribir el Nuevo Testamento (semana 22).\nEn Ai Janum, una ciudad griega del norte de Afganistán, un viajero llamado Clearco hizo grabar máximas copiadas en el santuario de Delfos, a miles de kilómetros. Había teatro y gimnasio. El palacio, en cambio, tenía planta persa, y los templos, aire mesopotámico.",
+                        "r": "El griego simplificado que se hablaba en los puertos, la ***koiné*** o lengua «común», servía para vender trigo en Egipto y para pleitear en Irán. En Alejandría los judíos tradujeron sus Escrituras al griego. Más tarde, en esa misma lengua se iba a escribir el Nuevo Testamento (semana 22).\nEn Ai Janum, una ciudad griega del norte de Afganistán, un tal Clearco, quizás un filósofo de la escuela de Aristóteles, hizo grabar máximas copiadas en el santuario de Delfos, a miles de kilómetros. Había teatro y gimnasio. El palacio, en cambio, tenía planta persa, y los templos, aire mesopotámico.",
                     },
                     {
                         "h": "Cambió: griegos que aprendieron",
@@ -258,14 +258,23 @@ WEEK = {
         ["K. Vandorpe, el archivo de Driton, Apolonia y Senmutis (Trismegistos, 2011, PDF)", "https://www.trismegistos.org/arch/archives/pdf/74.pdf"],
         ["Livius, «Alexander's Letter to the Chians»: una orden suya grabada en piedra", "https://www.livius.org/sources/content/alexander-s-letter-to-the-chians/"],
         ["Roger Bagnall, «Alexandria: Library of Dreams» (2002), según la guía de la Open University", "https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-2.1"],
-        ["«Religious Persecution or High Taxes? The Causes of the Maccabean Revolt», *The Bible and Interpretation*", "https://bibleinterp.arizona.edu/node/3480"],
+        ["Reseña de S. Honigman, *Tales of High Priests and Taxes* (2014), en *Bryn Mawr Classical Review* 2015.08.07: las causas de la revuelta macabea", "https://bmcr.brynmawr.edu/2015/2015.08.07"],
         ["«Delphic Maxims in Aï Khanum», *Axon* 1 (2017)", "https://edizionicafoscari.unive.it/en/edizioni4/riviste/axon/2017/1/massime-delfiche-da-ai-khanum"],
-        ["«Alexander the Great ii. In Zoroastrian Tradition», *Encyclopaedia Iranica*", "https://iranicaonline.org/articles/alexander-the-great-ii"],
+        ["*El libro de Arda Viraf*, relato zoroastriano, traducción inglesa: «el maldito Alejandro» y los sacerdotes muertos", "https://www.avesta.org/mp/viraf.html"],
+        ["W. V. Harris, «Ernst Badian», memoria de la Academia Británica: el artículo de 1958 contra Tarn (PDF)", "https://www.britac.ac.uk/documents/1036/01_Badian_1837_0.pdf"],
+        ["P. Briant, lección inaugural en el Collège de France (2000), sobre Droysen y el Imperio persa (PDF)", "https://www.college-de-france.fr/sites/default/files/documents/pierre-briant/UPL24864_UPL51738_LI.Briant_1_.pdf"],
+        ["Entrevista a Pierre Briant, *Everyday Orientalism* (2017), segunda parte", "https://everydayorientalism.wordpress.com/2017/08/07/on-darius-and-the-many-alexanders-on-polybius-and-montesquieu-on-iran-and-india-an-interview-with-pierre-briant-part-2-francais-english/"],
+        ["M. Spicoli, reseña de Briant, *Alejandro Magno* (Biblioteca Nueva, 2012), en *Sociedades Precapitalistas* (UNLP, 2015)", "https://www.sociedadesprecapitalistas.fahce.unlp.edu.ar/article/download/SPv04n02a06/6683/11026"],
+        ["Museo Británico, papiro demótico de Tebas fechado por el faraón rebelde Anjunnefer: la rebelión de 205 a 186 a. C.", "https://artsandculture.google.com/asset/demotic-papyrus/ZgH36GSnNUdiDg?hl=en"],
+        ["Dos contratos de Tebas: uno con el rey rebelde, otro con Ptolomeo V (Attalus, sobre la edición de L. Uggetti)", "https://www.attalus.org/egypt/liturgical_days.html"],
+        ["M. Berti y V. Costa, «The Ancient Library of Alexandria. A Model for Classical Scholarship» (PDF), con las cuentas de Bagnall", "https://static.perseus.tufts.edu/publications/Berti-Costa_Alexandria_Kentucky.pdf"],
+        ["R. Mairs, capítulo sobre las inscripciones griegas de Bactria (Universidad de Reading, PDF): el gimnasio de Ai Janum y la columna de Heliodoro", "https://centaur.reading.ac.uk/109400/9/10.4324_9781315108513-21_chapterpdf.pdf"],
+        ["«The Anatomists of Ancient Alexandria», *JSTOR Daily*: Herófilo y las disecciones", "https://daily.jstor.org/the-anatomists-of-ancient-alexandria"],
     ],
     "dudas": [
         "Las cifras de muertos y vendidos de Tebas y de Tiro son de autores antiguos que escribieron siglos después. No hay cómo controlarlas.",
         "No vimos la carta del camellero completa: la contamos por el resumen de su edición, y no pudimos controlar la palabra griega en el papiro. El verbo *hellenízein* se traduce como «hablar griego» o como «portarse como griego».",
-        "A Droysen, Tarn, Bosworth y Briant los seguimos por reseñas, resúmenes y un artículo sobre la discusión, no por los libros enteros.",
+        "A Droysen, Tarn, Badian y Bosworth los seguimos por reseñas, resúmenes y trabajos de otros historiadores. De Briant leímos además una conferencia y una entrevista, pero no los libros enteros.",
         "El año de la *Anábasis* de Arriano es aproximado: se escribió en el siglo II d. C.",
     ],
 }

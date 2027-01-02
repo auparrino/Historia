@@ -6,7 +6,7 @@ WEEK = {
     "week": 19,
     "title": "Vivir en el Imperio romano",
     "tema": "El pan de Pompeya y quién lo hacía, las cartas de un fuerte helado, el trigo de Egipto, dos rebeliones y una peste",
-    "focus": "Una mañana del año 79, en una panadería de Pompeya, unos burros hacen girar la piedra de moler y unas personas esclavizadas le van echando el trigo. Las ventanas tienen rejas de hierro. La única puerta da a la casa del dueño. En la calle, mientras tanto, alguien compra un pan. ¿Qué tan bien se vivía en el Imperio romano, y quién lo pagaba?",
+    "focus": "Una mañana, pocos años antes de que el Vesubio tape todo, en una panadería de Pompeya, unos burros hacen girar la piedra de moler y unas personas esclavizadas le van echando el trigo. Las ventanas tienen rejas de hierro. La única puerta da a la casa del dueño. En la calle, mientras tanto, alguien compra un pan. ¿Qué tan bien se vivía en el Imperio romano, y quién lo pagaba?",
     "keys": [
         "El Imperio de los siglos **I y II** reunía a unos **70 millones** de personas, según un cálculo moderno. La gran mayoría vivía apenas por encima de lo indispensable.",
         "La **esclavitud** estaba en todas partes: en la panadería, en la cocina, en la oficina. Mucha gente conseguía la libertad, y mucha más no.",
@@ -16,14 +16,14 @@ WEEK = {
         "Desde **165** se extendió la **peste antonina**. Se discute qué enfermedad era y cuánta gente mató.",
     ],
     "lesson": {
-        "intro": "En el museo de Nápoles hay un pan de hace casi dos mil años. Está negro, hecho carbón. Alguien lo marcó en ocho porciones antes de hornearlo y le puso un sello para que no se confundiera con los de otra casa: era de Céler, esclavo de Quinto Granio Vero.\nEse pan salió de Herculano, la ciudad vecina de Pompeya. El Vesubio enterró a las dos en el año 79, y por eso las conocemos como a casi ninguna otra: quedaron las tiendas, los carteles de la pared y la comida en la mesa.\nEsta semana entramos por ahí. Después vamos a la otra punta del Imperio, a un fuerte con barro y frío, y a las provincias que se rebelaron.",
+        "intro": "En el museo de Nápoles hay un pan de hace casi dos mil años. Está negro, hecho carbón. Alguien lo marcó en porciones antes de hornearlo y le puso un sello que dice de quién era: de Céler, esclavo de Quinto Granio Vero.\nEse pan salió de Herculano, la ciudad vecina de Pompeya. El Vesubio enterró a las dos en el año 79, y por eso las conocemos como a casi ninguna otra: quedaron las tiendas, los carteles de la pared y la comida en la mesa.\nEsta semana entramos por ahí. Después vamos a la otra punta del Imperio, a un fuerte con barro y frío, y a las provincias que se rebelaron.",
         "parts": [
             {
                 "h": "Puerta por puerta",
                 "blocks": [
                     {
                         "h": "El pan de cada día",
-                        "r": "Una casa de Pompeya no siempre tenía horno. El pan se compraba en la calle: los arqueólogos ya excavaron decenas de panaderías. Muchas molían su propio grano, con piedras pesadas que hacía girar un burro.\nEn 2023 los arqueólogos presentaron una que estaba pegada a una casa elegante. Las ventanas eran chicas, altas y con rejas. La única salida daba a la casa del dueño. En el piso había marcas para ordenar las vueltas de los animales, que trabajaban con los ojos tapados. El director del sitio, Gabriel Zuchtriegel, cree que ahí encerraban a personas esclavizadas.\nEn el siglo II, Apuleyo metió a un personaje de novela en un molino así. Vio hombres con la espalda llena de golpes, la frente marcada con letras y anillas en los pies, blancos de harina.",
+                        "r": "Una casa de Pompeya no siempre tenía horno. El pan se compraba en la calle: los arqueólogos ya excavaron casi cuarenta panaderías. Muchas molían su propio grano, con piedras pesadas que hacía girar un burro.\nEn 2023 los arqueólogos presentaron una que estaba pegada a una casa elegante. Las ventanas eran chicas, altas y con rejas. La única salida daba a la casa del dueño. En el piso había marcas para ordenar las vueltas de los animales, que trabajaban con los ojos tapados. El director del sitio, Gabriel Zuchtriegel, cree que ahí encerraban a personas esclavizadas. Cuando llegó la erupción, esa panadería ya no funcionaba.\nEn el siglo II, Apuleyo metió a un personaje de novela en un molino así. Vio hombres con la espalda llena de golpes, la frente marcada con letras y anillas en los pies, blancos de harina.",
                         "ex": [["«…las frentes marcadas con letras, el pelo a medio rapar y los pies con anillas».", "Apuleyo, *Las metamorfosis* (o *El asno de oro*), libro IX, 12; traducido del latín. Es ficción, pero describe un mundo que sus lectores conocían"]],
                     },
                     {
@@ -33,7 +33,7 @@ WEEK = {
                     },
                     {
                         "h": "Mujeres que alquilan, compran y construyen",
-                        "r": "Julia Félix era dueña de una manzana enorme de Pompeya, con baños, jardín, tiendas y departamentos. Después del terremoto del año 62 puso todo en alquiler, con un aviso pintado en la fachada.\nEumachia, sacerdotisa pública, pagó un gran edificio en la plaza principal. Nevoleya Tyche había sido esclava. Una vez libre, hizo levantar una tumba importante para ella, para Cayo Munacio Fausto y para las personas que los dos habían liberado. En el monumento mandó tallar un barco.\nLa ley ponía a muchas mujeres bajo la autoridad de un padre o de un tutor, un hombre que debía autorizar ciertos negocios. Con plata, familia o habilidad, algunas tuvieron bastante margen. De las que lavaban ropa o servían vino sabemos poco más que el nombre.",
+                        "r": "Julia Félix era dueña de una manzana enorme de Pompeya, con baños, jardín, tiendas y departamentos. Después del terremoto del año 62 ofreció en alquiler los baños, las tiendas y los departamentos por cinco años, con un aviso pintado en la fachada.\nEumachia, sacerdotisa pública, pagó un gran edificio en la plaza principal. Nevoleya Tyche había sido esclava. Una vez libre, hizo levantar una tumba importante para ella, para Cayo Munacio Fausto y para las personas que los dos habían liberado. En el monumento mandó tallar un barco.\nLa ley ponía a muchas mujeres bajo la autoridad de un padre o de un tutor, un hombre que debía autorizar ciertos negocios. Con plata, familia o habilidad, algunas tuvieron bastante margen. De las que lavaban ropa o servían vino sabemos poco más que el nombre.",
                     },
                     {
                         "h": "Esclavos y libertos",
@@ -65,7 +65,7 @@ WEEK = {
                     },
                     {
                         "h": "Un imperio con pocos empleados",
-                        "r": "Había unos 300.000 soldados para todo el Imperio, la mitad ciudadanos en las legiones y la mitad auxiliares. Funcionarios, poquísimos. ¿Cómo se gobernaba así?\nCon los ricos de cada lugar. Un gobernador dejaba en manos de las familias principales la recaudación, los juicios chicos y el orden. A cambio, esas familias recibían honores y la ciudadanía, y sus hijos podían llegar al Senado. Ellas pagaban las fuentes, los baños y los juegos que hoy vemos en ruinas.\nEl arreglo funcionaba mientras el gobernador y sus agentes no exprimieran demasiado. En Britania y en Judea lo rompieron. Tácito y Josefo, que no simpatizaban con los rebeldes, culpan a la codicia de los funcionarios.",
+                        "r": "Había entre 300.000 y 380.000 soldados para todo el Imperio, según la época y el cálculo: los ciudadanos en las legiones y, en número parecido o mayor, los auxiliares. Funcionarios, poquísimos. ¿Cómo se gobernaba así?\nCon los ricos de cada lugar. Un gobernador dejaba en manos de las familias principales la recaudación, los juicios chicos y el orden. A cambio, esas familias recibían honores y la ciudadanía, y sus hijos podían llegar al Senado. Ellas pagaban las fuentes, los baños y los juegos que hoy vemos en ruinas.\nEl arreglo funcionaba mientras el gobernador y sus agentes no exprimieran demasiado. En Britania y en Judea lo rompieron. Tácito y Josefo, que no simpatizaban con los rebeldes, culpan a la codicia de los funcionarios.",
                     },
                     {
                         "h": "Quién pagaba la fiesta",
@@ -83,7 +83,7 @@ WEEK = {
                 "blocks": [
                     {
                         "h": "Cambió: llegó una enfermedad sin nombre",
-                        "r": "En 165 el ejército peleaba en la Mesopotamia. La tradición dice que los soldados trajeron de ahí una enfermedad nueva, con fiebre y una erupción oscura en todo el cuerpo. El médico Galeno la vio y la describió. Volvió en oleadas durante más de veinte años.\nEn Soknopaiou Nesos, una aldea de Egipto, había 244 varones registrados en septiembre de 178. En enero de 179 murieron 59, y en febrero, 19. Casi uno de cada tres en dos meses. Otros lugares quizás casi no la sintieron.\nPor eso las cuentas para todo el Imperio van del 1 al 25 por ciento de la población, y algunas más arriba. Se la llama peste antonina por la familia de los emperadores.",
+                        "r": "Entre 165 y 166 el ejército peleaba en la Mesopotamia. La tradición dice que los soldados trajeron de ahí una enfermedad nueva, con fiebre y una erupción oscura en todo el cuerpo. El médico Galeno la vio y la describió. Volvió en oleadas durante más de veinte años.\nEn Soknopaiou Nesos, una aldea de Egipto, había 244 varones registrados en septiembre de 178. En enero de 179 murieron 59, y en febrero, 19. Casi uno de cada tres en dos meses. Otros lugares quizás casi no la sintieron.\nPor eso las cuentas para todo el Imperio van del 1 al 25 por ciento de la población, y algunas más arriba. Se la llama peste antonina por la familia de los emperadores.",
                         "warn": "Muchos libros dicen que fue viruela. En 2022, Newfield, Duggan y Poinar advirtieron que los genes de ese virus hacen dudar de que existiera entonces una viruela como la que conocemos. Que sepamos, nadie encontró el germen en un esqueleto de esa epidemia.",
                     },
                     {
@@ -247,42 +247,42 @@ WEEK = {
         obra("película", "Terry Jones", "La vida de Brian", 1979, "La comedia de los Monty Python en la Judea ocupada. Se ríe de todos y deja una buena pregunta: ¿qué hicieron los romanos por nosotros?"),
     ],
     "fuentes": [
-        ["*Tab. Vindol.* 291 y 292: las cartas de Claudia Severa", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"],
-        ["*Tab. Vindol.* 154: el informe de la primera cohorte de tungros", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol154"],
-        ["*Tab. Vindol.* 164: los *Brittunculi* (y 346, en el mismo sitio: las medias y las sandalias)", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol164"],
-        ["*Tab. Vindol.* 344: el hombre azotado", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol344"],
+        ["*Tab. Vindol.* 291 y 292: las cartas de Claudia Severa (y 190, en el mismo sitio: los esclavos en la casa de Cerial)", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"],
+        ["*Tab. Vindol.* 154: el informe de la primera cohorte de tungros (y, en el mismo sitio, 164: los *Brittunculi*; 346: las medias; 344: el hombre azotado)", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol154"],
         ["Plinio el Joven, *Cartas* X, 96 y 97, en latín", "https://www.thelatinlibrary.com/pliny.ep10.html"],
         ["Tertuliano, *Apologético* 2, traducción inglesa", "https://www.newadvent.org/fathers/0301.htm"],
-        ["Tácito, *Anales* XIV, 31-37 (Boudica) y 42-45 (Pedanio Segundo), trad. inglesa de Church y Brodribb", "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_14"],
+        ["Tácito, *Anales* XIV, 31-37 (Boudica) y 42-45 (Pedanio Segundo), y XI, 23-25 (Claudio y los galos, en el mismo sitio), trad. inglesa de Church y Brodribb", "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_14"],
         ["Flavio Josefo, *La guerra de los judíos* II y VI, trad. inglesa de W. Whiston", "https://www.gutenberg.org/ebooks/2850"],
         ["Dvir Raviv y Chaim Ben David, sobre las cifras de Dion Casio, *Journal of Roman Archaeology* 34 (2021)", "https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/cassius-dios-figures-for-the-demographic-consequences-of-the-bar-kokhba-war-exaggeration-or-reliable-account/2D9838573C499EFC816F5E1569E63B58"],
         ["Apuleyo, *Las metamorfosis*, libro IX, en latín", "https://www.thelatinlibrary.com/apuleius/apuleius9.shtml"],
-        ["«Archaeologists Discover a Brutal Bakery-Prison at Pompeii», *Smithsonian Magazine* (2023)", "https://www.smithsonianmag.com/smart-news/archaeologists-discover-a-brutal-bakery-prison-at-pompeii-180983420/"],
+        ["«Pompei, dagli scavi emerge un panificio-prigione», *Sky TG24* (2023), con el comunicado del parque arqueológico", "https://tg24.sky.it/cronaca/2023/12/08/pompei-scavi-panificio-prigione"],
+        ["«Digging Deeper into Pompeii’s Past», *Archaeology* (2019): el proyecto de Nicolas Monteix sobre las 39 panaderías", "https://archaeology.org/issues/july-august-2019/collection/pompeii-industry-bakeries/digging-deeper-into-pompeiis-past/"],
+        ["Catálogo de bienes culturales de Italia, ficha de otro pan de Herculano con el sello de Céler (*CIL* X 8058, 18)", "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16162096"],
         ["Pompeii in Pictures, IX.11.2: los carteles de las Asellinas (*CIL* IV 7862-7866)", "https://pompeiiinpictures.com/pompeiiinpictures/r9/9%2011%2002.htm"],
         ["Agnes Allroggen-Bedel, «Der Hausherr der \"Casa dei Cervi\" in Herculaneum» (1975): el sello de Céler y el liberto del mismo nombre", "https://archiv.ub.uni-heidelberg.de/propylaeumdok/3010/1/Allroggen-Bedel_Der_Hausherr_der_Casa_1975.pdf"],
-        ["*Digesto* 48.19.28 y 48.19.38, en latín: castigos distintos según el rango", "https://www.thelatinlibrary.com/justinian/digest48.shtml"],
-        ["Reseña de Kyle Harper, *The Fate of Rome*, *Bryn Mawr Classical Review* (2019): cuánto varían los cálculos de la peste", "https://bmcr.brynmawr.edu/2019/2019.10.21/"],
-        ["Parque de Pompeya, la tumba de Nevoleya Tyche", "https://pompeiisites.org/en/exhibitions-and-events/nevoleia-tyche-en/"],
+        ["*Digesto* 48.19.28 y 48.19.38, en latín: castigos distintos según el rango (y 1.5.17, en el mismo sitio: la ciudadanía que dio Caracalla)", "https://www.thelatinlibrary.com/justinian/digest48.shtml"],
+        ["Reseña de Kyle Harper, *The Fate of Rome*, *Bryn Mawr Classical Review* (2019): cuánto varían los cálculos de la peste (y, en el mismo sitio, la de Bagnall y Frier, *The Demography of Roman Egypt*, 1995)", "https://bmcr.brynmawr.edu/2019/2019.10.21/"],
+        ["Parque de Pompeya, Julia Félix (y, en el mismo sitio, la tumba de Nevoleya Tyche)", "https://pompeiisites.org/en/?p=61017"],
+        ["El aviso de alquiler de Julia Félix (*CIL* IV 1136), en latín, Universidad de Grenoble", "https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm"],
         ["«New Thoughts on Pompeii's Last Day», *Archaeology* (2018): la inscripción en carbón", "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"],
         ["Chrys Caragounis, sobre la carta de Hilarión (*P. Oxy.* IV 744), con el texto griego", "https://www.chrys-caragounis.com/Inscriptions.and.Papyri/Hilarion%20Letter.pdf"],
         ["Walter Scheidel, «The Roman Slave Supply»: nacimientos, guerra y bebés recogidos", "https://typeset.io/pdf/the-roman-slave-supply-vhrhub3hsh.pdf"],
         ["Walter Scheidel y Steven Friesen, «The Size of the Economy…», *JRS* 99 (2009)", "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/size-of-the-economy-and-the-distribution-of-income-in-the-roman-empire/ADBB8C20D8DFDB7F5A8B209718AF7942"],
-        ["Willem Jongman y otros, «Health and wealth in the Roman Empire» (2019)", "https://gwern.net/doc/economics/2019-jongman.pdf"],
-        ["Mark Koyama, reseña de *The Roman Market Economy* de Temin, *Economic Affairs* (2013)", "https://mason.gmu.edu/~mkoyama2/About_files/Koyama13d.pdf"],
-        ["Neville Morley, reseña del mismo libro, *sehepunkte* (2013)", "https://sehepunkte.de/2013/07/23247.html"],
+        ["Willem Jongman y otros, «Health and wealth in the Roman Empire» (2019)", "https://doi.org/10.1016/j.ehb.2019.01.005"],
+        ["Peter Temin, «A Market Economy in the Early Roman Empire» (2001), el artículo del que salió parte de su libro", "https://www.nuff.ox.ac.uk/Economics/History/Paper39/39temin.PDF"],
+        ["Neville Morley, reseña de *The Roman Market Economy* de Temin, *sehepunkte* (2013); vimos también la de Mark Koyama", "https://sehepunkte.de/2013/07/23247.html"],
         ["Tom Palaima, reseña de *Imperialism, Power, and Identity* de Mattingly (2011)", "https://sites.utexas.edu/tpalaima/review-imperialism-power-and-identity-experiencing-the-roman-empire/"],
         ["Richard Duncan-Jones, «The Antonine Plague Revisited», *Arctos* 52 (2018)", "https://journal.fi/arctos/article/download/84955/54434"],
         ["Timothy Newfield, Ana Duggan y Hendrik Poinar, «Smallpox's antiquity in doubt», *JRA* 35 (2022)", "https://www.cambridge.org/core/product/B15B505D959E90824B6B9DCFAB1FA124/core-reader"],
-        ["«Legion», *Current Archaeology* 409: el tamaño del ejército y los auxiliares", "https://the-past.com/current-archaeology/409/feature/legion-tracing-the-impact-and-the-experiences-of-the-roman-army-in-britain/"],
-        ["Reseña de Bagnall y Frier, *The Demography of Roman Egypt*, *Bryn Mawr Classical Review* (1995)", "https://bmcr.brynmawr.edu/?p=20541"],
-        ["*Tab. Vindol.* 190: los esclavos en la casa de Cerial", "https://romaninscriptionsofbritain.org/inscriptions/TabVindol190"],
-        ["Wikipedia, «Herculaneum loaf», «Julia Felix», «Antonine Plague», «Lyon Tablet» y «Constitutio Antoniniana», como orientación", "https://en.wikipedia.org/wiki/Herculaneum_loaf"],
+        ["«Legion», *Current Archaeology* 409: los auxiliares y el tamaño del ejército", "https://the-past.com/current-archaeology/409/feature/legion-tracing-the-impact-and-the-experiences-of-the-roman-army-in-britain/"],
+        ["«The Army», *The Cambridge Ancient History* XI (2000), resumen: unos 380.000 hombres", "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/army/962EFC9627C4FEE8D98199246D8476D9"],
+        ["Academia Nacional de Medicina de Francia, «La peste antonine» (2006): lo que escribió Galeno", "https://www.academie-medecine.fr/la-peste-antonine-2/"],
     ],
     "dudas": [
         "Que el Céler del pan y el liberto Quinto Granio Céler sean la misma persona es una posibilidad que propuso la arqueóloga Agnes Allroggen-Bedel; no hay prueba.",
         "La cuenta de esclavizados en todo el Imperio, alrededor de un 10 por ciento, es una estimación de Scheidel, y William Harris propuso entre 17 y 20: fuera de Egipto no quedan censos que los registren.",
         "Las cifras de muertos de Tácito, Josefo y Dion Casio vienen de autores antiguos que no tenían cómo contarlos bien.",
-        "Los libros de Temin y de Mattingly los conocemos por reseñas detalladas; no pudimos leerlos enteros.",
+        "Los libros de Temin y de Mattingly los conocemos por reseñas detalladas; no pudimos leerlos enteros. De Temin leímos además un artículo de 2001 con la misma idea del mercado.",
         "Que las Asellinas y Zmyrina trabajaran en el bar junto al que está el cartel es una suposición de los arqueólogos.",
         "La carta de Plinio no dice en qué ciudad estaba. Los estudiosos la ubican en el este de la provincia, sobre el mar Negro.",
         "En la carta de Hilarión hay dos palabras griegas que nadie termina de entender, justo antes de la frase sobre el bebé. El pedido en sí se lee claro.",
